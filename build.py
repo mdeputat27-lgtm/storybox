@@ -24,8 +24,9 @@ import edge_tts
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 
 PROXY = os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy")
-FONT_CAPTION = "/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf"
-FONT_TITLE = "/usr/share/fonts/opentype/inter/Inter-Black.otf"
+FONT_DIR = Path(__file__).parent / "assets" / "fonts"
+FONT_CAPTION = str(FONT_DIR / "Inter-ExtraBold.otf")
+FONT_TITLE = str(FONT_DIR / "Inter-Black.otf")
 FPS = 30
 
 FORMATS = {
@@ -62,7 +63,7 @@ def fetch_image(prompt, w, h, seed, dest):
     import uuid
     if dest.exists() and dest.stat().st_size > 10_000:
         return
-    acc = CONFIG["cloudflare_account_id"]
+    acc = os.environ.get("CF_ACCOUNT_ID") or CONFIG["cloudflare_account_id"]
     for attempt in range(6):
         model = CONFIG["image_models"][0 if attempt < 3 else -1]
         fields = {"prompt": prompt, "width": str(w), "height": str(h), "seed": str(seed + attempt)}
@@ -73,7 +74,7 @@ def fetch_image(prompt, w, h, seed, dest):
         req = urllib.request.Request(
             f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/{model}", data=body,
             headers={"Content-Type": f"multipart/form-data; boundary={boundary}",
-                     "Authorization": "Bearer proxy-injected"})
+                     "Authorization": "Bearer " + os.environ.get("CF_API_TOKEN", "proxy-injected")})
         try:
             with urllib.request.urlopen(req, timeout=180) as r:
                 data = json.loads(r.read())
@@ -469,7 +470,7 @@ def build(story_dir, fmt):
            "[1:a][key]sidechaincompress=threshold=0.02:ratio=8:attack=40:release=700:makeup=1[md];"
            "[v][md][2:a]amix=inputs=3:normalize=0:duration=first,"
            "loudnorm=I=-14:TP=-1.5:LRA=11[a];"
-           f"[0:v]ass=captions.ass:fontsdir=/usr/share/fonts/opentype/inter,"
+           f"[0:v]ass=captions.ass:fontsdir={FONT_DIR.resolve()},"
            f"fade=t=out:st={max(total - 1.5, 0):.2f}:d=1.5[vv]",
            "-map", "[vv]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "19",
            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",

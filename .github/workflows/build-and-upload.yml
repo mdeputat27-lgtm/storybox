@@ -1,0 +1,86 @@
+name: Build & upload story
+
+on:
+  push:
+    branches: [main]
+    paths: ["stories/**/story.json"]
+  workflow_dispatch:
+    inputs:
+      story:
+        description: "Story folder, e.g. stories/001-blackwater-bridge"
+        required: true
+      privacy:
+        description: "private | unlisted | public"
+        default: "private"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: storybox
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Find stories to build
+        id: find
+        run: |
+          if [ -n "${{ github.event.inputs.story }}" ]; then
+            echo "stories=${{ github.event.inputs.story }}" >> "$GITHUB_OUTPUT"
+          else
+            s=$(git diff --name-only HEAD~1 HEAD -- 'stories/*/story.json' | xargs -r -n1 dirname | sort -u | tr '\n' ' ')
+            echo "stories=$s" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Install ffmpeg and fonts
+        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Build videos
+        env:
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+        run: |
+          for s in ${{ steps.find.outputs.stories }}; do
+            python build.py "$s"
+          done
+
+      - name: Keep the videos as a downloadable artifact (14 days)
+        uses: actions/upload-artifact@v4
+        with:
+          name: videos
+          path: |
+            stories/*/out/*.mp4
+            stories/*/out/*.jpg
+          retention-days: 14
+
+      - name: Upload to YouTube
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          if [ -z "$YT_REFRESH_TOKEN" ]; then echo "YouTube secrets not set yet - skipping upload"; exit 0; fi
+          for s in ${{ steps.find.outputs.stories }}; do
+            python upload.py "$s" --privacy "${{ github.event.inputs.privacy || 'private' }}"
+          done
+
+      - name: Record uploaded video IDs
+        run: |
+          git config user.name "storybox-bot"
+          git config user.email "storybox-bot@users.noreply.github.com"
+          git add -f stories/*/out/uploaded.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Record uploaded video IDs [skip ci]" && git push)
