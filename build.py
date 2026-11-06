@@ -1,0 +1,504 @@
+#!/usr/bin/env python3
+"""StoryBox video builder.
+
+Usage:
+    python3 build.py stories/001-blackwater-bridge            # long video + short
+    python3 build.py stories/001-blackwater-bridge --only long
+    python3 build.py stories/001-blackwater-bridge --only short
+
+Output goes to <story>/out/: long.mp4, long_thumb.jpg, short.mp4
+"""
+import argparse
+import asyncio
+import json
+import os
+import random
+import subprocess
+import sys
+import time
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+import edge_tts
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
+
+PROXY = os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy")
+FONT_CAPTION = "/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf"
+FONT_TITLE = "/usr/share/fonts/opentype/inter/Inter-Black.otf"
+FPS = 30
+
+FORMATS = {
+    "long": dict(w=1920, h=1080, img_w=1920, img_h=1080, voice="en-US-ChristopherNeural",
+                 rate="-6%", pitch="-4Hz", pad=0.9, words_per_caption=7),
+    "short": dict(w=1080, h=1920, img_w=1080, img_h=1920, voice="en-US-ChristopherNeural",
+                  rate="+4%", pitch="-4Hz", pad=0.35, words_per_caption=1),
+}
+
+def log(*a):
+    print("[storybox]", *a, flush=True)
+
+
+def run(cmd):
+    r = subprocess.run(cmd, capture_output=True, text=True)
+    if r.returncode != 0:
+        sys.stderr.write(r.stderr[-3000:])
+        raise RuntimeError("command failed: " + " ".join(cmd[:6]))
+    return r.stdout
+
+
+def duration(path):
+    return float(run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                      "-of", "default=nw=1:nk=1", str(path)]).strip())
+
+
+# ---------------------------------------------------------------- images
+CONFIG = json.loads((Path(__file__).parent / "config.json").read_text())
+
+
+def fetch_image(prompt, w, h, seed, dest):
+    """Cloudflare Workers AI (FLUX.2). The API token is injected by the network proxy."""
+    import base64
+    import uuid
+    if dest.exists() and dest.stat().st_size > 10_000:
+        return
+    acc = CONFIG["cloudflare_account_id"]
+    for attempt in range(6):
+        model = CONFIG["image_models"][0 if attempt < 3 else -1]
+        fields = {"prompt": prompt, "width": str(w), "height": str(h), "seed": str(seed + attempt)}
+        boundary = uuid.uuid4().hex
+        body = b"".join(
+            f"--{boundary}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{v}\r\n".encode()
+            for k, v in fields.items()) + f"--{boundary}--\r\n".encode()
+        req = urllib.request.Request(
+            f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/{model}", data=body,
+            headers={"Content-Type": f"multipart/form-data; boundary={boundary}",
+                     "Authorization": "Bearer proxy-injected"})
+        try:
+            with urllib.request.urlopen(req, timeout=180) as r:
+                data = json.loads(r.read())
+            img = (data.get("result") or {}).get("image")
+            if img:
+                dest.write_bytes(base64.b64decode(img))
+                return
+            log("image: unexpected response", str(data)[:300])
+        except Exception as e:  # noqa: BLE001
+            log(f"image attempt {attempt + 1} ({model}) failed: {e}")
+            time.sleep(5)
+    raise RuntimeError("could not fetch image: " + prompt)
+
+
+# ---------------------------------------------------------------- voice
+async def _tts(text, voice, rate, pitch, mp3):
+    com = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch,
+                               boundary="WordBoundary", proxy=PROXY)
+    words = []
+    with open(mp3, "wb") as f:
+        async for chunk in com.stream():
+            if chunk["type"] == "audio":
+                f.write(chunk["data"])
+            elif chunk["type"] == "WordBoundary":
+                s = chunk["offset"] / 1e7
+                words.append([s, s + chunk["duration"] / 1e7, chunk["text"]])
+    return words
+
+
+def restore_punctuation(text, words):
+    """Edge TTS word boundaries drop punctuation; map them back onto the script's tokens."""
+    import re
+    tokens = text.split()
+    norm = lambda x: re.sub(r"[^\w']", "", x.lower())
+    j, out = 0, []
+    for a, b, w in words:
+        k = j
+        while k < len(tokens) and norm(w) not in norm(tokens[k]):
+            k += 1
+        if k < len(tokens):
+            out.append([a, b, tokens[k]])
+            j = k + 1
+        else:
+            out.append([a, b, w])
+    return out
+
+
+def tts(text, cfg, mp3, words_json):
+    if mp3.exists() and words_json.exists():
+        return json.loads(words_json.read_text())
+    for attempt in range(4):
+        try:
+            words = asyncio.run(_tts(text, cfg["voice"], cfg["rate"], cfg["pitch"], mp3))
+            words_json.write_text(json.dumps(words))
+            return words
+        except Exception as e:  # noqa: BLE001
+            log(f"tts attempt {attempt + 1} failed: {e}")
+            time.sleep(5)
+    raise RuntimeError("tts failed")
+
+
+# ---------------------------------------------------------------- captions
+def ass_time(t):
+    t = max(t, 0)
+    h, rem = divmod(t, 3600)
+    m, s = divmod(rem, 60)
+    return f"{int(h)}:{int(m):02d}:{s:05.2f}"
+
+
+def build_ass(fmt, cfg, timeline, title, path):
+    w, h = cfg["w"], cfg["h"]
+    if fmt == "long":
+        cap = "Style: Cap,Inter ExtraBold,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,2,2,160,160,70,1"
+        ttl = "Style: Title,Inter Black,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,2,0,1,5,3,5,120,120,0,1"
+        sub = "Style: Sub,Inter ExtraBold,44,&H0000C8FF,&H0000C8FF,&H00000000,&H00000000,-1,0,0,0,100,100,6,0,1,3,2,5,120,120,0,1"
+    else:
+        cap = "Style: Cap,Inter Black,120,&H00FFFFFF,&H0000D7FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,7,3,5,80,80,0,1"
+        ttl = sub = cap
+    lines = [
+        "[Script Info]", "ScriptType: v4.00+", f"PlayResX: {w}", f"PlayResY: {h}", "WrapStyle: 0", "",
+        "[V4+ Styles]",
+        "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
+        cap, ttl.replace("Style: Cap", "Style: Title"), sub.replace("Style: Cap", "Style: Sub"), "",
+        "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
+    ]
+    if fmt == "long" and title:
+        main, _, kicker = title.partition("|")
+        text = main.strip()
+        if kicker.strip():
+            text += "\\N{\\fs44\\c&H00C8FF&\\fsp6}" + kicker.strip().upper()
+        lines.append(f"Dialogue: 1,{ass_time(0.3)},{ass_time(6.0)},Title,,0,0,0,,"
+                     f"{{\\fad(800,800)\\an5\\pos({w // 2},{h // 2})}}{text}")
+    n = cfg["words_per_caption"]
+    for offset, words, scene_end, cy in timeline:
+        # chunk by size, but never carry a sentence end into the middle of a caption
+        chunks, cur = [], []
+        for wd in words:
+            cur.append(wd)
+            if len(cur) >= n or wd[2].rstrip('"\'').endswith((".", "!", "?", ",")) and len(cur) >= max(2, n // 2) \
+                    or wd[2].rstrip('"\'').endswith((".", "!", "?")):
+                chunks.append(cur)
+                cur = []
+        if cur:
+            chunks.append(cur)
+        for i, ch in enumerate(chunks):
+            start = offset + ch[0][0]
+            end = offset + (chunks[i + 1][0][0] if i + 1 < len(chunks) else min(ch[-1][1] + 0.4, scene_end))
+            text = " ".join(x[2] for x in ch)
+            if fmt == "short":
+                text = text.upper().strip(",;:")
+                text = (f"{{\\an5\\pos({w // 2},{cy})\\fscx70\\fscy70\\t(0,80,\\fscx108\\fscy108)"
+                        f"\\t(80,140,\\fscx100\\fscy100)}}") + text
+            else:
+                text = f"{{\\an5\\pos({w // 2},{cy})}}" + text
+            lines.append(f"Dialogue: 0,{ass_time(start)},{ass_time(end)},Cap,,0,0,0,,{text}")
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+# ---------------------------------------------------------------- caption placement
+def caption_y(img_path, cfg, fmt):
+    """Pick a caption height that avoids faces and the busiest part of the frame."""
+    import cv2
+    import numpy as np
+    w, h = cfg["w"], cfg["h"]
+    im = cv2.imread(str(img_path))
+    ih, iw = im.shape[:2]
+    sc = max(w / iw, h / ih)
+    im = cv2.resize(im, (int(iw * sc + 0.5), int(ih * sc + 0.5)))
+    y0, x0 = (im.shape[0] - h) // 2, (im.shape[1] - w) // 2
+    im = im[y0:y0 + h, x0:x0 + w]
+    gray = cv2.cvtColor(im, cv2.COLOR_BGR2GRAY)
+    cost = cv2.Canny(cv2.GaussianBlur(gray, (5, 5), 0), 40, 120).astype(np.float32) / 255.0
+    cost = cv2.blur(cost, (61, 61))
+    cost += (gray.astype(np.float32) / 255.0) * 0.15   # bright areas are usually the subject
+    faces = []
+    for casc in ("haarcascade_frontalface_default.xml", "haarcascade_profileface.xml"):
+        det = cv2.CascadeClassifier(cv2.data.haarcascades + casc)
+        faces += list(det.detectMultiScale(gray, 1.1, 6, minSize=(int(w * 0.06), int(w * 0.06))))
+    for (fx, fy, fw, fh) in faces:
+        # face plus head/upper body below it, padded for the slow camera zoom
+        ax, ay = int(fx - fw * 0.5), int(fy - fh * 0.5)
+        cost[max(ay, 0):min(int(fy + fh * 2.2), h), max(ax, 0):min(int(fx + fw * 1.5), w)] += 8.0
+    if fmt == "short":
+        cands = [(0.72, 0.0), (0.62, 0.02), (0.80, 0.03), (0.50, 0.05), (0.36, 0.06), (0.22, 0.08)]
+        band = 0.07
+    else:
+        cands = [(0.89, 0.0), (0.11, 0.04)]
+        band = 0.08
+    best = None
+    for frac, bias in cands:
+        a, b = int(h * (frac - band / 2)), int(h * (frac + band / 2))
+        c = float(cost[a:b, int(w * 0.1):int(w * 0.9)].mean()) + bias
+        if best is None or c < best[0]:
+            best = (c, frac)
+    return int(h * best[1])
+
+
+# ---------------------------------------------------------------- video
+def scene_clip(img, audio, dur, cfg, idx, out):
+    if out.exists():
+        return
+    w, h = cfg["w"], cfg["h"]
+    frames = int(round(dur * FPS))
+    zmax = 1.16
+    step = (zmax - 1) / max(frames, 1)
+    mode = idx % 4
+    if mode in (0, 2):   # slow push in
+        z = f"min(1+{step:.7f}*on,{zmax})"
+    else:                # slow pull out
+        z = f"max({zmax}-{step:.7f}*on,1)"
+    # gentle drift direction varies by scene
+    xs = ["iw/2-(iw/zoom/2)", "(iw-iw/zoom)*on/{f}", "iw/2-(iw/zoom/2)", "(iw-iw/zoom)*(1-on/{f})"][mode].format(f=frames)
+    ys = "ih/2-(ih/zoom/2)"
+    vf = (
+        f"scale={w * 2}:{h * 2}:force_original_aspect_ratio=increase,crop={w * 2}:{h * 2},"
+        f"zoompan=z='{z}':x='{xs}':y='{ys}':d={frames}:s={w}x{h}:fps={FPS},"
+        "eq=contrast=1.06:saturation=0.85,vignette=PI/4.5,"
+        f"fade=t=in:st=0:d=0.5,fade=t=out:st={max(dur - 0.5, 0):.3f}:d=0.5,format=yuv420p"
+    )
+    run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", str(img), "-i", str(audio),
+         "-filter_complex", f"[0:v]{vf}[v];[1:a]apad,atrim=0:{dur:.3f},aresample=48000[a]",
+         "-map", "[v]", "-map", "[a]", "-t", f"{dur:.3f}", "-r", str(FPS),
+         "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-b:a", "192k",
+         "-ac", "2", str(out)])
+
+
+# ---------------------------------------------------------------- sound design
+ASSETS = Path(__file__).parent / "assets"
+MUSIC_CREDIT = ('"{title}" Kevin MacLeod (incompetech.com)\n'
+                "Licensed under Creative Commons: By Attribution 4.0 License\n"
+                "http://creativecommons.org/licenses/by/4.0/")
+
+
+def _lib(name):
+    f = ASSETS / name / "library.json"
+    return json.loads(f.read_text()) if f.exists() else {}
+
+
+def _anchor_time(at, words, scene_dur):
+    """`at` is seconds into the scene, or a word/phrase the narrator says."""
+    if isinstance(at, (int, float)):
+        return float(at)
+    import re
+    norm = lambda x: re.sub(r"[^\w']", "", x.lower())
+    target = [norm(x) for x in str(at).split()]
+    toks = [norm(w[2]) for w in words]
+    for i in range(len(toks)):
+        if toks[i:i + len(target)] == target:
+            return words[i][0]
+    return scene_dur * 0.5
+
+
+def build_sound(spec, scenes_t, total, work, rnd):
+    """Render music.wav (ducked later under the voice) and sfx.wav. Returns credit lines."""
+    music_lib, sfx_lib = _lib("music"), _lib("sfx")
+    credits, used_music = [], {}
+
+    # ---- music: consecutive scenes with the same mood share one track
+    segs = []
+    for (start, end, words), sc in zip(scenes_t, spec["scenes"]):
+        mood = sc.get("mood") or (segs[-1][0] if segs else spec.get("mood", "eerie"))
+        if segs and segs[-1][0] == mood:
+            segs[-1][2] = end
+        else:
+            segs.append([mood, start, end])
+    inputs, chains = [], []
+    for k, (mood, a, b) in enumerate(segs):
+        tracks = music_lib.get(mood) or music_lib.get("eerie") or []
+        if not tracks:
+            continue
+        choices = [x for x in tracks if x["title"] not in used_music] or tracks
+        tr = rnd.choice(choices)
+        used_music[tr["title"]] = 1
+        a2 = max(a - 1.5, 0)
+        seg = min(b + 2.0, total) - a2
+        off = 0 if k == 0 else rnd.uniform(5, 40)
+        trk_len = duration(ASSETS / "music" / tr["file"])
+        off = min(off, max(trk_len - seg - 1, 0))
+        n = inputs.count("-i")
+        inputs += ["-ss", f"{off:.2f}", "-stream_loop", "-1", "-i", str(ASSETS / "music" / tr["file"])]
+        chains.append(f"[{n}:a]atrim=0:{seg:.2f},asetpts=PTS-STARTPTS,aresample=48000,"
+                      f"aformat=channel_layouts=stereo,afade=t=in:d=2.5,"
+                      f"afade=t=out:st={max(seg - 3, 0):.2f}:d=3,adelay={int(a2 * 1000)}:all=1[m{n}]")
+    for title in used_music:
+        credits.append(MUSIC_CREDIT.format(title=title))
+    _mix(inputs, chains, "m", total, work / "music.wav", vol=0.30)
+
+    # ---- sound effects and per-scene ambience
+    inputs, chains = [], []
+    for (start, end, words), sc in zip(scenes_t, spec["scenes"]):
+        events = list(sc.get("sfx", []))
+        if sc.get("ambience"):
+            events.append({"name": sc["ambience"], "at": 0, "loop": True, "vol": sc.get("ambience_vol", 0.22)})
+        for ev in events:
+            opts = sfx_lib.get(ev["name"]) or []
+            if not opts:
+                log(f"sfx '{ev['name']}' not in library, skipped")
+                continue
+            c = rnd.choice(opts)
+            t0 = start + _anchor_time(ev.get("at", 0), words, end - start)
+            length = (end - start - (t0 - start)) if ev.get("loop") else ev.get("len", 6)
+            length = max(min(length, total - t0), 0.3)
+            n = inputs.count("-i")
+            inputs += (["-stream_loop", "-1"] if ev.get("loop") else []) + ["-i", str(ASSETS / c["file"])]
+            fade = min(1.5, length / 3)
+            chains.append(f"[{n}:a]atrim=0:{length:.2f},asetpts=PTS-STARTPTS,aresample=48000,"
+                          f"aformat=channel_layouts=stereo,volume={ev.get('vol', 0.6)},"
+                          f"afade=t=in:d={0.6 if ev.get('loop') else 0.05},"
+                          f"afade=t=out:st={max(length - fade, 0):.2f}:d={fade:.2f},"
+                          f"adelay={int(t0 * 1000)}:all=1[s{n}]")
+            if c["license"] not in ("CC0", "Public domain"):
+                credits.append(f"Sound: {c['title'][5:]} by {c['artist']} ({c['license']}), Wikimedia Commons")
+    _mix(inputs, chains, "s", total, work / "sfx.wav", vol=1.0)
+    return list(dict.fromkeys(credits))
+
+
+def _mix(inputs, chains, prefix, total, out, vol):
+    if not chains:
+        run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i",
+             f"anullsrc=r=48000:cl=stereo", "-t", f"{total:.2f}", str(out)])
+        return
+    labels = "".join(f"[{prefix}{c.split(']')[0][1:].split(':')[0]}]" for c in chains)
+    fc = ";".join(chains) + f";{labels}amix=inputs={len(chains)}:normalize=0:dropout_transition=0," \
+         f"volume={vol},apad,atrim=0:{total:.2f}[out]"
+    run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", fc, "-map", "[out]",
+         "-ar", "48000", "-ac", "2", str(out)])
+
+
+def make_thumbnail(img, text, out, accent=(230, 20, 30)):
+    """YouTube thumbnail: graded image, dark left side, huge glowing 2-3 line title."""
+    im = Image.open(img).convert("RGB").resize((1280, 720), Image.LANCZOS)
+    im = ImageEnhance.Contrast(im).enhance(1.35)
+    im = ImageEnhance.Color(im).enhance(1.15)
+    im = ImageEnhance.Sharpness(im).enhance(1.4)
+    # left-side darkening so the text pops; vignette around the edges
+    mask = Image.new("L", (1280, 720))
+    md = ImageDraw.Draw(mask)
+    for x in range(1280):
+        md.line([(x, 0), (x, 720)], fill=int(max(0, 235 - x * 0.33)))
+    im.paste(Image.new("RGB", im.size, (0, 0, 0)), (0, 0), mask)
+    vig = Image.new("L", (1280, 720), 0)
+    ImageDraw.Draw(vig).ellipse((-200, -160, 1480, 880), fill=255)
+    vig = vig.filter(ImageFilter.GaussianBlur(120))
+    im = Image.composite(im, Image.new("RGB", im.size, (0, 0, 0)), vig)
+
+    words = text.upper().split()
+    if len(words) <= 2:
+        lines = words
+    elif len(words) == 3:
+        lines = [" ".join(words[:2]), words[2]] if len(words[2]) > 4 else [words[0], " ".join(words[1:])]
+    else:
+        half = (len(words) + 1) // 2
+        lines = [" ".join(words[:half]), " ".join(words[half:])]
+    d = ImageDraw.Draw(im)
+    fonts = []
+    for line in lines:
+        size = 210
+        f = ImageFont.truetype(FONT_TITLE, size)
+        while d.textlength(line, font=f) > 700 and size > 80:
+            size -= 6
+            f = ImageFont.truetype(FONT_TITLE, size)
+        fonts.append(f)
+    heights = [f.size * 0.95 for f in fonts]
+    y = (720 - sum(heights)) / 2 - 10
+    glow = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    gd = ImageDraw.Draw(glow)
+    pos = []
+    for line, f, hgt in zip(lines, fonts, heights):
+        pos.append((50, y))
+        gd.text((50, y), line, font=f, fill=accent + (255,), stroke_width=18, stroke_fill=accent + (255,))
+        y += hgt
+    glow = glow.filter(ImageFilter.GaussianBlur(22))
+    im = Image.alpha_composite(im.convert("RGBA"), glow)
+    im = Image.alpha_composite(im, glow)
+    d = ImageDraw.Draw(im)
+    for i, (line, f, (x, yy)) in enumerate(zip(lines, fonts, pos)):
+        fill = (255, 255, 255) if i < len(lines) - 1 else (255, 214, 0)
+        d.text((x, yy), line, font=f, fill=fill, stroke_width=10, stroke_fill=(0, 0, 0))
+    # accent bar under the title
+    d.rectangle((54, y + 12, 54 + 260, y + 26), fill=accent)
+    im.convert("RGB").save(out, quality=93)
+
+
+def build(story_dir, fmt):
+    story = json.loads((story_dir / "story.json").read_text())
+    cfg = FORMATS[fmt]
+    spec = story if fmt == "long" else story["short"]
+    work = story_dir / "out" / f"work_{fmt}"
+    work.mkdir(parents=True, exist_ok=True)
+    seed_base = random.Random(story["title"]).randint(1, 10_000)
+
+    timeline, clips, scenes_t, t = [], [], [], 0.0
+    for i, sc in enumerate(spec["scenes"]):
+        log(f"{fmt}: scene {i + 1}/{len(spec['scenes'])}")
+        img = work / f"img_{i:02d}.jpg"
+        fetch_image(f"{sc['image']}, {spec['style']}", cfg["img_w"], cfg["img_h"], seed_base + i, img)
+        mp3, wj = work / f"voice_{i:02d}.mp3", work / f"words_{i:02d}.json"
+        words = restore_punctuation(sc["text"], tts(sc["text"], cfg, mp3, wj))
+        dur = duration(mp3) + cfg["pad"] + (2.5 if fmt == "long" and i == 0 else 0)
+        lead = 2.5 if fmt == "long" and i == 0 else 0  # silent title moment
+        if lead:
+            delayed = work / f"voice_{i:02d}_lead.m4a"
+            if not delayed.exists():
+                run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(mp3), "-af",
+                     f"adelay={int(lead * 1000)}|{int(lead * 1000)}", "-c:a", "aac", str(delayed)])
+            mp3 = delayed
+            words = [[a + lead, b + lead, x] for a, b, x in words]
+        clip = work / f"clip_{i:02d}.mp4"
+        scene_clip(img, mp3, dur, cfg, i, clip)
+        timeline.append((t, words, t + dur, caption_y(img, cfg, fmt)))
+        scenes_t.append((t, t + dur, words))
+        clips.append(clip)
+        t += dur
+
+    lst = work / "list.txt"
+    lst.write_text("".join(f"file '{c.name}'\n" for c in clips))
+    joined = work / "joined.mp4"
+    run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst),
+         "-c", "copy", str(joined)])
+
+    ass = work / "captions.ass"
+    build_ass(fmt, cfg, timeline, story.get("title") if fmt == "long" else None, ass)
+
+    total = duration(joined)
+    out = story_dir / "out" / f"{fmt}.mp4"
+    credits = build_sound(spec, scenes_t, total, work, random.Random(story["title"] + fmt))
+    (story_dir / "out" / f"credits_{fmt}.txt").write_text("\n\n".join(credits))
+    # music ducks under the narration; sfx sit on top untouched
+    # ass filter resolves paths relative to cwd, so run from the work dir
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(joined.resolve()),
+           "-i", "music.wav", "-i", "sfx.wav", "-filter_complex",
+           "[0:a]asplit=2[v][key];"
+           "[1:a][key]sidechaincompress=threshold=0.02:ratio=8:attack=40:release=700:makeup=1[md];"
+           "[v][md][2:a]amix=inputs=3:normalize=0:duration=first,"
+           "loudnorm=I=-14:TP=-1.5:LRA=11[a];"
+           f"[0:v]ass=captions.ass:fontsdir=/usr/share/fonts/opentype/inter,"
+           f"fade=t=out:st={max(total - 1.5, 0):.2f}:d=1.5[vv]",
+           "-map", "[vv]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "19",
+           "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
+           "-movflags", "+faststart", str(out.resolve())]
+    r = subprocess.run(cmd, cwd=work, capture_output=True, text=True)
+    if r.returncode:
+        sys.stderr.write(r.stderr[-3000:])
+        raise RuntimeError("final render failed")
+
+    if fmt == "long":
+        thumb_bg = work / "thumb_bg.jpg"
+        if story.get("thumbnail_image"):
+            fetch_image(story["thumbnail_image"], 1920, 1080, seed_base + 99, thumb_bg)
+        make_thumbnail(thumb_bg if thumb_bg.exists() else work / "img_00.jpg",
+                       story.get("thumbnail_text", story["title"].split("|")[0]),
+                       story_dir / "out" / "long_thumb.jpg")
+    log(f"{fmt}: done -> {out} ({total / 60:.1f} min)")
+    return out
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("story_dir")
+    ap.add_argument("--only", choices=["long", "short"])
+    a = ap.parse_args()
+    sd = Path(a.story_dir)
+    for fmt in ([a.only] if a.only else ["short", "long"]):
+        build(sd, fmt)
+
+
+if __name__ == "__main__":
+    main()

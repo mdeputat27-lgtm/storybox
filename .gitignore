@@ -1,0 +1,4 @@
+stories/*/out/*
+!stories/*/out/uploaded.json
+__pycache__/
+*.pyc

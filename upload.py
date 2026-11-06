@@ -1,0 +1,100 @@
+#!/usr/bin/env python3
+"""Upload a built story (long video + Short) to YouTube as PRIVATE.
+
+Credentials come from environment variables (e.g. GitHub Actions secrets):
+    YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
+
+Usage:
+    python3 upload.py stories/001-blackwater-bridge            # both
+    python3 upload.py stories/001-blackwater-bridge --only short
+    python3 upload.py stories/001-blackwater-bridge --privacy public
+
+Writes <story>/out/uploaded.json with the resulting video IDs.
+"""
+import argparse
+import json
+import os
+import sys
+from pathlib import Path
+
+from google.oauth2.credentials import Credentials
+from googleapiclient.discovery import build
+from googleapiclient.http import MediaFileUpload
+
+SCOPES = ["https://www.googleapis.com/auth/youtube.upload",
+          "https://www.googleapis.com/auth/youtube"]
+
+
+def youtube():
+    missing = [k for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN") if not os.environ.get(k)]
+    if missing:
+        sys.exit("missing environment variables: " + ", ".join(missing))
+    creds = Credentials(None, refresh_token=os.environ["YT_REFRESH_TOKEN"],
+                        token_uri="https://oauth2.googleapis.com/token",
+                        client_id=os.environ["YT_CLIENT_ID"],
+                        client_secret=os.environ["YT_CLIENT_SECRET"], scopes=SCOPES)
+    return build("youtube", "v3", credentials=creds, cache_discovery=False)
+
+
+def upload(yt, video, meta, privacy, thumb=None):
+    body = {
+        "snippet": {
+            "title": meta["title"][:100],
+            "description": meta["description"][:5000],
+            "tags": meta.get("tags", [])[:30],
+            "categoryId": "24",  # Entertainment
+            "defaultLanguage": "en",
+            "defaultAudioLanguage": "en",
+        },
+        "status": {
+            "privacyStatus": privacy,
+            "selfDeclaredMadeForKids": False,
+            # YouTube requires disclosure of realistic AI-generated content
+            "containsSyntheticMedia": True,
+        },
+    }
+    req = yt.videos().insert(part="snippet,status", body=body,
+                             media_body=MediaFileUpload(str(video), chunksize=8 * 1024 * 1024, resumable=True))
+    resp = None
+    while resp is None:
+        status, resp = req.next_chunk()
+        if status:
+            print(f"  {video.name}: {int(status.progress() * 100)}%", flush=True)
+    vid = resp["id"]
+    if thumb and thumb.exists():
+        try:
+            yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(thumb))).execute()
+        except Exception as e:  # custom thumbnails need a verified channel
+            print("  thumbnail not set:", e)
+    print(f"  uploaded {video.name} -> https://youtu.be/{vid} ({privacy})")
+    return vid
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("story_dir")
+    ap.add_argument("--only", choices=["long", "short"])
+    ap.add_argument("--privacy", default="private", choices=["private", "unlisted", "public"])
+    a = ap.parse_args()
+    sd = Path(a.story_dir)
+    story = json.loads((sd / "story.json").read_text())
+    out = sd / "out"
+    done_path = out / "uploaded.json"
+    done = json.loads(done_path.read_text()) if done_path.exists() else {}
+    yt = youtube()
+    for fmt in ([a.only] if a.only else ["long", "short"]):
+        if fmt in done:
+            print(f"{fmt} already uploaded: https://youtu.be/{done[fmt]}")
+            continue
+        meta = dict(story if fmt == "long" else story["short"])
+        credits = out / f"credits_{fmt}.txt"
+        if credits.exists() and credits.read_text().strip():
+            meta["description"] += "\n\n———\n" + credits.read_text().strip()
+        thumb = out / "long_thumb.jpg" if fmt == "long" else None
+        done[fmt] = upload(yt, out / f"{fmt}.mp4", meta, a.privacy, thumb)
+        done_path.write_text(json.dumps(done, indent=2))
+    print(json.dumps(done))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,66 @@
+{
+ "eerie": [
+  {
+   "file": "eerie/SCP-x2x.mp3",
+   "title": "SCP-x2x (Unseen Presence)"
+  },
+  {
+   "file": "eerie/SCP-x4x.mp3",
+   "title": "SCP-x4x (Mind Leech)"
+  },
+  {
+   "file": "eerie/Ossuary 6 - Air.mp3",
+   "title": "Ossuary 6 - Air"
+  },
+  {
+   "file": "eerie/Vanishing.mp3",
+   "title": "Vanishing"
+  }
+ ],
+ "suspense": [
+  {
+   "file": "suspense/Evening of Chaos.mp3",
+   "title": "Evening of Chaos"
+  },
+  {
+   "file": "suspense/Bent and Broken.mp3",
+   "title": "Bent and Broken"
+  },
+  {
+   "file": "suspense/Drums of the Deep.mp3",
+   "title": "Drums of the Deep"
+  },
+  {
+   "file": "suspense/Welcome to HorrorLand.mp3",
+   "title": "Welcome to HorrorLand"
+  }
+ ],
+ "somber": [
+  {
+   "file": "somber/SCP-x6x.mp3",
+   "title": "SCP-x6x (Hopes)"
+  },
+  {
+   "file": "somber/Lost Time.mp3",
+   "title": "Lost Time"
+  },
+  {
+   "file": "somber/SCP-x5x.mp3",
+   "title": "SCP-x5x (Outer Thoughts)"
+  }
+ ],
+ "mystery": [
+  {
+   "file": "mystery/Magic Forest.mp3",
+   "title": "Magic Forest"
+  },
+  {
+   "file": "mystery/Ossuary 2 - Turn.mp3",
+   "title": "Ossuary 2 - Turn"
+  },
+  {
+   "file": "mystery/Myst on the Moor.mp3",
+   "title": "Myst on the Moor"
+  }
+ ]
+}

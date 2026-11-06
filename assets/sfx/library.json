@@ -1,0 +1,412 @@
+{
+ "knock": [
+  {
+   "title": "File:Knocking on wood or door.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Knocking_on_wood_or_door.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "Public domain",
+   "dur": 6.243265306122449,
+   "artist": "stephan",
+   "page": "https://commons.wikimedia.org/wiki/File:Knocking_on_wood_or_door.ogg",
+   "file": "sfx/knock_0.m4a"
+  },
+  {
+   "title": "File:Knock on a Glass Door",
+   "file": "sfx/knock_b0320.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/knock-on-the-glass-door-2-s0320.html"
+  },
+  {
+   "title": "File:Door",
+   "file": "sfx/knock_b0015.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/door-s0015.html"
+  }
+ ],
+ "door_creak": [
+  {
+   "title": "File:Rusty metal door clasp.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Rusty_metal_door_clasp.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "Public domain",
+   "dur": 22.30857142857143,
+   "artist": "stephan",
+   "page": "https://commons.wikimedia.org/wiki/File:Rusty_metal_door_clasp.ogg",
+   "file": "sfx/door_creak_1.m4a"
+  },
+  {
+   "title": "File:Creaking Door",
+   "file": "sfx/door_creak_b3211.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/creaking-door-8-s3211.html"
+  },
+  {
+   "title": "File:Apartment Door, Opening",
+   "file": "sfx/door_creak_b1703.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/apartment-door-opening-2-s1703.html"
+  }
+ ],
+ "footsteps": [
+  {
+   "title": "File:Fast Steps on Concrete",
+   "file": "sfx/footsteps_b1318.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/fast-steps-on-concrete-s1318.html"
+  },
+  {
+   "title": "File:Feet in Leaves",
+   "file": "sfx/footsteps_b0137.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/feet-in-leaves-s0137.html"
+  },
+  {
+   "title": "File:Footsteps, Shoe on Concrete",
+   "file": "sfx/footsteps_b0514.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/footsteps-shoe-on-concrete-s0514.html"
+  }
+ ],
+ "wind": [
+  {
+   "title": "File:Wind",
+   "file": "sfx/wind_b0595.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/wind-s0595.html"
+  },
+  {
+   "title": "File:Countryside",
+   "file": "sfx/wind_b0097.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/countryside-s0097.html"
+  },
+  {
+   "title": "File:Wind in Tall Grass",
+   "file": "sfx/wind_b0908.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/wind-in-tall-grass-s0908.html"
+  }
+ ],
+ "thunder": [
+  {
+   "title": "File:Rain and Thunder",
+   "file": "sfx/thunder_b0740.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/rain-and-storm-2-s0740.html"
+  },
+  {
+   "title": "File:Thunder",
+   "file": "sfx/thunder_b3115.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/thunder-4-s3115.html"
+  },
+  {
+   "title": "File:Thunder",
+   "file": "sfx/thunder_b3113.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/thunder-2-s3113.html"
+  }
+ ],
+ "rain": [
+  {
+   "title": "File:Rain and Thunder",
+   "file": "sfx/rain_b0740.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/rain-and-storm-2-s0740.html"
+  },
+  {
+   "title": "File:Summer Rain on Terrace",
+   "file": "sfx/rain_b1019.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/summer-rain-on-terrace-s1019.html"
+  }
+ ],
+ "heartbeat": [
+  {
+   "title": "File:Heart Beat",
+   "file": "sfx/heartbeat_b0218.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/heart-beat-s0218.html"
+  },
+  {
+   "title": "File:Heart Beat",
+   "file": "sfx/heartbeat_b1929.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/heart-beat-4-s1929.html"
+  },
+  {
+   "title": "File:Heart Beat",
+   "file": "sfx/heartbeat_b1930.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/heart-beat-5-s1930.html"
+  }
+ ],
+ "crow": [
+  {
+   "title": "File:Crows",
+   "file": "sfx/crow_b0956.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/crows-2-s0956.html"
+  },
+  {
+   "title": "File:Carrion Crow",
+   "file": "sfx/crow_b3464.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/carrion-crow-4-s3464.html"
+  },
+  {
+   "title": "File:Carrion Crow",
+   "file": "sfx/crow_b3463.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/carrion-crow-3-s3463.html"
+  }
+ ],
+ "owl": [
+  {
+   "title": "File:Tawny Owl",
+   "file": "sfx/owl_b1764.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/tawny-owl-2-s1764.html"
+  },
+  {
+   "title": "File:Long-Eared Owl",
+   "file": "sfx/owl_b0936.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/long-eared-owl-1-s0936.html"
+  },
+  {
+   "title": "File:Tawny Owls",
+   "file": "sfx/owl_b0429.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/owls-s0429.html"
+  }
+ ],
+ "clock": [
+  {
+   "title": "File:Tic Tac Mechanical Alarm Clock",
+   "file": "sfx/clock_b2816.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/tic-tac-mechanical-alarm-clock-5-s2816.html"
+  },
+  {
+   "title": "File:Clock",
+   "file": "sfx/clock_b0007.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/clock-s0007.html"
+  },
+  {
+   "title": "File:Tic Tac Mechanical Alarm Clock",
+   "file": "sfx/clock_b2656.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/tic-tac-mechanical-alarm-clock-3-s2656.html"
+  }
+ ],
+ "bell": [
+  {
+   "title": "File:Church Bell",
+   "file": "sfx/bell_b0135.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/church-bell-s0135.html"
+  },
+  {
+   "title": "File:Bell 1 O'clock",
+   "file": "sfx/bell_b3446.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/bell-1-o-clock-s3446.html"
+  },
+  {
+   "title": "File:Bell 5 O'clock",
+   "file": "sfx/bell_b3445.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/bell-5-o-clock-s3445.html"
+  }
+ ],
+ "fire": [
+  {
+   "title": "File:Fireplace",
+   "file": "sfx/fire_b2857.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/fireplace-5-s2857.html"
+  },
+  {
+   "title": "File:Fireplace",
+   "file": "sfx/fire_b2855.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/fireplace-3-s2855.html"
+  },
+  {
+   "title": "File:Fireplace",
+   "file": "sfx/fire_b2856.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/fireplace-4-s2856.html"
+  }
+ ],
+ "river": [
+  {
+   "title": "File:Small Stream",
+   "file": "sfx/river_b1354.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/small-stream-4-s1354.html"
+  },
+  {
+   "title": "File:Small Stream",
+   "file": "sfx/river_b0823.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/small-stream-s0823.html"
+  },
+  {
+   "title": "File:Mountain Stream",
+   "file": "sfx/river_b3222.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/mountain-stream-7-s3222.html"
+  }
+ ],
+ "whisper": [
+  {
+   "title": "File:Whisper",
+   "file": "sfx/whisper_b3255.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/whisper-1-s3255.html"
+  },
+  {
+   "title": "File:Whisper",
+   "file": "sfx/whisper_b3256.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/whisper-2-s3256.html"
+  }
+ ],
+ "scream": [
+  {
+   "title": "File:Howling of a Girl",
+   "file": "sfx/scream_b1662.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/howling-of-a-girl-1-s1662.html"
+  },
+  {
+   "title": "File:Horrible Laugh",
+   "file": "sfx/scream_b0475.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/laugh-s0475.html"
+  }
+ ],
+ "car": [
+  {
+   "title": "File:Car, Starting and Departure",
+   "file": "sfx/car_b0189.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/car-starting-and-departure-s0189.html"
+  },
+  {
+   "title": "File:Truck engine",
+   "file": "sfx/car_b1145.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/truck-engine-s1145.html"
+  }
+ ],
+ "phone": [
+  {
+   "title": "File:Dial Phone",
+   "file": "sfx/phone_b0001.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/dial-phone-s0001.html"
+  }
+ ],
+ "glass": [
+  {
+   "title": "File:Glass Burst",
+   "file": "sfx/glass_b0148.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/glass-burst-s0148.html"
+  },
+  {
+   "title": "File:A Mirror Explodes",
+   "file": "sfx/glass_b0387.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/mirror-explodes-s0387.html"
+  },
+  {
+   "title": "File:Broken Glass of Champagne",
+   "file": "sfx/glass_b1591.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/broken-glass-of-champagne-s1591.html"
+  }
+ ],
+ "forest_night": [
+  {
+   "title": "File:Nocturnal insect",
+   "file": "sfx/forest_night_b0425.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/song-of-nocturnal-insect-2-s0425.html"
+  },
+  {
+   "title": "File:Nocturnal insect",
+   "file": "sfx/forest_night_b0426.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/nocturnal-insect-3-s0426.html"
+  }
+ ],
+ "impact": [
+  {
+   "title": "File:Wood vibrations",
+   "file": "sfx/impact_b2436.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/wood-vibrations-s2436.html"
+  }
+ ],
+ "drone": [
+  {
+   "title": "File:Drone",
+   "file": "sfx/drone_b3552.m4a",
+   "license": "CC0",
+   "artist": "BigSoundBank",
+   "page": "https://bigsoundbank.com/drone-8-s3552.html"
+  }
+ ]
+}

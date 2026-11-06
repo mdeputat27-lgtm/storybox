@@ -1,0 +1,314 @@
+{
+  "title": "THE TOLLKEEPER OF BLACKWATER BRIDGE | A Highland Folk Horror Legend",
+  "description": "In a forgotten Scottish glen, an old stone bridge still demands its toll. When a young surveyor is sent to measure it for demolition, he learns that some debts are paid in more than coins.\n\nSit back, turn down the lights, and listen.\n\n🔔 Subscribe to StoryBox for new stories every week.\n\n#horrorstory #folkhorror #scarystories #storytime #legend",
+  "tags": [
+    "horror story",
+    "folk horror",
+    "scary stories",
+    "scottish legend",
+    "highland horror",
+    "creepy story",
+    "storytime",
+    "audio story",
+    "StoryBox"
+  ],
+  "thumbnail_text": "WHAT WILL YOU PAY?",
+  "style": "dark cinematic horror film still, scottish highlands, 1970s, moody low-key lighting, muted cold desaturated colors, mist, 35mm film photography, highly detailed, no text",
+  "scenes": [
+    {
+      "text": "There is a bridge in the western Highlands that does not appear on any modern map. It is made of black stone, older than the road that leads to it, and it crosses a river the locals call the Dubh Uisge. The Blackwater. They say the bridge was never built. They say it was simply there one morning, three hundred years ago, and that it has been collecting its toll ever since.",
+      "image": "ancient black stone arched bridge over a dark river in a misty scottish glen at dusk",
+      "mood": "mystery",
+      "ambience": "river",
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 0,
+          "vol": 0.25,
+          "len": 10
+        }
+      ]
+    },
+    {
+      "text": "In the autumn of 1974, a young surveyor named Callum Reid was sent from Glasgow to measure that bridge. The council wanted it gone. A new road was planned, wide and straight, and the old crossing stood in its way. Callum was twenty six, practical, and did not believe in anything he could not measure. He thought the job would take two days.",
+      "image": "young 1970s surveyor with a tripod and leather bag standing on a lonely highland road, overcast sky",
+      "mood": "mystery",
+      "sfx": [
+        {
+          "name": "car",
+          "at": "was sent",
+          "vol": 0.3,
+          "len": 5
+        }
+      ]
+    },
+    {
+      "text": "He took a room at the only inn in the glen, a low building with smoke stained walls and a landlady who would not meet his eyes. When he told her why he had come, she set down the glass she was drying and said only one thing. If you cross it, you pay. Whatever it asks. You pay.",
+      "image": "dim old highland inn interior with fireplace, an old landlady behind a wooden bar looking away nervously",
+      "mood": "mystery",
+      "ambience": "fire",
+      "sfx": [
+        {
+          "name": "clock",
+          "at": "set down",
+          "vol": 0.35,
+          "len": 6
+        }
+      ]
+    },
+    {
+      "text": "Callum laughed politely and went up to bed. That night he heard something he could not explain. A slow knocking, far away, like a coin being tapped against stone. It came from the direction of the river. It did not stop until dawn.",
+      "image": "small inn bedroom at night, moonlight through a window, a man lying awake in bed staring at the ceiling",
+      "mood": "eerie",
+      "ambience": "forest_night",
+      "sfx": [
+        {
+          "name": "knock",
+          "at": "slow knocking",
+          "vol": 0.7
+        },
+        {
+          "name": "owl",
+          "at": "did not stop",
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "text": "In the morning the mist was so thick he could barely see his own hands. He drove as far as the road allowed, then walked the last mile with his tripod on his shoulder. The bridge appeared all at once, as if it had stepped out of the fog to greet him. And on the far side, sitting on a stone at the end of the parapet, was a man.",
+      "image": "thick fog over a black stone bridge, a shadowy hooded figure sitting at the far end of the bridge",
+      "mood": "eerie",
+      "ambience": "wind",
+      "sfx": [
+        {
+          "name": "footsteps",
+          "at": "walked the last mile",
+          "vol": 0.5,
+          "len": 5
+        },
+        {
+          "name": "impact",
+          "at": "was a man",
+          "vol": 0.6
+        }
+      ]
+    },
+    {
+      "text": "He was very old and very thin, wrapped in a grey coat that looked like it had been woven from the mist itself. His face was hidden under a wide hat. Beside him was a small wooden box, the kind you might keep letters in. Good morning, Callum called. I'm with the council. The old man lifted his head. Where his eyes should have been, there was only still, black water.",
+      "image": "close up of an ancient thin old man in a grey coat and wide brimmed hat, face in shadow, eerie dark eyes, a small wooden box beside him",
+      "mood": "eerie",
+      "ambience": "river",
+      "sfx": [
+        {
+          "name": "whisper",
+          "at": "lifted his head",
+          "vol": 0.45,
+          "len": 5
+        }
+      ]
+    },
+    {
+      "text": "Callum told himself it was a trick of the light. He set up his tripod. He took his measurements. Every number was wrong. The bridge was eleven meters long when he measured it from the east, and nineteen when he measured it from the west. He measured again and again. The numbers kept changing. And each time he looked up, the old man was a little closer.",
+      "image": "surveyor looking through a theodolite on a foggy stone bridge, a dark figure standing much closer in the background",
+      "mood": "suspense",
+      "ambience": "wind",
+      "sfx": [
+        {
+          "name": "heartbeat",
+          "at": "a little closer",
+          "vol": 0.6,
+          "len": 6
+        }
+      ]
+    },
+    {
+      "text": "By noon Callum had decided he had seen enough. He folded his tripod and turned back toward the car. But the road was gone. Where the path had been there was only heather and mist, and the river, and the bridge. The only way out, he realised, was across.",
+      "image": "lost man standing in heather moorland surrounded by dense mist, no path visible, only the dark bridge behind him",
+      "mood": "suspense",
+      "ambience": "wind",
+      "sfx": [
+        {
+          "name": "crow",
+          "at": "the road was gone",
+          "vol": 0.5
+        }
+      ]
+    },
+    {
+      "text": "He stepped onto the stones. The old man stood up. His voice, when it came, was the sound of water moving under ice. Everyone pays, Callum Reid. The box opened by itself. Inside were hundreds of small things. A wedding ring. A child's tooth. A lock of red hair. A photograph with the faces scratched away. A pocket watch, still ticking.",
+      "image": "open old wooden box filled with a wedding ring, a pocket watch, a lock of red hair, old photographs, eerie candlelight",
+      "mood": "suspense",
+      "ambience": "river",
+      "sfx": [
+        {
+          "name": "footsteps",
+          "at": "stepped onto",
+          "vol": 0.5,
+          "len": 3
+        },
+        {
+          "name": "door_creak",
+          "at": "The box opened",
+          "vol": 0.7
+        },
+        {
+          "name": "clock",
+          "at": "still ticking",
+          "vol": 0.5,
+          "len": 5
+        }
+      ]
+    },
+    {
+      "text": "I have no money, Callum whispered. I do not want money, said the tollkeeper. I want what you will miss. Callum felt something leave him then. It was not painful. It was like waking from a dream and forgetting it in the same breath. He reached the other side. The mist lifted. His car was waiting exactly where he had left it.",
+      "image": "man walking off the end of an old stone bridge as the mist lifts, pale sunlight breaking through clouds",
+      "mood": "suspense",
+      "sfx": [
+        {
+          "name": "whisper",
+          "at": "I want what",
+          "vol": 0.5,
+          "len": 4
+        },
+        {
+          "name": "wind",
+          "at": "The mist lifted",
+          "vol": 0.3,
+          "len": 6
+        }
+      ]
+    },
+    {
+      "text": "He drove back to Glasgow that same evening and filed his report. The bridge, he wrote, was structurally unsound and should be left alone. The road was rerouted. He told no one what had happened. And for a while, he believed nothing had been taken from him at all.",
+      "image": "1970s office desk with a typewriter and a written report, rain on the window, city lights at night",
+      "mood": "somber",
+      "ambience": "rain"
+    },
+    {
+      "text": "It was his mother's birthday that November when he understood. He picked up the phone to call her, and realised he could not remember her voice. Not the sound of it. Not the way she said his name. He had a thousand memories of her, and every one of them was silent.",
+      "image": "man sitting alone holding an old rotary telephone, staring at a framed photograph of his mother, dark room",
+      "mood": "somber",
+      "sfx": [
+        {
+          "name": "phone",
+          "at": "picked up the phone",
+          "vol": 0.45,
+          "len": 4
+        }
+      ]
+    },
+    {
+      "text": "Callum Reid lived to be eighty one. He never married. He never went back to the Highlands. But every autumn, on the night the mist rolled in, he would wake to the sound of something small and hard being tapped against stone. Patient. Polite. Counting.",
+      "image": "old man waking in bed at night, mist outside the window, faint silhouette of a hooded figure in the fog",
+      "mood": "eerie",
+      "ambience": "wind",
+      "sfx": [
+        {
+          "name": "knock",
+          "at": "tapped against stone",
+          "vol": 0.6
+        },
+        {
+          "name": "heartbeat",
+          "at": "Counting",
+          "vol": 0.5,
+          "len": 5
+        }
+      ]
+    },
+    {
+      "text": "The bridge is still there. The new road bends around it, and most drivers never notice the black stones in the valley below. But if you ever find yourself in that glen, and the mist comes down, and you see an old man sitting at the end of a bridge with a small wooden box beside him. Do not cross. Whatever is on the other side. It is never worth the toll.",
+      "image": "wide view of a modern road curving around a misty valley with a tiny ancient black bridge far below, twilight",
+      "mood": "eerie",
+      "ambience": "river",
+      "sfx": [
+        {
+          "name": "bell",
+          "at": "Do not cross",
+          "vol": 0.45,
+          "len": 8
+        }
+      ]
+    }
+  ],
+  "short": {
+    "title": "Never Answer The Third Knock 😨 #shorts #horror #scarystories",
+    "description": "Some rules exist for a reason.\n\nFull stories on StoryBox 🎧\n\n#shorts #horrorstory #scarystories #creepy",
+    "tags": [
+      "shorts",
+      "horror",
+      "scary stories",
+      "creepy",
+      "horror shorts",
+      "StoryBox"
+    ],
+    "style": "dark cinematic horror film still, vertical composition, moody low-key lighting, muted cold desaturated colors, 35mm film photography, highly detailed, no text",
+    "scenes": [
+      {
+        "text": "My grandmother had one rule in her house. If someone knocks three times after midnight, you do not answer.",
+        "image": "old woman with stern face in a dark cottage kitchen lit by a single candle",
+        "mood": "suspense",
+        "ambience": "clock"
+      },
+      {
+        "text": "I was nineteen when I stayed there alone. At exactly one a.m., someone knocked. Once. Twice. Three times.",
+        "image": "old wooden front door at night seen from a dark hallway, faint light under the door",
+        "mood": "suspense",
+        "sfx": [
+          {
+            "name": "knock",
+            "at": "Once",
+            "vol": 0.9
+          }
+        ],
+        "ambience": "wind"
+      },
+      {
+        "text": "Then I heard her voice. My grandmother's voice. Sweetheart, it's me. I forgot my key. Please let me in. It's so cold.",
+        "image": "young woman pressing her ear against a dark wooden door, terrified expression",
+        "mood": "suspense",
+        "ambience": "wind",
+        "sfx": [
+          {
+            "name": "heartbeat",
+            "at": "Please",
+            "vol": 0.6,
+            "len": 5
+          }
+        ]
+      },
+      {
+        "text": "I almost opened it. Then I remembered. We buried my grandmother two days ago.",
+        "image": "fresh grave in a misty village cemetery at night with a single wilted bouquet",
+        "mood": "suspense",
+        "sfx": [
+          {
+            "name": "impact",
+            "at": "We buried",
+            "vol": 0.8
+          },
+          {
+            "name": "thunder",
+            "at": "two days ago",
+            "vol": 0.5
+          }
+        ]
+      },
+      {
+        "text": "The knocking stopped. And from the other side of the door, her voice whispered. Good girl. You remembered.",
+        "image": "dark silhouette of an old woman standing outside a cottage door in the fog, seen through a window",
+        "mood": "suspense",
+        "ambience": "wind",
+        "sfx": [
+          {
+            "name": "whisper",
+            "at": "Good girl",
+            "vol": 0.6,
+            "len": 3
+          }
+        ]
+      }
+    ]
+  },
+  "thumbnail_image": "a bony pale hand holding out an old open wooden box filled with a wedding ring, a pocket watch and a lock of red hair, toward the viewer, a dark hooded figure with glowing pale eyes behind it, placed on the right side of frame, misty black background on the left, horror movie poster, dramatic red rim light, ultra detailed"
+}
