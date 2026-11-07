@@ -79,8 +79,9 @@ jobs:
           done
 
       - name: Record uploaded video IDs
+        if: always()
         run: |
           git config user.name "storybox-bot"
           git config user.email "storybox-bot@users.noreply.github.com"
           git add -f stories/*/out/uploaded.json 2>/dev/null || true
-          git diff --cached --quiet || (git commit -m "Record uploaded video IDs [skip ci]" && git push)
+          git diff --cached --quiet || (git commit -m "Record uploaded video IDs [skip ci]" && git pull --rebase -q origin main && git push)
