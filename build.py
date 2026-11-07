@@ -16,6 +16,7 @@ import random
 import subprocess
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -93,10 +94,12 @@ def fetch_image(prompt, w, h, seed, dest):
         body = b"".join(
             f"--{boundary}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{v}\r\n".encode()
             for k, v in fields.items()) + f"--{boundary}--\r\n".encode()
+        token = (os.environ.get("CF_API_TOKEN") or "proxy-injected").strip()
         req = urllib.request.Request(
-            f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/{model}", data=body,
+            f"https://api.cloudflare.com/client/v4/accounts/{acc.strip()}/ai/run/{model}", data=body,
             headers={"Content-Type": f"multipart/form-data; boundary={boundary}",
-                     "Authorization": "Bearer " + os.environ.get("CF_API_TOKEN", "proxy-injected")})
+                     "User-Agent": "StoryBoxBuilder/1.0",
+                     "Authorization": "Bearer " + token})
         try:
             with urllib.request.urlopen(req, timeout=180) as r:
                 data = json.loads(r.read())
@@ -105,6 +108,10 @@ def fetch_image(prompt, w, h, seed, dest):
                 dest.write_bytes(base64.b64decode(img))
                 return
             log("image: unexpected response", str(data)[:300])
+        except urllib.error.HTTPError as e:
+            log(f"image attempt {attempt + 1} ({model}) failed: {e} :: {e.read()[:400]!r}")
+            time.sleep(5)
+            continue
         except Exception as e:  # noqa: BLE001
             log(f"image attempt {attempt + 1} ({model}) failed: {e}")
             time.sleep(5)

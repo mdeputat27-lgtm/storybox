@@ -39,6 +39,25 @@ jobs:
             echo "stories=$s" >> "$GITHUB_OUTPUT"
           fi
 
+      - name: Check secrets
+        env:
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          for v in CF_API_TOKEN CF_ACCOUNT_ID YT_CLIENT_ID YT_CLIENT_SECRET YT_REFRESH_TOKEN; do
+            if [ -z "${!v}" ]; then echo "::error::Secret $v is missing or empty"; else echo "$v: set (length $(printf %s "${!v}" | wc -c))"; fi
+          done
+          tok=$(printf %s "$CF_API_TOKEN" | tr -d '[:space:]'); acc=$(printf %s "$CF_ACCOUNT_ID" | tr -d '[:space:]')
+          echo "--- Cloudflare token check:"
+          curl -s -H "Authorization: Bearer $tok" https://api.cloudflare.com/client/v4/user/tokens/verify | head -c 300; echo
+          echo "--- Cloudflare Workers AI check (tiny image):"
+          curl -s -X POST -H "Authorization: Bearer $tok" "https://api.cloudflare.com/client/v4/accounts/$acc/ai/run/@cf/black-forest-labs/flux-2-klein-4b" -F prompt=test -F width=256 -F height=256 | head -c 300; echo
+          echo "--- YouTube token check:"
+          curl -s -d client_id="$YT_CLIENT_ID" -d client_secret="$YT_CLIENT_SECRET" -d refresh_token="$YT_REFRESH_TOKEN" -d grant_type=refresh_token https://oauth2.googleapis.com/token | python3 -c "import json,sys; d=json.load(sys.stdin); print('OK, access token received' if 'access_token' in d else d)"
+
       - name: Install ffmpeg and fonts
         run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
 
