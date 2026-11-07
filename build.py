@@ -36,6 +36,28 @@ FORMATS = {
                   rate="+4%", pitch="-4Hz", pad=0.35, words_per_caption=1),
 }
 
+def targets(story):
+    """Videos a story produces: 'long' plus one entry per Short ('short' or 'short_1'..'short_N')."""
+    out = ["long"]
+    if story.get("shorts"):
+        out += [f"short_{i + 1}" for i in range(len(story["shorts"]))]
+    elif story.get("short"):
+        out.append("short")
+    return out
+
+
+def spec_for(story, name):
+    if name == "long":
+        return story
+    if name == "short":
+        return story["short"]
+    return story["shorts"][int(name.split("_")[1]) - 1]
+
+
+def kind(name):
+    return "long" if name == "long" else "short"
+
+
 def log(*a):
     print("[storybox]", *a, flush=True)
 
@@ -418,17 +440,18 @@ def make_thumbnail(img, text, out, accent=(230, 20, 30)):
     im.convert("RGB").save(out, quality=93)
 
 
-def build(story_dir, fmt):
+def build(story_dir, name):
     story = json.loads((story_dir / "story.json").read_text())
+    fmt = kind(name)
     cfg = FORMATS[fmt]
-    spec = story if fmt == "long" else story["short"]
-    work = story_dir / "out" / f"work_{fmt}"
+    spec = spec_for(story, name)
+    work = story_dir / "out" / f"work_{name}"
     work.mkdir(parents=True, exist_ok=True)
-    seed_base = random.Random(story["title"]).randint(1, 10_000)
+    seed_base = random.Random(story["title"] + ("" if name in ("long", "short") else name)).randint(1, 10_000)
 
     timeline, clips, scenes_t, t = [], [], [], 0.0
     for i, sc in enumerate(spec["scenes"]):
-        log(f"{fmt}: scene {i + 1}/{len(spec['scenes'])}")
+        log(f"{name}: scene {i + 1}/{len(spec['scenes'])}")
         img = work / f"img_{i:02d}.jpg"
         fetch_image(f"{sc['image']}, {spec['style']}", cfg["img_w"], cfg["img_h"], seed_base + i, img)
         mp3, wj = work / f"voice_{i:02d}.mp3", work / f"words_{i:02d}.json"
@@ -459,9 +482,9 @@ def build(story_dir, fmt):
     build_ass(fmt, cfg, timeline, story.get("title") if fmt == "long" else None, ass)
 
     total = duration(joined)
-    out = story_dir / "out" / f"{fmt}.mp4"
-    credits = build_sound(spec, scenes_t, total, work, random.Random(story["title"] + fmt))
-    (story_dir / "out" / f"credits_{fmt}.txt").write_text("\n\n".join(credits))
+    out = story_dir / "out" / f"{name}.mp4"
+    credits = build_sound(spec, scenes_t, total, work, random.Random(story["title"] + name))
+    (story_dir / "out" / f"credits_{name}.txt").write_text("\n\n".join(credits))
     # music ducks under the narration; sfx sit on top untouched
     # ass filter resolves paths relative to cwd, so run from the work dir
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(joined.resolve()),
@@ -487,18 +510,20 @@ def build(story_dir, fmt):
         make_thumbnail(thumb_bg if thumb_bg.exists() else work / "img_00.jpg",
                        story.get("thumbnail_text", story["title"].split("|")[0]),
                        story_dir / "out" / "long_thumb.jpg")
-    log(f"{fmt}: done -> {out} ({total / 60:.1f} min)")
+    log(f"{name}: done -> {out} ({total / 60:.1f} min)")
     return out
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("story_dir")
-    ap.add_argument("--only", choices=["long", "short"])
+    ap.add_argument("--only", help="long, short, short_1 ... (default: everything the story defines)")
     a = ap.parse_args()
     sd = Path(a.story_dir)
-    for fmt in ([a.only] if a.only else ["short", "long"]):
-        build(sd, fmt)
+    story = json.loads((sd / "story.json").read_text())
+    names = [a.only] if a.only else targets(story)
+    for name in sorted(names, key=lambda n: n == "long"):  # Shorts first, they are quick
+        build(sd, name)
 
 
 if __name__ == "__main__":

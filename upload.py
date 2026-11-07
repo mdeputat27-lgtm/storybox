@@ -21,6 +21,9 @@ from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
 from googleapiclient.http import MediaFileUpload
 
+sys.path.insert(0, str(Path(__file__).parent))
+from build import spec_for, targets  # noqa: E402
+
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload",
           "https://www.googleapis.com/auth/youtube"]
 
@@ -73,7 +76,7 @@ def upload(yt, video, meta, privacy, thumb=None):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("story_dir")
-    ap.add_argument("--only", choices=["long", "short"])
+    ap.add_argument("--only", help="long, short_1 ...")
     ap.add_argument("--privacy", default="private", choices=["private", "unlisted", "public"])
     a = ap.parse_args()
     sd = Path(a.story_dir)
@@ -82,11 +85,11 @@ def main():
     done_path = out / "uploaded.json"
     done = json.loads(done_path.read_text()) if done_path.exists() else {}
     yt = youtube()
-    for fmt in ([a.only] if a.only else ["long", "short"]):
+    for fmt in ([a.only] if a.only else targets(story)):
         if fmt in done:
             print(f"{fmt} already uploaded: https://youtu.be/{done[fmt]}")
             continue
-        meta = dict(story if fmt == "long" else story["short"])
+        meta = dict(spec_for(story, fmt))
         credits = out / f"credits_{fmt}.txt"
         if credits.exists() and credits.read_text().strip():
             meta["description"] += "\n\n———\n" + credits.read_text().strip()

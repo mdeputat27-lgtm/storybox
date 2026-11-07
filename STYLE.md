@@ -10,8 +10,10 @@ Channel: English horror / mystery / folk-legend stories. Titles: "THE <NOUN PHRA
 - `thumbnail_text`: 2-4 words, a question or a threat ("WHAT WILL YOU PAY?", "DON'T LOOK BACK").
 
 ## Shorts
+- 5 Shorts per day, stored as the `shorts` list in story.json (YouTube API quota allows 6 uploads/day: 1 long + 5 Shorts).
+- Each Short is its own self-contained micro story (40-55 s) with a twist in the last line.
+  All 5 must differ from each other and from the long story: different setting, era, threat and kind of twist.
 - One word per caption, placed automatically away from faces.
-- 40-55 s, a self-contained micro story with a twist in the last line.
 
 ## Long videos
 - Target 10-12 minutes (~1600-1800 words, 18-24 scenes) so mid-roll ads are allowed.
