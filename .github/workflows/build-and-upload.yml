@@ -47,10 +47,10 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
-          for v in CF_API_TOKEN CF_ACCOUNT_ID YT_CLIENT_ID YT_CLIENT_SECRET YT_REFRESH_TOKEN; do
+          for v in CF_API_TOKEN YT_CLIENT_ID YT_CLIENT_SECRET YT_REFRESH_TOKEN; do
             if [ -z "${!v}" ]; then echo "::error::Secret $v is missing or empty"; else echo "$v: set (length $(printf %s "${!v}" | wc -c))"; fi
           done
-          tok=$(printf %s "$CF_API_TOKEN" | tr -d '[:space:]'); acc=$(printf %s "$CF_ACCOUNT_ID" | tr -d '[:space:]')
+          tok=$(printf %s "$CF_API_TOKEN" | tr -d '[:space:]'); acc=$(python3 -c "import json;print(json.load(open('config.json'))['cloudflare_account_id'])")
           echo "--- Cloudflare token check:"
           curl -s -H "Authorization: Bearer $tok" https://api.cloudflare.com/client/v4/user/tokens/verify | head -c 300; echo
           echo "--- Cloudflare Workers AI check (tiny image):"
@@ -71,7 +71,6 @@ jobs:
       - name: Build videos
         env:
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
-          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
         run: |
           for s in ${{ steps.find.outputs.stories }}; do
             python build.py "$s"
