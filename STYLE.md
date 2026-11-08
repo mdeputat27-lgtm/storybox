@@ -15,6 +15,12 @@ Channel: English horror / mystery / folk-legend stories. Titles: "THE <NOUN PHRA
   All 5 must differ from each other and from the long story: different setting, era, threat and kind of twist.
 - One word per caption, placed automatically away from faces.
 
+## Hooks (most important for growth)
+- Long video, scene 1: the first 1-2 sentences must hook instantly - a disturbing fact, a rule, a question or a flash-forward
+  to the scariest moment ("By the time the police found the radio, it had been talking for forty years."). No slow scenery intro.
+- End of scene 1 or 2: a promise of what is coming ("What he found in the box would cost him more than money.").
+- Shorts: first line is the hook, last line is the twist. No greetings, no "this story is about".
+
 ## Long videos
 - Target 10-12 minutes (~1600-1800 words, 18-24 scenes) so mid-roll ads are allowed.
 - Every scene: `mood` (eerie | suspense | somber | mystery), optional `ambience`, `sfx` cues anchored to words.

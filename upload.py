@@ -92,6 +92,10 @@ def main():
         credits = out / f"credits_{fmt}.txt"
         if credits.exists() and credits.read_text().strip():
             meta["description"] += "\n\n———\n" + credits.read_text().strip()
+        if fmt != "long" and done.get("long"):
+            long_title = story["title"].split("|")[0].strip().title()
+            meta["description"] = (f"▶ Full story: {long_title}\nhttps://youtu.be/{done['long']}\n\n"
+                                   + meta["description"])
         thumb = out / "long_thumb.jpg" if fmt == "long" else None
         try:
             done[fmt] = upload(yt, out / f"{fmt}.mp4", meta, a.privacy, thumb)
