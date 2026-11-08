@@ -12,6 +12,8 @@ Usage:
 Writes <story>/out/uploaded.json with the resulting video IDs.
 """
 import argparse
+import datetime as dt
+from zoneinfo import ZoneInfo
 import json
 import os
 import sys
@@ -26,6 +28,24 @@ from build import spec_for, targets  # noqa: E402
 
 SCOPES = ["https://www.googleapis.com/auth/youtube"]  # must match the scope granted in OAuth Playground
 
+KYIV = ZoneInfo("Europe/Kyiv")
+LONG_HOUR = 3                      # 03:00 Kyiv = 20:00 New York
+SHORT_HOURS = [20, 23, 2, 5, 8]    # spread the Shorts across the US day
+
+
+def upcoming_slots(hours, count, lead_minutes=30):
+    """Next `count` Kyiv-time slots at the given hours, at least `lead_minutes` from now (UTC ISO strings)."""
+    now = dt.datetime.now(KYIV) + dt.timedelta(minutes=lead_minutes)
+    slots = []
+    for day in range(4):
+        base = (now + dt.timedelta(days=day)).date()
+        for h in hours:
+            t = dt.datetime(base.year, base.month, base.day, h, tzinfo=KYIV)
+            if t > now:
+                slots.append(t)
+    slots = sorted(set(slots))[:count]
+    return [t.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") for t in slots]
+
 
 def youtube():
     missing = [k for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN") if not os.environ.get(k)]
@@ -38,7 +58,7 @@ def youtube():
     return build("youtube", "v3", credentials=creds, cache_discovery=False)
 
 
-def upload(yt, video, meta, privacy, thumb=None):
+def upload(yt, video, meta, privacy, thumb=None, publish_at=None):
     body = {
         "snippet": {
             "title": meta["title"][:100],
@@ -49,7 +69,9 @@ def upload(yt, video, meta, privacy, thumb=None):
             "defaultAudioLanguage": "en",
         },
         "status": {
-            "privacyStatus": privacy,
+            # a scheduled video must be private until YouTube publishes it at publishAt
+            "privacyStatus": "private" if publish_at else privacy,
+            **({"publishAt": publish_at} if publish_at else {}),
             "selfDeclaredMadeForKids": False,
             # YouTube requires disclosure of realistic AI-generated content
             "containsSyntheticMedia": True,
@@ -68,7 +90,8 @@ def upload(yt, video, meta, privacy, thumb=None):
             yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(thumb))).execute()
         except Exception as e:  # custom thumbnails need a verified channel
             print("  thumbnail not set:", e)
-    print(f"  uploaded {video.name} -> https://youtu.be/{vid} ({privacy})")
+    print(f"  uploaded {video.name} -> https://youtu.be/{vid} "
+          f"({'scheduled for ' + publish_at + ' UTC' if publish_at else privacy})")
     return vid
 
 
@@ -76,7 +99,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("story_dir")
     ap.add_argument("--only", help="long, short_1 ...")
-    ap.add_argument("--privacy", default="private", choices=["private", "unlisted", "public"])
+    ap.add_argument("--privacy", default="scheduled", choices=["scheduled", "private", "unlisted", "public"],
+                    help="scheduled = auto-publish at the best time (long 03:00 Kyiv, Shorts spread over the day)")
     a = ap.parse_args()
     sd = Path(a.story_dir)
     story = json.loads((sd / "story.json").read_text())
@@ -84,7 +108,11 @@ def main():
     done_path = out / "uploaded.json"
     done = json.loads(done_path.read_text()) if done_path.exists() else {}
     yt = youtube()
-    for fmt in ([a.only] if a.only else targets(story)):
+    names = [a.only] if a.only else targets(story)
+    n_shorts = sum(1 for n in names if n != "long")
+    short_slots = iter(upcoming_slots(SHORT_HOURS, n_shorts)) if a.privacy == "scheduled" else iter(())
+    long_slot = upcoming_slots([LONG_HOUR], 1)[0] if a.privacy == "scheduled" else None
+    for fmt in names:
         if fmt in done:
             print(f"{fmt} already uploaded: https://youtu.be/{done[fmt]}")
             continue
@@ -98,7 +126,8 @@ def main():
                                    + meta["description"])
         thumb = out / "long_thumb.jpg" if fmt == "long" else None
         try:
-            done[fmt] = upload(yt, out / f"{fmt}.mp4", meta, a.privacy, thumb)
+            when = long_slot if fmt == "long" else next(short_slots, None)
+            done[fmt] = upload(yt, out / f"{fmt}.mp4", meta, a.privacy, thumb, publish_at=when)
         except Exception as e:  # noqa: BLE001
             if "quotaExceeded" in str(e) or "uploadLimitExceeded" in str(e):
                 print(f"YouTube daily upload quota reached - {fmt} and later videos were not uploaded today")

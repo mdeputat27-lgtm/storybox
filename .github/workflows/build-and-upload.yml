@@ -10,8 +10,8 @@ on:
         description: "Story folder, e.g. stories/001-blackwater-bridge"
         required: true
       privacy:
-        description: "private | unlisted | public"
-        default: "private"
+        description: "scheduled | private | unlisted | public"
+        default: "scheduled"
 
 permissions:
   contents: write
@@ -94,7 +94,7 @@ jobs:
           if [ -z "$YT_REFRESH_TOKEN" ]; then echo "YouTube secrets not set yet - skipping upload"; exit 0; fi
           set -o pipefail
           for s in ${{ steps.find.outputs.stories }}; do
-            python upload.py "$s" --privacy "${{ github.event.inputs.privacy || 'private' }}" 2>&1 | tee -a ci.log
+            python upload.py "$s" --privacy "${{ github.event.inputs.privacy || 'scheduled' }}" 2>&1 | tee -a ci.log
           done
 
       - name: Record uploaded video IDs
