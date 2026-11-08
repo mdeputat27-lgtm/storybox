@@ -24,8 +24,7 @@ from googleapiclient.http import MediaFileUpload
 sys.path.insert(0, str(Path(__file__).parent))
 from build import spec_for, targets  # noqa: E402
 
-SCOPES = ["https://www.googleapis.com/auth/youtube.upload",
-          "https://www.googleapis.com/auth/youtube"]
+SCOPES = ["https://www.googleapis.com/auth/youtube"]  # must match the scope granted in OAuth Playground
 
 
 def youtube():
