@@ -93,7 +93,13 @@ def main():
         if credits.exists() and credits.read_text().strip():
             meta["description"] += "\n\n———\n" + credits.read_text().strip()
         thumb = out / "long_thumb.jpg" if fmt == "long" else None
-        done[fmt] = upload(yt, out / f"{fmt}.mp4", meta, a.privacy, thumb)
+        try:
+            done[fmt] = upload(yt, out / f"{fmt}.mp4", meta, a.privacy, thumb)
+        except Exception as e:  # noqa: BLE001
+            if "quotaExceeded" in str(e) or "uploadLimitExceeded" in str(e):
+                print(f"YouTube daily upload quota reached - {fmt} and later videos were not uploaded today")
+                break
+            raise
         done_path.write_text(json.dumps(done, indent=2))
     print(json.dumps(done))
 
