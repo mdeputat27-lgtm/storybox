@@ -349,7 +349,7 @@ def build_sound(spec, scenes_t, total, work, rnd):
                       f"afade=t=out:st={max(seg - 3, 0):.2f}:d=3,adelay={int(a2 * 1000)}:all=1[m{n}]")
     for title in used_music:
         credits.append(MUSIC_CREDIT.format(title=title))
-    _mix(inputs, chains, "m", total, work / "music.wav", vol=0.30)
+    _mix(inputs, chains, "m", total, work / "music.wav", vol=0.20)
 
     # ---- sound effects and per-scene ambience
     inputs, chains = [], []
@@ -376,7 +376,7 @@ def build_sound(spec, scenes_t, total, work, rnd):
                           f"adelay={int(t0 * 1000)}:all=1[s{n}]")
             if c["license"] not in ("CC0", "Public domain"):
                 credits.append(f"Sound: {c['title'][5:]} by {c['artist']} ({c['license']}), Wikimedia Commons")
-    _mix(inputs, chains, "s", total, work / "sfx.wav", vol=1.0)
+    _mix(inputs, chains, "s", total, work / "sfx.wav", vol=0.75)
     return list(dict.fromkeys(credits))
 
 
@@ -496,8 +496,10 @@ def build(story_dir, name):
     # ass filter resolves paths relative to cwd, so run from the work dir
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(joined.resolve()),
            "-i", "music.wav", "-i", "sfx.wav", "-filter_complex",
-           "[0:a]asplit=2[v][key];"
-           "[1:a][key]sidechaincompress=threshold=0.02:ratio=8:attack=40:release=700:makeup=1[md];"
+           # narration: clean low end, even out level, lift it well above music and effects
+           "[0:a]highpass=f=70,acompressor=threshold=-20dB:ratio=3:attack=10:release=200:makeup=2,"
+           "volume=1.5,asplit=2[v][key];"
+           "[1:a][key]sidechaincompress=threshold=0.015:ratio=10:attack=30:release=600:makeup=1[md];"
            "[v][md][2:a]amix=inputs=3:normalize=0:duration=first,"
            "loudnorm=I=-14:TP=-1.5:LRA=11[a];"
            f"[0:v]ass=captions.ass:fontsdir={FONT_DIR.resolve()},"
