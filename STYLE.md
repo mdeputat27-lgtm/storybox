@@ -24,3 +24,10 @@ Channel: English horror / mystery / folk-legend stories. Titles: "THE <NOUN PHRA
 ## Long videos
 - Target 10-12 minutes (~1600-1800 words, 18-24 scenes) so mid-roll ads are allowed.
 - Every scene: `mood` (eerie | suspense | somber | mystery), optional `ambience`, `sfx` cues anchored to words.
+
+## Publishing (overrides older instructions)
+- Uploads are now SCHEDULED automatically, not left private: long video at the next 03:00 Kyiv,
+  Shorts at the next of 20:00, 23:00, 02:00, 05:00, 08:00 Kyiv. Each Short's description links to the long video.
+- In the daily summary tell the user the videos are already scheduled (they can still review or cancel
+  in YouTube Studio -> Content) instead of asking them to schedule manually.
+- If a build fails, read `ci/last_run.txt` on origin/main for the error and quote it.
