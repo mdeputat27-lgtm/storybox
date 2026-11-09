@@ -1,81 +1,81 @@
-run: 8  status: success  commit: 8b63e81933e85761100657bd6575321cd38ce895
-[storybox] short_2: scene 3/5
-[storybox] short_2: scene 4/5
-[storybox] short_2: scene 5/5
-[storybox] short_2: done -> stories/002-channel-nine/out/short_2.mp4 (1.0 min)
-[storybox] short_3: scene 1/5
-[storybox] short_3: scene 2/5
-[storybox] short_3: scene 3/5
-[storybox] short_3: scene 4/5
-[storybox] short_3: scene 5/5
-[storybox] short_3: done -> stories/002-channel-nine/out/short_3.mp4 (1.0 min)
-[storybox] short_4: scene 1/5
-[storybox] short_4: scene 2/5
-[storybox] short_4: scene 3/5
-[storybox] short_4: scene 4/5
-[storybox] short_4: scene 5/5
-[storybox] short_4: done -> stories/002-channel-nine/out/short_4.mp4 (0.9 min)
-[storybox] short_5: scene 1/5
-[storybox] short_5: scene 2/5
-[storybox] short_5: scene 3/5
-[storybox] short_5: scene 4/5
-[storybox] short_5: scene 5/5
-[storybox] short_5: done -> stories/002-channel-nine/out/short_5.mp4 (0.8 min)
-[storybox] long: scene 1/22
-[storybox] long: scene 2/22
-[storybox] long: scene 3/22
-[storybox] long: scene 4/22
-[storybox] long: scene 5/22
-[storybox] long: scene 6/22
-[storybox] long: scene 7/22
-[storybox] long: scene 8/22
-[storybox] long: scene 9/22
-[storybox] long: scene 10/22
-[storybox] long: scene 11/22
-[storybox] long: scene 12/22
-[storybox] long: scene 13/22
-[storybox] long: scene 14/22
-[storybox] long: scene 15/22
-[storybox] long: scene 16/22
-[storybox] long: scene 17/22
-[storybox] long: scene 18/22
-[storybox] long: scene 19/22
-[storybox] long: scene 20/22
-[storybox] long: scene 21/22
-[storybox] long: scene 22/22
-[storybox] long: done -> stories/002-channel-nine/out/long.mp4 (12.3 min)
-  long.mp4: 4%
-  long.mp4: 9%
-  long.mp4: 14%
-  long.mp4: 18%
-  long.mp4: 23%
-  long.mp4: 28%
-  long.mp4: 32%
-  long.mp4: 37%
-  long.mp4: 42%
-  long.mp4: 46%
-  long.mp4: 51%
-  long.mp4: 56%
+run: 9  status: success  commit: 2758a297ddc74aba82ee46b5950af74f9d10ba78
+[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (4271cfa4-8826-4764-8d5c-a3f0e496bcf4)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] long: scene 5/18
+[storybox] long: scene 6/18
+[storybox] long: scene 7/18
+[storybox] long: scene 8/18
+[storybox] long: scene 9/18
+[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (e0c42811-89da-41bc-8c2c-abe79484f15d)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] long: scene 10/18
+[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (66f3b1b9-c2e2-4165-9e01-845455aa981e)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] long: scene 11/18
+[storybox] long: scene 12/18
+[storybox] long: scene 13/18
+[storybox] long: scene 14/18
+[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (d5ee8720-ce79-49ec-a3eb-6e04311bfc03)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] long: scene 15/18
+[storybox] long: scene 16/18
+[storybox] long: scene 17/18
+[storybox] long: scene 18/18
+[storybox] long: done -> stories/003-drowned-bell/out/long.mp4 (11.3 min)
+  long.mp4: 2%
+  long.mp4: 5%
+  long.mp4: 8%
+  long.mp4: 11%
+  long.mp4: 13%
+  long.mp4: 16%
+  long.mp4: 19%
+  long.mp4: 22%
+  long.mp4: 24%
+  long.mp4: 27%
+  long.mp4: 30%
+  long.mp4: 33%
+  long.mp4: 35%
+  long.mp4: 38%
+  long.mp4: 41%
+  long.mp4: 44%
+  long.mp4: 47%
+  long.mp4: 49%
+  long.mp4: 52%
+  long.mp4: 55%
+  long.mp4: 58%
   long.mp4: 60%
-  long.mp4: 65%
-  long.mp4: 70%
+  long.mp4: 63%
+  long.mp4: 66%
+  long.mp4: 69%
+  long.mp4: 71%
   long.mp4: 74%
-  long.mp4: 79%
-  long.mp4: 84%
+  long.mp4: 77%
+  long.mp4: 80%
+  long.mp4: 83%
+  long.mp4: 85%
   long.mp4: 88%
-  long.mp4: 93%
-  long.mp4: 98%
-  uploaded long.mp4 -> https://youtu.be/ZSMDYian53U (private)
-  short_1.mp4: 75%
-  uploaded short_1.mp4 -> https://youtu.be/f7U8POPdZgM (private)
-  short_2.mp4: 50%
-  uploaded short_2.mp4 -> https://youtu.be/bNko9czcq6g (private)
-  short_3.mp4: 41%
-  short_3.mp4: 83%
-  uploaded short_3.mp4 -> https://youtu.be/aMXXbzIxmQI (private)
-  short_4.mp4: 50%
-  uploaded short_4.mp4 -> https://youtu.be/Xo4bYvE3heI (private)
-  short_5.mp4: 42%
-  short_5.mp4: 84%
-  uploaded short_5.mp4 -> https://youtu.be/O1EktpWAYuo (private)
-{"long": "ZSMDYian53U", "short_1": "f7U8POPdZgM", "short_2": "bNko9czcq6g", "short_3": "aMXXbzIxmQI", "short_4": "Xo4bYvE3heI", "short_5": "O1EktpWAYuo"}
+  long.mp4: 91%
+  long.mp4: 94%
+  long.mp4: 96%
+  long.mp4: 99%
+  uploaded long.mp4 -> https://youtu.be/UgC-4FyZcLQ (scheduled for 2026-11-10T01:00:00Z UTC)
+  short_1.mp4: 26%
+  short_1.mp4: 52%
+  short_1.mp4: 78%
+  uploaded short_1.mp4 -> https://youtu.be/WRv6rcIY1R0 (scheduled for 2026-11-09T18:00:00Z UTC)
+  short_2.mp4: 21%
+  short_2.mp4: 43%
+  short_2.mp4: 65%
+  short_2.mp4: 86%
+  uploaded short_2.mp4 -> https://youtu.be/8oKBuv2gH9Y (scheduled for 2026-11-09T21:00:00Z UTC)
+  short_3.mp4: 27%
+  short_3.mp4: 54%
+  short_3.mp4: 81%
+  uploaded short_3.mp4 -> https://youtu.be/LnDALamMMw8 (scheduled for 2026-11-10T00:00:00Z UTC)
+  short_4.mp4: 23%
+  short_4.mp4: 46%
+  short_4.mp4: 69%
+  short_4.mp4: 92%
+  uploaded short_4.mp4 -> https://youtu.be/TQWeMcW4wx4 (scheduled for 2026-11-10T03:00:00Z UTC)
+  short_5.mp4: 22%
+  short_5.mp4: 44%
+  short_5.mp4: 66%
+  short_5.mp4: 88%
+  uploaded short_5.mp4 -> https://youtu.be/Vkoc1NfXqyc (scheduled for 2026-11-10T06:00:00Z UTC)
+{"long": "UgC-4FyZcLQ", "short_1": "WRv6rcIY1R0", "short_2": "8oKBuv2gH9Y", "short_3": "LnDALamMMw8", "short_4": "TQWeMcW4wx4", "short_5": "Vkoc1NfXqyc"}
