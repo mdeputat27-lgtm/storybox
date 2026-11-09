@@ -80,7 +80,7 @@ def duration(path):
 CONFIG = json.loads((Path(__file__).parent / "config.json").read_text())
 
 
-def fetch_image(prompt, w, h, seed, dest):
+def fetch_image(prompt, w, h, seed, dest, models=None):
     """Cloudflare Workers AI (FLUX.2). The API token is injected by the network proxy."""
     import base64
     import uuid
@@ -88,7 +88,8 @@ def fetch_image(prompt, w, h, seed, dest):
         return
     acc = os.environ.get("CF_ACCOUNT_ID") or CONFIG["cloudflare_account_id"]
     for attempt in range(6):
-        model = CONFIG["image_models"][0 if attempt < 3 else -1]
+        models_ = models or CONFIG["image_models"]
+        model = models_[0 if attempt < 3 else -1]
         fields = {"prompt": prompt, "width": str(w), "height": str(h), "seed": str(seed + attempt)}
         boundary = uuid.uuid4().hex
         body = b"".join(
@@ -515,7 +516,8 @@ def build(story_dir, name):
     if fmt == "long":
         thumb_bg = work / "thumb_bg.jpg"
         if story.get("thumbnail_image"):
-            fetch_image(story["thumbnail_image"], 1920, 1080, seed_base + 99, thumb_bg)
+            fetch_image(story["thumbnail_image"], 1920, 1080, seed_base + 99, thumb_bg,
+                        models=[CONFIG.get("thumbnail_model", CONFIG["image_models"][0]), CONFIG["image_models"][0]])
         make_thumbnail(thumb_bg if thumb_bg.exists() else work / "img_00.jpg",
                        story.get("thumbnail_text", story["title"].split("|")[0]),
                        story_dir / "out" / "long_thumb.jpg")

@@ -1,4 +1,8 @@
 {
   "cloudflare_account_id": "4e9cbff1909fc21ea221f5e0205f6756",
-  "image_models": ["@cf/black-forest-labs/flux-2-dev", "@cf/black-forest-labs/flux-2-klein-9b"]
+  "image_models": [
+    "@cf/black-forest-labs/flux-2-klein-9b",
+    "@cf/black-forest-labs/flux-2-klein-4b"
+  ],
+  "thumbnail_model": "@cf/black-forest-labs/flux-2-dev"
 }

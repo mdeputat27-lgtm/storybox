@@ -67,6 +67,15 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      - name: Cache generated images (re-runs must not pay for images again)
+        uses: actions/cache@v4
+        with:
+          path: |
+            stories/*/out/work_*/img_*.jpg
+            stories/*/out/work_*/thumb_bg.jpg
+          key: work-${{ hashFiles('stories/**/story.json') }}
+          restore-keys: work-
+
       - name: Build videos
         env:
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}

@@ -13,7 +13,7 @@ Channel: English horror / mystery / folk-legend stories. Titles: "THE <NOUN PHRA
 - 5 Shorts per day, stored as the `shorts` list in story.json (YouTube API quota allows 6 uploads/day: 1 long + 5 Shorts).
 - Each Short is its own self-contained micro story of 180-210 words (65-75 s) with a twist in the last line.
   They must run OVER 60 seconds so the same file also qualifies for TikTok Creator Rewards.
-  Use 6-7 scenes per Short.
+  Use exactly 5 scenes per Short (about 40 words each) - images cost money, fewer longer scenes are fine.
   All 5 must differ from each other and from the long story: different setting, era, threat and kind of twist.
 - One word per caption, placed automatically away from faces.
 
@@ -24,7 +24,7 @@ Channel: English horror / mystery / folk-legend stories. Titles: "THE <NOUN PHRA
 - Shorts: first line is the hook, last line is the twist. No greetings, no "this story is about".
 
 ## Long videos
-- Target 10-12 minutes (~1600-1800 words, 18-24 scenes) so mid-roll ads are allowed.
+- Target 10-12 minutes (~1600-1800 words, 16-20 scenes) so mid-roll ads are allowed.
 - Every scene: `mood` (eerie | suspense | somber | mystery), optional `ambience`, `sfx` cues anchored to words.
 
 ## Publishing (overrides older instructions)
@@ -42,3 +42,8 @@ Channel: English horror / mystery / folk-legend stories. Titles: "THE <NOUN PHRA
 - Every Short also gets `tiktok_cover_text`: 2-4 words to type on the TikTok cover.
 - The workflow publishes a GitHub Release `story-NNN` with the Short files and a TIKTOK.md of captions.
   In the daily summary give the release link plus, for each Short: download link, cover text and caption, ready to copy.
+
+## Cost control (overrides older instructions, including the daily task prompt)
+- Scene images use FLUX.2 klein (cheap); only the thumbnail uses FLUX.2 dev.
+- Long video: 16-20 scenes (about 90-110 words each). Shorts: 5 scenes each. About 45 images per day in total.
+- Generated images are cached in CI, so re-running a build does not pay for images again.
