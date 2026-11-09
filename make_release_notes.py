@@ -7,14 +7,15 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from build import spec_for, targets  # noqa: E402
 
-TIMES = ["19:00", "21:00", "23:00", "01:00", "03:00"]  # Kyiv time = US afternoon / evening
+TIMES = ["17:30", "19:00", "20:30", "22:00", "23:30"]  # Kyiv evening = US late morning / afternoon
 
 sd = Path(sys.argv[1])
 repo, tag = sys.argv[2], sys.argv[3]
 story = json.loads((sd / "story.json").read_text())
 lines = [f"# TikTok — {story['title'].split('|')[0].strip().title()}", "",
          "Download each video on your phone, open TikTok → + → Upload, paste the caption, "
-         "type the cover text, post at the suggested time (Kyiv).", ""]
+         "type the cover text, post at the suggested time (Kyiv).",
+         "Tip: on a computer, tiktok.com/tiktokstudio/upload lets you SCHEDULE all 5 at once (Settings → Schedule).", ""]
 for i, name in enumerate(n for n in targets(story) if n != "long"):
     sp = spec_for(story, name)
     cap = sp.get("tiktok_caption") or (sp["title"].split("#")[0].strip() + "\n\n#horrortok #scarystories #creepy #storytime #fyp")
