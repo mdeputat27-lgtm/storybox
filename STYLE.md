@@ -11,7 +11,9 @@ Channel: English horror / mystery / folk-legend stories. Titles: "THE <NOUN PHRA
 
 ## Shorts
 - 5 Shorts per day, stored as the `shorts` list in story.json (YouTube API quota allows 6 uploads/day: 1 long + 5 Shorts).
-- Each Short is its own self-contained micro story (40-55 s) with a twist in the last line.
+- Each Short is its own self-contained micro story of 180-210 words (65-75 s) with a twist in the last line.
+  They must run OVER 60 seconds so the same file also qualifies for TikTok Creator Rewards.
+  Use 6-7 scenes per Short.
   All 5 must differ from each other and from the long story: different setting, era, threat and kind of twist.
 - One word per caption, placed automatically away from faces.
 
@@ -31,3 +33,12 @@ Channel: English horror / mystery / folk-legend stories. Titles: "THE <NOUN PHRA
 - In the daily summary tell the user the videos are already scheduled (they can still review or cancel
   in YouTube Studio -> Content) instead of asking them to schedule manually.
 - If a build fails, read `ci/last_run.txt` on origin/main for the error and quote it.
+
+## TikTok (posted manually by the owner from the daily release page)
+- Every Short in `shorts` also gets a `tiktok_caption` field (max ~300 characters):
+  line 1 = a scroll-stopping hook (not the same as the YouTube title), line 2 = a question that invites comments
+  ("Would you have opened the door?"), then 4-6 hashtags mixing broad and niche:
+  #horrortok #scarystories #creepy #storytime #fyp plus 1-2 specific to the story (#folklore, #truecrimetok ...).
+- Every Short also gets `tiktok_cover_text`: 2-4 words to type on the TikTok cover.
+- The workflow publishes a GitHub Release `story-NNN` with the Short files and a TIKTOK.md of captions.
+  In the daily summary give the release link plus, for each Short: download link, cover text and caption, ready to copy.

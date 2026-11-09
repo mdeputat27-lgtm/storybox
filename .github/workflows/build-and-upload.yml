@@ -97,6 +97,21 @@ jobs:
             python upload.py "$s" --privacy "${{ github.event.inputs.privacy || 'scheduled' }}" 2>&1 | tee -a ci.log
           done
 
+      - name: TikTok release (Shorts + captions)
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for s in ${{ steps.find.outputs.stories }}; do
+            tag="story-$(basename "$s" | cut -d- -f1)"
+            ls "$s"/out/short*.mp4 >/dev/null 2>&1 || continue
+            python make_release_notes.py "$s" "${{ github.repository }}" "$tag" > /dev/null
+            gh release delete "$tag" -y --cleanup-tag 2>/dev/null || true
+            gh release create "$tag" "$s"/out/short*.mp4 --title "TikTok: $(basename "$s")" --notes-file "$s/out/TIKTOK.md"
+            cp "$s/out/TIKTOK.md" "$s/TIKTOK.md"
+            git add -f "$s/TIKTOK.md"
+          done
+
       - name: Record uploaded video IDs
         if: always()
         run: |

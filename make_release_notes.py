@@ -1,0 +1,27 @@
+#!/usr/bin/env python3
+"""Write TikTok posting notes (captions, cover text, best times) for a story's Shorts."""
+import json
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+from build import spec_for, targets  # noqa: E402
+
+TIMES = ["19:00", "21:00", "23:00", "01:00", "03:00"]  # Kyiv time = US afternoon / evening
+
+sd = Path(sys.argv[1])
+repo, tag = sys.argv[2], sys.argv[3]
+story = json.loads((sd / "story.json").read_text())
+lines = [f"# TikTok — {story['title'].split('|')[0].strip().title()}", "",
+         "Download each video on your phone, open TikTok → + → Upload, paste the caption, "
+         "type the cover text, post at the suggested time (Kyiv).", ""]
+for i, name in enumerate(n for n in targets(story) if n != "long"):
+    sp = spec_for(story, name)
+    cap = sp.get("tiktok_caption") or (sp["title"].split("#")[0].strip() + "\n\n#horrortok #scarystories #creepy #storytime #fyp")
+    lines += [f"## {i + 1}. {sp['title'].split('#')[0].strip()}",
+              f"⏰ Post at **{TIMES[i % len(TIMES)]}** (Kyiv)",
+              f"🎬 Video: https://github.com/{repo}/releases/download/{tag}/{name}.mp4",
+              *([f"🖼 Cover text: **{sp['tiktok_cover_text']}**"] if sp.get("tiktok_cover_text") else []),
+              "", "Caption:", "```", cap, "```", ""]
+(sd / "out" / "TIKTOK.md").write_text("\n".join(lines))
+print("\n".join(lines))
