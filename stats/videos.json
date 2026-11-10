@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-11-10T13:40Z",
+ "collected_at": "2026-11-10T13:57Z",
  "videos": [
   {
    "video_id": "LnDALamMMw8",
@@ -15,7 +15,7 @@
     "suspense"
    ],
    "words": 186,
-   "views": 93,
+   "views": 97,
    "likes": 3,
    "comments": 1,
    "privacy": "public",
@@ -221,29 +221,6 @@
    "duration": "PT53S"
   },
   {
-   "video_id": "UgC-4FyZcLQ",
-   "story": "003-drowned-bell",
-   "kind": "long",
-   "slot": "long",
-   "title": "THE DROWNED BELL OF CWM DDU | A Welsh Reservoir Horror Story",
-   "thumbnail_text": "WHO RINGS IT?",
-   "hook": "When they flooded the valley of Cwm Ddu, the church bell was supposed to come out with everything else. It didn't. Every year since 1957, on the night of the eleventh of October, people in the town below the dam have hea",
-   "moods": [
-    "eerie",
-    "mystery",
-    "somber",
-    "suspense"
-   ],
-   "words": 1677,
-   "views": 2,
-   "likes": 1,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-10T01:00:19Z",
-   "duration": "PT11M19S"
-  },
-  {
    "video_id": "f7U8POPdZgM",
    "story": "002-channel-nine",
    "kind": "short",
@@ -264,6 +241,29 @@
    "publish_at": null,
    "published": "2026-11-08T16:12:42Z",
    "duration": "PT54S"
+  },
+  {
+   "video_id": "UgC-4FyZcLQ",
+   "story": "003-drowned-bell",
+   "kind": "long",
+   "slot": "long",
+   "title": "THE DROWNED BELL OF CWM DDU | A Welsh Reservoir Horror Story",
+   "thumbnail_text": "WHO RINGS IT?",
+   "hook": "When they flooded the valley of Cwm Ddu, the church bell was supposed to come out with everything else. It didn't. Every year since 1957, on the night of the eleventh of October, people in the town below the dam have hea",
+   "moods": [
+    "eerie",
+    "mystery",
+    "somber",
+    "suspense"
+   ],
+   "words": 1677,
+   "views": 1,
+   "likes": 1,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-10T01:00:19Z",
+   "duration": "PT11M19S"
   },
   {
    "video_id": "TQWeMcW4wx4",
