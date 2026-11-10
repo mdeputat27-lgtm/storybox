@@ -28,6 +28,8 @@ from build import spec_for, targets  # noqa: E402
 
 SCOPES = ["https://www.googleapis.com/auth/youtube"]  # must match the scope granted in OAuth Playground
 
+TIKTOK = json.loads((Path(__file__).parent / "config.json").read_text()).get("tiktok_handle", "")
+
 KYIV = ZoneInfo("Europe/Kyiv")
 LONG_HOUR = 3                      # 03:00 Kyiv = 20:00 New York
 SHORT_HOURS = [20, 23, 2, 5, 8]    # spread the Shorts across the US day
@@ -117,6 +119,8 @@ def main():
             print(f"{fmt} already uploaded: https://youtu.be/{done[fmt]}")
             continue
         meta = dict(spec_for(story, fmt))
+        if TIKTOK:
+            meta["description"] += f"\n\n🎬 Also on TikTok: @{TIKTOK} → https://www.tiktok.com/@{TIKTOK}"
         credits = out / f"credits_{fmt}.txt"
         if credits.exists() and credits.read_text().strip():
             meta["description"] += "\n\n———\n" + credits.read_text().strip()

@@ -4,5 +4,6 @@
     "@cf/black-forest-labs/flux-2-klein-9b",
     "@cf/black-forest-labs/flux-2-klein-4b"
   ],
-  "thumbnail_model": "@cf/black-forest-labs/flux-2-dev"
+  "thumbnail_model": "@cf/black-forest-labs/flux-2-dev",
+  "tiktok_handle": "st0ry_b0x"
 }
