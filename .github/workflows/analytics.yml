@@ -1,0 +1,39 @@
+name: Collect channel stats
+
+on:
+  schedule:
+    - cron: "37 13 * * *"   # 15:37 Kyiv, before the daily story is written
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["analytics.py", ".github/workflows/analytics.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: storybox
+  cancel-in-progress: false
+
+jobs:
+  stats:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Collect stats
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python analytics.py
+      - name: Commit stats
+        run: |
+          git config user.name "storybox-bot"
+          git config user.email "storybox-bot@users.noreply.github.com"
+          git add stats/
+          git diff --cached --quiet || (git commit -m "Daily channel stats [skip ci]" && git pull --rebase -q origin main && git push)
