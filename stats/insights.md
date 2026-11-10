@@ -23,3 +23,16 @@ Changes for the next story:
 - Shorts titles in first person, one impossible detail, no "The ..." folklore titles.
 - Long story: grounded setting with a single eerie object or signal (like Channel Nine); keep 1 folklore story per week at most.
 - Keep 1 Short as an experiment (new setting or format).
+
+## 2026-11-10 (afternoon) — normalised by age, applied to story 004
+
+- Baby Monitor (Short, home + 90s + misbehaving object): 97 views in under 15 h, ~10x the next Short per day live.
+  Strongest single signal so far, but still one video.
+- Mars base, Bog body and Drowned Bell are only hours old, so their low numbers are not yet evidence.
+- Long videos: Channel Nine (one eerie object/signal, grounded) still ahead of the folklore Tollkeeper.
+
+Applied today (story 004):
+1. Long: grounded 1989 suburb, a single misbehaving object (answering machine), human-scale twist, no folklore.
+2. 4 of 5 Shorts domestic/everyday with a device that behaves wrongly (GPS, 90s camcorder tape, walkie talkie, doorbell camera),
+   first-person titles with one impossible detail.
+3. Experiment: Short 5 uses the "list of rules" format (night shift at a laundromat) — check if the format beats plain narration.
