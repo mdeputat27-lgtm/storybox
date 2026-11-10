@@ -1,0 +1,12 @@
+impressions/CTR not available: <HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-01-01&endDate=2026-11-10&metrics=videoThumbnailImpressions%2CvideoThumbnailImpres
+analytics: deep metrics included
+    97  short  The Baby Monitor Picked Up A Second Voice 😨 #shorts #horror #scarystor
+    30  short  I Signed A Motel Guest Book I'd Never Seen Before 😨 #shorts #horror #s
+    25  long   THE VOICE ON CHANNEL NINE | An Oregon Fire Lookout Horror Story
+    18  long   THE TOLLKEEPER OF BLACKWATER BRIDGE | A Highland Folk Horror Legend
+    14  short  The Elevator Stopped At A Floor That Doesn't Exist 😨 #shorts #horror #
+     9  short  The Dead Girl Opened Her Eyes In The Photo 😨 #shorts #horror #scarysto
+     8  short  The Rainmaker Asked For One Name 😨 #shorts #horror #scarystories
+     4  short  Never Answer The Third Knock 😨 #shorts #horror #scarystories
+     4  short  The Scarecrow Moved Closer Every Night 😨 #shorts #horror #scarystories
+     3  short  Something Was Tapping On Our Submarine 😨 #shorts #horror #scarystories
