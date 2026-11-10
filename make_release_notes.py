@@ -7,7 +7,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from build import spec_for, targets  # noqa: E402
 
-TIMES = ["17:30", "19:00", "20:30", "22:00", "23:30"]  # Kyiv evening = US late morning / afternoon
+TIMES = ["18:52", "20:52", "22:52", "optional extra", "optional extra"]  # matches the phone reminders (Kyiv)
 
 sd = Path(sys.argv[1])
 repo, tag = sys.argv[2], sys.argv[3]
