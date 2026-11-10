@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Collect performance stats for every uploaded StoryBox video.
+"""Collect performance stats for every uploaded StoryBox video (Data API + Analytics API).
 
 Writes stats/videos.json (latest snapshot) and appends to stats/history.jsonl.
 Basic numbers (views, likes, comments) come from the YouTube Data API.
