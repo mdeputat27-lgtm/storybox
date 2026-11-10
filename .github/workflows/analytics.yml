@@ -30,8 +30,12 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-        run: python analytics.py
+        run: |
+          set -o pipefail
+          mkdir -p stats
+          python analytics.py 2>&1 | tee stats/last_run.txt
       - name: Commit stats
+        if: always()
         run: |
           git config user.name "storybox-bot"
           git config user.email "storybox-bot@users.noreply.github.com"
