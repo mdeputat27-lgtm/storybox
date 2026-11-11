@@ -523,6 +523,16 @@ def build(story_dir, name):
         clips.append(clip)
         t += dur
 
+    # YouTube chapters: scenes that carry a "chapter" field start a new chapter
+    chapters = [(t0, sc["chapter"]) for (t0, _, _, _), sc in zip(timeline, spec["scenes"]) if sc.get("chapter")]
+    if chapters:
+        if chapters[0][0] > 1:
+            chapters.insert(0, (0.0, "Intro"))
+        chapters[0] = (0.0, chapters[0][1])
+        fmt_t = lambda x: f"{int(x // 3600)}:{int(x % 3600 // 60):02d}:{int(x % 60):02d}" if x >= 3600 \
+            else f"{int(x // 60):02d}:{int(x % 60):02d}"
+        (story_dir / "out" / f"chapters_{name}.txt").write_text("\n".join(f"{fmt_t(t0)} {c}" for t0, c in chapters))
+
     lst = work / "list.txt"
     lst.write_text("".join(f"file '{c.name}'\n" for c in clips))
     joined = work / "joined.mp4"

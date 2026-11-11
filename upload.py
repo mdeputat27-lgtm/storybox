@@ -121,6 +121,9 @@ def main():
         meta = dict(spec_for(story, fmt))
         if TIKTOK:
             meta["description"] += f"\n\n🎬 Also on TikTok: @{TIKTOK} → https://www.tiktok.com/@{TIKTOK}"
+        chapters = out / f"chapters_{fmt}.txt"
+        if chapters.exists() and chapters.read_text().strip():
+            meta["description"] += "\n\nChapters:\n" + chapters.read_text().strip()
         credits = out / f"credits_{fmt}.txt"
         if credits.exists() and credits.read_text().strip():
             meta["description"] += "\n\n———\n" + credits.read_text().strip()

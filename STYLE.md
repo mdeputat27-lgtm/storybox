@@ -73,3 +73,14 @@ Channel: English horror / mystery / folk-legend stories. Titles: "THE <NOUN PHRA
   each scene may add an optional `shot` field with the framing. If `shot` is missing, build.py
   rotates framings automatically and re-rolls a frame that is >80% similar to the previous one.
 - Vary the light between scenes too: candle, moonlight through a window, flashlight beam, grey dawn, TV glow.
+
+## Saturday compilation (every Saturday, Kyiv date - overrides the normal long-video length)
+- The long video is a compilation of 3 different, unrelated stories:
+  title "3 <Adjective> <Theme> Horror Stories | <hook phrase>", e.g. "3 Creepy Late Night Horror Stories | Don't Watch Alone".
+  Never use the word "TRUE" - our stories are fiction.
+- Each story 1300-1500 words, about 10-12 scenes; total 36-40 scenes, 28-32 minutes.
+- The first scene of each story has a "chapter" field with its title ("Story 1: The Night Nurse");
+  build.py turns these into YouTube chapters (timestamps) in the description.
+- Short intro line in scene 1 before story 1 ("Three stories tonight. The last one still keeps me up.").
+- The 5 Shorts stay as usual. Thumbnail: one figure from the scariest of the three stories, thumbnail_text like "3 NIGHTS. 3 VISITORS."
+- On other days a long story may also use "chapter" fields for its acts (e.g. "Part 1: The Call") - optional.
