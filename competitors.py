@@ -15,10 +15,18 @@ from googleapiclient.discovery import build as gbuild
 
 ROOT = Path(__file__).parent
 QUERIES = [
-    ("long", "scary horror story narrated", "long"),
-    ("long", "creepy true horror stories", "medium"),
-    ("short", "scary story #shorts", "short"),
+    ("long", "true scary stories narrated", "long"),
+    ("long", "creepy horror stories for sleep rain", "medium"),
+    ("short", "scary story shorts creepy", "short"),
 ]
+NON_EN = re.compile(r"hindi|bhoot|bhut|bangla|pinoy|tagalog|urdu|tamil|telugu|español|français|deutsch|"
+                    r"indonesia|kahani|kahaniya|free fire|shinchan|anime|cartoon|funny|comedy|😂", re.I)
+
+
+def english(title):
+    letters = [ch for ch in title if ch.isalpha()]
+    latin = sum(ch.isascii() for ch in letters)
+    return letters and latin / len(letters) > 0.95 and not NON_EN.search(title)
 
 
 def iso_dur(s):
@@ -34,7 +42,8 @@ def main():
     found = {}
     for kind, q, dur in QUERIES:
         res = yt.search().list(part="id", q=q, type="video", order="viewCount", publishedAfter=since,
-                               videoDuration=dur, relevanceLanguage="en", maxResults=25).execute()
+                               videoDuration=dur, relevanceLanguage="en", regionCode="US",
+                               maxResults=50).execute()
         for it in res.get("items", []):
             found[it["id"]["videoId"]] = kind
     ids = list(found)
@@ -46,6 +55,8 @@ def main():
             pub = dt.datetime.fromisoformat(sn["publishedAt"].replace("Z", "+00:00"))
             days = max((now - pub).total_seconds() / 86400, 0.5)
             views = int(st.get("viewCount", 0))
+            if not english(sn["title"]) or sn.get("defaultAudioLanguage", "en")[:2] not in ("en", ""):
+                continue
             rows.append({
                 "kind": found[v["id"]], "title": sn["title"], "channel": sn["channelTitle"],
                 "views": views, "views_per_day": round(views / days), "likes": int(st.get("likeCount", 0)),
