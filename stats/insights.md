@@ -36,3 +36,21 @@ Applied today (story 004):
 2. 4 of 5 Shorts domestic/everyday with a device that behaves wrongly (GPS, 90s camcorder tape, walkie talkie, doorbell camera),
    first-person titles with one impossible detail.
 3. Experiment: Short 5 uses the "list of rules" format (night shift at a laundromat) — check if the format beats plain narration.
+
+## 2026-11-11 — what works for OTHER channels (US English, last 14 days, views/day)
+Long videos:
+- Compilation format dominates: "3 Terrifying TRUE Horror Stories" (Mr. Nightmare, 28 min, 72k/day),
+  "3 Scary TRUE Late Night Horror Stories", "3 SPIRIT HALLOWEEN Horror Stories". Number + theme + "Horror Stories".
+- Typical length 25-55 min; "Scary Stories For A Sleepless... Night" runs 4 h. Longer = more watch hours.
+- Seasonal/timely hooks (Halloween, Fall, Late Night) boost titles.
+- NOTE: our stories are fiction. Never put "TRUE" in our titles; use "Creepy", "Disturbing", "Late Night" instead.
+Shorts:
+- Family/home impostor and night-time domestic fear win: "There Were TWO Moms In The KITCHEN" (192k/day),
+  "His Baby Sister Cried At 3 AM Every NIGHT" (169k/day), "A Monster Knocks Using Your Grandma's Voice",
+  "This Kid Heard Someone in His Ceiling", "If Your Dog Rests Its Head on You... DON'T Move".
+- Pattern: a family member or pet + an exact time (3 AM, midnight) + one wrong detail; CAPS on 1-2 key words.
+- Confirms our own data: Baby Monitor (home, baby, night) is our best Short.
+Changes:
+- Shorts titles: family member/pet + specific time or place in the house + capitalised key word, e.g.
+  "My Dad Came Home TWICE Last Night". At least 4 of 5 Shorts set at home at night.
+- Consider a weekly long compilation "3 Creepy Late Night Stories" (25-35 min) - pending owner decision (cost).
