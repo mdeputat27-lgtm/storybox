@@ -62,5 +62,31 @@
    "file": "mystery/Myst on the Moor.mp3",
    "title": "Myst on the Moor"
   }
+ ],
+ "calm": [
+  {
+   "file": "calm/Meditation Impromptu 01.mp3",
+   "title": "Meditation Impromptu 01"
+  },
+  {
+   "file": "calm/Meditation Impromptu 02.mp3",
+   "title": "Meditation Impromptu 02"
+  },
+  {
+   "file": "calm/Meditation Impromptu 03.mp3",
+   "title": "Meditation Impromptu 03"
+  },
+  {
+   "file": "calm/Dreamer.mp3",
+   "title": "Dreamer"
+  },
+  {
+   "file": "calm/Healing.mp3",
+   "title": "Healing"
+  },
+  {
+   "file": "calm/Peaceful Desolation.mp3",
+   "title": "Peaceful Desolation"
+  }
  ]
 }

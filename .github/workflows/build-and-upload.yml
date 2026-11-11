@@ -3,11 +3,11 @@ name: Build & upload story
 on:
   push:
     branches: [main]
-    paths: ["stories/**/story.json"]
+    paths: ["stories/**/story.json", "sleep/**/story.json"]
   workflow_dispatch:
     inputs:
       story:
-        description: "Story folder, e.g. stories/001-blackwater-bridge"
+        description: "Story folder, e.g. stories/001-blackwater-bridge or sleep/001-the-lamplighter"
         required: true
       privacy:
         description: "scheduled | private | unlisted | public"
@@ -23,7 +23,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-24.04
-    timeout-minutes: 120
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
         with:
@@ -35,7 +35,7 @@ jobs:
           if [ -n "${{ github.event.inputs.story }}" ]; then
             echo "stories=${{ github.event.inputs.story }}" >> "$GITHUB_OUTPUT"
           else
-            s=$(git diff --name-only HEAD~1 HEAD -- 'stories/*/story.json' | xargs -r -n1 dirname | sort -u | tr '\n' ' ')
+            s=$(git diff --name-only HEAD~1 HEAD -- 'stories/*/story.json' 'sleep/*/story.json' | xargs -r -n1 dirname | sort -u | tr '\n' ' ')
             echo "stories=$s" >> "$GITHUB_OUTPUT"
           fi
 
@@ -45,8 +45,11 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT2_CLIENT_ID: ${{ secrets.YT2_CLIENT_ID }}
+          YT2_CLIENT_SECRET: ${{ secrets.YT2_CLIENT_SECRET }}
+          YT2_REFRESH_TOKEN: ${{ secrets.YT2_REFRESH_TOKEN }}
         run: |
-          for v in CF_API_TOKEN YT_CLIENT_ID YT_CLIENT_SECRET YT_REFRESH_TOKEN; do
+          for v in CF_API_TOKEN YT_CLIENT_ID YT_CLIENT_SECRET YT_REFRESH_TOKEN YT2_CLIENT_ID YT2_CLIENT_SECRET YT2_REFRESH_TOKEN; do
             if [ -z "${!v}" ]; then echo "::error::Secret $v is missing or empty"; else echo "$v: set (length $(printf %s "${!v}" | wc -c))"; fi
           done
           tok=$(printf %s "$CF_API_TOKEN" | tr -d '[:space:]'); acc=$(python3 -c "import json;print(json.load(open('config.json'))['cloudflare_account_id'])")
@@ -56,6 +59,8 @@ jobs:
           curl -s -X POST -H "Authorization: Bearer $tok" "https://api.cloudflare.com/client/v4/accounts/$acc/ai/run/@cf/black-forest-labs/flux-2-klein-4b" -F prompt=test -F width=256 -F height=256 | head -c 300; echo
           echo "--- YouTube token check:"
           curl -s -d client_id="$YT_CLIENT_ID" -d client_secret="$YT_CLIENT_SECRET" -d refresh_token="$YT_REFRESH_TOKEN" -d grant_type=refresh_token https://oauth2.googleapis.com/token | python3 -c "import json,sys; d=json.load(sys.stdin); print('OK, access token received' if 'access_token' in d else d)"
+          echo "--- Moonlit Tales (YT2) token check:"
+          curl -s -d client_id="$YT2_CLIENT_ID" -d client_secret="$YT2_CLIENT_SECRET" -d refresh_token="$YT2_REFRESH_TOKEN" -d grant_type=refresh_token https://oauth2.googleapis.com/token | python3 -c "import json,sys; d=json.load(sys.stdin); print('OK, access token received' if 'access_token' in d else d)"
 
       - name: Install ffmpeg and fonts
         run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
@@ -73,7 +78,9 @@ jobs:
           path: |
             stories/*/out/work_*/img_*.jpg
             stories/*/out/work_*/thumb_bg.jpg
-          key: work-${{ hashFiles('stories/**/story.json') }}
+            sleep/*/out/work_*/img_*.jpg
+            sleep/*/out/work_*/thumb_bg.jpg
+          key: work-${{ hashFiles('stories/**/story.json', 'sleep/**/story.json') }}
           restore-keys: work-
 
       - name: Build videos
@@ -82,7 +89,11 @@ jobs:
         run: |
           set -o pipefail
           for s in ${{ steps.find.outputs.stories }}; do
-            python build.py "$s" 2>&1 | tee -a ci.log
+            if [ "$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]+'/story.json')).get('channel','storybox'))" "$s")" = "moonlit" ]; then
+              python sleep_build.py "$s" 2>&1 | tee -a ci.log
+            else
+              python build.py "$s" 2>&1 | tee -a ci.log
+            fi
           done
 
       - name: Keep the videos as a downloadable artifact (14 days)
@@ -92,6 +103,7 @@ jobs:
           path: |
             stories/*/out/*.mp4
             stories/*/out/*.jpg
+            sleep/*/out/long_thumb.jpg
           retention-days: 14
 
       - name: Upload to YouTube
@@ -99,8 +111,10 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT2_CLIENT_ID: ${{ secrets.YT2_CLIENT_ID }}
+          YT2_CLIENT_SECRET: ${{ secrets.YT2_CLIENT_SECRET }}
+          YT2_REFRESH_TOKEN: ${{ secrets.YT2_REFRESH_TOKEN }}
         run: |
-          if [ -z "$YT_REFRESH_TOKEN" ]; then echo "YouTube secrets not set yet - skipping upload"; exit 0; fi
           set -o pipefail
           for s in ${{ steps.find.outputs.stories }}; do
             python upload.py "$s" --privacy "${{ github.event.inputs.privacy || 'scheduled' }}" 2>&1 | tee -a ci.log
@@ -127,6 +141,7 @@ jobs:
           git config user.name "storybox-bot"
           git config user.email "storybox-bot@users.noreply.github.com"
           git add -f stories/*/out/uploaded.json 2>/dev/null || true
+          git add -f sleep/*/out/uploaded.json 2>/dev/null || true
           mkdir -p ci
           { echo "run: ${{ github.run_number }}  status: ${{ job.status }}  commit: ${{ github.sha }}"; tail -n 80 ci.log 2>/dev/null; } > ci/last_run.txt
           git add -f ci/last_run.txt

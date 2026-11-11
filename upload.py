@@ -49,14 +49,23 @@ def upcoming_slots(hours, count, lead_minutes=30):
     return [t.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") for t in slots]
 
 
-def youtube():
-    missing = [k for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN") if not os.environ.get(k)]
+# Second channel: Moonlit Tales (sleep stories). Each channel has its own Google Cloud project,
+# so its own credentials (YT2_*) and its own daily upload quota.
+CHANNELS = {
+    "storybox": dict(env="YT_", long_hour=LONG_HOUR, tiktok=True),
+    "moonlit": dict(env="YT2_", long_hour=1, tiktok=False),   # 01:00 Kyiv = 18:00 New York, before bedtime
+}
+
+
+def youtube(channel="storybox"):
+    p = CHANNELS[channel]["env"]
+    missing = [p + k for k in ("CLIENT_ID", "CLIENT_SECRET", "REFRESH_TOKEN") if not os.environ.get(p + k)]
     if missing:
         sys.exit("missing environment variables: " + ", ".join(missing))
-    creds = Credentials(None, refresh_token=os.environ["YT_REFRESH_TOKEN"],
+    creds = Credentials(None, refresh_token=os.environ[p + "REFRESH_TOKEN"],
                         token_uri="https://oauth2.googleapis.com/token",
-                        client_id=os.environ["YT_CLIENT_ID"],
-                        client_secret=os.environ["YT_CLIENT_SECRET"])
+                        client_id=os.environ[p + "CLIENT_ID"],
+                        client_secret=os.environ[p + "CLIENT_SECRET"])
     return build("youtube", "v3", credentials=creds, cache_discovery=False)
 
 
@@ -109,17 +118,23 @@ def main():
     out = sd / "out"
     done_path = out / "uploaded.json"
     done = json.loads(done_path.read_text()) if done_path.exists() else {}
-    yt = youtube()
+    channel = story.get("channel", "storybox")
+    ch = CHANNELS[channel]
+    print(f"channel: {channel}")
+    yt = youtube(channel)
+    length = (out / "length.txt").read_text().strip() if (out / "length.txt").exists() else ""
     names = [a.only] if a.only else targets(story)
     n_shorts = sum(1 for n in names if n != "long")
     short_slots = iter(upcoming_slots(SHORT_HOURS, n_shorts)) if a.privacy == "scheduled" else iter(())
-    long_slot = upcoming_slots([LONG_HOUR], 1)[0] if a.privacy == "scheduled" else None
+    long_slot = upcoming_slots([ch['long_hour']], 1)[0] if a.privacy == "scheduled" else None
     for fmt in names:
         if fmt in done:
             print(f"{fmt} already uploaded: https://youtu.be/{done[fmt]}")
             continue
         meta = dict(spec_for(story, fmt))
-        if TIKTOK:
+        for k in ("title", "description"):   # sleep stories: "{length}" -> real video length, e.g. "2 Hours"
+            meta[k] = meta[k].replace("{length}", length or "Long")
+        if TIKTOK and ch["tiktok"]:
             meta["description"] += f"\n\n🎬 Also on TikTok: @{TIKTOK} → https://www.tiktok.com/@{TIKTOK}"
         chapters = out / f"chapters_{fmt}.txt"
         if chapters.exists() and chapters.read_text().strip():
