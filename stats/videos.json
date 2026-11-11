@@ -1,6 +1,28 @@
 {
- "collected_at": "2026-11-10T16:00Z",
+ "collected_at": "2026-11-11T11:27Z",
  "videos": [
+  {
+   "video_id": "EJH9gqLwMlg",
+   "story": "004-maple-court-machine",
+   "kind": "short",
+   "slot": "short_4",
+   "title": "My Doorbell Camera Saw Something Every Night At 2 AM 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "I installed a doorbell camera after a string of break-ins on my street. The first night, at exactly two in the morning, my phone buzzed. Person detected at front door. I opened the clip. The porch was empty.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 196,
+   "views": 123,
+   "likes": 5,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-11T03:00:09Z",
+   "duration": "PT1M21S"
+  },
   {
    "video_id": "LnDALamMMw8",
    "story": "003-drowned-bell",
@@ -15,13 +37,35 @@
     "suspense"
    ],
    "words": 186,
-   "views": 97,
+   "views": 101,
    "likes": 3,
    "comments": 1,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-10T00:00:23Z",
    "duration": "PT1M16S"
+  },
+  {
+   "video_id": "7AJyLmYKH8M",
+   "story": "004-maple-court-machine",
+   "kind": "short",
+   "slot": "short_2",
+   "title": "I Found Our 1995 Christmas Tape. Nobody Was Holding The Camera 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "Cleaning out my parents' attic, I found a camcorder tape labelled Christmas 1995. I was six that year. I put it in the old player, expecting presents, wrapping paper and my dad's terrible singing. That's what it was, at ",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 200,
+   "views": 32,
+   "likes": 5,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-10T21:00:38Z",
+   "duration": "PT1M21S"
   },
   {
    "video_id": "aMXXbzIxmQI",
@@ -43,7 +87,34 @@
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-08T16:10:15Z",
-   "duration": "PT1M2S"
+   "duration": "PT1M2S",
+   "estimatedMinutesWatched": 18,
+   "averageViewDuration": 80,
+   "averageViewPercentage": 129.65,
+   "subscribersGained": 0,
+   "shares": 0
+  },
+  {
+   "video_id": "_3bfT0EchZQ",
+   "story": "004-maple-court-machine",
+   "kind": "short",
+   "slot": "short_5",
+   "title": "I Got A List Of Rules For My Night Shift At The Laundromat 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "My first night working at the twenty four hour laundromat, I found a list taped behind the counter. Night shift rules. Rule one. Never turn off the lights, even if the store is empty. Easy enough, I thought.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 202,
+   "views": 27,
+   "likes": 4,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-11T06:00:30Z",
+   "duration": "PT1M27S"
   },
   {
    "video_id": "ZSMDYian53U",
@@ -66,7 +137,12 @@
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-08T16:08:45Z",
-   "duration": "PT12M17S"
+   "duration": "PT12M17S",
+   "estimatedMinutesWatched": 50,
+   "averageViewDuration": 151,
+   "averageViewPercentage": 20.53,
+   "subscribersGained": 2,
+   "shares": 0
   },
   {
    "video_id": "hrN01B5inQU",
@@ -89,7 +165,34 @@
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-08T11:45:43Z",
-   "duration": "PT5M44S"
+   "duration": "PT5M44S",
+   "estimatedMinutesWatched": 23,
+   "averageViewDuration": 77,
+   "averageViewPercentage": 22.49,
+   "subscribersGained": 1,
+   "shares": 0
+  },
+  {
+   "video_id": "DFVdthW9uF4",
+   "story": "004-maple-court-machine",
+   "kind": "short",
+   "slot": "short_1",
+   "title": "My GPS Kept Adding The Same Detour Every Night 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "My drive home from work is twenty minutes of straight highway. But for a week, every night, my GPS added the same detour. Turn left in three hundred feet. Down a dark country road I had never seen before.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 206,
+   "views": 16,
+   "likes": 2,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-10T18:00:17Z",
+   "duration": "PT1M23S"
   },
   {
    "video_id": "WRv6rcIY1R0",
@@ -127,13 +230,18 @@
     "suspense"
    ],
    "words": 137,
-   "views": 9,
+   "views": 10,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-08T16:12:33Z",
-   "duration": "PT1M"
+   "duration": "PT1M",
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 21,
+   "averageViewPercentage": 35.7,
+   "subscribersGained": 0,
+   "shares": 0
   },
   {
    "video_id": "8oKBuv2gH9Y",
@@ -175,7 +283,12 @@
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-08T11:45:15Z",
-   "duration": "PT49S"
+   "duration": "PT49S",
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 6,
+   "averageViewPercentage": 13.16,
+   "subscribersGained": 0,
+   "shares": 0
   },
   {
    "video_id": "O1EktpWAYuo",
@@ -197,7 +310,12 @@
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-08T16:09:56Z",
-   "duration": "PT49S"
+   "duration": "PT49S",
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 9,
+   "averageViewPercentage": 19.38,
+   "subscribersGained": 0,
+   "shares": 0
   },
   {
    "video_id": "Xo4bYvE3heI",
@@ -218,7 +336,12 @@
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-08T16:10:06Z",
-   "duration": "PT53S"
+   "duration": "PT53S",
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 31,
+   "averageViewPercentage": 58.879999999999995,
+   "subscribersGained": 0,
+   "shares": 0
   },
   {
    "video_id": "f7U8POPdZgM",
@@ -240,7 +363,12 @@
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-08T16:12:42Z",
-   "duration": "PT54S"
+   "duration": "PT54S",
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 6,
+   "averageViewPercentage": 12.72,
+   "subscribersGained": 0,
+   "shares": 0
   },
   {
    "video_id": "UgC-4FyZcLQ",
@@ -302,13 +430,58 @@
     "suspense"
    ],
    "words": 198,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-10T06:00:29Z",
    "duration": "PT1M24S"
+  },
+  {
+   "video_id": "zFZVe6GgKJg",
+   "story": "004-maple-court-machine",
+   "kind": "short",
+   "slot": "short_3",
+   "title": "My Little Brother's Walkie Talkie Had A Third Voice 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "In 1998, my little brother Sam got a pair of walkie talkies for his birthday. He had nobody to use them with. So every night, under his blanket, he whispered into one of them. Talking to his friend, he said.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 199,
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-11T00:00:03Z",
+   "duration": "PT1M22S"
+  },
+  {
+   "video_id": "15OAFaPM26E",
+   "story": "004-maple-court-machine",
+   "kind": "long",
+   "slot": "long",
+   "title": "THE ANSWERING MACHINE ON MAPLE COURT | A Suburban Horror Story",
+   "thumbnail_text": "SHE NEVER LEFT",
+   "hook": "The answering machine came with the house, and every morning at twelve minutes past three, it had a new message from a woman who had been missing for two years. That was the autumn of 1989, on a quiet street in Ohio call",
+   "moods": [
+    "eerie",
+    "mystery",
+    "somber",
+    "suspense"
+   ],
+   "words": 1647,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-11T01:00:18Z",
+   "duration": "PT12M3S"
   }
  ]
 }
