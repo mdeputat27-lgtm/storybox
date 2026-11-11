@@ -49,13 +49,15 @@ Channel: English horror / mystery / folk-legend stories. Titles: "THE <NOUN PHRA
 - Generated images are cached in CI, so re-running a build does not pay for images again.
 
 ## Learning loop (do this BEFORE writing every new story - overrides older instructions)
+0. Read `stats/competitors.json`: the most-viewed horror stories and Shorts from OTHER channels in the last 14 days,
+   sorted by views per day. Note their topics, title patterns, lengths and hooks. Learn the pattern - never copy a plot or title.
 1. Read `stats/videos.json` (refreshed daily at 15:37 Kyiv by the "Collect channel stats" workflow).
    Fields: views, likes, comments, and when available averageViewPercentage, averageViewDuration,
    videoThumbnailImpressionsClickRate (CTR), subscribersGained, plus title, hook, thumbnail_text, moods.
 2. Compare long videos with long videos and Shorts with Shorts. Only judge videos that have been public
    for at least 48 hours; normalise by days since publishing. With small numbers (< 300 views total)
    treat differences as weak signals, not rules.
-3. Update `stats/insights.md`: date, what the best performers share (topic, setting, title pattern,
+3. Update `stats/insights.md`: date, what is trending for other channels, what our best performers share (topic, setting, title pattern,
    hook type, thumbnail text, length), what the weakest share, and 3 concrete changes for today's story.
    Keep a running list; remove conclusions that later data contradicts.
 4. Apply those changes in the new story (e.g. reuse the winning title pattern or theme, never copy a plot),

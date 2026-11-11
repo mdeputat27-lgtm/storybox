@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["analytics.py", ".github/workflows/analytics.yml"]
+    paths: ["analytics.py", "competitors.py", ".github/workflows/analytics.yml"]
 
 permissions:
   contents: write
@@ -34,6 +34,7 @@ jobs:
           set -o pipefail
           mkdir -p stats
           python analytics.py 2>&1 | tee stats/last_run.txt
+          python competitors.py 2>&1 | tee -a stats/last_run.txt
       - name: Commit stats
         if: always()
         run: |
