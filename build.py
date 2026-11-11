@@ -119,6 +119,37 @@ def fetch_image(prompt, w, h, seed, dest, models=None):
     raise RuntimeError("could not fetch image: " + prompt)
 
 
+# ---------------------------------------------------------------- visual variety
+SHOTS = [
+    "wide establishing shot of the location, small figure in the distance",
+    "extreme close-up of a single object, shallow depth of field",
+    "medium shot from behind the character, over the shoulder",
+    "low angle shot looking up, dramatic perspective",
+    "close-up of hands doing something, face out of frame",
+    "high angle shot looking down at the scene",
+    "dark silhouette against a light source",
+    "detail shot of the environment, empty of people",
+    "side profile portrait in moody light",
+    "point of view shot through a doorway or window",
+]
+
+
+def shot_for(sc, i):
+    """Camera framing for scene i: the scene's own `shot` if given, else a rotating list."""
+    return sc.get("shot") or SHOTS[(i * 3) % len(SHOTS)]
+
+
+def dhash(path, size=12):
+    im = Image.open(path).convert("L").resize((size + 1, size), Image.LANCZOS)
+    px = list(im.getdata())
+    return [px[r * (size + 1) + c] > px[r * (size + 1) + c + 1] for r in range(size) for c in range(size)]
+
+
+def similarity(a, b):
+    ha, hb = dhash(a), dhash(b)
+    return sum(x == y for x, y in zip(ha, hb)) / len(ha)
+
+
 # ---------------------------------------------------------------- voice
 async def _tts(text, voice, rate, pitch, mp3):
     com = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch,
@@ -461,7 +492,19 @@ def build(story_dir, name):
     for i, sc in enumerate(spec["scenes"]):
         log(f"{name}: scene {i + 1}/{len(spec['scenes'])}")
         img = work / f"img_{i:02d}.jpg"
-        fetch_image(f"{sc['image']}, {spec['style']}", cfg["img_w"], cfg["img_h"], seed_base + i, img)
+        prompt = f"{sc['image']}, {shot_for(sc, i)}, {spec['style']}"
+        fetch_image(prompt, cfg["img_w"], cfg["img_h"], seed_base + i, img)
+        prev = work / f"img_{i - 1:02d}.jpg"
+        # if the frame is nearly identical to the previous one, re-roll once with another framing
+        if i > 0 and prev.exists() and not (work / f"img_{i:02d}.checked").exists():
+            sim = similarity(img, prev)
+            if sim > 0.80:
+                log(f"{name}: scene {i + 1} too similar to previous ({sim:.0%}), regenerating with a new shot")
+                img.unlink()
+                alt = SHOTS[(i * 3 + 5) % len(SHOTS)]
+                fetch_image(f"{sc['image']}, {alt}, {spec['style']}", cfg["img_w"], cfg["img_h"],
+                            seed_base + i + 1000, img)
+            (work / f"img_{i:02d}.checked").write_text("ok")
         mp3, wj = work / f"voice_{i:02d}.mp3", work / f"words_{i:02d}.json"
         words = restore_punctuation(sc["text"], tts(sc["text"], cfg, mp3, wj))
         dur = duration(mp3) + cfg["pad"] + (2.5 if fmt == "long" and i == 0 else 0)

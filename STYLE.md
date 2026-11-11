@@ -61,3 +61,13 @@ Channel: English horror / mystery / folk-legend stories. Titles: "THE <NOUN PHRA
 4. Apply those changes in the new story (e.g. reuse the winning title pattern or theme, never copy a plot),
    and keep about 1 Short in 5 as a deliberate experiment with something new.
 5. Commit `stats/insights.md` together with the new story.json, and mention the top 2 insights in the daily summary.
+
+## Visual variety (overrides older instructions)
+- Consecutive scenes must NOT show the same subject from the same angle. Alternate between:
+  the place (wide, no people), an object (close-up), hands or feet doing something, the character
+  (medium / profile / silhouette), and a point-of-view shot.
+- Show a character's face in at most 1 of every 3 scenes. Prefer objects, places, light and shadow.
+- `image` describes WHAT is in the frame (concrete subject, action, light source, time of day);
+  each scene may add an optional `shot` field with the framing. If `shot` is missing, build.py
+  rotates framings automatically and re-rolls a frame that is >80% similar to the previous one.
+- Vary the light between scenes too: candle, moonlight through a window, flashlight beam, grey dawn, TV glow.
