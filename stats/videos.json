@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-11-11T11:28Z",
+ "collected_at": "2026-11-11T14:30Z",
  "videos": [
   {
    "video_id": "EJH9gqLwMlg",
@@ -59,7 +59,7 @@
     "suspense"
    ],
    "words": 202,
-   "views": 41,
+   "views": 43,
    "likes": 5,
    "comments": 0,
    "privacy": "public",
@@ -145,6 +145,28 @@
    "shares": 0
   },
   {
+   "video_id": "DFVdthW9uF4",
+   "story": "004-maple-court-machine",
+   "kind": "short",
+   "slot": "short_1",
+   "title": "My GPS Kept Adding The Same Detour Every Night 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "My drive home from work is twenty minutes of straight highway. But for a week, every night, my GPS added the same detour. Turn left in three hundred feet. Down a dark country road I had never seen before.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 206,
+   "views": 19,
+   "likes": 2,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-10T18:00:17Z",
+   "duration": "PT1M23S"
+  },
+  {
    "video_id": "hrN01B5inQU",
    "story": "001-blackwater-bridge",
    "kind": "long",
@@ -171,28 +193,6 @@
    "averageViewPercentage": 22.49,
    "subscribersGained": 1,
    "shares": 0
-  },
-  {
-   "video_id": "DFVdthW9uF4",
-   "story": "004-maple-court-machine",
-   "kind": "short",
-   "slot": "short_1",
-   "title": "My GPS Kept Adding The Same Detour Every Night 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "My drive home from work is twenty minutes of straight highway. But for a week, every night, my GPS added the same detour. Turn left in three hundred feet. Down a dark country road I had never seen before.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 206,
-   "views": 17,
-   "likes": 2,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-10T18:00:17Z",
-   "duration": "PT1M23S"
   },
   {
    "video_id": "WRv6rcIY1R0",
