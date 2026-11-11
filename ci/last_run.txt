@@ -1,81 +1,80 @@
-run: 10  status: success  commit: 253a2b0d82f32a174573b095880a5c63e445e9de
-[storybox] image attempt 2 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (1f3c92e0-5fa0-41eb-8aae-24e7590d00ff)","code":3043}],"success":false,"result":{},"messages":[]}'
-[storybox] long: scene 7/19
-[storybox] long: scene 8/19
-[storybox] long: scene 9/19
-[storybox] long: scene 10/19
-[storybox] long: scene 11/19
-[storybox] long: scene 12/19
-[storybox] long: scene 13/19
-[storybox] long: scene 14/19
-[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (c7072045-5fea-4c90-b756-93091f3959c7)","code":3043}],"success":false,"result":{},"messages":[]}'
-[storybox] image attempt 2 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (3aad9e75-f399-4856-a09c-ddb9733ea228)","code":3043}],"success":false,"result":{},"messages":[]}'
-[storybox] long: scene 15/19
-[storybox] long: scene 16/19
-[storybox] long: scene 17/19
-[storybox] long: scene 18/19
-[storybox] long: scene 19/19
-[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (16191d8b-7bfb-4ae7-b51c-3c75aa18be0e)","code":3043}],"success":false,"result":{},"messages":[]}'
-[storybox] image attempt 2 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (2d9a562c-a707-48b9-9b62-d8d450c72d4a)","code":3043}],"success":false,"result":{},"messages":[]}'
-[storybox] long: done -> stories/004-maple-court-machine/out/long.mp4 (12.0 min)
-  long.mp4: 2%
-  long.mp4: 5%
-  long.mp4: 8%
-  long.mp4: 11%
-  long.mp4: 14%
-  long.mp4: 16%
-  long.mp4: 19%
-  long.mp4: 22%
-  long.mp4: 25%
-  long.mp4: 28%
-  long.mp4: 30%
-  long.mp4: 33%
-  long.mp4: 36%
-  long.mp4: 39%
-  long.mp4: 42%
-  long.mp4: 44%
-  long.mp4: 47%
-  long.mp4: 50%
-  long.mp4: 53%
-  long.mp4: 56%
-  long.mp4: 58%
-  long.mp4: 61%
-  long.mp4: 64%
-  long.mp4: 67%
-  long.mp4: 70%
-  long.mp4: 72%
-  long.mp4: 75%
-  long.mp4: 78%
-  long.mp4: 81%
-  long.mp4: 84%
-  long.mp4: 86%
-  long.mp4: 89%
-  long.mp4: 92%
-  long.mp4: 95%
-  long.mp4: 98%
-  uploaded long.mp4 -> https://youtu.be/15OAFaPM26E (scheduled for 2026-11-11T01:00:00Z UTC)
-  short_1.mp4: 28%
-  short_1.mp4: 56%
-  short_1.mp4: 85%
-  uploaded short_1.mp4 -> https://youtu.be/DFVdthW9uF4 (scheduled for 2026-11-10T18:00:00Z UTC)
-  short_2.mp4: 18%
-  short_2.mp4: 37%
-  short_2.mp4: 55%
-  short_2.mp4: 74%
-  short_2.mp4: 93%
-  uploaded short_2.mp4 -> https://youtu.be/7AJyLmYKH8M (scheduled for 2026-11-10T21:00:00Z UTC)
-  short_3.mp4: 32%
-  short_3.mp4: 65%
-  short_3.mp4: 98%
-  uploaded short_3.mp4 -> https://youtu.be/zFZVe6GgKJg (scheduled for 2026-11-11T00:00:00Z UTC)
-  short_4.mp4: 20%
-  short_4.mp4: 41%
-  short_4.mp4: 62%
-  short_4.mp4: 82%
-  uploaded short_4.mp4 -> https://youtu.be/EJH9gqLwMlg (scheduled for 2026-11-11T03:00:00Z UTC)
-  short_5.mp4: 24%
-  short_5.mp4: 49%
-  short_5.mp4: 74%
-  short_5.mp4: 98%
-  uploaded short_5.mp4 -> https://youtu.be/_3bfT0EchZQ (scheduled for 2026-11-11T06:00:00Z UTC)
-{"long": "15OAFaPM26E", "short_1": "DFVdthW9uF4", "short_2": "7AJyLmYKH8M", "short_3": "zFZVe6GgKJg", "short_4": "EJH9gqLwMlg", "short_5": "_3bfT0EchZQ"}
+run: 11  status: failure  commit: a4452d6c01de3ae2bd70e370b28268b134ed0a26
+[storybox] sleep: narration ready (32 scenes)
+[storybox] sleep: scene 1/32
+[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (fab266fd-2ed4-4585-9d3a-31d5d8d63b1a)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] sleep: scene 2/32
+[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (a870e22d-0610-440b-867e-873038e70744)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] sleep: scene 3/32
+[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (1f441f20-379b-4a98-b76e-1118d13c82c4)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] sleep: scene 4/32
+[storybox] sleep: scene 5/32
+[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (942ad079-2664-4334-b65c-4129bc14597d)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] image attempt 2 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (317fbf00-00ed-4861-b7e4-ed7e4dc6a40a)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] sleep: scene 6/32
+[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (2640047b-7433-4cd1-abce-7e831c64ebe1)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] image attempt 2 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (63d06158-6494-4874-acbb-6cb73a8e8c9e)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] sleep: scene 7/32
+[storybox] sleep: scene 8/32
+[storybox] sleep: scene 9/32
+[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (b29b1889-2d8c-41fe-9314-a2dd83b7bf68)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] image attempt 2 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (85a3bbe8-7628-42be-8d0b-fe119127a055)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] sleep: scene 10/32
+[storybox] sleep: scene 11/32
+[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (54783d2b-64d0-4133-8e73-d1ca34d046ad)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] image attempt 2 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (871a4f24-1f30-4d69-8625-576f919e220d)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] image attempt 3 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (d019c0c4-eac6-4b9d-90b3-e18a118909df)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] sleep: scene 12/32
+[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (4446b914-82a4-4528-8fd2-b8ff5b227e89)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] image attempt 2 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (4ff9aa24-df53-467c-b44d-509ec79bff40)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] sleep: scene 13/32
+[storybox] sleep: scene 14/32
+[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (cd3b4f9e-fa6a-4677-95d0-4428741b5224)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] image attempt 2 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (1f1cd643-ad71-4925-98bf-bceda9e2a034)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] image attempt 3 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (49a5a8b1-db65-447d-8bb1-894f8c748fa9)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] sleep: scene 15/32
+[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (d40c6070-08a5-4f3c-8e80-aac8ef7af393)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] sleep: scene 16/32
+[storybox] sleep: scene 17/32
+[storybox] sleep: scene 18/32
+[storybox] sleep: scene 19/32
+[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (f1065f2c-bfe8-49f0-8cc6-bbbd946fd854)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] sleep: scene 20/32
+[storybox] sleep: scene 21/32
+[storybox] sleep: scene 22/32
+[storybox] sleep: scene 23/32
+[storybox] sleep: scene 24/32
+[storybox] sleep: scene 25/32
+[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (fae84b52-b1bc-4bf6-8b1a-45ea96bb2201)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] image attempt 2 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (79988812-7e82-4607-9229-906a3c9f7bc4)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] image attempt 3 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (90aebcf4-e91c-4933-82e6-c6e2e9e4f692)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] sleep: scene 26/32
+[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (df52ef43-55a1-40f9-92a5-4c775119c84d)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] sleep: scene 27/32
+[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (a8ea58a1-1d92-469e-b8f5-70ce78589c58)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] image attempt 2 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (7ebe6e44-8e3b-421e-a949-2671b7849368)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] sleep: scene 28/32
+[storybox] sleep: scene 29/32
+[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (f592b5a6-100e-44d2-9f56-d5f4ec9f5d0a)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] image attempt 2 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (acb252f1-7306-4dd7-b344-18c2857ec637)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] image attempt 3 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (2cd2d856-d124-4faf-bf30-bd264ddfe8a6)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] sleep: scene 30/32
+[storybox] sleep: scene 31/32
+[storybox] sleep: scene 32/32
+[storybox] sleep: mixing audio
+[storybox] sleep: done -> sleep/001-lamplighters-quiet-round/out/long.mp4 (121.7 min, story 31.1 min)
+channel: moonlit
+Traceback (most recent call last):
+  File "/home/runner/work/storybox/storybox/upload.py", line 163, in <module>
+    main()
+  File "/home/runner/work/storybox/storybox/upload.py", line 152, in main
+    done[fmt] = upload(yt, out / f"{fmt}.mp4", meta, a.privacy, thumb, publish_at=when)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/storybox/storybox/upload.py", line 95, in upload
+    status, resp = req.next_chunk()
+                   ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/googleapiclient/_helpers.py", line 130, in positional_wrapper
+    return wrapped(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/googleapiclient/http.py", line 1102, in next_chunk
+    raise ResumableUploadError(resp, content)
+googleapiclient.errors.ResumableUploadError: <HttpError 403 when requesting None returned "YouTube Data API v3 has not been used in project 21871597719 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtube.googleapis.com/overview?project=21871597719 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.". Details: "[{'message': 'YouTube Data API v3 has not been used in project 21871597719 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtube.googleapis.com/overview?project=21871597719 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.', 'domain': 'usageLimits', 'reason': 'accessNotConfigured', 'extendedHelp': 'https://console.developers.google.com'}]">
