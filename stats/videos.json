@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-11-11T11:27Z",
+ "collected_at": "2026-11-11T11:28Z",
  "videos": [
   {
    "video_id": "EJH9gqLwMlg",
@@ -44,6 +44,28 @@
    "publish_at": null,
    "published": "2026-11-10T00:00:23Z",
    "duration": "PT1M16S"
+  },
+  {
+   "video_id": "_3bfT0EchZQ",
+   "story": "004-maple-court-machine",
+   "kind": "short",
+   "slot": "short_5",
+   "title": "I Got A List Of Rules For My Night Shift At The Laundromat 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "My first night working at the twenty four hour laundromat, I found a list taped behind the counter. Night shift rules. Rule one. Never turn off the lights, even if the store is empty. Easy enough, I thought.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 202,
+   "views": 41,
+   "likes": 5,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-11T06:00:30Z",
+   "duration": "PT1M27S"
   },
   {
    "video_id": "7AJyLmYKH8M",
@@ -93,28 +115,6 @@
    "averageViewPercentage": 129.65,
    "subscribersGained": 0,
    "shares": 0
-  },
-  {
-   "video_id": "_3bfT0EchZQ",
-   "story": "004-maple-court-machine",
-   "kind": "short",
-   "slot": "short_5",
-   "title": "I Got A List Of Rules For My Night Shift At The Laundromat 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "My first night working at the twenty four hour laundromat, I found a list taped behind the counter. Night shift rules. Rule one. Never turn off the lights, even if the store is empty. Easy enough, I thought.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 202,
-   "views": 27,
-   "likes": 4,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-11T06:00:30Z",
-   "duration": "PT1M27S"
   },
   {
    "video_id": "ZSMDYian53U",
@@ -186,7 +186,7 @@
     "suspense"
    ],
    "words": 206,
-   "views": 16,
+   "views": 17,
    "likes": 2,
    "comments": 0,
    "privacy": "public",
