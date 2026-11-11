@@ -54,3 +54,14 @@ Changes:
 - Shorts titles: family member/pet + specific time or place in the house + capitalised key word, e.g.
   "My Dad Came Home TWICE Last Night". At least 4 of 5 Shorts set at home at night.
 - Consider a weekly long compilation "3 Creepy Late Night Stories" (25-35 min) - pending owner decision (cost).
+
+## 2026-11-11 — our data, normalised by days live (applied to story 005)
+Shorts (views/day): Doorbell Camera 2 AM ~246, Laundromat RULES ~86, Baby Monitor ~63, Christmas Tape ~44, GPS ~22,
+then everything remote/folklore under 10/day. Still small numbers, but the pattern is consistent across 3 days.
+- Home at night + an exact time (2 AM) + one device/detail that is wrong = our winners. Matches the competitor pattern.
+- The "list of rules" experiment worked (2nd best per day). Promote it to a regular format (about 1 in 5 Shorts).
+- Long videos keep only ~20-22% average view percentage: viewers leave early. Scene 1 must open on the scariest image/fact.
+Applied today:
+1. Long: home at night, family + dog, exact time (3:07) in the title, flash-forward hook in the first sentence, 3 chapters.
+2. Shorts: all 5 at home at night with family/pets + exact time, CAPS key word in titles; one RULES Short (babysitting).
+3. Experiment: second-person "If your dog... DON'T open the door" format.
