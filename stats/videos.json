@@ -1,6 +1,28 @@
 {
- "collected_at": "2026-11-11T14:30Z",
+ "collected_at": "2026-11-12T14:30Z",
  "videos": [
+  {
+   "video_id": "BCwWdSW3dVE",
+   "story": "005-three-oh-seven",
+   "kind": "short",
+   "slot": "short_2",
+   "title": "My Cat Stares At The CEILING Above My Bed Every Night 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "My cat Mochi sleeps at the foot of my bed. But every night at exactly two thirteen, she wakes up, sits very straight, and stares at the ceiling. Not around the room. At one spot. Right above my pillow.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 209,
+   "views": 272,
+   "likes": 21,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-12T00:00:34Z",
+   "duration": "PT1M27S"
+  },
   {
    "video_id": "EJH9gqLwMlg",
    "story": "004-maple-court-machine",
@@ -15,13 +37,35 @@
     "suspense"
    ],
    "words": 196,
-   "views": 123,
-   "likes": 5,
+   "views": 135,
+   "likes": 6,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-11T03:00:09Z",
    "duration": "PT1M21S"
+  },
+  {
+   "video_id": "4BnvsoPCLXo",
+   "story": "005-three-oh-seven",
+   "kind": "short",
+   "slot": "short_4",
+   "title": "Mom Left Me 4 RULES For Babysitting My Brother Tonight 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "My parents went out for dinner and left me with my little brother Noah. Taped to the fridge, in Mom's handwriting, were four rules. Rule one. Noah stays in bed after ten, no matter what he hears.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 198,
+   "views": 119,
+   "likes": 9,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-12T06:00:15Z",
+   "duration": "PT1M24S"
   },
   {
    "video_id": "LnDALamMMw8",
@@ -37,13 +81,18 @@
     "suspense"
    ],
    "words": 186,
-   "views": 101,
+   "views": 103,
    "likes": 3,
-   "comments": 1,
+   "comments": 2,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-10T00:00:23Z",
-   "duration": "PT1M16S"
+   "duration": "PT1M16S",
+   "estimatedMinutesWatched": 17,
+   "averageViewDuration": 25,
+   "averageViewPercentage": 33.24,
+   "subscribersGained": 1,
+   "shares": 0
   },
   {
    "video_id": "_3bfT0EchZQ",
@@ -59,8 +108,8 @@
     "suspense"
    ],
    "words": 202,
-   "views": 43,
-   "likes": 5,
+   "views": 47,
+   "likes": 6,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
@@ -81,13 +130,35 @@
     "suspense"
    ],
    "words": 200,
-   "views": 32,
-   "likes": 5,
+   "views": 41,
+   "likes": 6,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-10T21:00:38Z",
    "duration": "PT1M21S"
+  },
+  {
+   "video_id": "m6PxwLZxji8",
+   "story": "005-three-oh-seven",
+   "kind": "short",
+   "slot": "short_1",
+   "title": "My Dad Came Home TWICE Last Night 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "My dad works late on Thursdays. At eleven forty, I heard his car in the driveway, his keys in the lock, his usual tired hello to my mom. He hung up his coat and went to the kitchen. Totally normal.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 210,
+   "views": 35,
+   "likes": 3,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-11T21:00:23Z",
+   "duration": "PT1M20S"
   },
   {
    "video_id": "aMXXbzIxmQI",
@@ -158,7 +229,7 @@
     "suspense"
    ],
    "words": 206,
-   "views": 19,
+   "views": 20,
    "likes": 2,
    "comments": 0,
    "privacy": "public",
@@ -195,6 +266,28 @@
    "shares": 0
   },
   {
+   "video_id": "r2cqX5egAUk",
+   "story": "005-three-oh-seven",
+   "kind": "short",
+   "slot": "short_3",
+   "title": "My Little Sister Answers QUESTIONS In Her Sleep At 4 AM 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "My little sister Lily and I share a room. Every night at four in the morning, she talks in her sleep. Soft, clear, eyes closed. One night, as a joke, I asked her a question. She answered it.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 210,
+   "views": 18,
+   "likes": 4,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-12T03:00:06Z",
+   "duration": "PT1M31S"
+  },
+  {
    "video_id": "WRv6rcIY1R0",
    "story": "003-drowned-bell",
    "kind": "short",
@@ -214,7 +307,12 @@
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-09T18:00:22Z",
-   "duration": "PT1M27S"
+   "duration": "PT1M27S",
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 24,
+   "averageViewPercentage": 28.139999999999997,
+   "subscribersGained": 0,
+   "shares": 0
   },
   {
    "video_id": "bNko9czcq6g",
@@ -230,7 +328,7 @@
     "suspense"
    ],
    "words": 137,
-   "views": 10,
+   "views": 11,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -263,7 +361,34 @@
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-09T21:00:27Z",
-   "duration": "PT1M14S"
+   "duration": "PT1M14S",
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 23,
+   "averageViewPercentage": 31.69,
+   "subscribersGained": 0,
+   "shares": 0
+  },
+  {
+   "video_id": "zFZVe6GgKJg",
+   "story": "004-maple-court-machine",
+   "kind": "short",
+   "slot": "short_3",
+   "title": "My Little Brother's Walkie Talkie Had A Third Voice 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "In 1998, my little brother Sam got a pair of walkie talkies for his birthday. He had nobody to use them with. So every night, under his blanket, he whispered into one of them. Talking to his friend, he said.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 199,
+   "views": 6,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-11T00:00:03Z",
+   "duration": "PT1M22S"
   },
   {
    "video_id": "5K-BDQ2xMVA",
@@ -391,7 +516,12 @@
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-10T01:00:19Z",
-   "duration": "PT11M19S"
+   "duration": "PT11M19S",
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 31,
+   "averageViewPercentage": 4.59,
+   "subscribersGained": 0,
+   "shares": 0
   },
   {
    "video_id": "TQWeMcW4wx4",
@@ -413,7 +543,12 @@
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-10T03:00:09Z",
-   "duration": "PT1M26S"
+   "duration": "PT1M26S",
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 7,
+   "averageViewPercentage": 9.25,
+   "subscribersGained": 0,
+   "shares": 0
   },
   {
    "video_id": "Vkoc1NfXqyc",
@@ -439,26 +574,49 @@
    "duration": "PT1M24S"
   },
   {
-   "video_id": "zFZVe6GgKJg",
-   "story": "004-maple-court-machine",
-   "kind": "short",
-   "slot": "short_3",
-   "title": "My Little Brother's Walkie Talkie Had A Third Voice 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "In 1998, my little brother Sam got a pair of walkie talkies for his birthday. He had nobody to use them with. So every night, under his blanket, he whispered into one of them. Talking to his friend, he said.",
+   "video_id": "OGav3Xiuj4w",
+   "story": "005-three-oh-seven",
+   "kind": "long",
+   "slot": "long",
+   "title": "THE DOG THAT GROWLED AT 3:07 | A Late Night Home Horror Story",
+   "thumbnail_text": "WHO CAME DOWNSTAIRS?",
+   "hook": "Every night at exactly seven minutes past three, our dog sat at the bottom of the stairs and growled up into the dark. It took me three weeks to understand that he wasn't growling at the dark. He was growling at whoever ",
    "moods": [
     "eerie",
     "mystery",
+    "somber",
     "suspense"
    ],
-   "words": 199,
+   "words": 1669,
    "views": 1,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
-   "published": "2026-11-11T00:00:03Z",
-   "duration": "PT1M22S"
+   "published": "2026-11-12T01:00:35Z",
+   "duration": "PT11M9S"
+  },
+  {
+   "video_id": "4n1P3Cvg9D0",
+   "story": "005-three-oh-seven",
+   "kind": "short",
+   "slot": "short_5",
+   "title": "If Your Dog Won't Come Inside At Night... DON'T Open The Door 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "It's midnight, and you let your dog out into the yard like every night. You call his name from the back door. He doesn't come. He just sits in the dark grass, staring at you through the glass, wagging.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 191,
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "private",
+   "publish_at": "2026-11-12T18:00:00Z",
+   "published": "2026-11-11T17:56:37Z",
+   "duration": "PT1M20S"
   },
   {
    "video_id": "15OAFaPM26E",

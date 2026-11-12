@@ -1,29 +1,30 @@
-impressions/CTR not available: <HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-01-01&endDate=2026-11-11&metrics=videoThumbnailImpressions%2CvideoThumbnailImpres
+impressions/CTR not available: <HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-01-01&endDate=2026-11-12&metrics=videoThumbnailImpressions%2CvideoThumbnailImpres
 analytics: deep metrics included
-   123  short  My Doorbell Camera Saw Something Every Night At 2 AM 😨 #shorts #horror
-   101  short  The Baby Monitor Picked Up A Second Voice 😨 #shorts #horror #scarystor
-    43  short  I Got A List Of Rules For My Night Shift At The Laundromat 😨 #shorts #
-    32  short  I Found Our 1995 Christmas Tape. Nobody Was Holding The Camera 😨 #shor
+   272  short  My Cat Stares At The CEILING Above My Bed Every Night 😨 #shorts #horro
+   135  short  My Doorbell Camera Saw Something Every Night At 2 AM 😨 #shorts #horror
+   119  short  Mom Left Me 4 RULES For Babysitting My Brother Tonight 😨 #shorts #horr
+   103  short  The Baby Monitor Picked Up A Second Voice 😨 #shorts #horror #scarystor
+    47  short  I Got A List Of Rules For My Night Shift At The Laundromat 😨 #shorts #
+    41  short  I Found Our 1995 Christmas Tape. Nobody Was Holding The Camera 😨 #shor
+    35  short  My Dad Came Home TWICE Last Night 😨 #shorts #horror #scarystories
     30  short  I Signed A Motel Guest Book I'd Never Seen Before 😨 #shorts #horror #s
     25  long   THE VOICE ON CHANNEL NINE | An Oregon Fire Lookout Horror Story
-    19  short  My GPS Kept Adding The Same Detour Every Night 😨 #shorts #horror #scar
-    18  long   THE TOLLKEEPER OF BLACKWATER BRIDGE | A Highland Folk Horror Legend
-    14  short  The Elevator Stopped At A Floor That Doesn't Exist 😨 #shorts #horror #
-    10  short  The Dead Girl Opened Her Eyes In The Photo 😨 #shorts #horror #scarysto
+    20  short  My GPS Kept Adding The Same Detour Every Night 😨 #shorts #horror #scar
 --- top long
-   72187/day  28m  Mr. Nightmare         3 Terrifying TRUE Horror Stories
-   29627/day 138m  Horror Shorts Party   24 SCARY True Horror Stories ANIMATED
-   26427/day  25m  Martin Animations     3 SPIRIT HALLOWEEN Horror Stories ANIMATED
-   21754/day  37m  MJV Animations        3 Scary TRUE Late Night Horror Stories Animated
-   17307/day  54m  Lets Read!            Disturbing Halloween Stories That Will Haunt You
-   10626/day  27m  Mort                  3 True HALLOWEEN Horror Stories ANIMATED
-    9682/day 235m  Be. Busta             Scary Stories For A Sleepless, Uneasy And Cold Night
-    6140/day  26m  Midnight Nightmare    3 Really Creepy TRUE Fall Horror Stories
+   60040/day  23m  Mr. Nightmare         3 Disturbing TRUE College Horror Stories
+   27451/day 138m  Horror Shorts Party   24 SCARY True Horror Stories ANIMATED
+   21478/day  27m  Whispered Diaries     3 True Home Alone at Night Horror Stories
+   21146/day  37m  MJV Animations        3 Scary TRUE Late Night Horror Stories Animated
+   19670/day 237m  Be. Busta             Scary Stories For A Terrible, Sleepless And Creepy Night
+   16208/day  54m  Lets Read!            Disturbing Halloween Stories That Will Haunt You
+    9915/day  27m  Mort                  3 True HALLOWEEN Horror Stories ANIMATED
+    9215/day  42m  Night Terrors         3 Disturbing TRUE Cabin in the Woods Horror Stories
 --- top short
-  187024/day   0m  AuraRoblox            There Were TWO Moms In The KITCHEN 😱🥞
-  167321/day   0m  AuraRoblox            His Baby Sister Cried At 3 AM Every NIGHT
-   54923/day   2m  BrickTales            In This Town, a Monster Knocks at Midnight Using Your Grandma's Voice 
-   35034/day   0m  Strange Seconds       This Kid Heard Someone in His Ceiling! 😨 #scary #mystery #shorts
-   26877/day   0m  Ikhsan pribadi        foto foto yang memiliki cerita seram
-   10444/day   0m  Cavan9                The Boy Who Cried Wolf #analoghorror  #cavan9 #hanselandgretel #hansel
-   10157/day   1m  D0n’t Panic           If Your Dog Rests Its Head on You… DON'T Move
+  283574/day   0m  Ikhsan pribadi        foto-foto yang memiliki cerita seram
+  156551/day   0m  AuraRoblox            There Were TWO Moms In The KITCHEN 😱🥞
+  154349/day   0m  AuraRoblox            His Baby Sister Cried At 3 AM Every NIGHT
+   83121/day   0m  Ikhsan pribadi        foto-foto yang memiliki cerita seram
+   43529/day   2m  BrickTales            In This Town, a Monster Knocks at Midnight Using Your Grandma's Voice 
+   27961/day   0m  Strange Seconds       This Kid Heard Someone in His Ceiling! 😨 #scary #mystery #shorts
+   24911/day   0m  Ikhsan pribadi        foto foto yang memiliki cerita seram
+   18785/day   0m  Junglyruss            THE SCARIEST VERSIONS OF GODZILLA #horror #godzilla #godzillaminuszero
