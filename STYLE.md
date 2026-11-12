@@ -84,3 +84,20 @@ Channel: English horror / mystery / folk-legend stories. Titles: "THE <NOUN PHRA
 - Short intro line in scene 1 before story 1 ("Three stories tonight. The last one still keeps me up.").
 - The 5 Shorts stay as usual. Thumbnail: one figure from the scariest of the three stories, thumbnail_text like "3 NIGHTS. 3 VISITORS."
 - On other days a long story may also use "chapter" fields for its acts (e.g. "Part 1: The Call") - optional.
+
+## Calls to action (likes, comments, subscribes) - overrides older instructions
+Never open with "like and subscribe" - the first 30 seconds are only the hook.
+Long videos:
+- After the hook and the first act (end of scene 2 or 3, about 1-1.5 min in), ONE short, in-voice line, e.g.
+  "If you're still here with the lights off, subscribe - there's a new story every night." Never more than one sentence.
+- Final scene ends with a SPECIFIC question that is easy to answer in one word or one sentence and invites debate,
+  e.g. "Would you have picked up the phone? Tell me in the comments." Then one line teasing tomorrow
+  ("Tomorrow's story starts with a knock that comes from inside the wall.").
+- Description: start the second paragraph with the same question; ask viewers to share their own creepy experience.
+- Saturday compilation: one CTA after story 1, the comment question after story 3 ("Which of the three would you survive?").
+Shorts:
+- No spoken CTA before the twist; the twist must stay the last thing heard (it makes people re-watch).
+- Put the question in the title or in the first line of the description ("Would you open the door? 👇").
+- TikTok captions keep their comment question.
+Likes:
+- Never beg. At most once, combined with the end question: "If this one got to you, a like helps more people find it."
