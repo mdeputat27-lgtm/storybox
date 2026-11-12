@@ -59,8 +59,14 @@ jobs:
           curl -s -X POST -H "Authorization: Bearer $tok" "https://api.cloudflare.com/client/v4/accounts/$acc/ai/run/@cf/black-forest-labs/flux-2-klein-4b" -F prompt=test -F width=256 -F height=256 | head -c 300; echo
           echo "--- YouTube token check:"
           curl -s -d client_id="$YT_CLIENT_ID" -d client_secret="$YT_CLIENT_SECRET" -d refresh_token="$YT_REFRESH_TOKEN" -d grant_type=refresh_token https://oauth2.googleapis.com/token | python3 -c "import json,sys; d=json.load(sys.stdin); print('OK, access token received' if 'access_token' in d else d)"
-          echo "--- Moonlit Tales (YT2) token check:"
-          curl -s -d client_id="$YT2_CLIENT_ID" -d client_secret="$YT2_CLIENT_SECRET" -d refresh_token="$YT2_REFRESH_TOKEN" -d grant_type=refresh_token https://oauth2.googleapis.com/token | python3 -c "import json,sys; d=json.load(sys.stdin); print('OK, access token received' if 'access_token' in d else d)"
+          echo "--- Moonlit Tales (YT2) token + YouTube API check:"
+          at=$(curl -s -d client_id="$YT2_CLIENT_ID" -d client_secret="$YT2_CLIENT_SECRET" -d refresh_token="$YT2_REFRESH_TOKEN" -d grant_type=refresh_token https://oauth2.googleapis.com/token | python3 -c "import json,sys; print(json.load(sys.stdin).get('access_token',''))")
+          ch=$(curl -s -H "Authorization: Bearer $at" "https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true" | python3 -c "import json,sys; d=json.load(sys.stdin); print('channel: '+d['items'][0]['snippet']['title'] if d.get('items') else 'ERROR: '+str(d.get('error',{}).get('message',d))[:300])")
+          echo "$ch"
+          # fail fast (before a 40-minute build) if a sleep story would not be uploadable
+          for s in ${{ steps.find.outputs.stories }}; do
+            if grep -q '"channel": *"moonlit"' "$s/story.json" && [ "${ch#ERROR}" != "$ch" ]; then echo "::error::Moonlit Tales channel not reachable: $ch"; exit 1; fi
+          done
 
       - name: Install ffmpeg and fonts
         run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
