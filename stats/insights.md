@@ -65,3 +65,15 @@ Applied today:
 1. Long: home at night, family + dog, exact time (3:07) in the title, flash-forward hook in the first sentence, 3 chapters.
 2. Shorts: all 5 at home at night with family/pets + exact time, CAPS key word in titles; one RULES Short (babysitting).
 3. Experiment: second-person "If your dog... DON'T open the door" format.
+
+## 2026-11-12 — our data (applied to story 006)
+Shorts, total views so far: Cat Stares At The CEILING 272 (in its first day, best ever, 21 likes), Doorbell Camera 2 AM 135,
+Mom's 4 RULES Babysitting 119, Baby Monitor 103, Laundromat RULES 47, Christmas Tape 41, Dad Came Home TWICE 35, Sister 4 AM 18.
+- Pet + one exact spot in the bedroom + "every night" is the strongest hook so far (cat/ceiling). Pets beat family members.
+- RULES format confirmed a third time (Babysitting 119, Laundromat 47): keep it at 1 in 5 Shorts, and try it for a long video.
+- Long videos still under 30 views each, ~20% retention. Competitors' long winners are "3 ... Horror Stories" compilations (Saturday covers it).
+Applied today:
+1. Long: rules format for the first time in a long video ("THE SIXTH HOUSE-SITTING RULE"), rule list read out in scene 2-3, hook = "the only rule that saved my life".
+2. Shorts: pet (parrot, 3 AM), grandma impostor (2 AM), RULES (fridge), 9th floor window (1:15), experiment = child's drawing.
+3. New CTA rules from STYLE.md: one subscribe line after the rules, end question + like line + tease.
+   NOTE for story 007: the long video of 006 ends with "Tomorrow night: a letter that arrives forty years too late." — story 007's long should open with that letter.
