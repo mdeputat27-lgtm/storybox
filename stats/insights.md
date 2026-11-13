@@ -77,3 +77,18 @@ Applied today:
 2. Shorts: pet (parrot, 3 AM), grandma impostor (2 AM), RULES (fridge), 9th floor window (1:15), experiment = child's drawing.
 3. New CTA rules from STYLE.md: one subscribe line after the rules, end question + like line + tease.
    NOTE for story 007: the long video of 006 ends with "Tomorrow night: a letter that arrives forty years too late." — story 007's long should open with that letter.
+
+## 2026-11-13 — our data (applied to story 007)
+Shorts, total views: Grandma Called At 2 AM. She Was Asleep In The Next ROOM 642 (<1 day, best ever),
+Something Knocks On My Window. I Live On The 9th FLOOR 549 (38 likes, 2 comments), Cat CEILING 293, Mom's 4 RULES 211,
+Doorbell 2 AM 142, Parrot WHISPERING 94, Fridge RULES 40 (posted 02:00, less time live).
+- NEW strongest pattern: a two-part title "<normal night event>. <fact that makes it impossible>" with the CAPS word
+  in the impossible half. Our top 2 Shorts both use it. Plain "My X does Y every night" titles do about half as well.
+- Family impostor (grandma) confirmed again, same as the competitors' "TWO Moms In The KITCHEN".
+- RULES Shorts stay mid-pack (40-211): keep as 1 in 5, not more.
+- Long videos still weak (<30 views). Saturday compilation tomorrow is the test for the long format.
+Applied today:
+1. All 5 Shorts titles use the impossible two-part pattern ("He Was Asleep Next To ME", "We Don't HAVE A Doorbell", "He Died Last WEEK", "Recorded TOMORROW").
+2. Long: impostor in the family (the mother was the thing from the attic), opened with the letter promised in 006's tease.
+3. Experiment: time-loop voicemail Short; seasonal RULES Short (Thanksgiving).
+   NOTE for 008 (Saturday): 007 ends with "Tomorrow night, three stories. The last one still keeps me up." — 008 must be the Saturday compilation.
