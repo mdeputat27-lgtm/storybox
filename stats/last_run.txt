@@ -1,30 +1,30 @@
-impressions/CTR not available: <HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-01-01&endDate=2026-11-12&metrics=videoThumbnailImpressions%2CvideoThumbnailImpres
+impressions/CTR not available: <HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-01-01&endDate=2026-11-13&metrics=videoThumbnailImpressions%2CvideoThumbnailImpres
 analytics: deep metrics included
-   272  short  My Cat Stares At The CEILING Above My Bed Every Night 😨 #shorts #horro
-   135  short  My Doorbell Camera Saw Something Every Night At 2 AM 😨 #shorts #horror
-   119  short  Mom Left Me 4 RULES For Babysitting My Brother Tonight 😨 #shorts #horr
-   103  short  The Baby Monitor Picked Up A Second Voice 😨 #shorts #horror #scarystor
-    47  short  I Got A List Of Rules For My Night Shift At The Laundromat 😨 #shorts #
-    41  short  I Found Our 1995 Christmas Tape. Nobody Was Holding The Camera 😨 #shor
-    35  short  My Dad Came Home TWICE Last Night 😨 #shorts #horror #scarystories
-    30  short  I Signed A Motel Guest Book I'd Never Seen Before 😨 #shorts #horror #s
-    25  long   THE VOICE ON CHANNEL NINE | An Oregon Fire Lookout Horror Story
-    20  short  My GPS Kept Adding The Same Detour Every Night 😨 #shorts #horror #scar
+   642  short  Grandma Called Me At 2 AM. She Was Asleep In The Next ROOM 😨 #shorts #
+   549  short  Something Knocks On My Window Every Night. I Live On The 9th FLOOR 😨 #
+   293  short  My Cat Stares At The CEILING Above My Bed Every Night 😨 #shorts #horro
+   211  short  Mom Left Me 4 RULES For Babysitting My Brother Tonight 😨 #shorts #horr
+   142  short  My Doorbell Camera Saw Something Every Night At 2 AM 😨 #shorts #horror
+   104  short  The Baby Monitor Picked Up A Second Voice 😨 #shorts #horror #scarystor
+    94  short  Our Parrot Started WHISPERING At 3 AM 😨 #shorts #horror #scarystories
+    51  short  I Got A List Of Rules For My Night Shift At The Laundromat 😨 #shorts #
+    47  short  I Found Our 1995 Christmas Tape. Nobody Was Holding The Camera 😨 #shor
+    47  short  My Dad Came Home TWICE Last Night 😨 #shorts #horror #scarystories
 --- top long
-   60040/day  23m  Mr. Nightmare         3 Disturbing TRUE College Horror Stories
-   27451/day 138m  Horror Shorts Party   24 SCARY True Horror Stories ANIMATED
-   21478/day  27m  Whispered Diaries     3 True Home Alone at Night Horror Stories
-   21146/day  37m  MJV Animations        3 Scary TRUE Late Night Horror Stories Animated
-   19670/day 237m  Be. Busta             Scary Stories For A Terrible, Sleepless And Creepy Night
-   16208/day  54m  Lets Read!            Disturbing Halloween Stories That Will Haunt You
-    9915/day  27m  Mort                  3 True HALLOWEEN Horror Stories ANIMATED
-    9215/day  42m  Night Terrors         3 Disturbing TRUE Cabin in the Woods Horror Stories
+   56334/day  23m  Mr. Nightmare         3 Disturbing TRUE College Horror Stories
+   25053/day 138m  Horror Shorts Party   24 SCARY True Horror Stories ANIMATED
+   20608/day  37m  MJV Animations        3 Scary TRUE Late Night Horror Stories Animated
+   18295/day  27m  Whispered Diaries     3 True Home Alone at Night Horror Stories
+   16131/day 237m  Be. Busta             Scary Stories For A Terrible, Sleepless And Creepy Night
+    9234/day  27m  Mort                  3 True HALLOWEEN Horror Stories ANIMATED
+    8293/day 235m  Be. Busta             Scary Stories For A Sleepless, Uneasy And Cold Night
+    7731/day  42m  Night Terrors         3 Disturbing TRUE Cabin in the Woods Horror Stories
 --- top short
-  283574/day   0m  Ikhsan pribadi        foto-foto yang memiliki cerita seram
-  156551/day   0m  AuraRoblox            There Were TWO Moms In The KITCHEN 😱🥞
-  154349/day   0m  AuraRoblox            His Baby Sister Cried At 3 AM Every NIGHT
-   83121/day   0m  Ikhsan pribadi        foto-foto yang memiliki cerita seram
-   43529/day   2m  BrickTales            In This Town, a Monster Knocks at Midnight Using Your Grandma's Voice 
-   27961/day   0m  Strange Seconds       This Kid Heard Someone in His Ceiling! 😨 #scary #mystery #shorts
-   24911/day   0m  Ikhsan pribadi        foto foto yang memiliki cerita seram
-   18785/day   0m  Junglyruss            THE SCARIEST VERSIONS OF GODZILLA #horror #godzilla #godzillaminuszero
+  147183/day   0m  Ikhsan pribadi        foto-foto yang memiliki cerita seram
+  143350/day   0m  AuraRoblox            His Baby Sister Cried At 3 AM Every NIGHT
+  136293/day   0m  AuraRoblox            There Were TWO Moms In The KITCHEN 😱🥞
+   65821/day   0m  Ikhsan pribadi        foto-foto yang memiliki cerita seram
+   36061/day   2m  BrickTales            In This Town, a Monster Knocks at Midnight Using Your Grandma's Voice 
+   23305/day   0m  Ikhsan pribadi        foto foto yang memiliki cerita seram
+   23236/day   0m  Strange Seconds       This Kid Heard Someone in His Ceiling! 😨 #scary #mystery #shorts
+   17593/day   0m  Junglyruss            THE SCARIEST VERSIONS OF GODZILLA #horror #godzilla #godzillaminuszero
