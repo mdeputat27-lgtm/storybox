@@ -543,6 +543,18 @@ def build(story_dir, name):
     build_ass(fmt, cfg, timeline, story.get("title") if fmt == "long" else None, ass)
 
     total = duration(joined)
+    # Shorts: a ~2 s silent end card AFTER the twist, so the twist stays the last thing heard
+    card = 2.2 if fmt == "short" else 0.0
+    if card:
+        w, h = cfg["w"], cfg["h"]
+        with open(ass, "a", encoding="utf-8") as f:
+            f.write(f"Dialogue: 2,{ass_time(total + 0.15)},{ass_time(total + card)},Cap,,0,0,0,,"
+                    f"{{\\an5\\pos({w // 2},{int(h * 0.42)})\\fs120\\c&H0000D7FF&\\fad(150,0)}}SUBSCRIBE\n")
+            f.write(f"Dialogue: 2,{ass_time(total + 0.45)},{ass_time(total + card)},Cap,,0,0,0,,"
+                    f"{{\\an5\\pos({w // 2},{int(h * 0.50)})\\fs62\\fad(150,0)}}"
+                    f"FOR A NEW STORY EVERY NIGHT\n")
+            f.write(f"Dialogue: 2,{ass_time(total + 0.75)},{ass_time(total + card)},Cap,,0,0,0,,"
+                    f"{{\\an5\\pos({w // 2},{int(h * 0.59)})\\fs84\\fad(150,0)}}LIKE IF IT GOT YOU\n")
     out = story_dir / "out" / f"{name}.mp4"
     credits = build_sound(spec, scenes_t, total, work, random.Random(story["title"] + name))
     (story_dir / "out" / f"credits_{name}.txt").write_text("\n\n".join(credits))
@@ -551,13 +563,15 @@ def build(story_dir, name):
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(joined.resolve()),
            "-i", "music.wav", "-i", "sfx.wav", "-filter_complex",
            # narration: clean low end, even out level, lift it well above music and effects
-           "[0:a]highpass=f=70,acompressor=threshold=-20dB:ratio=3:attack=10:release=200:makeup=2,"
+           f"[0:a]apad=pad_dur={card:.2f},highpass=f=70,acompressor=threshold=-20dB:ratio=3:attack=10:release=200:makeup=2,"
            "volume=1.5,asplit=2[v][key];"
            "[1:a][key]sidechaincompress=threshold=0.015:ratio=10:attack=30:release=600:makeup=1[md];"
            "[v][md][2:a]amix=inputs=3:normalize=0:duration=first,"
            "loudnorm=I=-14:TP=-1.5:LRA=11[a];"
-           f"[0:v]ass=captions.ass:fontsdir={FONT_DIR.resolve()},"
-           f"fade=t=out:st={max(total - 1.5, 0):.2f}:d=1.5[vv]",
+           f"[0:v]tpad=stop_mode=clone:stop_duration={card:.2f},"
+           f"drawbox=enable='gte(t,{total:.2f})':color=black@0.45:t=fill,"
+           f"ass=captions.ass:fontsdir={FONT_DIR.resolve()},"
+           f"fade=t=out:st={max(total + card - (0.4 if card else 1.5), 0):.2f}:d={0.4 if card else 1.5}[vv]",
            "-map", "[vv]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "19",
            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
            "-movflags", "+faststart", str(out.resolve())]
