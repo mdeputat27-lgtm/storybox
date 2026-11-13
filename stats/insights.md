@@ -92,3 +92,10 @@ Applied today:
 2. Long: impostor in the family (the mother was the thing from the attic), opened with the letter promised in 006's tease.
 3. Experiment: time-loop voicemail Short; seasonal RULES Short (Thanksgiving).
    NOTE for 008 (Saturday): 007 ends with "Tomorrow night, three stories. The last one still keeps me up." — 008 must be the Saturday compilation.
+
+## 2026-11-13 — viewer feedback
+- Comment on "Mom Left Me 4 RULES..." (story 005 short_4): "What does this mean and what happens?"
+  The twist needed three inferences (rules not from Mom + fake Mom downstairs + closet man wrote them) - too much for 60 s.
+- Rule: a Short's twist must be understandable from the LAST 1-2 sentences alone, with ONE reveal.
+  Say the key fact plainly ("Mom never wrote that list."), then at most one eerie closing image.
+  Ambiguity is fine for the long videos, not for Shorts.
