@@ -48,3 +48,15 @@ Nothing here is horror: StoryBox rules (hooks, twists, red thumbnails, Shorts, T
 - Before writing, read `stats/moonlit_videos.json` if it exists (same fields as StoryBox stats) and
   `stats/moonlit_insights.md`; prefer the settings, ambience and title patterns with the best average view
   duration and views per day. Update `stats/moonlit_insights.md` with what you learned.
+
+## Shorts (3 per story, uploaded with the long video)
+- `shorts`: exactly 3 objects. Each is a calm, self-contained 45-60 s moment that makes people want the full story:
+  `text` 120-140 words (second person or gentle narration, present or past tense), built from the night's story
+  (a place, a sound, a cozy ritual), ending with a soft line like "The rest of the story is waiting for you tonight."
+  No hooks with fear or suspense - the hook is comfort ("Can't sleep?", "Close your eyes for one minute.").
+- `cover_text`: 3-6 words shown at the top the whole time ("Can't sleep? Listen to this.", "One minute of calm").
+- `image`: a vertical scene from the story (different from the thumbnail), people small or absent.
+- `title`: "<calm hook phrase> 🌙 #shorts #sleepstory", e.g. "Can't sleep? Let an old lamplighter walk you home 🌙 #shorts #sleepstory".
+- `description`: one or two calm sentences + "Full 2-hour sleep story on Moonlit Tales." + 3 hashtags; `tags`: 5-10.
+  upload.py adds the "▶ Full story" link to the long video automatically.
+- They are published after the long video: 02:00, 04:00 and 06:00 Kyiv (19:00, 21:00, 23:00 New York).

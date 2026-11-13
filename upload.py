@@ -52,8 +52,9 @@ def upcoming_slots(hours, count, lead_minutes=30):
 # Second channel: Moonlit Tales (sleep stories). Each channel has its own Google Cloud project,
 # so its own credentials (YT2_*) and its own daily upload quota.
 CHANNELS = {
-    "storybox": dict(env="YT_", long_hour=LONG_HOUR, tiktok=True),
-    "moonlit": dict(env="YT2_", long_hour=1, tiktok=False),   # 01:00 Kyiv = 18:00 New York, before bedtime
+    "storybox": dict(env="YT_", long_hour=LONG_HOUR, short_hours=SHORT_HOURS, tiktok=True),
+    # 01:00 Kyiv = 18:00 New York, before bedtime; Shorts after it at 02:00, 04:00, 06:00 Kyiv = 19:00, 21:00, 23:00 NY
+    "moonlit": dict(env="YT2_", long_hour=1, short_hours=[2, 4, 6], tiktok=False),
 }
 
 
@@ -125,7 +126,7 @@ def main():
     length = (out / "length.txt").read_text().strip() if (out / "length.txt").exists() else ""
     names = [a.only] if a.only else targets(story)
     n_shorts = sum(1 for n in names if n != "long")
-    short_slots = iter(upcoming_slots(SHORT_HOURS, n_shorts)) if a.privacy == "scheduled" else iter(())
+    short_slots = iter(upcoming_slots(ch['short_hours'], n_shorts)) if a.privacy == "scheduled" else iter(())
     long_slot = upcoming_slots([ch['long_hour']], 1)[0] if a.privacy == "scheduled" else None
     for fmt in names:
         if fmt in done:

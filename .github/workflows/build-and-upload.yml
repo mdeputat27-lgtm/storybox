@@ -132,6 +132,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           for s in ${{ steps.find.outputs.stories }}; do
+            case "$s" in sleep/*) continue;; esac   # Moonlit Tales has no TikTok release (and its numbers would clash)
             tag="story-$(basename "$s" | cut -d- -f1)"
             ls "$s"/out/short*.mp4 >/dev/null 2>&1 || continue
             python make_release_notes.py "$s" "${{ github.repository }}" "$tag" > /dev/null

@@ -14,6 +14,9 @@ Usage:
 story.json fields (see SLEEP_STYLE.md): channel="moonlit", title, description, tags,
 style, scenes[{text, image}], thumbnail_image, thumbnail_text, ambience, outro_minutes.
 Output in <story>/out/: long.mp4, long_thumb.jpg, credits_long.txt, length.txt
+
+Shorts (optional `shorts` list, see SLEEP_STYLE.md): vertical ~60 s calm moments that send viewers
+to the full story -> short_1.mp4 ... with soft serif captions, music and the same ambience.
 """
 import argparse
 import json
@@ -25,8 +28,8 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 
 sys.path.insert(0, str(Path(__file__).parent))
-from build import (ASSETS, CONFIG, MUSIC_CREDIT, duration, fetch_image, log, run,  # noqa: E402
-                   tts)
+from build import (ASSETS, CONFIG, MUSIC_CREDIT, ass_time, duration, fetch_image, log,  # noqa: E402
+                   restore_punctuation, run, targets, tts)
 
 FONT_DIR = ASSETS / "fonts"
 SERIF = str(FONT_DIR / "CormorantGaramond-SemiBold.ttf")
@@ -42,12 +45,12 @@ PAN = 1.10            # picture is upscaled by this factor, then slowly panned
 GRADE = "eq=brightness=-0.03:saturation=0.82:contrast=0.97,vignette=PI/4"
 
 
-def encode(img, vf, dur, out):
+def encode(img, vf, dur, out, fps=FPS):
     """Render a still (decoded once, then repeated by the loop filter) through `vf` for `dur` seconds."""
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(img), "-vf",
-         f"loop=loop=-1:size=1:start=0,setpts=N/{FPS}/TB,{vf},format=yuv420p",
-         "-t", f"{dur:.3f}", "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast",
-         "-tune", "stillimage", "-crf", "22", "-g", str(FPS * 10), "-an", str(out)])
+         f"loop=loop=-1:size=1:start=0,setpts=N/{fps}/TB,{vf},format=yuv420p",
+         "-t", f"{dur:.3f}", "-r", str(fps), "-c:v", "libx264", "-preset", "veryfast",
+         "-tune", "stillimage", "-crf", "22", "-g", str(fps * 10), "-an", str(out)])
 
 
 def graded(img, sw, sh, extra=""):
@@ -286,11 +289,120 @@ def build(story_dir):
     return out
 
 
+# ---------------------------------------------------------------- Shorts
+SW, SH, SFPS = 1080, 1920, 30
+SHORT_VOICE_RATE = "-8%"     # a touch quicker than the long video, still calm
+END_CARD = 3.0               # seconds of "full story on the channel" at the end
+
+
+def short_ass(words, lead, total, cover, path):
+    """Calm captions: 3-5 words at a time, cream serif, soft fade; cover line at the top; end card."""
+    def esc(t):
+        return t.replace("{", "(").replace("}", ")")
+    lines = [
+        "[Script Info]", "ScriptType: v4.00+", f"PlayResX: {SW}", f"PlayResY: {SH}", "WrapStyle: 0", "",
+        "[V4+ Styles]",
+        "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, "
+        "Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, "
+        "MarginR, MarginV, Encoding",
+        "Style: Cap,Cormorant Garamond SemiBold,92,&H00D6F3FF,&H00D6F3FF,&H00301010,&H64000000,0,0,0,0,100,100,1,0,1,4,2,5,90,90,0,1",
+        "Style: Cover,Cormorant Garamond SemiBold,84,&H0085CFF2,&H0085CFF2,&H00301010,&H64000000,0,0,0,0,100,100,1,0,1,4,2,8,80,80,260,1",
+        "Style: End,Cormorant Garamond Medium,84,&H00D6F3FF,&H00D6F3FF,&H00301010,&H64000000,0,1,0,0,100,100,1,0,1,3,2,5,80,80,0,1",
+        "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
+    ]
+    if cover:
+        lines.append(f"Dialogue: 1,{ass_time(0.2)},{ass_time(total - END_CARD)},Cover,,0,0,0,,{{\\fad(600,600)}}{esc(cover)}")
+    chunks, cur = [], []
+    for wd in words:
+        cur.append(wd)
+        w = wd[2].rstrip('"\'')
+        if len(cur) >= 5 or w.endswith((".", "!", "?")) or (w.endswith((",", ";", ":")) and len(cur) >= 3):
+            chunks.append(cur)
+            cur = []
+    if cur:
+        chunks.append(cur)
+    for i, ch in enumerate(chunks):
+        a = lead + ch[0][0]
+        b = lead + (chunks[i + 1][0][0] if i + 1 < len(chunks) else ch[-1][1] + 0.5)
+        text = esc(" ".join(x[2] for x in ch))
+        lines.append(f"Dialogue: 0,{ass_time(a)},{ass_time(b)},Cap,,0,0,0,,{{\\fad(150,150)\\pos({SW // 2},{int(SH * 0.70)})}}{text}")
+    lines.append(f"Dialogue: 0,{ass_time(total - END_CARD)},{ass_time(total)},End,,0,0,0,,"
+                 f"{{\\fad(500,0)\\pos({SW // 2},{SH // 2})}}The full sleep story\\Nis on {CHANNEL_NAME}")
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+def build_short(story_dir, idx):
+    story = json.loads((story_dir / "story.json").read_text())
+    spec = story["shorts"][idx]
+    name = f"short_{idx + 1}"
+    work = story_dir / "out" / f"work_{name}"
+    work.mkdir(parents=True, exist_ok=True)
+    rnd = random.Random(story["title"] + name)
+    img = work / "img.jpg"
+    fetch_image(f"{spec['image']}, vertical composition, {story['style']}", SW, SH, rnd.randint(1, 10_000), img)
+    voice = dict(VOICE, rate=SHORT_VOICE_RATE, **{k: story[k] for k in ("voice", "pitch") if k in story})
+    mp3, wj = work / "voice.mp3", work / "words.json"
+    words = restore_punctuation(spec["text"], tts(spec["text"], voice, mp3, wj))
+    lead = 0.6
+    total = lead + duration(mp3) + 0.8 + END_CARD
+
+    sw, sh = int(SW * PAN) // 2 * 2, int(SH * PAN) // 2 * 2
+    g = graded(img, sw, sh)
+    clip = work / "clip.mp4"
+    if not clip.exists():
+        dy = sh - SH
+        encode(g, f"crop={SW}:{SH}:x='{(sw - SW) // 2}':y='{dy}-{dy}*t/{total:.3f}',"
+                  f"fade=t=in:st=0:d=0.8,fade=t=out:st={total - 0.8:.3f}:d=0.8", total, clip, fps=SFPS)
+    ass = work / "captions.ass"
+    short_ass(words, lead, total, spec.get("cover_text", ""), ass)
+
+    lib = json.loads((ASSETS / "music" / "library.json").read_text()).get("calm", [])
+    tr = rnd.choice(lib)
+    off = rnd.uniform(0, max(duration(ASSETS / "music" / tr["file"]) - total - 2, 0))
+    sfx = json.loads((ASSETS / "sfx" / "library.json").read_text())
+    amb_opts = [o for o in (sfx.get(story.get("ambience", "rain")) or sfx["rain"]) if "Thunder" not in o["title"]]
+    amb = rnd.choice(amb_opts)
+    out = story_dir / "out" / f"{name}.mp4"
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(clip.resolve()), "-i", str(mp3.resolve()),
+           "-ss", f"{off:.2f}", "-i", str((ASSETS / "music" / tr["file"]).resolve()),
+           "-stream_loop", "-1", "-i", str((ASSETS / amb["file"]).resolve()), "-filter_complex",
+           f"[1:a]adelay={int(lead * 1000)}:all=1,highpass=f=80,acompressor=threshold=-22dB:ratio=2.5:makeup=2,"
+           f"apad,atrim=0:{total:.2f}[v];"
+           f"[2:a]atrim=0:{total:.2f},asetpts=PTS-STARTPTS,volume=0.20,afade=t=in:d=1.5,"
+           f"afade=t=out:st={total - 2:.2f}:d=2[m];"
+           f"[3:a]atrim=0:{total:.2f},asetpts=PTS-STARTPTS,volume=0.16,afade=t=in:d=1,"
+           f"afade=t=out:st={total - 2:.2f}:d=2[b];"
+           "[v][m][b]amix=inputs=3:normalize=0:duration=first,loudnorm=I=-15:TP=-1.5:LRA=9[a];"
+           f"[0:v]ass=captions.ass:fontsdir={FONT_DIR.resolve()}[vv]",
+           "-map", "[vv]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
+           "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-t", f"{total:.2f}",
+           "-movflags", "+faststart", str(out.resolve())]
+    r = subprocess.run(cmd, cwd=work, capture_output=True, text=True)
+    if r.returncode:
+        sys.stderr.write(r.stderr[-3000:])
+        raise RuntimeError("short render failed")
+    (story_dir / "out" / f"credits_{name}.txt").write_text(MUSIC_CREDIT.format(title=tr["title"]))
+    log(f"sleep: {name} done -> {out} ({total:.0f} s)")
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("story_dir")
+    ap.add_argument("--only", help="long, short_1 ... (default: everything the story defines)")
     a = ap.parse_args()
-    build(Path(a.story_dir))
+    sd = Path(a.story_dir)
+    names = [a.only] if a.only else targets(json.loads((sd / "story.json").read_text()))
+    up = sd / "out" / "uploaded.json"
+    done = json.loads(up.read_text()) if up.exists() else {}
+    for n in sorted(names, key=lambda n: n == "long"):   # Shorts first, they are quick
+        if n in done and not a.only:
+            log(f"sleep: {n} already uploaded (https://youtu.be/{done[n]}), not rebuilding")
+            continue
+        if n == "long":
+            build(sd)
+        else:
+            build_short(sd, int(n.split("_")[1]) - 1)
 
 
 if __name__ == "__main__":
