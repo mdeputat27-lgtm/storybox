@@ -1,14 +1,81 @@
-run: 17  status: success  commit: d34bbae5f376a64afd3d17867084a4242926992b
-[storybox] sleep: short_1 done -> sleep/001-lamplighters-quiet-round/out/short_1.mp4 (51 s)
-[storybox] sleep: short_2 done -> sleep/001-lamplighters-quiet-round/out/short_2.mp4 (55 s)
-[storybox] sleep: short_3 done -> sleep/001-lamplighters-quiet-round/out/short_3.mp4 (54 s)
-[storybox] sleep: long already uploaded (https://youtu.be/MflIwARy4eY), not rebuilding
+run: 18  status: success  commit: 7c28d833de7c9bc8692f8a346c3a99f21f4476a2
+[storybox] sleep: scene 23/33
+[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (96ecd148-97c8-4234-8591-fff367bb82ae)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] image attempt 2 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (1f1e6f91-c3d1-4c8f-bcab-0fd2fa832d59)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] sleep: scene 24/33
+[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (8da42af0-4d70-4f83-a7c4-c89681905a7c)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] image attempt 2 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (9c4b81f1-a6fa-4246-8f28-d387f4f5c616)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] sleep: scene 25/33
+[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (29ba79e1-f8e1-48df-9084-e53fbbcfb15d)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] image attempt 2 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (49226e87-2e17-476f-bd63-9692a73bf072)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] sleep: scene 26/33
+[storybox] sleep: scene 27/33
+[storybox] sleep: scene 28/33
+[storybox] sleep: scene 29/33
+[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (a771a8b9-b10c-4b68-9eef-49368646169d)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] image attempt 2 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (d3a09532-eb60-4911-adff-2ea51a87dd5e)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] sleep: scene 30/33
+[storybox] sleep: scene 31/33
+[storybox] sleep: scene 32/33
+[storybox] sleep: scene 33/33
+[storybox] sleep: mixing audio
+[storybox] sleep: done -> sleep/002-snowbound-inn/out/long.mp4 (120.6 min, story 30.1 min)
 channel: moonlit
-long already uploaded: https://youtu.be/MflIwARy4eY
-  short_1.mp4: 80%
-  uploaded short_1.mp4 -> https://youtu.be/WIeZkQFAmnM (scheduled for 2026-11-14T00:00:00Z UTC)
-  short_2.mp4: 83%
-  uploaded short_2.mp4 -> https://youtu.be/EAFlOpgA6hY (scheduled for 2026-11-14T02:00:00Z UTC)
-  short_3.mp4: 85%
-  uploaded short_3.mp4 -> https://youtu.be/hKziQLY1vbI (scheduled for 2026-11-14T04:00:00Z UTC)
-{"long": "MflIwARy4eY", "short_1": "WIeZkQFAmnM", "short_2": "EAFlOpgA6hY", "short_3": "hKziQLY1vbI"}
+  long.mp4: 1%
+  long.mp4: 3%
+  long.mp4: 5%
+  long.mp4: 7%
+  long.mp4: 9%
+  long.mp4: 11%
+  long.mp4: 13%
+  long.mp4: 15%
+  long.mp4: 17%
+  long.mp4: 19%
+  long.mp4: 21%
+  long.mp4: 23%
+  long.mp4: 25%
+  long.mp4: 27%
+  long.mp4: 29%
+  long.mp4: 31%
+  long.mp4: 33%
+  long.mp4: 35%
+  long.mp4: 37%
+  long.mp4: 39%
+  long.mp4: 41%
+  long.mp4: 43%
+  long.mp4: 45%
+  long.mp4: 47%
+  long.mp4: 49%
+  long.mp4: 51%
+  long.mp4: 53%
+  long.mp4: 55%
+  long.mp4: 57%
+  long.mp4: 59%
+  long.mp4: 61%
+  long.mp4: 63%
+  long.mp4: 65%
+  long.mp4: 67%
+  long.mp4: 69%
+  long.mp4: 71%
+  long.mp4: 73%
+  long.mp4: 75%
+  long.mp4: 77%
+  long.mp4: 79%
+  long.mp4: 81%
+  long.mp4: 83%
+  long.mp4: 85%
+  long.mp4: 87%
+  long.mp4: 89%
+  long.mp4: 91%
+  long.mp4: 93%
+  long.mp4: 95%
+  long.mp4: 97%
+  long.mp4: 99%
+  uploaded long.mp4 -> https://youtu.be/dHi9GW8ogEM (scheduled for 2026-11-13T23:00:00Z UTC)
+  short_1.mp4: 85%
+  uploaded short_1.mp4 -> https://youtu.be/DWQ3Z9WMGYA (scheduled for 2026-11-14T00:00:00Z UTC)
+  short_2.mp4: 85%
+  uploaded short_2.mp4 -> https://youtu.be/OvraMHKom1c (scheduled for 2026-11-14T02:00:00Z UTC)
+  short_3.mp4: 88%
+  uploaded short_3.mp4 -> https://youtu.be/XsCTHKgEfmk (scheduled for 2026-11-14T04:00:00Z UTC)
+{"long": "dHi9GW8ogEM", "short_1": "DWQ3Z9WMGYA", "short_2": "OvraMHKom1c", "short_3": "XsCTHKgEfmk"}
