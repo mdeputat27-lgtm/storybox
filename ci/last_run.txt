@@ -1,81 +1,81 @@
-run: 20  status: success  commit: f0a84ac811029d314e0e0bcbe2f053196bc7acf6
-[storybox] sleep: scene 21/33
-[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (1aec488b-a566-4eaa-bfd4-cef5e5db099a)","code":3043}],"success":false,"result":{},"messages":[]}'
-[storybox] sleep: scene 22/33
-[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (6a5ab99f-3b08-4f83-95e1-ff932f4731ba)","code":3043}],"success":false,"result":{},"messages":[]}'
-[storybox] image attempt 2 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (dabd34fb-de14-4778-988a-2b4e999d8948)","code":3043}],"success":false,"result":{},"messages":[]}'
-[storybox] sleep: scene 23/33
-[storybox] sleep: scene 24/33
-[storybox] sleep: scene 25/33
-[storybox] sleep: scene 26/33
-[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (d8c19fb4-0f90-4475-bf2e-4f5a7f2e090f)","code":3043}],"success":false,"result":{},"messages":[]}'
-[storybox] sleep: scene 27/33
-[storybox] sleep: scene 28/33
-[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (ed500ed5-e5e2-4c3e-9479-24db3f4bc84b)","code":3043}],"success":false,"result":{},"messages":[]}'
-[storybox] sleep: scene 29/33
-[storybox] sleep: scene 30/33
-[storybox] sleep: scene 31/33
-[storybox] sleep: scene 32/33
-[storybox] sleep: scene 33/33
-[storybox] sleep: mixing audio
-[storybox] sleep: done -> sleep/003-slow-boat-home/out/long.mp4 (120.6 min, story 30.1 min)
-channel: moonlit
-  long.mp4: 1%
-  long.mp4: 3%
-  long.mp4: 5%
-  long.mp4: 7%
-  long.mp4: 9%
-  long.mp4: 11%
-  long.mp4: 13%
-  long.mp4: 15%
-  long.mp4: 17%
-  long.mp4: 19%
-  long.mp4: 21%
-  long.mp4: 23%
-  long.mp4: 25%
-  long.mp4: 27%
+run: 21  status: success  commit: c9ab7970b28e66e06d9ff76f1793117d81d76b0f
   long.mp4: 29%
-  long.mp4: 31%
+  long.mp4: 30%
+  long.mp4: 32%
   long.mp4: 33%
-  long.mp4: 35%
+  long.mp4: 34%
+  long.mp4: 36%
   long.mp4: 37%
+  long.mp4: 38%
   long.mp4: 39%
   long.mp4: 41%
+  long.mp4: 42%
   long.mp4: 43%
   long.mp4: 45%
+  long.mp4: 46%
   long.mp4: 47%
-  long.mp4: 49%
+  long.mp4: 48%
   long.mp4: 50%
+  long.mp4: 51%
   long.mp4: 52%
   long.mp4: 54%
+  long.mp4: 55%
   long.mp4: 56%
-  long.mp4: 58%
+  long.mp4: 57%
+  long.mp4: 59%
   long.mp4: 60%
-  long.mp4: 62%
+  long.mp4: 61%
+  long.mp4: 63%
   long.mp4: 64%
+  long.mp4: 65%
   long.mp4: 66%
   long.mp4: 68%
+  long.mp4: 69%
   long.mp4: 70%
   long.mp4: 72%
+  long.mp4: 73%
   long.mp4: 74%
-  long.mp4: 76%
+  long.mp4: 75%
+  long.mp4: 77%
   long.mp4: 78%
-  long.mp4: 80%
+  long.mp4: 79%
+  long.mp4: 81%
   long.mp4: 82%
+  long.mp4: 83%
   long.mp4: 84%
   long.mp4: 86%
+  long.mp4: 87%
   long.mp4: 88%
   long.mp4: 90%
+  long.mp4: 91%
   long.mp4: 92%
-  long.mp4: 94%
+  long.mp4: 93%
+  long.mp4: 95%
   long.mp4: 96%
-  long.mp4: 98%
+  long.mp4: 97%
   long.mp4: 99%
-  uploaded long.mp4 -> https://youtu.be/xoiR1OowaeA (scheduled for 2026-11-14T23:00:00Z UTC)
-  short_1.mp4: 89%
-  uploaded short_1.mp4 -> https://youtu.be/hjogJkDmsqk (scheduled for 2026-11-15T00:00:00Z UTC)
-  short_2.mp4: 91%
-  uploaded short_2.mp4 -> https://youtu.be/XcREdjIHbSw (scheduled for 2026-11-15T02:00:00Z UTC)
-  short_3.mp4: 87%
-  uploaded short_3.mp4 -> https://youtu.be/KcdY3aJgDYs (scheduled for 2026-11-15T04:00:00Z UTC)
-{"long": "xoiR1OowaeA", "short_1": "hjogJkDmsqk", "short_2": "XcREdjIHbSw", "short_3": "KcdY3aJgDYs"}
+  uploaded long.mp4 -> https://youtu.be/QD3hethcBUs (scheduled for 2026-11-15T01:00:00Z UTC)
+  short_1.mp4: 23%
+  short_1.mp4: 47%
+  short_1.mp4: 70%
+  short_1.mp4: 94%
+  uploaded short_1.mp4 -> https://youtu.be/fL2P5Wpx6g8 (scheduled for 2026-11-14T18:00:00Z UTC)
+  short_2.mp4: 24%
+  short_2.mp4: 48%
+  short_2.mp4: 72%
+  short_2.mp4: 96%
+  uploaded short_2.mp4 -> https://youtu.be/zZWvFeLe9uo (scheduled for 2026-11-14T21:00:00Z UTC)
+  short_3.mp4: 31%
+  short_3.mp4: 63%
+  short_3.mp4: 95%
+  uploaded short_3.mp4 -> https://youtu.be/nZvdc6yOV7M (scheduled for 2026-11-15T00:00:00Z UTC)
+  short_4.mp4: 25%
+  short_4.mp4: 50%
+  short_4.mp4: 76%
+  uploaded short_4.mp4 -> https://youtu.be/Dqu85M1hSZU (scheduled for 2026-11-15T03:00:00Z UTC)
+  short_5.mp4: 24%
+  short_5.mp4: 49%
+  short_5.mp4: 74%
+  short_5.mp4: 99%
+  uploaded short_5.mp4 -> https://youtu.be/MWZ_oCM8aAE (scheduled for 2026-11-15T06:00:00Z UTC)
+{"long": "QD3hethcBUs", "short_1": "fL2P5Wpx6g8", "short_2": "zZWvFeLe9uo", "short_3": "nZvdc6yOV7M", "short_4": "Dqu85M1hSZU", "short_5": "MWZ_oCM8aAE"}
