@@ -99,3 +99,17 @@ Applied today:
 - Rule: a Short's twist must be understandable from the LAST 1-2 sentences alone, with ONE reveal.
   Say the key fact plainly ("Mom never wrote that list."), then at most one eerie closing image.
   Ambiguity is fine for the long videos, not for Shorts.
+
+## 2026-11-14 — our data (applied to story 008, Saturday compilation)
+Shorts, total views: Mom's 4 RULES Babysitting 1255 (avg view 121%), If Your Dog... DON'T Open The Door 1127,
+Fridge 3 RULES 997, Grandma 2 AM 971, 9th FLOOR 961 (43 likes), Husband Texted 583 (<1 day), Cat CEILING 519, Doorbell 12:12 483 (<1 day).
+- RULES Shorts climbed to #1 and #3 after 2-3 days (they grow slowly but keep going). Raise RULES to 2 of 5 Shorts.
+- The two-part "impossible" title keeps working on day 1 (Husband 583, Doorbell 483 in under a day). Keep it on the non-RULES Shorts.
+- Second-person warning ("If Your Dog... DON'T Open The Door") is #2 overall: worth repeating as a format soon.
+- Long videos still under 30 views. Competitors' top long videos are "3 ... Horror Stories" compilations (16-23k views/day).
+Applied today:
+1. Long: first compilation, "3 Creepy Home Alone Horror Stories | Lock Your Door Tonight" (porch light / delivery photo / password),
+   3 chapters, intro line, one CTA after story 1, "Which of the three would you survive?" after story 3.
+2. Shorts: 2 RULES (night guard mannequins, ice fishing hut), twin impostor + cat with a copied key (impossible titles),
+   experiment = imaginary friend under the porch. Every twist is stated plainly in the last 1-2 lines (viewer feedback rule).
+3. NOTE for 009: 008 ends with "Tomorrow night: a radio caller who knows exactly where you're sitting." — 009's long should open with that call.
