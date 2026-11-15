@@ -1,16 +1,81 @@
-run: 22  status: failure  commit: f058377a043ea064031366442cbb34348e8d8c45
-[storybox] tts attempt 1 failed: No audio was received. Please verify that your parameters are correct.
-[storybox] tts attempt 2 failed: No audio was received. Please verify that your parameters are correct.
-[storybox] tts attempt 3 failed: No audio was received. Please verify that your parameters are correct.
-[storybox] tts attempt 4 failed: No audio was received. Please verify that your parameters are correct.
-Traceback (most recent call last):
-  File "/home/runner/work/storybox/storybox/sleep_build.py", line 409, in <module>
-    main()
-  File "/home/runner/work/storybox/storybox/sleep_build.py", line 405, in main
-    build_short(sd, int(n.split("_")[1]) - 1)
-  File "/home/runner/work/storybox/storybox/sleep_build.py", line 345, in build_short
-    words = restore_punctuation(spec["text"], tts(spec["text"], voice, mp3, wj))
-                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/storybox/storybox/build.py", line 197, in tts
-    raise RuntimeError("tts failed")
-RuntimeError: tts failed
+run: 23  status: success  commit: b1ca988765b055f0e42c1d8baad906d72693bfc0
+[storybox] sleep: scene 24/33
+[storybox] sleep: scene 25/33
+[storybox] sleep: scene 26/33
+[storybox] sleep: scene 27/33
+[storybox] sleep: scene 28/33
+[storybox] sleep: scene 29/33
+[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (880d3cca-1473-49d9-b556-ea7abc3193a9)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] sleep: scene 30/33
+[storybox] sleep: scene 31/33
+[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (8418c75e-b96e-4f15-b087-f54be8e79cdf)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] sleep: scene 32/33
+[storybox] sleep: scene 33/33
+[storybox] sleep: mixing audio
+[storybox] sleep: done -> sleep/004-little-observatory/out/long.mp4 (120.8 min, story 30.3 min)
+channel: moonlit
+  long.mp4: 1%
+  long.mp4: 3%
+  long.mp4: 5%
+  long.mp4: 6%
+  long.mp4: 8%
+  long.mp4: 10%
+  long.mp4: 12%
+  long.mp4: 13%
+  long.mp4: 15%
+  long.mp4: 17%
+  long.mp4: 19%
+  long.mp4: 20%
+  long.mp4: 22%
+  long.mp4: 24%
+  long.mp4: 26%
+  long.mp4: 27%
+  long.mp4: 29%
+  long.mp4: 31%
+  long.mp4: 33%
+  long.mp4: 34%
+  long.mp4: 36%
+  long.mp4: 38%
+  long.mp4: 40%
+  long.mp4: 41%
+  long.mp4: 43%
+  long.mp4: 45%
+  long.mp4: 47%
+  long.mp4: 48%
+  long.mp4: 50%
+  long.mp4: 52%
+  long.mp4: 54%
+  long.mp4: 55%
+  long.mp4: 57%
+  long.mp4: 59%
+  long.mp4: 60%
+  long.mp4: 62%
+  long.mp4: 64%
+  long.mp4: 66%
+  long.mp4: 67%
+  long.mp4: 69%
+  long.mp4: 71%
+  long.mp4: 73%
+  long.mp4: 74%
+  long.mp4: 76%
+  long.mp4: 78%
+  long.mp4: 80%
+  long.mp4: 81%
+  long.mp4: 83%
+  long.mp4: 85%
+  long.mp4: 87%
+  long.mp4: 88%
+  long.mp4: 90%
+  long.mp4: 92%
+  long.mp4: 94%
+  long.mp4: 95%
+  long.mp4: 97%
+  long.mp4: 99%
+  uploaded long.mp4 -> https://youtu.be/t9UpaWKyEmU (scheduled for 2026-11-15T23:00:00Z UTC)
+  short_1.mp4: 84%
+  uploaded short_1.mp4 -> https://youtu.be/_zcohy834ag (scheduled for 2026-11-16T00:00:00Z UTC)
+  short_2.mp4: 82%
+  uploaded short_2.mp4 -> https://youtu.be/y3fGSfR3MHI (scheduled for 2026-11-16T02:00:00Z UTC)
+  short_3.mp4: 81%
+  uploaded short_3.mp4 -> https://youtu.be/PaHlHgsRlvQ (scheduled for 2026-11-16T04:00:00Z UTC)
+{"long": "t9UpaWKyEmU", "short_1": "_zcohy834ag", "short_2": "y3fGSfR3MHI", "short_3": "PaHlHgsRlvQ"}
