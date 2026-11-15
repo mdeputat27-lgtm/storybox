@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-11-14T14:18Z",
+ "collected_at": "2026-11-15T14:19Z",
  "videos": [
   {
    "video_id": "4BnvsoPCLXo",
@@ -15,17 +15,17 @@
     "suspense"
    ],
    "words": 198,
-   "views": 1255,
+   "views": 1267,
    "likes": 33,
    "comments": 2,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-12T06:00:15Z",
    "duration": "PT1M24S",
-   "estimatedMinutesWatched": 40,
-   "averageViewDuration": 101,
-   "averageViewPercentage": 120.78,
-   "subscribersGained": 0,
+   "estimatedMinutesWatched": 129,
+   "averageViewDuration": 77,
+   "averageViewPercentage": 92.58,
+   "subscribersGained": 1,
    "shares": 1
   },
   {
@@ -42,16 +42,16 @@
     "suspense"
    ],
    "words": 191,
-   "views": 1127,
+   "views": 1138,
    "likes": 27,
    "comments": 2,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-12T18:00:31Z",
    "duration": "PT1M20S",
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 0,
-   "averageViewPercentage": 0,
+   "estimatedMinutesWatched": 18,
+   "averageViewDuration": 54,
+   "averageViewPercentage": 67.52,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -69,13 +69,18 @@
     "suspense"
    ],
    "words": 209,
-   "views": 997,
+   "views": 1006,
    "likes": 12,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-13T00:00:39Z",
-   "duration": "PT1M19S"
+   "duration": "PT1M19S",
+   "estimatedMinutesWatched": 16,
+   "averageViewDuration": 44,
+   "averageViewPercentage": 56.71000000000001,
+   "subscribersGained": 0,
+   "shares": 0
   },
   {
    "video_id": "iu6eZWNsq-c",
@@ -91,13 +96,18 @@
     "suspense"
    ],
    "words": 207,
-   "views": 971,
+   "views": 981,
    "likes": 32,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-12T21:00:16Z",
-   "duration": "PT1M25S"
+   "duration": "PT1M25S",
+   "estimatedMinutesWatched": 543,
+   "averageViewDuration": 109,
+   "averageViewPercentage": 129.35,
+   "subscribersGained": 5,
+   "shares": 0
   },
   {
    "video_id": "VbHIe-kuVUw",
@@ -113,13 +123,40 @@
     "suspense"
    ],
    "words": 201,
-   "views": 961,
+   "views": 963,
    "likes": 43,
    "comments": 2,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-13T03:00:16Z",
-   "duration": "PT1M16S"
+   "duration": "PT1M16S",
+   "estimatedMinutesWatched": 279,
+   "averageViewDuration": 69,
+   "averageViewPercentage": 91.9,
+   "subscribersGained": 6,
+   "shares": 0
+  },
+  {
+   "video_id": "LDLc3FjXsgE",
+   "story": "007-forty-years-late",
+   "kind": "short",
+   "slot": "short_4",
+   "title": "Someone Rings Our Doorbell At 12:12. We Don't HAVE A Doorbell 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "Our house is a hundred years old, and it doesn't have a doorbell. Visitors knock. So the first night we heard a ding dong at exactly twelve twelve, my husband and I just looked at each other across the dark bedroom.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 206,
+   "views": 947,
+   "likes": 23,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-14T03:00:25Z",
+   "duration": "PT1M21S"
   },
   {
    "video_id": "91rkBRdTUTg",
@@ -135,8 +172,8 @@
     "suspense"
    ],
    "words": 208,
-   "views": 583,
-   "likes": 14,
+   "views": 901,
+   "likes": 16,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
@@ -157,40 +194,18 @@
     "suspense"
    ],
    "words": 209,
-   "views": 519,
+   "views": 521,
    "likes": 25,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-12T00:00:34Z",
    "duration": "PT1M27S",
-   "estimatedMinutesWatched": 137,
-   "averageViewDuration": 73,
-   "averageViewPercentage": 84.34,
-   "subscribersGained": 4,
+   "estimatedMinutesWatched": 150,
+   "averageViewDuration": 68,
+   "averageViewPercentage": 79.12,
+   "subscribersGained": 5,
    "shares": 0
-  },
-  {
-   "video_id": "LDLc3FjXsgE",
-   "story": "007-forty-years-late",
-   "kind": "short",
-   "slot": "short_4",
-   "title": "Someone Rings Our Doorbell At 12:12. We Don't HAVE A Doorbell 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "Our house is a hundred years old, and it doesn't have a doorbell. Visitors knock. So the first night we heard a ding dong at exactly twelve twelve, my husband and I just looked at each other across the dark bedroom.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 206,
-   "views": 483,
-   "likes": 14,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-14T03:00:25Z",
-   "duration": "PT1M21S"
   },
   {
    "video_id": "qLQOLToKM24",
@@ -206,13 +221,41 @@
     "suspense"
    ],
    "words": 209,
-   "views": 271,
+   "views": 284,
    "likes": 9,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-12T18:00:34Z",
-   "duration": "PT1M28S"
+   "duration": "PT1M28S",
+   "estimatedMinutesWatched": 37,
+   "averageViewDuration": 44,
+   "averageViewPercentage": 51.03,
+   "subscribersGained": 0,
+   "shares": 0
+  },
+  {
+   "video_id": "UYjNqmJtev8",
+   "story": "007-forty-years-late",
+   "kind": "short",
+   "slot": "short_5",
+   "title": "I Got A Voicemail From Myself. It Was Recorded TOMORROW 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "Last Thursday I woke up to one new voicemail. The caller ID was my own number. The time stamp said Friday, six fifteen in the evening. It was still Thursday morning. I pressed play, laughing, expecting some kind of glitc",
+   "moods": [
+    "eerie",
+    "mystery",
+    "somber",
+    "suspense"
+   ],
+   "words": 205,
+   "views": 187,
+   "likes": 4,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-14T06:00:21Z",
+   "duration": "PT1M30S"
   },
   {
    "video_id": "EJH9gqLwMlg",
@@ -235,9 +278,9 @@
    "publish_at": null,
    "published": "2026-11-11T03:00:09Z",
    "duration": "PT1M21S",
-   "estimatedMinutesWatched": 50,
-   "averageViewDuration": 50,
-   "averageViewPercentage": 62.85000000000001,
+   "estimatedMinutesWatched": 54,
+   "averageViewDuration": 51,
+   "averageViewPercentage": 63.81,
    "subscribersGained": 1,
    "shares": 0
   },
@@ -269,6 +312,50 @@
    "shares": 0
   },
   {
+   "video_id": "cjQF9ZfnJuY",
+   "story": "007-forty-years-late",
+   "kind": "short",
+   "slot": "short_3",
+   "title": "My Hamster's Wheel Spins Every Night At 3 AM. He Died Last WEEK 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "My hamster Peanut died last Tuesday. We buried him in a shoebox under the apple tree in the backyard. I cried. I left his cage on my dresser because I wasn't ready to give it away.",
+   "moods": [
+    "eerie",
+    "somber",
+    "suspense"
+   ],
+   "words": 206,
+   "views": 102,
+   "likes": 2,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-14T00:00:20Z",
+   "duration": "PT1M18S"
+  },
+  {
+   "video_id": "zZWvFeLe9uo",
+   "story": "008-home-alone-three",
+   "kind": "short",
+   "slot": "short_2",
+   "title": "My Night Guard Job Came With 3 RULES. Rule 3: Never Count The Mannequins TWICE 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "My first night as a security guard at the old department store, my boss handed me a note with three rules. One. There are twelve mannequins on the second floor. Two. If you ever count thirteen, walk out calmly. Don't run",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 181,
+   "views": 99,
+   "likes": 1,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-14T21:00:09Z",
+   "duration": "PT1M26S"
+  },
+  {
    "video_id": "r2cqX5egAUk",
    "story": "005-three-oh-seven",
    "kind": "short",
@@ -282,18 +369,40 @@
     "suspense"
    ],
    "words": 210,
-   "views": 94,
+   "views": 98,
    "likes": 10,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-12T03:00:06Z",
    "duration": "PT1M31S",
-   "estimatedMinutesWatched": 11,
-   "averageViewDuration": 87,
-   "averageViewPercentage": 96.7,
+   "estimatedMinutesWatched": 20,
+   "averageViewDuration": 86,
+   "averageViewPercentage": 95.09,
    "subscribersGained": 0,
    "shares": 0
+  },
+  {
+   "video_id": "fL2P5Wpx6g8",
+   "story": "008-home-alone-three",
+   "kind": "short",
+   "slot": "short_1",
+   "title": "My Twin Sister Called To Wish Me Happy Birthday. She Was Sitting Across From ME 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "On our thirtieth birthday, my twin sister Jess took me out to dinner. Our favorite little Italian place. Candles, cake, the whole thing. Halfway through dessert my phone rang. The screen said Jess. I looked up. Jess was ",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 207,
+   "views": 70,
+   "likes": 4,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-14T18:00:27Z",
+   "duration": "PT1M35S"
   },
   {
    "video_id": "_3bfT0EchZQ",
@@ -316,33 +425,11 @@
    "publish_at": null,
    "published": "2026-11-11T06:00:30Z",
    "duration": "PT1M27S",
-   "estimatedMinutesWatched": 28,
-   "averageViewDuration": 64,
-   "averageViewPercentage": 74.18,
+   "estimatedMinutesWatched": 31,
+   "averageViewDuration": 65,
+   "averageViewPercentage": 75.44,
    "subscribersGained": 0,
    "shares": 0
-  },
-  {
-   "video_id": "cjQF9ZfnJuY",
-   "story": "007-forty-years-late",
-   "kind": "short",
-   "slot": "short_3",
-   "title": "My Hamster's Wheel Spins Every Night At 3 AM. He Died Last WEEK 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "My hamster Peanut died last Tuesday. We buried him in a shoebox under the apple tree in the backyard. I cried. I left his cage on my dresser because I wasn't ready to give it away.",
-   "moods": [
-    "eerie",
-    "somber",
-    "suspense"
-   ],
-   "words": 206,
-   "views": 60,
-   "likes": 1,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-14T00:00:20Z",
-   "duration": "PT1M18S"
   },
   {
    "video_id": "m6PxwLZxji8",
@@ -358,18 +445,41 @@
     "suspense"
    ],
    "words": 210,
-   "views": 56,
+   "views": 57,
    "likes": 5,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-11T21:00:23Z",
    "duration": "PT1M20S",
-   "estimatedMinutesWatched": 20,
-   "averageViewDuration": 83,
-   "averageViewPercentage": 104.17,
-   "subscribersGained": 0,
+   "estimatedMinutesWatched": 28,
+   "averageViewDuration": 80,
+   "averageViewPercentage": 100.07,
+   "subscribersGained": 1,
    "shares": 0
+  },
+  {
+   "video_id": "1Fmg81PneTI",
+   "story": "007-forty-years-late",
+   "kind": "short",
+   "slot": "short_2",
+   "title": "Grandpa's Farm Had 3 RULES For Thanksgiving Night 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "Thanksgiving at Grandpa's farm came with three rules nobody ever explained. Rule one: never count the guests out loud. Rule two: if the barn light is on after dark, it isn't Grandpa. Rule three: always set one extra plat",
+   "moods": [
+    "eerie",
+    "mystery",
+    "somber",
+    "suspense"
+   ],
+   "words": 210,
+   "views": 48,
+   "likes": 1,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-13T21:00:22Z",
+   "duration": "PT1M25S"
   },
   {
    "video_id": "7AJyLmYKH8M",
@@ -385,41 +495,39 @@
     "suspense"
    ],
    "words": 200,
-   "views": 47,
+   "views": 46,
    "likes": 8,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-10T21:00:38Z",
    "duration": "PT1M21S",
-   "estimatedMinutesWatched": 24,
-   "averageViewDuration": 92,
-   "averageViewPercentage": 113.96,
+   "estimatedMinutesWatched": 29,
+   "averageViewDuration": 90,
+   "averageViewPercentage": 112.3,
    "subscribersGained": 0,
    "shares": 0
   },
   {
-   "video_id": "UYjNqmJtev8",
-   "story": "007-forty-years-late",
+   "video_id": "MWZ_oCM8aAE",
+   "story": "008-home-alone-three",
    "kind": "short",
    "slot": "short_5",
-   "title": "I Got A Voicemail From Myself. It Was Recorded TOMORROW 😨 #shorts #horror #scarystories",
+   "title": "My Daughter's Imaginary Friend Lives Under Our Porch. He Carved Her NAME 😨 #shorts #horror #scarystories",
    "thumbnail_text": null,
-   "hook": "Last Thursday I woke up to one new voicemail. The caller ID was my own number. The time stamp said Friday, six fifteen in the evening. It was still Thursday morning. I pressed play, laughing, expecting some kind of glitc",
+   "hook": "When we moved in, my daughter Rosie told me she'd made a friend. A boy named Peter who lives under the front porch. He only comes out when it's dark, she said. He's really nice. He asks a lot of questions.",
    "moods": [
     "eerie",
-    "mystery",
-    "somber",
-    "suspense"
+    "mystery"
    ],
-   "words": 205,
-   "views": 44,
+   "words": 203,
+   "views": 41,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
-   "published": "2026-11-14T06:00:21Z",
-   "duration": "PT1M30S"
+   "published": "2026-11-15T06:00:03Z",
+   "duration": "PT1M23S"
   },
   {
    "video_id": "aMXXbzIxmQI",
@@ -470,9 +578,9 @@
    "publish_at": null,
    "published": "2026-11-08T16:08:45Z",
    "duration": "PT12M17S",
-   "estimatedMinutesWatched": 50,
-   "averageViewDuration": 151,
-   "averageViewPercentage": 20.53,
+   "estimatedMinutesWatched": 52,
+   "averageViewDuration": 148,
+   "averageViewPercentage": 20.12,
    "subscribersGained": 2,
    "shares": 0
   },
@@ -497,9 +605,9 @@
    "publish_at": null,
    "published": "2026-11-10T18:00:17Z",
    "duration": "PT1M23S",
-   "estimatedMinutesWatched": 37,
-   "averageViewDuration": 315,
-   "averageViewPercentage": 380.5,
+   "estimatedMinutesWatched": 39,
+   "averageViewDuration": 234,
+   "averageViewPercentage": 282.3,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -517,12 +625,39 @@
     "suspense"
    ],
    "words": 201,
-   "views": 23,
+   "views": 26,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-13T06:00:12Z",
+   "duration": "PT1M19S",
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 6,
+   "averageViewPercentage": 8.32,
+   "subscribersGained": 0,
+   "shares": 0
+  },
+  {
+   "video_id": "nZvdc6yOV7M",
+   "story": "008-home-alone-three",
+   "kind": "short",
+   "slot": "short_3",
+   "title": "My Cat Brings Me A Gift Every Night. Last Night It Was A Key To My HOUSE 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "Every night my cat Pumpkin leaves a gift on my pillow. Hair ties. Bottle caps. Once, a sock I'd lost for a month. She finds them all in the same place. Under my bed, where she sleeps all day.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 182,
+   "views": 23,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-15T00:00:32Z",
    "duration": "PT1M19S"
   },
   {
@@ -539,16 +674,16 @@
     "suspense"
    ],
    "words": 199,
-   "views": 20,
+   "views": 21,
    "likes": 2,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-11T00:00:03Z",
    "duration": "PT1M22S",
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 7,
-   "averageViewPercentage": 9.63,
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 51,
+   "averageViewPercentage": 62.85000000000001,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -581,29 +716,6 @@
    "shares": 0
   },
   {
-   "video_id": "1Fmg81PneTI",
-   "story": "007-forty-years-late",
-   "kind": "short",
-   "slot": "short_2",
-   "title": "Grandpa's Farm Had 3 RULES For Thanksgiving Night 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "Thanksgiving at Grandpa's farm came with three rules nobody ever explained. Rule one: never count the guests out loud. Rule two: if the barn light is on after dark, it isn't Grandpa. Rule three: always set one extra plat",
-   "moods": [
-    "eerie",
-    "mystery",
-    "somber",
-    "suspense"
-   ],
-   "words": 210,
-   "views": 18,
-   "likes": 1,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-13T21:00:22Z",
-   "duration": "PT1M25S"
-  },
-  {
    "video_id": "WRv6rcIY1R0",
    "story": "003-drowned-bell",
    "kind": "short",
@@ -617,7 +729,7 @@
     "suspense"
    ],
    "words": 196,
-   "views": 14,
+   "views": 15,
    "likes": 1,
    "comments": 0,
    "privacy": "public",
@@ -652,8 +764,8 @@
    "published": "2026-11-08T16:12:33Z",
    "duration": "PT1M",
    "estimatedMinutesWatched": 1,
-   "averageViewDuration": 17,
-   "averageViewPercentage": 29.31,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 27.88,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -710,6 +822,28 @@
    "shares": 0
   },
   {
+   "video_id": "Dqu85M1hSZU",
+   "story": "008-home-alone-three",
+   "kind": "short",
+   "slot": "short_4",
+   "title": "My Ice Fishing Cabin Came With 3 RULES. Rule 3: Check The Snow For FOOTPRINTS 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "The rental hut on the frozen lake came with three rules taped to the door. One. Don't fish after midnight. Two. If something knocks from under the ice, cover the hole and don't look down.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 195,
+   "views": 8,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-15T03:00:23Z",
+   "duration": "PT1M19S"
+  },
+  {
    "video_id": "O1EktpWAYuo",
    "story": "002-channel-nine",
    "kind": "short",
@@ -761,6 +895,29 @@
    "averageViewPercentage": 58.879999999999995,
    "subscribersGained": 0,
    "shares": 0
+  },
+  {
+   "video_id": "Pb5Vw9IzkiE",
+   "story": "007-forty-years-late",
+   "kind": "long",
+   "slot": "long",
+   "title": "THE LETTER THAT CAME FORTY YEARS LATE | A Small Town Horror Story",
+   "thumbnail_text": "SHE SPELLED IT WRONG",
+   "hook": "The letter was postmarked October 1986, and it arrived at my door forty years too late. It was addressed to my mother, in a child's round handwriting, and the first line said: Please don't let her read this. My mother ha",
+   "moods": [
+    "eerie",
+    "mystery",
+    "somber",
+    "suspense"
+   ],
+   "words": 1626,
+   "views": 3,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-14T01:00:12Z",
+   "duration": "PT11M21S"
   },
   {
    "video_id": "f7U8POPdZgM",
@@ -816,29 +973,6 @@
    "averageViewPercentage": 2.8,
    "subscribersGained": 0,
    "shares": 0
-  },
-  {
-   "video_id": "Pb5Vw9IzkiE",
-   "story": "007-forty-years-late",
-   "kind": "long",
-   "slot": "long",
-   "title": "THE LETTER THAT CAME FORTY YEARS LATE | A Small Town Horror Story",
-   "thumbnail_text": "SHE SPELLED IT WRONG",
-   "hook": "The letter was postmarked October 1986, and it arrived at my door forty years too late. It was addressed to my mother, in a child's round handwriting, and the first line said: Please don't let her read this. My mother ha",
-   "moods": [
-    "eerie",
-    "mystery",
-    "somber",
-    "suspense"
-   ],
-   "words": 1626,
-   "views": 2,
-   "likes": 0,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-14T01:00:12Z",
-   "duration": "PT11M21S"
   },
   {
    "video_id": "TQWeMcW4wx4",
@@ -916,12 +1050,7 @@
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-11T01:00:18Z",
-   "duration": "PT12M3S",
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 0,
-   "averageViewPercentage": 0,
-   "subscribersGained": 0,
-   "shares": 0
+   "duration": "PT12M3S"
   },
   {
    "video_id": "OGav3Xiuj4w",
@@ -972,7 +1101,35 @@
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-13T01:00:27Z",
-   "duration": "PT11M56S"
+   "duration": "PT11M56S",
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 1.45,
+   "subscribersGained": 0,
+   "shares": 0
+  },
+  {
+   "video_id": "QD3hethcBUs",
+   "story": "008-home-alone-three",
+   "kind": "long",
+   "slot": "long",
+   "title": "3 Creepy Home Alone Horror Stories | Lock Your Door Tonight",
+   "thumbnail_text": "WHO'S AT THE DOOR?",
+   "hook": "Three stories tonight. The last one still keeps me up. The first one happened to me in October of 1999, the night my porch light went out and something knocked on my door with my father's voice. I was sixteen, and for th",
+   "moods": [
+    "eerie",
+    "mystery",
+    "somber",
+    "suspense"
+   ],
+   "words": 3972,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-15T01:00:26Z",
+   "duration": "PT27M57S"
   }
  ]
 }
