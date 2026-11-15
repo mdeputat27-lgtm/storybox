@@ -1,0 +1,614 @@
+{
+  "title": "THE CALLER ON LINE FOUR | A Late Night Radio Horror Story",
+  "description": "The caller on line four knew exactly where you were sitting while you listened. She knew your name. And she always told you the same thing: there's someone standing behind you. Turn around.\n\nWould you have turned around in that shed? Tell me in the comments, and share the strangest call you've ever received late at night.\n\n🔔 Subscribe to StoryBox for a new story every night.\n\n#horrorstory #scarystories #latenight #radio #storytime",
+  "tags": [
+    "horror story",
+    "scary stories",
+    "late night radio horror",
+    "radio horror story",
+    "creepy caller",
+    "don't turn around",
+    "small town horror",
+    "storytime",
+    "audio story",
+    "StoryBox"
+  ],
+  "thumbnail_text": "DON'T TURN AROUND",
+  "thumbnail_image": "a very tall faceless hooded figure with glowing pale eyes bending down on the right side of frame, holding an old black telephone receiver out toward the viewer, a red blinking radio tower behind it, pitch black misty left side, horror movie poster, dramatic red rim light, ultra detailed",
+  "style": "dark cinematic horror film still, 1990s small town nebraska, prairie at night, moody low-key lighting, muted cold desaturated colors, 35mm film photography, highly detailed, no text",
+  "scenes": [
+    {
+      "chapter": "Part 1: Line Four",
+      "text": "The caller on line four knew exactly where you were sitting while you listened. She knew the color of your chair. She knew which lamp was on. She knew your name. And she always told you the same thing. There's someone standing behind you. Turn around. I took her calls for eleven nights in the autumn of 1997, on a little AM station in Nebraska. Seven people turned around. Nobody ever found any of them. And last week, after twenty seven years, she called again.",
+      "image": "an old radio studio telephone console at night with a row of plastic line buttons, the fourth button glowing red, a microphone in the foreground, warm amber light",
+      "mood": "eerie",
+      "shot": "close-up",
+      "sfx": [
+        {
+          "name": "phone",
+          "at": "line four",
+          "vol": 0.3,
+          "len": 3
+        }
+      ]
+    },
+    {
+      "text": "My name is Danny Reyes. Back then I hosted the overnight show on a small station in Harlan Falls, a farm town of six thousand people on a flat black prairie. Midnight to five. Old country records, weather for the truckers, and phone calls from insomniacs and night-shift nurses and lonely farmers. My producer was a college girl named Tess, who screened the calls through the glass. The station sat at the edge of town. Its transmitter tower stood on Hollow Hill, two miles away, blinking red all night over the fields.",
+      "image": "a small brick radio station building at the edge of a prairie town at night, a tall transmitter tower blinking red on a distant hill, empty fields under stars",
+      "mood": "mystery",
+      "shot": "wide",
+      "ambience": "wind"
+    },
+    {
+      "text": "The first call came on a Tuesday, a little after two. Line four lit up. Tess shook her head at me through the glass. She hadn't screened it. I took it anyway. A woman's voice, calm and pleasant, like a librarian. I'd like to say hello to the man in the green armchair on Cedar Lane. Hello, Walter. Walter, there's someone standing behind your chair. Turn around. Then she hung up. If you're still here with the lights off, subscribe. There's a new story every night.",
+      "image": "a producer's booth seen through studio glass at night, a young woman's silhouette shaking her head, headphones around her neck, the red ON AIR light glowing",
+      "mood": "suspense",
+      "shot": "pov",
+      "sfx": [
+        {
+          "name": "whisper",
+          "at": "Turn around",
+          "vol": 0.35,
+          "len": 3
+        }
+      ]
+    },
+    {
+      "text": "I made a joke about it on air. Something about prank callers and Halloween week. The other lines lit up with people laughing, and I played a Patsy Cline record and forgot about it. The next morning the sheriff's car was parked outside the station. Walter Briggs, seventy one, of Cedar Lane, had not shown up for breakfast at the diner, the first time in nine years. His radio was still on, tuned to us. His green armchair was empty. And his slippers sat neatly in front of it, turned around, facing the wall.",
+      "image": "an empty green armchair in a dim farmhouse living room, an old radio glowing on a side table, a pair of slippers on the rug turned to face the wall, grey morning light",
+      "mood": "somber",
+      "shot": "wide"
+    },
+    {
+      "text": "The next night I sat in the studio with my stomach in a knot. At two fifteen, line four lit up. Tess stared at me. I picked it up. The same calm voice. Hello to the lady ironing in the blue kitchen on Mill Road. Hello, Linda. That's a lovely shirt. Linda, there's someone standing behind you. Turn around. I shouted into the microphone, Linda, don't! Don't turn around! But the line was already dead. And in the morning, Linda Carr was gone. Her iron was still on. It had burned straight through the shirt.",
+      "image": "an iron standing face down on a white shirt on an ironing board in an empty blue kitchen, a thin curl of smoke rising, a small radio on the counter",
+      "mood": "suspense",
+      "shot": "close-up",
+      "sfx": [
+        {
+          "name": "heartbeat",
+          "at": "Linda, don't",
+          "vol": 0.35,
+          "len": 5
+        }
+      ]
+    },
+    {
+      "chapter": "Part 2: 1979",
+      "text": "Sheriff Hale had the phone company trace line four. A man in a grey suit came out from Omaha and spent a whole afternoon in our basement, among the wires. When he came upstairs he looked tired and confused. Line four wasn't connected to any outside line, he said. It was an old internal circuit. It ran from our studio up to the transmitter shed on Hollow Hill. And it had been cut, at both ends, in 1979. I asked him how somebody could call us on a line that didn't exist. He didn't have an answer.",
+      "image": "a cramped station basement full of old telephone wires and junction boxes, a flashlight beam on a cut cable end hanging loose, dust in the air",
+      "mood": "mystery",
+      "shot": "close-up"
+    },
+    {
+      "text": "That night Tess found the old logbooks in a filing cabinet. 1979. The overnight host back then was a man named Ray Coburn. In his neat handwriting, night after night, eleven nights in a row, the same short entry. Two a.m. Lady on four. Then a name, and a street. On the twelfth night, the entries stopped. Ray Coburn walked out of the studio during a record and was never seen again. Under the last entry, he had written one line, pressing so hard the pen tore the paper. She says the trick is not to turn around. Nobody listens.",
+      "image": "an old open station logbook on a desk under a lamp, columns of neat handwritten entries, one line at the bottom pressed so hard the paper is torn",
+      "mood": "eerie",
+      "shot": "close-up",
+      "sfx": [
+        {
+          "name": "drone",
+          "at": "Nobody listens",
+          "vol": 0.3,
+          "len": 6
+        }
+      ]
+    },
+    {
+      "text": "So I told them. At midnight I opened the show by saying it plainly. If anyone ever tells you there's someone behind you, do not turn around. Close your eyes. Sit still. Wait for morning. The station manager wanted to fire me. Half the town thought I was crazy. But the calls kept coming. Every night at two, line four. A man in a recliner on Fifth Street. A teenage girl doing homework at her desk on Orchard Road. Some of them listened to me. Some of them didn't. By the eighth night, five people were gone.",
+      "image": "a radio host's hands gripping the edge of a mixing desk in front of a microphone, the line four button glowing red, a cold cup of coffee, dim studio light",
+      "mood": "suspense",
+      "shot": "close-up",
+      "sfx": [
+        {
+          "name": "phone",
+          "at": "line four",
+          "vol": 0.3,
+          "len": 3
+        }
+      ]
+    },
+    {
+      "text": "The ones who listened called the station afterwards, shaking. They all described the same thing. A breath on the back of the neck, slow and cold. A hand, resting very lightly on the shoulder. And a voice, right behind them, speaking softly in the voice of someone they loved. An old woman, Mrs. Petrakis, told me she didn't turn. But she saw it, in the dark glass of her kitchen window. It was tall. Taller than her ceiling should have allowed. And it was wearing her late husband's face, smiling at her.",
+      "image": "an old woman's silhouette sitting rigidly at a kitchen table at night, the black window in front of her reflecting a very tall pale shape standing behind her",
+      "mood": "eerie",
+      "shot": "wide",
+      "sfx": [
+        {
+          "name": "whisper",
+          "at": "speaking softly",
+          "vol": 0.35,
+          "len": 4
+        }
+      ]
+    },
+    {
+      "text": "On the tenth night, when line four lit up, I didn't let her talk first. I asked her who she was. There was a long pause. Then she laughed, softly. I'm the one who listens, Danny. Every night, from the hill. I can see every lit window in Harlan Falls from up here. Every radio. Every chair with its back to the room. Then she said, Tomorrow I'll call about you. And she hung up. Tess was crying in the booth. I sat there, in the red light, and I made the stupidest decision of my life.",
+      "image": "a view through a studio window at night toward a dark hill with a blinking red tower light, the reflection of a man sitting at a microphone in the glass",
+      "mood": "suspense",
+      "shot": "pov"
+    },
+    {
+      "chapter": "Part 3: Hollow Hill",
+      "text": "On the eleventh night, Tess hosted the show, and I drove up to Hollow Hill. If the calls came from the transmitter shed, I was going to be standing in it. I had a flashlight, a tire iron and a portable radio on the seat beside me, tuned to our station, so I could hear Tess. The dirt road wound up through the fields. The red light on the tower blinked over me, slow as a heartbeat. At the top, the town lay spread out below, every lit window in Harlan Falls, like coals in a fire.",
+      "image": "a pickup truck's headlights on a dirt road climbing a dark hill toward a tall transmitter tower with a red light, the lights of a small town spread across the plain below",
+      "mood": "suspense",
+      "shot": "wide",
+      "sfx": [
+        {
+          "name": "car",
+          "at": "I drove up to Hollow Hill",
+          "vol": 0.3,
+          "len": 6
+        }
+      ]
+    },
+    {
+      "text": "The shed was a concrete box at the foot of the tower. The padlock had rusted open. Inside, everything was furred with dust. Old equipment. A metal desk. On the desk, an old black telephone. And in front of the desk, a wooden chair, facing a little square window that looked down over the whole town. The dust was thick on everything in that shed. Except on the chair. And on the telephone receiver. Those were clean, as if someone sat there every night.",
+      "image": "inside a dusty concrete transmitter shed lit by a flashlight beam, an old black telephone on a metal desk, a clean wooden chair facing a small window overlooking distant town lights",
+      "mood": "eerie",
+      "shot": "wide",
+      "sfx": [
+        {
+          "name": "door_creak",
+          "at": "The padlock had rusted open",
+          "vol": 0.35,
+          "len": 3
+        }
+      ]
+    },
+    {
+      "text": "On the portable radio, I heard Tess say, Line four. Her voice was shaking. Then that calm, pleasant voice came out of the speaker, filling the little shed. I'd like to say hello to the man in the transmitter shed on Hollow Hill. Hello, Danny. I stared at the black phone on the desk. The receiver sat in its cradle. Nobody was holding it. There was nobody in that shed but me. And the voice said, gently, Danny, there's someone standing right behind you. Turn around.",
+      "image": "a small portable radio on a dusty shelf glowing faintly in a dark shed, an old black telephone on the desk beside it with its receiver resting in the cradle",
+      "mood": "eerie",
+      "shot": "close-up",
+      "sfx": [
+        {
+          "name": "whisper",
+          "at": "Hello, Danny",
+          "vol": 0.35,
+          "len": 3
+        },
+        {
+          "name": "heartbeat",
+          "at": "Turn around",
+          "vol": 0.4,
+          "len": 5
+        }
+      ]
+    },
+    {
+      "text": "I felt it. Breath, on the back of my neck. Slow and cold. Then a hand settled on my shoulder, so lightly it could have been a moth. In the little window in front of me, against the lights of the town, I could see my own reflection. And behind it, bending down under the low ceiling, something very tall. Its face kept changing. Walter Briggs. Linda Carr. A teenage girl. My own mother. Turn around, sweetheart, it said, in my mother's voice. I shut my eyes.",
+      "image": "a small dark window showing the distant lights of a town and a faint reflection of a man's shoulder, a long pale hand resting on it from behind",
+      "mood": "eerie",
+      "shot": "close-up",
+      "sfx": [
+        {
+          "name": "drone",
+          "at": "I shut my eyes",
+          "vol": 0.35,
+          "len": 7
+        }
+      ]
+    },
+    {
+      "text": "The door was behind me. Behind it. So I did the only thing I could. I walked backwards. Eyes shut, arms out, one slow step at a time, straight toward it. I felt it move aside for me, like a curtain. It whispered all the way, in every voice I'd ever loved. Turn around, Danny. Turn around. My heel hit the door frame. I stumbled out into the cold, found the truck by touch, and drove down that hill with my eyes on the road and my rearview mirror torn off and thrown in the ditch.",
+      "image": "a pickup truck speeding down a dark dirt road at night, headlights cutting through dust, a torn-off rearview mirror lying in a roadside ditch",
+      "mood": "suspense",
+      "shot": "wide",
+      "sfx": [
+        {
+          "name": "whisper",
+          "at": "Turn around, Danny",
+          "vol": 0.4,
+          "len": 4
+        },
+        {
+          "name": "car",
+          "at": "drove down that hill",
+          "vol": 0.3,
+          "len": 6
+        }
+      ]
+    },
+    {
+      "text": "I quit the next day. The station tore down the shed that winter and poured concrete over the floor. Line four never lit up again. Seven people in Harlan Falls had turned around, and none of them was ever found. I moved two hundred miles away. I got married. I got old. And for twenty seven years I have lived by one rule. I never sit with my back to an open room. I sit against walls. I don't keep mirrors where I can see behind me. My wife thought it was a quirk. It isn't.",
+      "image": "a quiet kitchen in an old house at dusk, a single wooden chair pushed tight against a bare wall facing the room, no mirrors, a small radio on the counter",
+      "mood": "somber",
+      "shot": "wide"
+    },
+    {
+      "text": "I still listen to the overnight show from Harlan Falls, on the internet now. Old habit. Last Thursday, at two in the morning, I was sitting at my kitchen table with my back against the wall, listening to a young host I've never met. I heard him say, We've got a call on line four. Then I heard her. The same calm voice. I'd like to say hello to the man in the yellow kitchen on Birch Street. Hello, Danny. It's been a long time. I've been standing behind you since 1997. Aren't you tired?",
+      "image": "a laptop glowing on a kitchen table at night playing a radio stream, an old man's hands flat on the table, a yellow kitchen wall close behind his chair",
+      "mood": "eerie",
+      "shot": "close-up",
+      "ambience": "clock",
+      "sfx": [
+        {
+          "name": "phone",
+          "at": "line four",
+          "vol": 0.3,
+          "len": 3
+        }
+      ]
+    },
+    {
+      "text": "I'm still sitting at that table as I tell you this. My back is against the wall. The wall is cold. It's never cold. And I can hear something, very softly, inside it, breathing. Would you have turned around in that shed? Tell me in the comments. If this one got to you, a like helps more people find it. Tomorrow night: a house where every clock stops at the same minute, and the family who learned what happens at that minute.",
+      "image": "a close view of a yellow painted kitchen wall at night with faint frost spreading across it, a chair back pressed against it, deep shadows",
+      "mood": "eerie",
+      "shot": "close-up",
+      "sfx": [
+        {
+          "name": "drone",
+          "at": "breathing",
+          "vol": 0.4,
+          "len": 7
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "My Brother Waved At Me From His Bedroom Window. He Was Sitting Next To ME 😨 #shorts #horror #scarystories",
+      "description": "Would you have waved back? 👇\n\nMy little brother waved at me from his window. He was sitting right next to me in the car.\n\nFull stories on StoryBox 🎧\n\n#shorts #horrorstory #scarystories #creepy",
+      "tags": [
+        "shorts",
+        "horror",
+        "scary stories",
+        "creepy",
+        "horror shorts",
+        "StoryBox",
+        "brother",
+        "family",
+        "impostor"
+      ],
+      "style": "dark cinematic horror film still, vertical composition, suburban driveway at dusk seen from a car, moody low-key lighting, muted colors, 35mm film photography, highly detailed, no text",
+      "tiktok_caption": "My little brother waved at me from his bedroom window. He was sitting next to me in the car.\nWould you wave back?\n#horrortok #scarystories #creepy #storytime #fyp #siblings",
+      "tiktok_cover_text": "HE WAS NEXT TO ME",
+      "scenes": [
+        {
+          "text": "Mom pulled into the driveway after soccer practice. It was already dark. My little brother Leo was sitting next to me in the back seat, kicking his muddy cleats against the door, complaining that he was starving and that I'd hogged the window seat the whole way home.",
+          "image": "a car's headlights pulling into a suburban driveway at dusk, a two storey house ahead with dark windows",
+          "mood": "mystery",
+          "shot": "pov",
+          "sfx": [
+            {
+              "name": "car",
+              "at": "Mom pulled into the driveway",
+              "vol": 0.3,
+              "len": 4
+            }
+          ]
+        },
+        {
+          "text": "I looked up at the house. Leo's bedroom light was on. And standing in his window, in his dinosaur pajamas, was Leo. Smiling. Waving at me. Slowly. Back and forth.",
+          "image": "a lit upstairs bedroom window of a dark house at night, a small child's silhouette standing in it with one hand raised",
+          "mood": "eerie",
+          "shot": "wide"
+        },
+        {
+          "text": "I turned my head. Leo was still right beside me, muddy and grumpy, playing with his seatbelt. I looked back up. The boy in the window was still waving. His smile was much too wide, and he never once blinked.",
+          "image": "a boy's muddy soccer cleats and a car seatbelt in the dim back seat of a car, dashboard glow",
+          "mood": "suspense",
+          "shot": "close-up",
+          "sfx": [
+            {
+              "name": "heartbeat",
+              "at": "still waving",
+              "vol": 0.35,
+              "len": 5
+            }
+          ]
+        },
+        {
+          "text": "Mom saw my face and followed my eyes up to the window. She went completely white. She didn't say a word. She locked all the doors, put the car in reverse, and drove us straight to Grandma's house.",
+          "image": "a woman's hand slamming down a car door lock button, the dark house blurred through the windshield, red tail light glow",
+          "mood": "suspense",
+          "shot": "close-up"
+        },
+        {
+          "text": "At Grandma's, I asked her what that was. Mom held Leo very tight. Then she said, quietly: That's the third time this month. Whatever you do, don't ever wave back.",
+          "image": "a woman hugging a small boy tightly on a couch in a dim living room, her face hidden in his hair, lamp light",
+          "mood": "eerie",
+          "shot": "medium",
+          "sfx": [
+            {
+              "name": "whisper",
+              "at": "don't ever wave back",
+              "vol": 0.4,
+              "len": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "My Night Job At The Library Came With 3 RULES. Rule 2: Don't SHUSH Anyone After Midnight 😨 #shorts #horror #scarystories",
+      "description": "Would you have shushed them? 👇\n\nThree rules for the night shift at an old library. The second one sounded like a joke.\n\nFull stories on StoryBox 🎧\n\n#shorts #horrorstory #scarystories #creepy",
+      "tags": [
+        "shorts",
+        "horror",
+        "scary stories",
+        "creepy",
+        "horror shorts",
+        "StoryBox",
+        "rules",
+        "library",
+        "night shift"
+      ],
+      "style": "dark cinematic horror film still, vertical composition, old library with tall dark bookshelves at night, green desk lamps, moody low-key lighting, muted colors, 35mm film photography, highly detailed, no text",
+      "tiktok_caption": "My night job at the library came with 3 rules. Rule 2: never shush the whispering after midnight.\nWould you have broken it?\n#horrortok #scarystories #creepy #storytime #fyp #booktok",
+      "tiktok_cover_text": "IT HAD MY NAME",
+      "scenes": [
+        {
+          "text": "My night job at the old city library came with three rules. One. Lock the doors at ten. Two. After midnight, if you hear whispering in the stacks, don't shush it. Three. If someone asks for a book with your name, say it's checked out.",
+          "image": "a handwritten list of three rules taped beside an old library front desk, a green desk lamp, a ring of keys",
+          "mood": "mystery",
+          "shot": "close-up",
+          "ambience": "clock"
+        },
+        {
+          "text": "At ten I locked every door. The building was empty. At one in the morning, I heard it. Whispering, somewhere deep in the dark shelves. Dozens of voices, very soft, like pages turning. I bit my lip. I didn't shush them.",
+          "image": "long dark aisles of tall library shelves at night, a single green lamp glowing far away, deep shadow between the books",
+          "mood": "eerie",
+          "shot": "wide",
+          "sfx": [
+            {
+              "name": "whisper",
+              "at": "Whispering",
+              "vol": 0.35,
+              "len": 5
+            }
+          ]
+        },
+        {
+          "text": "At two, a man in a grey coat was standing at my desk. All the doors were still locked. He smiled and asked, very politely, if I had a book called Emily Carter. That's my name.",
+          "image": "a man's grey coat sleeve and hand resting on an old wooden library desk under a green lamp, his face out of frame",
+          "mood": "suspense",
+          "shot": "close-up",
+          "sfx": [
+            {
+              "name": "heartbeat",
+              "at": "That's my name",
+              "vol": 0.35,
+              "len": 5
+            }
+          ]
+        },
+        {
+          "text": "My mouth went dry. It's checked out, I said. He nodded, as if he'd expected that, and walked back into the stacks. The whispering stopped. I didn't move from my chair until the sun came up.",
+          "image": "a dark aisle between library shelves at night, a grey coat disappearing into the shadows at the far end",
+          "mood": "suspense",
+          "shot": "pov"
+        },
+        {
+          "text": "In the morning, on the returns cart, there was a new book. My name was printed on the spine. Inside was my whole life, page after page. And the last page said: Tonight she shushes them.",
+          "image": "a single new book lying on a wooden library returns cart in grey morning light, a woman's name on the spine",
+          "mood": "eerie",
+          "shot": "close-up",
+          "sfx": [
+            {
+              "name": "drone",
+              "at": "Tonight she shushes them",
+              "vol": 0.35,
+              "len": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "I Took A Job As A Lighthouse Keeper. Rule 1: The Light Must Never Face The LAND 😨 #shorts #horror #scarystories",
+      "description": "Would you have looked? 👇\n\nThe old keeper left me three rules. I broke the first one by accident.\n\nFull stories on StoryBox 🎧\n\n#shorts #horrorstory #scarystories #creepy",
+      "tags": [
+        "shorts",
+        "horror",
+        "scary stories",
+        "creepy",
+        "horror shorts",
+        "StoryBox",
+        "rules",
+        "lighthouse",
+        "sea"
+      ],
+      "style": "dark cinematic horror film still, vertical composition, old stone lighthouse on a cliff at night, sweeping beam, moody low-key lighting, muted colors, 35mm film photography, highly detailed, no text",
+      "tiktok_caption": "I took a job as a lighthouse keeper. Rule 1: the light must never face the land. One night it did.\nWould you have looked?\n#horrortok #scarystories #creepy #storytime #fyp #lighthouse",
+      "tiktok_cover_text": "THEY CAME UP",
+      "scenes": [
+        {
+          "text": "The old keeper left me three rules taped inside the lamp room. One. The light must never face the land. Two. If you hear knocking at the bottom door, it's the wind. Three. Never count the steps on your way down.",
+          "image": "a handwritten note taped to the brass frame inside a lighthouse lamp room, the great lens glowing behind it",
+          "mood": "mystery",
+          "shot": "close-up",
+          "ambience": "wind"
+        },
+        {
+          "text": "For a month, it was easy. The beam swept the black sea, round and round, all night long. Then, one stormy night at three, the motor jammed. The great light stopped. It was pointing straight back at the land.",
+          "image": "a lighthouse beam frozen in place, cutting across a dark rocky cliff top in heavy rain at night",
+          "mood": "suspense",
+          "shot": "wide",
+          "ambience": "rain"
+        },
+        {
+          "text": "The cliffs were full of people. Hundreds of them, standing perfectly still in the rain, in old fashioned clothes, soaking wet, all facing the lighthouse. As if they'd walked up out of the sea and been waiting there for years.",
+          "image": "a crowd of motionless silhouettes standing on a rainy cliff top at night, lit from the front by a harsh white beam, all facing the camera",
+          "mood": "eerie",
+          "shot": "wide",
+          "sfx": [
+            {
+              "name": "heartbeat",
+              "at": "The cliffs were full of people",
+              "vol": 0.35,
+              "len": 5
+            }
+          ]
+        },
+        {
+          "text": "I hit the motor with a wrench until it caught. The light swung back out to sea. And in the last second before it turned, every one of them took one step closer. I stayed in the lamp room until dawn.",
+          "image": "a man's hand gripping a heavy wrench against an old lighthouse motor, sparks, brass gears, storm light",
+          "mood": "suspense",
+          "shot": "close-up",
+          "sfx": [
+            {
+              "name": "impact",
+              "at": "I hit the motor with a wrench",
+              "vol": 0.4,
+              "len": 2
+            }
+          ]
+        },
+        {
+          "text": "In the morning, there were wet footprints on the stone steps of the tower. Hundreds of them, all going up. They stopped right outside the lamp room door, where I was sitting.",
+          "image": "wet bare footprints climbing a spiral stone lighthouse staircase in grey morning light, ending at a closed iron door",
+          "mood": "eerie",
+          "shot": "pov",
+          "sfx": [
+            {
+              "name": "drone",
+              "at": "They stopped right outside",
+              "vol": 0.35,
+              "len": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "If You Wake Up And Your Bedroom Door Is Open... DON'T Close It 😨 #shorts #horror #scarystories",
+      "description": "Do you sleep with your door open or closed? 👇\n\nIf it's open and you didn't open it, leave it. Here's why.\n\nFull stories on StoryBox 🎧\n\n#shorts #horrorstory #scarystories #creepy",
+      "tags": [
+        "shorts",
+        "horror",
+        "scary stories",
+        "creepy",
+        "horror shorts",
+        "StoryBox",
+        "bedroom",
+        "night",
+        "warning"
+      ],
+      "style": "dark cinematic horror film still, vertical composition, dark bedroom at night, a doorway to a black hallway, moody low-key lighting, muted colors, 35mm film photography, highly detailed, no text",
+      "tiktok_caption": "If you wake up and your bedroom door is open... don't close it.\nDo you sleep with your door open or closed?\n#horrortok #scarystories #creepy #storytime #fyp #nighttime",
+      "tiktok_cover_text": "LEAVE IT OPEN",
+      "scenes": [
+        {
+          "text": "If you always close your bedroom door before you sleep, and you wake up at three in the morning and it's open, don't close it. I know you want to. Don't. Not even if you're cold. Not even if the hallway light bothers you.",
+          "image": "a bedroom door standing half open onto a pitch black hallway, seen from a bed at night, faint moonlight on the floor",
+          "mood": "mystery",
+          "shot": "pov",
+          "ambience": "clock"
+        },
+        {
+          "text": "Because a door you didn't open means something came in to look at you. Most of the time, it has already left. If the door is open, the way out is open. It will just go.",
+          "image": "the dark gap of an open bedroom doorway, a faint shadow on the hallway floor beyond, cold blue light",
+          "mood": "eerie",
+          "shot": "wide"
+        },
+        {
+          "text": "But if you get up and close it, you close it in. That's what my grandmother told me when I was seven. I thought she was just trying to scare me into keeping my door open, so she could hear me if I had a nightmare. I believed her for years.",
+          "image": "an old woman's wrinkled hand resting on a child's blanket in a dim bedroom, a nightlight glowing",
+          "mood": "somber",
+          "shot": "close-up"
+        },
+        {
+          "text": "Last night I woke up at three. My door was open. I'm thirty two years old. I didn't believe in my grandmother's stories anymore. I rolled my eyes, got out of bed, walked across the cold floor, and shut it.",
+          "image": "bare feet on a cold wooden bedroom floor at night, a hand pushing a bedroom door closed, the latch clicking",
+          "mood": "suspense",
+          "shot": "close-up",
+          "sfx": [
+            {
+              "name": "door_creak",
+              "at": "shut it",
+              "vol": 0.35,
+              "len": 3
+            }
+          ]
+        },
+        {
+          "text": "The latch clicked. And from the dark corner behind where the door had been standing open, very close to me, somebody whispered: Thank you.",
+          "image": "a pitch black corner of a bedroom beside a closed door, the faint outline of a tall shape standing very still in the shadow",
+          "mood": "eerie",
+          "shot": "pov",
+          "sfx": [
+            {
+              "name": "whisper",
+              "at": "Thank you",
+              "vol": 0.4,
+              "len": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "My Cat Waits By The Front Door At 6 PM Every Day. I Get Home At 8 😨 #shorts #horror #scarystories",
+      "description": "Who do you think it was? 👇\n\nMy cat sits by the door at six every evening. I don't get home until eight.\n\nFull stories on StoryBox 🎧\n\n#shorts #horrorstory #scarystories #creepy",
+      "tags": [
+        "shorts",
+        "horror",
+        "scary stories",
+        "creepy",
+        "horror shorts",
+        "StoryBox",
+        "cat",
+        "pets",
+        "apartment"
+      ],
+      "style": "dark cinematic horror film still, vertical composition, small apartment hallway at dusk, warm lamp light, moody low-key lighting, muted colors, 35mm film photography, highly detailed, no text",
+      "tiktok_caption": "My cat waits by the front door at 6 PM every day. I don't get home until 8.\nWho do you think it was?\n#horrortok #scarystories #creepy #storytime #fyp #cattok",
+      "tiktok_cover_text": "WHO HAS MY KEY?",
+      "scenes": [
+        {
+          "text": "My neighbor told me something funny. Every evening at six, my cat Biscuit sits by my front door and meows, like she's greeting someone. I live alone. I don't get home from work until eight.",
+          "image": "a grey cat sitting patiently facing a closed apartment front door at dusk, a doormat, warm hallway light",
+          "mood": "mystery",
+          "shot": "close-up"
+        },
+        {
+          "text": "I thought it was cute. Cats know routines, right? But I bought a little camera anyway, and pointed it at the front door. Just to see what she does all day while I'm stuck in meetings.",
+          "image": "a small security camera on a bookshelf pointed at an apartment front door, its tiny light glowing",
+          "mood": "mystery",
+          "shot": "close-up"
+        },
+        {
+          "text": "At my desk the next day, I opened the app at six. Biscuit ran to the door. And the door opened. Someone walked in, using a key, and knelt down to pet her. Biscuit purred.",
+          "image": "a grainy security camera view of an apartment hallway, the front door open, a dark figure kneeling to pet a grey cat",
+          "mood": "eerie",
+          "shot": "pov",
+          "sfx": [
+            {
+              "name": "heartbeat",
+              "at": "the door opened",
+              "vol": 0.35,
+              "len": 5
+            }
+          ]
+        },
+        {
+          "text": "I couldn't see their face. They hung their coat on my hook. They made tea in my kitchen. They sat on my couch with my cat in their lap, and watched my TV, for two hours.",
+          "image": "a grainy camera view of a dim living room, a figure sitting on a couch with a cat in its lap, the television glow on the wall",
+          "mood": "suspense",
+          "shot": "wide"
+        },
+        {
+          "text": "At seven fifty eight, they washed their mug, put on their coat, and left. Two minutes later, on the camera, I watched myself walk in. And Biscuit didn't even look up. She was used to both of us by now.",
+          "image": "a grainy camera view of an apartment front door opening, a woman walking in with shopping bags, a grey cat asleep on the couch",
+          "mood": "eerie",
+          "shot": "wide",
+          "sfx": [
+            {
+              "name": "drone",
+              "at": "I watched myself walk in",
+              "vol": 0.35,
+              "len": 6
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "publish": {
+    "privacy": "scheduled",
+    "attempt": 1
+  }
+}

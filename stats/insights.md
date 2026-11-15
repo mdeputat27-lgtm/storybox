@@ -113,3 +113,15 @@ Applied today:
 2. Shorts: 2 RULES (night guard mannequins, ice fishing hut), twin impostor + cat with a copied key (impossible titles),
    experiment = imaginary friend under the porch. Every twist is stated plainly in the last 1-2 lines (viewer feedback rule).
 3. NOTE for 009: 008 ends with "Tomorrow night: a radio caller who knows exactly where you're sitting." — 009's long should open with that call.
+
+## 2026-11-15 — our data (applied to story 009)
+Shorts, total views: Mom's 4 RULES 1267, Dog DON'T Open The Door 1138, Fridge RULES 1006, Grandma 2 AM 981, 9th FLOOR 963,
+Doorbell 12:12 947 (2 days, from 483), Husband Texted 901 (2 days, from 583). 008 Shorts are only hours old (Mannequins 99, Twin 70).
+- The impossible two-part titles nearly doubled on day 2 (Doorbell 483->947, Husband 583->901): this pattern is our most reliable.
+- Top 7 Shorts are all "home at night" with a family member, pet or rule list. Far-away settings (submarine, Mars, bog) stay under 30.
+- The compilation long video went live at 03:00 today: judge it after 48 h, compared with the 18-28 views of earlier long videos.
+Applied today:
+1. Long: "THE CALLER ON LINE FOUR" (opens with the call promised in 008's tease), simple repeated rule "don't turn around", 3 parts.
+2. Shorts: 2 RULES (night library, lighthouse), 2 impossible titles (brother in the window, cat waits at 6 PM),
+   second-person warning format again ("If You Wake Up And Your Bedroom Door Is Open... DON'T Close It").
+3. NOTE for 010: 009 ends with "Tomorrow night: a house where every clock stops at the same minute" — 010's long should use that.
