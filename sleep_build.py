@@ -186,6 +186,21 @@ def make_thumbnail(img, text, badge, out):
     im.convert("RGB").save(out, quality=93)
 
 
+def safe_tts(text, voice, mp3, wj):
+    """Edge TTS sometimes returns 'No audio was received' for minutes at a time.
+    build.tts already retries 4x quickly; here we wait longer between rounds before giving up."""
+    import time
+    for rnd_ in range(6):
+        try:
+            return tts(text, voice, mp3, wj)
+        except RuntimeError:
+            mp3.unlink(missing_ok=True)
+            wait = 30 * (rnd_ + 1)
+            log(f"sleep: narration service not answering, retrying in {wait}s ({rnd_ + 1}/6)")
+            time.sleep(wait)
+    raise RuntimeError("tts failed after long retries")
+
+
 def length_label(seconds):
     h = seconds / 3600
     if h < 1:
@@ -211,8 +226,8 @@ def build(story_dir):
     n = len(story["scenes"])
     # narration streams at roughly real time, so voice 4 scenes at once (40 min of text -> ~10 min)
     from concurrent.futures import ThreadPoolExecutor
-    with ThreadPoolExecutor(4) as pool:
-        list(pool.map(lambda i: tts(story["scenes"][i]["text"], voice, work / f"voice_{i:02d}.mp3",
+    with ThreadPoolExecutor(3) as pool:
+        list(pool.map(lambda i: safe_tts(story["scenes"][i]["text"], voice, work / f"voice_{i:02d}.mp3",
                                     work / f"words_{i:02d}.json"), range(n)))
     log(f"sleep: narration ready ({n} scenes)")
     for i, sc in enumerate(story["scenes"]):
@@ -220,7 +235,7 @@ def build(story_dir):
         img = work / f"img_{i:02d}.jpg"
         fetch_image(f"{sc['image']}, {story['style']}", W, H, seed_base + i, img)
         mp3, wj = work / f"voice_{i:02d}.mp3", work / f"words_{i:02d}.json"
-        tts(sc["text"], voice, mp3, wj)
+        safe_tts(sc["text"], voice, mp3, wj)
         lead = INTRO if i == 0 else 0.0
         dur = lead + duration(mp3) + SCENE_PAUSE
         part = work / f"voice_{i:02d}.wav"
@@ -342,7 +357,7 @@ def build_short(story_dir, idx):
     fetch_image(f"{spec['image']}, vertical composition, {story['style']}", SW, SH, rnd.randint(1, 10_000), img)
     voice = dict(VOICE, rate=SHORT_VOICE_RATE, **{k: story[k] for k in ("voice", "pitch") if k in story})
     mp3, wj = work / "voice.mp3", work / "words.json"
-    words = restore_punctuation(spec["text"], tts(spec["text"], voice, mp3, wj))
+    words = restore_punctuation(spec["text"], safe_tts(spec["text"], voice, mp3, wj))
     lead = 0.6
     total = lead + duration(mp3) + 0.8 + END_CARD
 
