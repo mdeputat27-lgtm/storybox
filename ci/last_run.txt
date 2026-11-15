@@ -1,81 +1,16 @@
-run: 21  status: success  commit: c9ab7970b28e66e06d9ff76f1793117d81d76b0f
-  long.mp4: 29%
-  long.mp4: 30%
-  long.mp4: 32%
-  long.mp4: 33%
-  long.mp4: 34%
-  long.mp4: 36%
-  long.mp4: 37%
-  long.mp4: 38%
-  long.mp4: 39%
-  long.mp4: 41%
-  long.mp4: 42%
-  long.mp4: 43%
-  long.mp4: 45%
-  long.mp4: 46%
-  long.mp4: 47%
-  long.mp4: 48%
-  long.mp4: 50%
-  long.mp4: 51%
-  long.mp4: 52%
-  long.mp4: 54%
-  long.mp4: 55%
-  long.mp4: 56%
-  long.mp4: 57%
-  long.mp4: 59%
-  long.mp4: 60%
-  long.mp4: 61%
-  long.mp4: 63%
-  long.mp4: 64%
-  long.mp4: 65%
-  long.mp4: 66%
-  long.mp4: 68%
-  long.mp4: 69%
-  long.mp4: 70%
-  long.mp4: 72%
-  long.mp4: 73%
-  long.mp4: 74%
-  long.mp4: 75%
-  long.mp4: 77%
-  long.mp4: 78%
-  long.mp4: 79%
-  long.mp4: 81%
-  long.mp4: 82%
-  long.mp4: 83%
-  long.mp4: 84%
-  long.mp4: 86%
-  long.mp4: 87%
-  long.mp4: 88%
-  long.mp4: 90%
-  long.mp4: 91%
-  long.mp4: 92%
-  long.mp4: 93%
-  long.mp4: 95%
-  long.mp4: 96%
-  long.mp4: 97%
-  long.mp4: 99%
-  uploaded long.mp4 -> https://youtu.be/QD3hethcBUs (scheduled for 2026-11-15T01:00:00Z UTC)
-  short_1.mp4: 23%
-  short_1.mp4: 47%
-  short_1.mp4: 70%
-  short_1.mp4: 94%
-  uploaded short_1.mp4 -> https://youtu.be/fL2P5Wpx6g8 (scheduled for 2026-11-14T18:00:00Z UTC)
-  short_2.mp4: 24%
-  short_2.mp4: 48%
-  short_2.mp4: 72%
-  short_2.mp4: 96%
-  uploaded short_2.mp4 -> https://youtu.be/zZWvFeLe9uo (scheduled for 2026-11-14T21:00:00Z UTC)
-  short_3.mp4: 31%
-  short_3.mp4: 63%
-  short_3.mp4: 95%
-  uploaded short_3.mp4 -> https://youtu.be/nZvdc6yOV7M (scheduled for 2026-11-15T00:00:00Z UTC)
-  short_4.mp4: 25%
-  short_4.mp4: 50%
-  short_4.mp4: 76%
-  uploaded short_4.mp4 -> https://youtu.be/Dqu85M1hSZU (scheduled for 2026-11-15T03:00:00Z UTC)
-  short_5.mp4: 24%
-  short_5.mp4: 49%
-  short_5.mp4: 74%
-  short_5.mp4: 99%
-  uploaded short_5.mp4 -> https://youtu.be/MWZ_oCM8aAE (scheduled for 2026-11-15T06:00:00Z UTC)
-{"long": "QD3hethcBUs", "short_1": "fL2P5Wpx6g8", "short_2": "zZWvFeLe9uo", "short_3": "nZvdc6yOV7M", "short_4": "Dqu85M1hSZU", "short_5": "MWZ_oCM8aAE"}
+run: 22  status: failure  commit: f058377a043ea064031366442cbb34348e8d8c45
+[storybox] tts attempt 1 failed: No audio was received. Please verify that your parameters are correct.
+[storybox] tts attempt 2 failed: No audio was received. Please verify that your parameters are correct.
+[storybox] tts attempt 3 failed: No audio was received. Please verify that your parameters are correct.
+[storybox] tts attempt 4 failed: No audio was received. Please verify that your parameters are correct.
+Traceback (most recent call last):
+  File "/home/runner/work/storybox/storybox/sleep_build.py", line 409, in <module>
+    main()
+  File "/home/runner/work/storybox/storybox/sleep_build.py", line 405, in main
+    build_short(sd, int(n.split("_")[1]) - 1)
+  File "/home/runner/work/storybox/storybox/sleep_build.py", line 345, in build_short
+    words = restore_punctuation(spec["text"], tts(spec["text"], voice, mp3, wj))
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/storybox/storybox/build.py", line 197, in tts
+    raise RuntimeError("tts failed")
+RuntimeError: tts failed
