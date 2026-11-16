@@ -1,81 +1,81 @@
-run: 24  status: success  commit: b81ee6e8105533ec6c4d7076168c60cfe3b37adf
-  px = list(im.getdata())
-[storybox] long: scene 13/18
-[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (ab7a0d41-575a-45ec-b7ce-77aa48890f29)","code":3043}],"success":false,"result":{},"messages":[]}'
-/home/runner/work/storybox/storybox/build.py:144: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] long: scene 14/18
-/home/runner/work/storybox/storybox/build.py:144: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] long: scene 15/18
-/home/runner/work/storybox/storybox/build.py:144: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] long: scene 16/18
-/home/runner/work/storybox/storybox/build.py:144: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] long: scene 17/18
-/home/runner/work/storybox/storybox/build.py:144: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] long: scene 18/18
-[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (94c2b24f-e486-42f9-a37a-3407438c1fde)","code":3043}],"success":false,"result":{},"messages":[]}'
-[storybox] image attempt 2 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (31e9cdcd-b872-4a33-b973-fd74890da9cd)","code":3043}],"success":false,"result":{},"messages":[]}'
-/home/runner/work/storybox/storybox/build.py:144: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] long: done -> stories/009-line-four/out/long.mp4 (12.1 min)
-channel: storybox
+run: 25  status: success  commit: 003544de400a1632fa6dc6a155a124b05c4072b0
+[storybox] sleep: scene 20/33
+[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (a96fca8c-7c93-4b22-8372-5030178a2815)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] sleep: scene 21/33
+[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (1e02285d-093d-4b0b-9786-b86f86254df8)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] sleep: scene 22/33
+[storybox] sleep: scene 23/33
+[storybox] sleep: scene 24/33
+[storybox] sleep: scene 25/33
+[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (9f94bcc2-5237-4e4e-a2ac-e8da535f6df5)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] sleep: scene 26/33
+[storybox] sleep: scene 27/33
+[storybox] sleep: scene 28/33
+[storybox] sleep: scene 29/33
+[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (1ea77664-d443-4a15-82e1-a9bf6abdb9ec)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] sleep: scene 30/33
+[storybox] sleep: scene 31/33
+[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (2dec6146-1571-4d6c-9079-11ffd57e36be)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] image attempt 2 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (87f32050-68ab-4d36-ba42-fd34056c6a0c)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] image attempt 3 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 500: Internal Server Error :: b'{"errors":[{"message":"AiError: AiError: Internal server error (bdc23bc9-e6dc-443b-af7a-903ea2f6a790)","code":3043}],"success":false,"result":{},"messages":[]}'
+[storybox] sleep: scene 32/33
+[storybox] sleep: scene 33/33
+[storybox] sleep: mixing audio
+[storybox] sleep: done -> sleep/005-night-train-north/out/long.mp4 (121.0 min, story 30.5 min)
+channel: moonlit
   long.mp4: 2%
-  long.mp4: 5%
+  long.mp4: 4%
+  long.mp4: 6%
   long.mp4: 8%
-  long.mp4: 11%
+  long.mp4: 10%
+  long.mp4: 12%
   long.mp4: 14%
-  long.mp4: 17%
+  long.mp4: 16%
+  long.mp4: 18%
   long.mp4: 20%
-  long.mp4: 23%
+  long.mp4: 22%
+  long.mp4: 24%
   long.mp4: 26%
-  long.mp4: 29%
-  long.mp4: 32%
+  long.mp4: 28%
+  long.mp4: 31%
+  long.mp4: 33%
   long.mp4: 35%
-  long.mp4: 38%
+  long.mp4: 37%
+  long.mp4: 39%
   long.mp4: 41%
-  long.mp4: 44%
+  long.mp4: 43%
+  long.mp4: 45%
   long.mp4: 47%
-  long.mp4: 50%
+  long.mp4: 49%
+  long.mp4: 51%
   long.mp4: 53%
-  long.mp4: 56%
-  long.mp4: 59%
+  long.mp4: 55%
+  long.mp4: 57%
+  long.mp4: 60%
   long.mp4: 62%
-  long.mp4: 65%
+  long.mp4: 64%
+  long.mp4: 66%
   long.mp4: 68%
   long.mp4: 70%
-  long.mp4: 73%
+  long.mp4: 72%
+  long.mp4: 74%
   long.mp4: 76%
-  long.mp4: 79%
+  long.mp4: 78%
+  long.mp4: 80%
   long.mp4: 82%
-  long.mp4: 85%
+  long.mp4: 84%
+  long.mp4: 86%
   long.mp4: 88%
   long.mp4: 91%
-  long.mp4: 94%
+  long.mp4: 93%
+  long.mp4: 95%
   long.mp4: 97%
-  uploaded long.mp4 -> https://youtu.be/D0cv0SBk9kw (scheduled for 2026-11-16T01:00:00Z UTC)
-  short_1.mp4: 27%
-  short_1.mp4: 55%
-  short_1.mp4: 83%
-  uploaded short_1.mp4 -> https://youtu.be/cToptr-2rBY (scheduled for 2026-11-15T18:00:00Z UTC)
-  short_2.mp4: 26%
-  short_2.mp4: 52%
-  short_2.mp4: 78%
-  uploaded short_2.mp4 -> https://youtu.be/Yl-AsKq-vgA (scheduled for 2026-11-15T21:00:00Z UTC)
-  short_3.mp4: 21%
-  short_3.mp4: 43%
-  short_3.mp4: 64%
-  short_3.mp4: 86%
-  uploaded short_3.mp4 -> https://youtu.be/c6ycYgDefZk (scheduled for 2026-11-16T00:00:00Z UTC)
-  short_4.mp4: 31%
-  short_4.mp4: 63%
-  short_4.mp4: 94%
-  uploaded short_4.mp4 -> https://youtu.be/Is49-lHaeF4 (scheduled for 2026-11-16T03:00:00Z UTC)
-  short_5.mp4: 25%
-  short_5.mp4: 50%
-  short_5.mp4: 75%
-  uploaded short_5.mp4 -> https://youtu.be/rHLtZYbn0jA (scheduled for 2026-11-16T06:00:00Z UTC)
-{"long": "D0cv0SBk9kw", "short_1": "cToptr-2rBY", "short_2": "Yl-AsKq-vgA", "short_3": "c6ycYgDefZk", "short_4": "Is49-lHaeF4", "short_5": "rHLtZYbn0jA"}
+  long.mp4: 99%
+  uploaded long.mp4 -> https://youtu.be/__D-bOv1wDg (scheduled for 2026-11-16T23:00:00Z UTC)
+  short_1.mp4: 91%
+  uploaded short_1.mp4 -> https://youtu.be/JLMxMKw7684 (scheduled for 2026-11-17T00:00:00Z UTC)
+  short_2.mp4: 79%
+  uploaded short_2.mp4 -> https://youtu.be/xJ6hEiKVZu0 (scheduled for 2026-11-17T02:00:00Z UTC)
+  short_3.mp4: 88%
+  uploaded short_3.mp4 -> https://youtu.be/38RiUVRrtM8 (scheduled for 2026-11-17T04:00:00Z UTC)
+{"long": "__D-bOv1wDg", "short_1": "JLMxMKw7684", "short_2": "xJ6hEiKVZu0", "short_3": "38RiUVRrtM8"}
