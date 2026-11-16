@@ -125,3 +125,18 @@ Applied today:
 2. Shorts: 2 RULES (night library, lighthouse), 2 impossible titles (brother in the window, cat waits at 6 PM),
    second-person warning format again ("If You Wake Up And Your Bedroom Door Is Open... DON'T Close It").
 3. NOTE for 010: 009 ends with "Tomorrow night: a house where every clock stops at the same minute" — 010's long should use that.
+
+## 2026-11-17 — our data (applied to story 010, written in the main session because the daily task was paused)
+Shorts, total views: Mom's 4 RULES 1270 (63% watched), Dog DON'T Open 1139 (40%), Fridge RULES 1012 (38%),
+Grandma 2 AM 983 (100% watched!), 9th FLOOR 959 (80%), Doorbell 12:12 955 (35%), Husband Texted 906 (71%),
+Brother Waved 776 (<2 days), Bedroom Door DON'T Close 452, Voicemail TOMORROW 318 (75%).
+- Retention: the impossible two-part titles with ONE clean reveal have the best average view % (Grandma 100%, 9th floor 80%,
+  Voicemail 75%, Husband 71%). RULES Shorts get the most views but lower retention (38-63%): people start but drop off mid-list.
+- Long videos remain weak: best 23% retention (Channel Nine), newer long videos only 1-4 views. Long videos get almost no
+  impressions; Shorts carry the channel. Long hook must be the family-impostor twist that wins in Shorts.
+Applied today:
+1. Long: "THE HOUSE WHERE THE CLOCKS STOP AT 3:14" (keeps 009's promise), one simple rule, impostor reveal (the narrator is Thomas),
+   3 chapters, CTA after the rule, end question + tease for 011 ("a door in the basement that wasn't there when they moved in").
+2. Shorts: 2 impossible titles (Mom in another COUNTRY, dog's closet barked BACK), 2 RULES with shorter lists (mirror, cabin beds)
+   and a twist stated plainly in the last line, 1 second-person warning (name whispered under the bed). 75-85 s each.
+3. NOTE for 011: open with the basement door promised at the end of 010.
