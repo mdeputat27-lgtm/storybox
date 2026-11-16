@@ -1,30 +1,30 @@
-impressions/CTR not available: <HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-01-01&endDate=2026-11-15&metrics=videoThumbnailImpressions%2CvideoThumbnailImpres
+impressions/CTR not available: <HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-01-01&endDate=2026-11-16&metrics=videoThumbnailImpressions%2CvideoThumbnailImpres
 analytics: deep metrics included
-  1267  short  Mom Left Me 4 RULES For Babysitting My Brother Tonight 😨 #shorts #horr
-  1138  short  If Your Dog Won't Come Inside At Night... DON'T Open The Door 😨 #short
-  1006  short  My New Apartment Came With 3 RULES Inside The Fridge 😨 #shorts #horror
-   981  short  Grandma Called Me At 2 AM. She Was Asleep In The Next ROOM 😨 #shorts #
-   963  short  Something Knocks On My Window Every Night. I Live On The 9th FLOOR 😨 #
-   947  short  Someone Rings Our Doorbell At 12:12. We Don't HAVE A Doorbell 😨 #short
-   901  short  My Husband Texted 'I'm Home'. He Was Asleep Next To ME 😨 #shorts #horr
+  1270  short  Mom Left Me 4 RULES For Babysitting My Brother Tonight 😨 #shorts #horr
+  1139  short  If Your Dog Won't Come Inside At Night... DON'T Open The Door 😨 #short
+  1012  short  My New Apartment Came With 3 RULES Inside The Fridge 😨 #shorts #horror
+   983  short  Grandma Called Me At 2 AM. She Was Asleep In The Next ROOM 😨 #shorts #
+   959  short  Something Knocks On My Window Every Night. I Live On The 9th FLOOR 😨 #
+   955  short  Someone Rings Our Doorbell At 12:12. We Don't HAVE A Doorbell 😨 #short
+   906  short  My Husband Texted 'I'm Home'. He Was Asleep Next To ME 😨 #shorts #horr
+   776  short  My Brother Waved At Me From His Bedroom Window. He Was Sitting Next To
    521  short  My Cat Stares At The CEILING Above My Bed Every Night 😨 #shorts #horro
-   284  short  Our Parrot Started WHISPERING At 3 AM 😨 #shorts #horror #scarystories
-   187  short  I Got A Voicemail From Myself. It Was Recorded TOMORROW 😨 #shorts #hor
+   452  short  If You Wake Up And Your Bedroom Door Is Open... DON'T Close It 😨 #shor
 --- top long
-   22167/day 138m  Horror Shorts Party   24 SCARY True Horror Stories ANIMATED
-   19898/day  37m  MJV Animations        3 Scary TRUE Late Night Horror Stories Animated
-   15265/day  30m  The Darr Diaries      Vrindavan Mein Chhat ke Kamre Mein Thi Aatma | Real Horror Story | @th
-   14212/day  27m  Whispered Diaries     3 True Home Alone at Night Horror Stories
-    8307/day  54m  Creepman              TRUE SCARY HORROR STORIES ANIMATED COMPILATION | HORROR ANIMATED STORI
-    6573/day  42m  Night Terrors         3 Disturbing TRUE Cabin in the Woods Horror Stories
-    6386/day  22m  Martin Animations     4 Chilling ROADSIDE Horror Stories ANIMATED
-    4728/day 433m  Nick at Midnight      7 HOURS of INSANELY CREEPY Stories for Sleep ► NO ADS
+  170940/day  24m  Mr. Nightmare         3 Scary TRUE Home Alone Horror Stories
+  135852/day  32m  MrBallen              If you hear footsteps in the Hoosac Tunnel, RUN
+   80810/day  29m  MrBallen              She was possessed by a woman she never met
+   21989/day 150m  Mort                  20 TRUE Horror Stories Animated (OCTOBER COMPILATION)
+   20915/day 138m  Horror Shorts Party   24 SCARY True Horror Stories ANIMATED
+   18866/day  37m  MJV Animations        3 Scary TRUE Late Night Horror Stories Animated
+   12822/day  30m  The Darr Diaries      Vrindavan Mein Chhat ke Kamre Mein Thi Aatma | Real Horror Story | @th
+   12653/day  27m  Whispered Diaries     3 True Home Alone at Night Horror Stories
 --- top short
-  280380/day   1m  Afterpast             He Ran the Most Famous Circus in America. Police Opened His Last Wagon
-  222404/day   0m  aweq                  3 ROBLOX HORROR GAMES YOU NEED TO PLAY WITH YOUR FRIENDS... 👁️ #shorts
-  108214/day   0m  AuraRoblox            There Were TWO Moms In The KITCHEN 😱🥞
-   86218/day   0m  XY_black              Horror creepy Masha and the bear house 🏠#Masha #short
-   80218/day   0m  The Boiled Non        How To Make Any Drawing Look Scary #art #horror #drawing #shorts
-   76881/day   0m  Ikhsan pribadi        foto-foto yang memiliki cerita seram
-   58005/day   0m  Ikhsan pribadi        foto-foto yang memiliki cerita seram
-   27073/day   2m  BrickTales            In This Town, a Monster Knocks at Midnight Using Your Grandma's Voice 
+  224367/day   1m  Afterpast             He Ran the Most Famous Circus in America. Police Opened His Last Wagon
+   97252/day   0m  AuraRoblox            There Were TWO Moms In The KITCHEN 😱🥞
+   85683/day   0m  nojumpscareshere      Ranking the 5 Most INSANE Jumpscares 😱💀 #Shorts #horror #scaryvideos #
+   77250/day   0m  XY_black              Horror creepy Masha and the bear house 🏠#Masha #short
+   74002/day   0m  The Boiled Non        How To Make Any Drawing Look Scary #art #horror #drawing #shorts
+   65962/day   0m  Ikhsan pribadi        foto-foto yang memiliki cerita seram
+   52716/day   0m  Ikhsan pribadi        foto-foto yang memiliki cerita seram
+   23799/day   2m  BrickTales            In This Town, a Monster Knocks at Midnight Using Your Grandma's Voice 
