@@ -102,16 +102,6 @@ jobs:
             fi
           done
 
-      - name: Keep the videos as a downloadable artifact (14 days)
-        uses: actions/upload-artifact@v4
-        with:
-          name: videos
-          path: |
-            stories/*/out/*.mp4
-            stories/*/out/*.jpg
-            sleep/*/out/long_thumb.jpg
-          retention-days: 14
-
       - name: Upload to YouTube
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
