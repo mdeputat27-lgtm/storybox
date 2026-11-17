@@ -307,10 +307,10 @@ def build(story_dir):
 # ---------------------------------------------------------------- Shorts
 SW, SH, SFPS = 1080, 1920, 30
 SHORT_VOICE_RATE = "-8%"     # a touch quicker than the long video, still calm
-END_CARD = 3.0               # seconds of "full story on the channel" at the end
+END_CARD = 4.5               # seconds of the subscribe / comment end card
 
 
-def short_ass(words, lead, total, cover, path):
+def short_ass(words, lead, total, cover, path, comment=""):
     """Calm captions: 3-5 words at a time, cream serif, soft fade; cover line at the top; end card."""
     def esc(t):
         return t.replace("{", "(").replace("}", ")")
@@ -322,7 +322,8 @@ def short_ass(words, lead, total, cover, path):
         "MarginR, MarginV, Encoding",
         "Style: Cap,Cormorant Garamond SemiBold,92,&H00D6F3FF,&H00D6F3FF,&H00301010,&H64000000,0,0,0,0,100,100,1,0,1,4,2,5,90,90,0,1",
         "Style: Cover,Cormorant Garamond SemiBold,84,&H0085CFF2,&H0085CFF2,&H00301010,&H64000000,0,0,0,0,100,100,1,0,1,4,2,8,80,80,260,1",
-        "Style: End,Cormorant Garamond Medium,84,&H00D6F3FF,&H00D6F3FF,&H00301010,&H64000000,0,1,0,0,100,100,1,0,1,3,2,5,80,80,0,1",
+        "Style: End,Cormorant Garamond SemiBold,86,&H00D6F3FF,&H00D6F3FF,&H00301010,&H64000000,0,0,0,0,100,100,1,0,1,4,2,5,80,80,0,1",
+        "Style: Ask,Cormorant Garamond Medium,70,&H0085CFF2,&H0085CFF2,&H00301010,&H64000000,0,1,0,0,100,100,1,0,1,3,2,5,80,80,0,1",
         "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
     ]
     if cover:
@@ -341,8 +342,12 @@ def short_ass(words, lead, total, cover, path):
         b = lead + (chunks[i + 1][0][0] if i + 1 < len(chunks) else ch[-1][1] + 0.5)
         text = esc(" ".join(x[2] for x in ch))
         lines.append(f"Dialogue: 0,{ass_time(a)},{ass_time(b)},Cap,,0,0,0,,{{\\fad(150,150)\\pos({SW // 2},{int(SH * 0.70)})}}{text}")
+    # end card: subscribe line + the comment question (calls to action stay calm and short)
     lines.append(f"Dialogue: 0,{ass_time(total - END_CARD)},{ass_time(total)},End,,0,0,0,,"
-                 f"{{\\fad(500,0)\\pos({SW // 2},{SH // 2})}}The full sleep story\\Nis on {CHANNEL_NAME}")
+                 f"{{\\fad(500,0)\\pos({SW // 2},{int(SH * 0.42)})}}Subscribe for a new\\Nsleep story every night")
+    lines.append(f"Dialogue: 0,{ass_time(total - END_CARD + 0.6)},{ass_time(total)},Ask,,0,0,0,,"
+                 f"{{\\fad(500,0)\\pos({SW // 2},{int(SH * 0.58)})}}"
+                 + (esc(comment) + "\\NTell me in the comments" if comment else f"Full story on {CHANNEL_NAME}"))
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
@@ -369,7 +374,7 @@ def build_short(story_dir, idx):
         encode(g, f"crop={SW}:{SH}:x='{(sw - SW) // 2}':y='{dy}-{dy}*t/{total:.3f}',"
                   f"fade=t=in:st=0:d=0.8,fade=t=out:st={total - 0.8:.3f}:d=0.8", total, clip, fps=SFPS)
     ass = work / "captions.ass"
-    short_ass(words, lead, total, spec.get("cover_text", ""), ass)
+    short_ass(words, lead, total, spec.get("cover_text", ""), ass, spec.get("comment_prompt", ""))
 
     lib = json.loads((ASSETS / "music" / "library.json").read_text()).get("calm", [])
     tr = rnd.choice(lib)

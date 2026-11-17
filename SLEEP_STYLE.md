@@ -60,3 +60,21 @@ Nothing here is horror: StoryBox rules (hooks, twists, red thumbnails, Shorts, T
 - `description`: one or two calm sentences + "Full 2-hour sleep story on Moonlit Tales." + 3 hashtags; `tags`: 5-10.
   upload.py adds the "▶ Full story" link to the long video automatically.
 - They are published after the long video: 02:00, 04:00 and 06:00 Kyiv (19:00, 21:00, 23:00 New York).
+
+## Calls to action (likes, comments, subscribes) - calm, never pushy (overrides older instructions)
+Shorts:
+- `text`: the calm moment comes first; the LAST two sentences are the call to action (they count toward the 120-140 words):
+  1. a soft, easy-to-answer comment question tied to the Short, e.g. "Where do you fall asleep best: rain, a fire, or the sea?
+     Tell me in the comments." / "What's the coziest sound you know? Tell me below."
+  2. one subscribe line, e.g. "And if this helped you breathe a little slower, subscribe. There's a new sleep story every night."
+  Never more than these two sentences, never "smash the like button".
+- `comment_prompt`: the same question in 2-6 words for the end card ("Rain, fire or the sea?"). The end card automatically shows
+  "Subscribe for a new sleep story every night" + the question + "Tell me in the comments".
+- `description`: first line = the question + " 👇", then the calm sentence, then
+  "If this helped you relax, a like helps other tired people find us 🌙", then the "Full 2-hour sleep story" line and hashtags.
+Long videos:
+- Scene 1, right after the settle-in invitation and before the story begins, ONE gentle sentence:
+  "If you'd like a new story every night, you can subscribe, so Moonlit Tales is easy to find tomorrow." Nothing at the end
+  (people are asleep by then).
+- `description`: after the first paragraph, a cozy question ("What's the most peaceful place you've ever slept? Tell me in the
+  comments 👇") and "A like helps other tired people find these stories."
