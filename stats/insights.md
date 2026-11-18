@@ -140,3 +140,16 @@ Applied today:
 2. Shorts: 2 impossible titles (Mom in another COUNTRY, dog's closet barked BACK), 2 RULES with shorter lists (mirror, cabin beds)
    and a twist stated plainly in the last line, 1 second-person warning (name whispered under the bed). 75-85 s each.
 3. NOTE for 011: open with the basement door promised at the end of 010.
+
+## 2026-11-18 — our data (applied to story 011)
+Shorts, total views: Mom's 4 RULES 1265, Dog DON'T Open 1128, Bedroom Door DON'T Close 1092 (3 days), Fridge RULES 999,
+Grandma 2 AM 978 (99% watched), 9th FLOOR 961, Doorbell 947, Name Whispered DON'T Answer 929 (1 day!), Husband 896, Brother Waved 799.
+- Second-person warning Shorts ("If ... DON'T ...") are now our fastest starters: Name Whispered 929 in a day, Bedroom Door 1092.
+  Promote the format to 2 of 5 Shorts.
+- Long videos: Line Four 50 views (best long so far), the Saturday compilation only 2. The compilation format did not help yet;
+  keep it one more Saturday before judging, but the normal long format is not worse.
+Applied today:
+1. Long: "THE DOOR THAT WASN'T IN OUR BASEMENT" (keeps 010's promise), family impostor + the narrator ended up in the mirror house.
+2. Shorts: 2 second-person warnings (missed call from home, dog already inside), 2 impossible titles (babysitter / no KIDS,
+   snowman facing our WINDOW), 1 RULES with a short list (ski lift). Each twist is one plain fact in the last line.
+3. NOTE for 012: 011 ends with "Tomorrow night: a snowplow driver who passes the same hitchhiker at every mile marker."
