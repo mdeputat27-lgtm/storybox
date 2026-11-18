@@ -1,81 +1,81 @@
-run: 28  status: success  commit: a88d7a650080a765b7ea2d06890a0d3388f35595
-[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 429: Too Many Requests :: b'{"errors":[{"message":"AiError: AiError: Capacity temporarily exceeded, please try again. (bbee4d82-b9a1-402d-a96e-9063516c7717)","code":3040}],"success":false,"result":{},"messages":[]}'
-[storybox] sleep: scene 12/33
-[storybox] sleep: scene 13/33
-[storybox] sleep: scene 14/33
-[storybox] sleep: scene 15/33
-[storybox] sleep: scene 16/33
-[storybox] sleep: scene 17/33
-[storybox] sleep: scene 18/33
-[storybox] sleep: scene 19/33
-[storybox] sleep: scene 20/33
-[storybox] sleep: scene 21/33
-[storybox] sleep: scene 22/33
-[storybox] sleep: scene 23/33
-[storybox] sleep: scene 24/33
-[storybox] sleep: scene 25/33
-[storybox] sleep: scene 26/33
-[storybox] sleep: scene 27/33
-[storybox] sleep: scene 28/33
-[storybox] sleep: scene 29/33
-[storybox] sleep: scene 30/33
-[storybox] sleep: scene 31/33
-[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 429: Too Many Requests :: b'{"errors":[{"message":"AiError: AiError: Capacity temporarily exceeded, please try again. (a55df413-d25a-4b65-9567-dee9473aaea4)","code":3040}],"success":false,"result":{},"messages":[]}'
-[storybox] sleep: scene 32/33
-[storybox] sleep: scene 33/33
-[storybox] sleep: mixing audio
-[storybox] sleep: done -> sleep/007-winter-bookshop/out/long.mp4 (120.5 min, story 30.0 min)
-channel: moonlit
-  long.mp4: 2%
-  long.mp4: 4%
+run: 29  status: success  commit: d6713c44e503b7290223f8a0e28d21897928905b
+  px = list(im.getdata())
+[storybox] long: scene 12/18
+/home/runner/work/storybox/storybox/build.py:144: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  px = list(im.getdata())
+[storybox] long: scene 13/18
+/home/runner/work/storybox/storybox/build.py:144: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  px = list(im.getdata())
+[storybox] long: scene 14/18
+/home/runner/work/storybox/storybox/build.py:144: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  px = list(im.getdata())
+[storybox] long: scene 15/18
+/home/runner/work/storybox/storybox/build.py:144: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  px = list(im.getdata())
+[storybox] long: scene 16/18
+/home/runner/work/storybox/storybox/build.py:144: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  px = list(im.getdata())
+[storybox] long: scene 17/18
+/home/runner/work/storybox/storybox/build.py:144: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  px = list(im.getdata())
+[storybox] long: scene 18/18
+/home/runner/work/storybox/storybox/build.py:144: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  px = list(im.getdata())
+[storybox] long: done -> stories/011-green-door/out/long.mp4 (11.4 min)
+channel: storybox
+  long.mp4: 3%
   long.mp4: 6%
-  long.mp4: 8%
-  long.mp4: 10%
-  long.mp4: 13%
+  long.mp4: 9%
+  long.mp4: 12%
   long.mp4: 15%
-  long.mp4: 17%
-  long.mp4: 19%
+  long.mp4: 18%
   long.mp4: 21%
-  long.mp4: 23%
-  long.mp4: 26%
-  long.mp4: 28%
-  long.mp4: 30%
-  long.mp4: 32%
+  long.mp4: 24%
+  long.mp4: 27%
+  long.mp4: 31%
   long.mp4: 34%
-  long.mp4: 36%
-  long.mp4: 39%
-  long.mp4: 41%
+  long.mp4: 37%
+  long.mp4: 40%
   long.mp4: 43%
-  long.mp4: 45%
-  long.mp4: 47%
-  long.mp4: 50%
+  long.mp4: 46%
+  long.mp4: 49%
   long.mp4: 52%
-  long.mp4: 54%
-  long.mp4: 56%
+  long.mp4: 55%
   long.mp4: 58%
-  long.mp4: 60%
-  long.mp4: 63%
+  long.mp4: 62%
   long.mp4: 65%
-  long.mp4: 67%
-  long.mp4: 69%
+  long.mp4: 68%
   long.mp4: 71%
-  long.mp4: 73%
-  long.mp4: 76%
-  long.mp4: 78%
+  long.mp4: 74%
+  long.mp4: 77%
   long.mp4: 80%
-  long.mp4: 82%
-  long.mp4: 84%
+  long.mp4: 83%
   long.mp4: 86%
-  long.mp4: 89%
-  long.mp4: 91%
+  long.mp4: 90%
   long.mp4: 93%
-  long.mp4: 95%
-  long.mp4: 97%
-  uploaded long.mp4 -> https://youtu.be/kmzuk9PSy6o (scheduled for 2026-11-18T23:00:00Z UTC)
-  short_1.mp4: 91%
-  uploaded short_1.mp4 -> https://youtu.be/goumLOc8vMU (scheduled for 2026-11-19T00:00:00Z UTC)
+  long.mp4: 96%
+  long.mp4: 99%
+  uploaded long.mp4 -> https://youtu.be/uQ199J2dWoY (scheduled for 2026-11-19T01:00:00Z UTC)
+  short_1.mp4: 29%
+  short_1.mp4: 58%
+  short_1.mp4: 87%
+  uploaded short_1.mp4 -> https://youtu.be/bLGjOkDbhSE (scheduled for 2026-11-18T18:00:00Z UTC)
+  short_2.mp4: 25%
+  short_2.mp4: 51%
   short_2.mp4: 76%
-  uploaded short_2.mp4 -> https://youtu.be/lVTlKX_qhGw (scheduled for 2026-11-19T02:00:00Z UTC)
-  short_3.mp4: 88%
-  uploaded short_3.mp4 -> https://youtu.be/G7jDpfSorlY (scheduled for 2026-11-19T04:00:00Z UTC)
-{"long": "kmzuk9PSy6o", "short_1": "goumLOc8vMU", "short_2": "lVTlKX_qhGw", "short_3": "G7jDpfSorlY"}
+  uploaded short_2.mp4 -> https://youtu.be/tGGJXjiTfI8 (scheduled for 2026-11-18T21:00:00Z UTC)
+  short_3.mp4: 24%
+  short_3.mp4: 49%
+  short_3.mp4: 74%
+  short_3.mp4: 99%
+  uploaded short_3.mp4 -> https://youtu.be/GaRoLSrwdYw (scheduled for 2026-11-19T00:00:00Z UTC)
+  short_4.mp4: 25%
+  short_4.mp4: 51%
+  short_4.mp4: 77%
+  uploaded short_4.mp4 -> https://youtu.be/qkiG_H_icbw (scheduled for 2026-11-19T03:00:00Z UTC)
+  short_5.mp4: 22%
+  short_5.mp4: 44%
+  short_5.mp4: 67%
+  short_5.mp4: 89%
+  uploaded short_5.mp4 -> https://youtu.be/_tS1046AHkE (scheduled for 2026-11-19T06:00:00Z UTC)
+{"long": "uQ199J2dWoY", "short_1": "bLGjOkDbhSE", "short_2": "tGGJXjiTfI8", "short_3": "GaRoLSrwdYw", "short_4": "qkiG_H_icbw", "short_5": "_tS1046AHkE"}
