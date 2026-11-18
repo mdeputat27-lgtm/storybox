@@ -1,4 +1,12 @@
-run: 27  status: success  commit: ceae87b927901e4fb9ea45ae9bc210969f6f906d
+run: 28  status: success  commit: a88d7a650080a765b7ea2d06890a0d3388f35595
+[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 429: Too Many Requests :: b'{"errors":[{"message":"AiError: AiError: Capacity temporarily exceeded, please try again. (bbee4d82-b9a1-402d-a96e-9063516c7717)","code":3040}],"success":false,"result":{},"messages":[]}'
+[storybox] sleep: scene 12/33
+[storybox] sleep: scene 13/33
+[storybox] sleep: scene 14/33
+[storybox] sleep: scene 15/33
+[storybox] sleep: scene 16/33
+[storybox] sleep: scene 17/33
+[storybox] sleep: scene 18/33
 [storybox] sleep: scene 19/33
 [storybox] sleep: scene 20/33
 [storybox] sleep: scene 21/33
@@ -12,70 +20,62 @@ run: 27  status: success  commit: ceae87b927901e4fb9ea45ae9bc210969f6f906d
 [storybox] sleep: scene 29/33
 [storybox] sleep: scene 30/33
 [storybox] sleep: scene 31/33
+[storybox] image attempt 1 (@cf/black-forest-labs/flux-2-klein-9b) failed: HTTP Error 429: Too Many Requests :: b'{"errors":[{"message":"AiError: AiError: Capacity temporarily exceeded, please try again. (a55df413-d25a-4b65-9567-dee9473aaea4)","code":3040}],"success":false,"result":{},"messages":[]}'
 [storybox] sleep: scene 32/33
 [storybox] sleep: scene 33/33
 [storybox] sleep: mixing audio
-[storybox] sleep: done -> sleep/006-lighthouse-keepers-evening/out/long.mp4 (120.7 min, story 30.2 min)
+[storybox] sleep: done -> sleep/007-winter-bookshop/out/long.mp4 (120.5 min, story 30.0 min)
 channel: moonlit
-  long.mp4: 1%
-  long.mp4: 3%
-  long.mp4: 5%
-  long.mp4: 7%
-  long.mp4: 9%
+  long.mp4: 2%
+  long.mp4: 4%
+  long.mp4: 6%
+  long.mp4: 8%
   long.mp4: 10%
-  long.mp4: 12%
-  long.mp4: 14%
-  long.mp4: 16%
-  long.mp4: 18%
-  long.mp4: 20%
+  long.mp4: 13%
+  long.mp4: 15%
+  long.mp4: 17%
+  long.mp4: 19%
   long.mp4: 21%
   long.mp4: 23%
-  long.mp4: 25%
-  long.mp4: 27%
-  long.mp4: 29%
+  long.mp4: 26%
+  long.mp4: 28%
   long.mp4: 30%
   long.mp4: 32%
   long.mp4: 34%
   long.mp4: 36%
-  long.mp4: 38%
-  long.mp4: 40%
+  long.mp4: 39%
   long.mp4: 41%
   long.mp4: 43%
   long.mp4: 45%
   long.mp4: 47%
-  long.mp4: 49%
-  long.mp4: 51%
+  long.mp4: 50%
   long.mp4: 52%
   long.mp4: 54%
   long.mp4: 56%
   long.mp4: 58%
   long.mp4: 60%
-  long.mp4: 61%
   long.mp4: 63%
   long.mp4: 65%
   long.mp4: 67%
   long.mp4: 69%
   long.mp4: 71%
-  long.mp4: 72%
-  long.mp4: 74%
+  long.mp4: 73%
   long.mp4: 76%
   long.mp4: 78%
   long.mp4: 80%
-  long.mp4: 81%
-  long.mp4: 83%
-  long.mp4: 85%
-  long.mp4: 87%
+  long.mp4: 82%
+  long.mp4: 84%
+  long.mp4: 86%
   long.mp4: 89%
   long.mp4: 91%
-  long.mp4: 92%
-  long.mp4: 94%
-  long.mp4: 96%
-  long.mp4: 98%
-  uploaded long.mp4 -> https://youtu.be/Toi1E1thC5c (scheduled for 2026-11-17T23:00:00Z UTC)
-  short_1.mp4: 80%
-  uploaded short_1.mp4 -> https://youtu.be/Y4mwMQcoOfU (scheduled for 2026-11-18T00:00:00Z UTC)
-  short_2.mp4: 85%
-  uploaded short_2.mp4 -> https://youtu.be/OrjjBqc-GXs (scheduled for 2026-11-18T02:00:00Z UTC)
-  short_3.mp4: 86%
-  uploaded short_3.mp4 -> https://youtu.be/E-G548MM8ZE (scheduled for 2026-11-18T04:00:00Z UTC)
-{"long": "Toi1E1thC5c", "short_1": "Y4mwMQcoOfU", "short_2": "OrjjBqc-GXs", "short_3": "E-G548MM8ZE"}
+  long.mp4: 93%
+  long.mp4: 95%
+  long.mp4: 97%
+  uploaded long.mp4 -> https://youtu.be/kmzuk9PSy6o (scheduled for 2026-11-18T23:00:00Z UTC)
+  short_1.mp4: 91%
+  uploaded short_1.mp4 -> https://youtu.be/goumLOc8vMU (scheduled for 2026-11-19T00:00:00Z UTC)
+  short_2.mp4: 76%
+  uploaded short_2.mp4 -> https://youtu.be/lVTlKX_qhGw (scheduled for 2026-11-19T02:00:00Z UTC)
+  short_3.mp4: 88%
+  uploaded short_3.mp4 -> https://youtu.be/G7jDpfSorlY (scheduled for 2026-11-19T04:00:00Z UTC)
+{"long": "kmzuk9PSy6o", "short_1": "goumLOc8vMU", "short_2": "lVTlKX_qhGw", "short_3": "G7jDpfSorlY"}
