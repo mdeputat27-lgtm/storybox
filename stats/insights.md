@@ -153,3 +153,17 @@ Applied today:
 2. Shorts: 2 second-person warnings (missed call from home, dog already inside), 2 impossible titles (babysitter / no KIDS,
    snowman facing our WINDOW), 1 RULES with a short list (ski lift). Each twist is one plain fact in the last line.
 3. NOTE for 012: 011 ends with "Tomorrow night: a snowplow driver who passes the same hitchhiker at every mile marker."
+
+## 2026-11-19 — our data (applied to story 012)
+Shorts, total views: Mom's 4 RULES 1265, Dog DON'T Open 1128, Bedroom Door DON'T Close 1100,
+Dog Already Waiting Inside DON'T Go In 1064 (under 1 day — fastest ever), Fridge RULES 999, Grandma 978, Name Whispered 954.
+Story 011 others after hours: Missed Call DON'T Call Back 172, Snowman 97, Babysitter no KIDS 24, Ski Lift RULES 7 (posted 08:00).
+- "If [pet does X]... DON'T [Y]" is the winning combo: pets + second-person warning (dog inside 1064, dog won't come in 1128).
+- RULES Shorts are losing steam on day 1 (mannequins 280, ski lift 7); the old RULES winners came from the first week.
+- Long videos still near zero; 011's long had 0 views in its first hours.
+Applied today:
+1. Long: "THE HITCHHIKER AT EVERY MILE MARKER" (keeps 011's promise), a protective-ghost twist that loops to the narrator.
+2. Shorts: 3 second-person warnings (2 with pets: dog guarding the door, cat hissing), 1 impossible title (Christmas card,
+   empty for 20 YEARS), 1 RULES (bakery extra loaf) to keep testing the format.
+3. NOTE for 013 (Friday): 012 ends with "Tomorrow night: a hotel night clerk who gets a wake up call request from a room that doesn't exist."
+   014 is Saturday (compilation).
