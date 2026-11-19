@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-11-18T14:30Z",
+ "collected_at": "2026-11-19T14:32Z",
  "videos": [
   {
    "video_id": "4BnvsoPCLXo",
@@ -22,7 +22,7 @@
    "publish_at": null,
    "published": "2026-11-12T06:00:15Z",
    "duration": "PT1M24S",
-   "estimatedMinutesWatched": 563,
+   "estimatedMinutesWatched": 561,
    "averageViewDuration": 53,
    "averageViewPercentage": 63.36999999999999,
    "subscribersGained": 11,
@@ -70,18 +70,40 @@
     "suspense"
    ],
    "words": 195,
-   "views": 1092,
+   "views": 1100,
    "likes": 35,
    "comments": 7,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-16T03:00:09Z",
    "duration": "PT1M11S",
-   "estimatedMinutesWatched": 117,
-   "averageViewDuration": 35,
-   "averageViewPercentage": 50.28,
-   "subscribersGained": 4,
-   "shares": 0
+   "estimatedMinutesWatched": 386,
+   "averageViewDuration": 34,
+   "averageViewPercentage": 48.84,
+   "subscribersGained": 9,
+   "shares": 1
+  },
+  {
+   "video_id": "tGGJXjiTfI8",
+   "story": "011-green-door",
+   "kind": "short",
+   "slot": "short_2",
+   "title": "If Your Dog Is Already Waiting Inside When You Get Home... DON'T Go In 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If you come home late and your dog is already waiting for you behind the front door, wagging, happy, and you know you didn't leave him there, don't go inside. Turn around. Go back to your car.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 191,
+   "views": 1064,
+   "likes": 40,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-18T21:00:26Z",
+   "duration": "PT1M19S"
   },
   {
    "video_id": "2XpMQ_0ZWYA",
@@ -131,10 +153,10 @@
    "publish_at": null,
    "published": "2026-11-12T21:00:16Z",
    "duration": "PT1M25S",
-   "estimatedMinutesWatched": 683,
+   "estimatedMinutesWatched": 682,
    "averageViewDuration": 84,
    "averageViewPercentage": 99.29,
-   "subscribersGained": 7,
+   "subscribersGained": 8,
    "shares": 0
   },
   {
@@ -161,8 +183,30 @@
    "estimatedMinutesWatched": 473,
    "averageViewDuration": 60,
    "averageViewPercentage": 79.79,
-   "subscribersGained": 6,
+   "subscribersGained": 5,
    "shares": 0
+  },
+  {
+   "video_id": "C94vqvxAsXA",
+   "story": "010-stopped-minute",
+   "kind": "short",
+   "slot": "short_5",
+   "title": "If You Hear Your Name Whispered From Under Your Bed... DON'T Answer 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If you ever wake up at night and hear your name whispered from under your bed, don't answer. Don't say what. Don't say who's there. Don't even whisper back. Lie still, close your eyes, and wait for it to try again.",
+   "moods": [
+    "eerie",
+    "somber",
+    "suspense"
+   ],
+   "words": 202,
+   "views": 954,
+   "likes": 23,
+   "comments": 3,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-17T21:00:05Z",
+   "duration": "PT1M21S"
   },
   {
    "video_id": "LDLc3FjXsgE",
@@ -187,31 +231,9 @@
    "duration": "PT1M21S",
    "estimatedMinutesWatched": 220,
    "averageViewDuration": 29,
-   "averageViewPercentage": 36.59,
+   "averageViewPercentage": 36.55,
    "subscribersGained": 6,
-   "shares": 0
-  },
-  {
-   "video_id": "C94vqvxAsXA",
-   "story": "010-stopped-minute",
-   "kind": "short",
-   "slot": "short_5",
-   "title": "If You Hear Your Name Whispered From Under Your Bed... DON'T Answer 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "If you ever wake up at night and hear your name whispered from under your bed, don't answer. Don't say what. Don't say who's there. Don't even whisper back. Lie still, close your eyes, and wait for it to try again.",
-   "moods": [
-    "eerie",
-    "somber",
-    "suspense"
-   ],
-   "words": 202,
-   "views": 929,
-   "likes": 21,
-   "comments": 3,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-17T21:00:05Z",
-   "duration": "PT1M21S"
+   "shares": 1
   },
   {
    "video_id": "91rkBRdTUTg",
@@ -227,14 +249,14 @@
     "suspense"
    ],
    "words": 208,
-   "views": 896,
+   "views": 897,
    "likes": 16,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-13T18:00:17Z",
    "duration": "PT1M25S",
-   "estimatedMinutesWatched": 437,
+   "estimatedMinutesWatched": 413,
    "averageViewDuration": 62,
    "averageViewPercentage": 73.13,
    "subscribersGained": 2,
@@ -254,16 +276,16 @@
     "suspense"
    ],
    "words": 186,
-   "views": 799,
+   "views": 792,
    "likes": 9,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-15T18:00:13Z",
    "duration": "PT1M19S",
-   "estimatedMinutesWatched": 222,
+   "estimatedMinutesWatched": 249,
    "averageViewDuration": 38,
-   "averageViewPercentage": 48.93,
+   "averageViewPercentage": 49.31,
    "subscribersGained": 4,
    "shares": 0
   },
@@ -281,17 +303,17 @@
     "suspense"
    ],
    "words": 182,
-   "views": 632,
+   "views": 635,
    "likes": 12,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-16T06:00:11Z",
    "duration": "PT1M12S",
-   "estimatedMinutesWatched": 4,
-   "averageViewDuration": 19,
-   "averageViewPercentage": 26.66,
-   "subscribersGained": 0,
+   "estimatedMinutesWatched": 81,
+   "averageViewDuration": 30,
+   "averageViewPercentage": 42.45,
+   "subscribersGained": 4,
    "shares": 0
   },
   {
@@ -335,13 +357,18 @@
     "suspense"
    ],
    "words": 225,
-   "views": 409,
+   "views": 437,
    "likes": 7,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-17T00:00:04Z",
-   "duration": "PT1M36S"
+   "duration": "PT1M36S",
+   "estimatedMinutesWatched": 88,
+   "averageViewDuration": 81,
+   "averageViewPercentage": 84.54,
+   "subscribersGained": 0,
+   "shares": 0
   },
   {
    "video_id": "tYpTmq7qs8U",
@@ -357,13 +384,18 @@
     "suspense"
    ],
    "words": 218,
-   "views": 342,
-   "likes": 6,
+   "views": 413,
+   "likes": 8,
    "comments": 2,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-17T06:00:04Z",
-   "duration": "PT1M40S"
+   "duration": "PT1M40S",
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 38,
+   "averageViewPercentage": 38.38,
+   "subscribersGained": 0,
+   "shares": 0
   },
   {
    "video_id": "UYjNqmJtev8",
@@ -380,16 +412,16 @@
     "suspense"
    ],
    "words": 205,
-   "views": 318,
+   "views": 317,
    "likes": 6,
    "comments": 2,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-14T06:00:21Z",
    "duration": "PT1M30S",
-   "estimatedMinutesWatched": 106,
+   "estimatedMinutesWatched": 107,
    "averageViewDuration": 44,
-   "averageViewPercentage": 49.15,
+   "averageViewPercentage": 49.58,
    "subscribersGained": 1,
    "shares": 0
   },
@@ -413,9 +445,9 @@
    "publish_at": null,
    "published": "2026-11-15T06:00:03Z",
    "duration": "PT1M23S",
-   "estimatedMinutesWatched": 76,
+   "estimatedMinutesWatched": 105,
    "averageViewDuration": 36,
-   "averageViewPercentage": 43.96,
+   "averageViewPercentage": 44.23,
    "subscribersGained": 1,
    "shares": 0
   },
@@ -460,16 +492,16 @@
     "suspense"
    ],
    "words": 181,
-   "views": 280,
+   "views": 278,
    "likes": 1,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-14T21:00:09Z",
    "duration": "PT1M26S",
-   "estimatedMinutesWatched": 57,
+   "estimatedMinutesWatched": 59,
    "averageViewDuration": 33,
-   "averageViewPercentage": 39.23,
+   "averageViewPercentage": 39.33,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -488,13 +520,40 @@
     "suspense"
    ],
    "words": 232,
-   "views": 217,
-   "likes": 2,
+   "views": 245,
+   "likes": 3,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-17T03:00:30Z",
-   "duration": "PT1M40S"
+   "duration": "PT1M40S",
+   "estimatedMinutesWatched": 11,
+   "averageViewDuration": 34,
+   "averageViewPercentage": 34.15,
+   "subscribersGained": 0,
+   "shares": 0
+  },
+  {
+   "video_id": "bLGjOkDbhSE",
+   "story": "011-green-door",
+   "kind": "short",
+   "slot": "short_1",
+   "title": "If Your Phone Shows A Missed Call From Home While You're HOME... DON'T Call Back 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If you wake up at night and your phone shows a missed call from your own home number, and you're already home, don't call back. I learned that last winter, alone in my parents' old house.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 188,
+   "views": 172,
+   "likes": 4,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-18T18:00:08Z",
+   "duration": "PT1M19S"
   },
   {
    "video_id": "EJH9gqLwMlg",
@@ -544,9 +603,9 @@
    "publish_at": null,
    "published": "2026-11-14T18:00:27Z",
    "duration": "PT1M35S",
-   "estimatedMinutesWatched": 22,
-   "averageViewDuration": 38,
-   "averageViewPercentage": 40.11,
+   "estimatedMinutesWatched": 23,
+   "averageViewDuration": 37,
+   "averageViewPercentage": 39.73,
    "subscribersGained": 1,
    "shares": 0
   },
@@ -571,9 +630,9 @@
    "publish_at": null,
    "published": "2026-11-14T00:00:20Z",
    "duration": "PT1M18S",
-   "estimatedMinutesWatched": 27,
+   "estimatedMinutesWatched": 28,
    "averageViewDuration": 37,
-   "averageViewPercentage": 48.63,
+   "averageViewPercentage": 48.04,
    "subscribersGained": 1,
    "shares": 0
   },
@@ -625,11 +684,33 @@
    "publish_at": null,
    "published": "2026-11-12T03:00:06Z",
    "duration": "PT1M31S",
-   "estimatedMinutesWatched": 49,
+   "estimatedMinutesWatched": 50,
    "averageViewDuration": 65,
    "averageViewPercentage": 71.86,
    "subscribersGained": 0,
    "shares": 0
+  },
+  {
+   "video_id": "qkiG_H_icbw",
+   "story": "011-green-door",
+   "kind": "short",
+   "slot": "short_4",
+   "title": "Our Snowman Was Facing The Street Last Night. This Morning It Faces Our WINDOW 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "On Sunday my kids built a snowman in the front yard. Coal eyes, a carrot nose, my old red scarf. They turned it to face the street, so it could wave at the cars. I took a picture for their grandmother.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 183,
+   "views": 97,
+   "likes": 2,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-19T03:00:33Z",
+   "duration": "PT1M15S"
   },
   {
    "video_id": "nZvdc6yOV7M",
@@ -645,16 +726,16 @@
     "suspense"
    ],
    "words": 182,
-   "views": 83,
+   "views": 82,
    "likes": 2,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-15T00:00:32Z",
    "duration": "PT1M19S",
-   "estimatedMinutesWatched": 19,
-   "averageViewDuration": 31,
-   "averageViewPercentage": 39.9,
+   "estimatedMinutesWatched": 20,
+   "averageViewDuration": 29,
+   "averageViewPercentage": 36.89,
    "subscribersGained": 1,
    "shares": 0
   },
@@ -672,7 +753,7 @@
     "suspense"
    ],
    "words": 202,
-   "views": 61,
+   "views": 62,
    "likes": 8,
    "comments": 0,
    "privacy": "public",
@@ -761,7 +842,12 @@
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-16T01:00:17Z",
-   "duration": "PT12M4S"
+   "duration": "PT12M4S",
+   "estimatedMinutesWatched": 146,
+   "averageViewDuration": 179,
+   "averageViewPercentage": 24.8,
+   "subscribersGained": 1,
+   "shares": 0
   },
   {
    "video_id": "7AJyLmYKH8M",
@@ -785,8 +871,8 @@
    "published": "2026-11-10T21:00:38Z",
    "duration": "PT1M21S",
    "estimatedMinutesWatched": 30,
-   "averageViewDuration": 90,
-   "averageViewPercentage": 111.83000000000001,
+   "averageViewDuration": 86,
+   "averageViewPercentage": 106.83,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -831,18 +917,40 @@
     "suspense"
    ],
    "words": 194,
-   "views": 31,
+   "views": 32,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-15T21:00:08Z",
    "duration": "PT1M24S",
-   "estimatedMinutesWatched": 2,
-   "averageViewDuration": 30,
-   "averageViewPercentage": 36.03,
+   "estimatedMinutesWatched": 5,
+   "averageViewDuration": 33,
+   "averageViewPercentage": 39.52,
    "subscribersGained": 0,
    "shares": 0
+  },
+  {
+   "video_id": "uDgkL92Txrg",
+   "story": "010-stopped-minute",
+   "kind": "short",
+   "slot": "short_4",
+   "title": "Our Cabin Rental Came With 3 RULES. Rule 3: Don't Count The BEDS 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "We rented a lake cabin for the weekend, me, my parents, and my two little brothers. Inside the door was a laminated card. Rule one. Lock up at sundown. Rule two. Don't swim after dark. Rule three. Don't count the beds.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 219,
+   "views": 31,
+   "likes": 1,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-17T18:00:34Z",
+   "duration": "PT1M43S"
   },
   {
    "video_id": "ZSMDYian53U",
@@ -927,26 +1035,26 @@
    "shares": 0
   },
   {
-   "video_id": "uDgkL92Txrg",
-   "story": "010-stopped-minute",
+   "video_id": "GaRoLSrwdYw",
+   "story": "011-green-door",
    "kind": "short",
-   "slot": "short_4",
-   "title": "Our Cabin Rental Came With 3 RULES. Rule 3: Don't Count The BEDS 😨 #shorts #horror #scarystories",
+   "slot": "short_3",
+   "title": "The Babysitter Texted That The Kids Were Asleep. We Don't Have KIDS 😨 #shorts #horror #scarystories",
    "thumbnail_text": null,
-   "hook": "We rented a lake cabin for the weekend, me, my parents, and my two little brothers. Inside the door was a laminated card. Rule one. Lock up at sundown. Rule two. Don't swim after dark. Rule three. Don't count the beds.",
+   "hook": "My husband and I were out for our anniversary dinner when my phone buzzed. A number I didn't know. Kids are asleep! The little one asked when you'd be home. Enjoy your night!",
    "moods": [
     "eerie",
     "mystery",
     "suspense"
    ],
-   "words": 219,
+   "words": 182,
    "views": 24,
-   "likes": 1,
+   "likes": 2,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
-   "published": "2026-11-17T18:00:34Z",
-   "duration": "PT1M43S"
+   "published": "2026-11-19T00:00:16Z",
+   "duration": "PT1M23S"
   },
   {
    "video_id": "zFZVe6GgKJg",
@@ -1051,9 +1159,9 @@
    "publish_at": null,
    "published": "2026-11-15T03:00:23Z",
    "duration": "PT1M19S",
-   "estimatedMinutesWatched": 4,
-   "averageViewDuration": 57,
-   "averageViewPercentage": 72.77,
+   "estimatedMinutesWatched": 6,
+   "averageViewDuration": 60,
+   "averageViewPercentage": 77.13,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -1164,6 +1272,28 @@
    "shares": 0
   },
   {
+   "video_id": "_tS1046AHkE",
+   "story": "011-green-door",
+   "kind": "short",
+   "slot": "short_5",
+   "title": "My Night Job At The Ski Lift Came With 3 RULES. Rule 3: Never Help Anyone Off After 9 PM 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "My night job at the ski lift came with three rules. One. The last chair goes up at nine. Two. After nine, every chair that comes down must be empty. Three. If one isn't, never help them off.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 188,
+   "views": 7,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-19T06:00:35Z",
+   "duration": "PT1M17S"
+  },
+  {
    "video_id": "O1EktpWAYuo",
    "story": "002-channel-nine",
    "kind": "short",
@@ -1265,7 +1395,12 @@
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-17T01:00:35Z",
-   "duration": "PT12M26S"
+   "duration": "PT12M26S",
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 7,
+   "averageViewPercentage": 1.03,
+   "subscribersGained": 0,
+   "shares": 0
   },
   {
    "video_id": "f7U8POPdZgM",
@@ -1345,8 +1480,8 @@
    "published": "2026-11-10T06:00:29Z",
    "duration": "PT1M24S",
    "estimatedMinutesWatched": 0,
-   "averageViewDuration": 0,
-   "averageViewPercentage": 0,
+   "averageViewDuration": 5,
+   "averageViewPercentage": 5.95,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -1483,6 +1618,29 @@
    "averageViewPercentage": 1.45,
    "subscribersGained": 0,
    "shares": 0
+  },
+  {
+   "video_id": "uQ199J2dWoY",
+   "story": "011-green-door",
+   "kind": "long",
+   "slot": "long",
+   "title": "THE DOOR THAT WASN'T IN OUR BASEMENT | A Late Night Home Horror Story",
+   "thumbnail_text": "DON'T GO THROUGH",
+   "hook": "There was no door in our basement when we moved in. I know, because I painted that wall myself. Bare grey cinderblock, floor to ceiling, behind the furnace. Three weeks later there was a door in it. Green paint, a brass ",
+   "moods": [
+    "eerie",
+    "mystery",
+    "somber",
+    "suspense"
+   ],
+   "words": 1622,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-19T01:00:21Z",
+   "duration": "PT11M25S"
   }
  ]
 }
