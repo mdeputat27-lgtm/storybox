@@ -167,3 +167,18 @@ Applied today:
    empty for 20 YEARS), 1 RULES (bakery extra loaf) to keep testing the format.
 3. NOTE for 013 (Friday): 012 ends with "Tomorrow night: a hotel night clerk who gets a wake up call request from a room that doesn't exist."
    014 is Saturday (compilation).
+
+## 2026-11-20 — our data (applied to story 013)
+Shorts, total views: Mom's 4 RULES 1265, Dog DON'T Open 1129, Dog Already Inside 1122, Bedroom Door 1109,
+Dog Sleeping At Bedroom Door DON'T Make Him Move 1034 (under 1 day — 3rd dog warning in a row past 1000),
+Name Whispered 1018, Snowman Faces Our WINDOW 987 (2 days, impossible title + window).
+Story 012 others after hours: Christmas card 29, Cat Hisses 23, Kids In Backyard 11, Bakery RULES 3 (later slots, still early).
+- Dog + "If ... DON'T" is now 4 of our top 5 Shorts. Keep one dog warning in every set.
+- RULES Shorts confirmed dead on new uploads (ski lift 74, bakery 3, mirror 250, cabin 36): dropped today.
+- Long videos still 0-3 views in the first days; Line Four 50 is the ceiling. Long stays a hook-test, Shorts carry the channel.
+Applied today:
+1. Long: "THE WAKE UP CALL FROM ROOM 418" (keeps 012's promise), protective-ghost twist (he was waking HER), 3 chapters.
+2. Shorts: 3 second-person warnings (dog won't walk past neighbor's house, cat meowing at the door at 3 AM, hotel
+   "housekeeping" at 3 AM), 2 impossible titles (ghost train / tracks torn up in 1985, son waves at empty back seat / rides ALONE).
+   No RULES Short this time.
+3. NOTE for 014 (Saturday compilation): 013 ends with "Tomorrow night: three stories about the things that knock after midnight."
