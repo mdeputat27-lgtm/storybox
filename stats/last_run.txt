@@ -1,30 +1,30 @@
-impressions/CTR not available: <HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-01-01&endDate=2026-11-20&metrics=videoThumbnailImpressions%2CvideoThumbnailImpres
+impressions/CTR not available: <HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-01-01&endDate=2026-11-21&metrics=videoThumbnailImpressions%2CvideoThumbnailImpres
 analytics: deep metrics included
   1265  short  Mom Left Me 4 RULES For Babysitting My Brother Tonight 😨 #shorts #horr
+  1145  short  If Your Dog Starts Sleeping In Front Of Your Bedroom Door... DON'T Mak
+  1143  short  If Your Dog Is Already Waiting Inside When You Get Home... DON'T Go In
   1129  short  If Your Dog Won't Come Inside At Night... DON'T Open The Door 😨 #short
-  1122  short  If Your Dog Is Already Waiting Inside When You Get Home... DON'T Go In
-  1109  short  If You Wake Up And Your Bedroom Door Is Open... DON'T Close It 😨 #shor
-  1034  short  If Your Dog Starts Sleeping In Front Of Your Bedroom Door... DON'T Mak
-  1018  short  If You Hear Your Name Whispered From Under Your Bed... DON'T Answer 😨 
+  1118  short  If You Wake Up And Your Bedroom Door Is Open... DON'T Close It 😨 #shor
+  1023  short  If You Hear Your Name Whispered From Under Your Bed... DON'T Answer 😨 
+  1000  short  Our Snowman Was Facing The Street Last Night. This Morning It Faces Ou
    999  short  My New Apartment Came With 3 RULES Inside The Fridge 😨 #shorts #horror
-   987  short  Our Snowman Was Facing The Street Last Night. This Morning It Faces Ou
    978  short  Grandma Called Me At 2 AM. She Was Asleep In The Next ROOM 😨 #shorts #
    961  short  Something Knocks On My Window Every Night. I Live On The 9th FLOOR 😨 #
 --- top long
-  106403/day  24m  Mr. Nightmare         3 Scary TRUE Home Alone Horror Stories
-  100875/day  32m  MrBallen              If you hear footsteps in the Hoosac Tunnel, RUN
-   76284/day  24m  Mr. Nightmare         3 Scary TRUE Cold Night Horror Stories
-   60469/day  29m  MrBallen              She was possessed by a woman she never met
-   31753/day 122m  Snook                 Horrifying True Stories From Reddit
-   19280/day  24m  Whispered Diaries     3 Creepy True Fire Lookout Horror Stories Vol. 2
-   17556/day 150m  Mort                  20 TRUE Horror Stories Animated (OCTOBER COMPILATION)
-   17078/day  37m  MJV Animations        3 Scary TRUE Late Night Horror Stories Animated
+   95961/day  24m  Mr. Nightmare         3 Scary TRUE Home Alone Horror Stories
+   94508/day  32m  MrBallen              If you hear footsteps in the Hoosac Tunnel, RUN
+   70396/day  24m  Mr. Nightmare         3 Scary TRUE Cold Night Horror Stories
+   28830/day 122m  Snook                 Horrifying True Stories From Reddit
+   17158/day  24m  Whispered Diaries     3 Creepy True Fire Lookout Horror Stories Vol. 2
+   16649/day  37m  MJV Animations        3 Scary TRUE Late Night Horror Stories Animated
+   16577/day 150m  Mort                  20 TRUE Horror Stories Animated (OCTOBER COMPILATION)
+    9593/day  73m  Mortis Media          7 True Disturbing & Terrifying Haunted House Scary Stories | Real Horr
 --- top short
-  699171/day   1m  Afterpast             He Built the Cheapest Town in America. Then the Sun Went Out....
-  103750/day   0m  AuraRoblox            His Sister SAVED Him From The Night Ice Cream TRUCK 🍦😱
-   72667/day   0m  nojumpscareshere      Ranking the 5 Most INSANE Jumpscares 😱💀 #Shorts #horror #scaryvideos #
-   69684/day   0m  AuraRoblox            There Were TWO Moms In The KITCHEN 😱🥞
-   52083/day   0m  XY_black              Horror creepy Masha and the bear house 🏠#Masha #short
-   36186/day   0m  ParaBlack             Elephant 2028 #animation #memes #shorts
-   32073/day   1m  Crazy planet          Life in Appalachia Is More Terrifying Than You Think 👹😨#appalachia #cr
-   16032/day   0m  ParaBlack             Bison 2030 #creepy #animation #shorts
+  637321/day   1m  Afterpast             He Built the Cheapest Town in America. Then the Sun Went Out....
+  123731/day   1m  Afterpast             He Ran the Most Famous Circus in America. Police Opened His Last Wagon
+   74045/day   0m  nojumpscareshere      Ranking the 5 Most INSANE Jumpscares 😱💀 #Shorts #horror #scaryvideos #
+   48384/day   0m  XY_black              Horror creepy Masha and the bear house 🏠#Masha #short
+   39824/day   0m  Ikhsan pribadi        foto-foto yang memiliki cerita seram
+   34459/day   0m  ParaBlack             Elephant 2028 #animation #memes #shorts
+   23759/day   0m  XY_black              creepy and horror Masha and the bear house 🏠#short #horror
+   22423/day   1m  Seluna 👾              Orie Chef 🤯 #roblox #horror #scary #shorts #trending #creepy #scarysto

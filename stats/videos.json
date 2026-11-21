@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-11-20T14:30Z",
+ "collected_at": "2026-11-21T14:23Z",
  "videos": [
   {
    "video_id": "4BnvsoPCLXo",
@@ -24,9 +24,59 @@
    "duration": "PT1M24S",
    "estimatedMinutesWatched": 561,
    "averageViewDuration": 53,
-   "averageViewPercentage": 63.36999999999999,
+   "averageViewPercentage": 63.66,
    "subscribersGained": 11,
    "shares": 1
+  },
+  {
+   "video_id": "UCqzKmVzX24",
+   "story": "012-mile-marker",
+   "kind": "short",
+   "slot": "short_1",
+   "title": "If Your Dog Starts Sleeping In Front Of Your Bedroom Door... DON'T Make Him Move 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If your dog suddenly starts sleeping across your bedroom doorway every night, facing the hallway, don't make him move. He isn't being clingy. He knows something you don't. I learned that too late, and I'm still paying fo",
+   "moods": [
+    "eerie",
+    "mystery",
+    "somber",
+    "suspense"
+   ],
+   "words": 186,
+   "views": 1145,
+   "likes": 41,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-19T18:00:16Z",
+   "duration": "PT1M19S"
+  },
+  {
+   "video_id": "tGGJXjiTfI8",
+   "story": "011-green-door",
+   "kind": "short",
+   "slot": "short_2",
+   "title": "If Your Dog Is Already Waiting Inside When You Get Home... DON'T Go In 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If you come home late and your dog is already waiting for you behind the front door, wagging, happy, and you know you didn't leave him there, don't go inside. Turn around. Go back to your car.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 191,
+   "views": 1143,
+   "likes": 45,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-18T21:00:26Z",
+   "duration": "PT1M19S",
+   "estimatedMinutesWatched": 146,
+   "averageViewDuration": 48,
+   "averageViewPercentage": 61.68,
+   "subscribersGained": 1,
+   "shares": 0
   },
   {
    "video_id": "4n1P3Cvg9D0",
@@ -51,31 +101,9 @@
    "duration": "PT1M20S",
    "estimatedMinutesWatched": 313,
    "averageViewDuration": 32,
-   "averageViewPercentage": 40.08,
+   "averageViewPercentage": 40.2,
    "subscribersGained": 8,
    "shares": 0
-  },
-  {
-   "video_id": "tGGJXjiTfI8",
-   "story": "011-green-door",
-   "kind": "short",
-   "slot": "short_2",
-   "title": "If Your Dog Is Already Waiting Inside When You Get Home... DON'T Go In 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "If you come home late and your dog is already waiting for you behind the front door, wagging, happy, and you know you didn't leave him there, don't go inside. Turn around. Go back to your car.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 191,
-   "views": 1122,
-   "likes": 42,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-18T21:00:26Z",
-   "duration": "PT1M19S"
   },
   {
    "video_id": "Is49-lHaeF4",
@@ -92,41 +120,18 @@
     "suspense"
    ],
    "words": 195,
-   "views": 1109,
+   "views": 1118,
    "likes": 35,
    "comments": 7,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-16T03:00:09Z",
    "duration": "PT1M11S",
-   "estimatedMinutesWatched": 399,
+   "estimatedMinutesWatched": 403,
    "averageViewDuration": 35,
-   "averageViewPercentage": 49.45,
+   "averageViewPercentage": 49.62,
    "subscribersGained": 9,
    "shares": 1
-  },
-  {
-   "video_id": "UCqzKmVzX24",
-   "story": "012-mile-marker",
-   "kind": "short",
-   "slot": "short_1",
-   "title": "If Your Dog Starts Sleeping In Front Of Your Bedroom Door... DON'T Make Him Move 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "If your dog suddenly starts sleeping across your bedroom doorway every night, facing the hallway, don't make him move. He isn't being clingy. He knows something you don't. I learned that too late, and I'm still paying fo",
-   "moods": [
-    "eerie",
-    "mystery",
-    "somber",
-    "suspense"
-   ],
-   "words": 186,
-   "views": 1034,
-   "likes": 38,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-19T18:00:16Z",
-   "duration": "PT1M19S"
   },
   {
    "video_id": "C94vqvxAsXA",
@@ -142,17 +147,44 @@
     "suspense"
    ],
    "words": 202,
-   "views": 1018,
-   "likes": 24,
+   "views": 1023,
+   "likes": 26,
    "comments": 3,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-17T21:00:05Z",
    "duration": "PT1M21S",
-   "estimatedMinutesWatched": 411,
+   "estimatedMinutesWatched": 421,
    "averageViewDuration": 45,
-   "averageViewPercentage": 56.76,
+   "averageViewPercentage": 56.66,
    "subscribersGained": 5,
+   "shares": 0
+  },
+  {
+   "video_id": "qkiG_H_icbw",
+   "story": "011-green-door",
+   "kind": "short",
+   "slot": "short_4",
+   "title": "Our Snowman Was Facing The Street Last Night. This Morning It Faces Our WINDOW 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "On Sunday my kids built a snowman in the front yard. Coal eyes, a carrot nose, my old red scarf. They turned it to face the street, so it could wave at the cars. I took a picture for their grandmother.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 183,
+   "views": 1000,
+   "likes": 20,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-19T03:00:33Z",
+   "duration": "PT1M15S",
+   "estimatedMinutesWatched": 23,
+   "averageViewDuration": 31,
+   "averageViewPercentage": 41.7,
+   "subscribersGained": 0,
    "shares": 0
   },
   {
@@ -183,28 +215,6 @@
    "shares": 0
   },
   {
-   "video_id": "qkiG_H_icbw",
-   "story": "011-green-door",
-   "kind": "short",
-   "slot": "short_4",
-   "title": "Our Snowman Was Facing The Street Last Night. This Morning It Faces Our WINDOW 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "On Sunday my kids built a snowman in the front yard. Coal eyes, a carrot nose, my old red scarf. They turned it to face the street, so it could wave at the cars. I took a picture for their grandmother.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 183,
-   "views": 987,
-   "likes": 20,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-19T03:00:33Z",
-   "duration": "PT1M15S"
-  },
-  {
    "video_id": "iu6eZWNsq-c",
    "story": "006-sixth-rule",
    "kind": "short",
@@ -227,7 +237,7 @@
    "duration": "PT1M25S",
    "estimatedMinutesWatched": 682,
    "averageViewDuration": 84,
-   "averageViewPercentage": 99.29,
+   "averageViewPercentage": 99.42,
    "subscribersGained": 8,
    "shares": 0
   },
@@ -281,7 +291,7 @@
    "duration": "PT1M21S",
    "estimatedMinutesWatched": 220,
    "averageViewDuration": 29,
-   "averageViewPercentage": 36.55,
+   "averageViewPercentage": 36.51,
    "subscribersGained": 6,
    "shares": 1
   },
@@ -308,7 +318,7 @@
    "duration": "PT1M25S",
    "estimatedMinutesWatched": 413,
    "averageViewDuration": 62,
-   "averageViewPercentage": 73.13,
+   "averageViewPercentage": 73.21,
    "subscribersGained": 2,
    "shares": 0
   },
@@ -340,6 +350,33 @@
    "shares": 0
   },
   {
+   "video_id": "bLGjOkDbhSE",
+   "story": "011-green-door",
+   "kind": "short",
+   "slot": "short_1",
+   "title": "If Your Phone Shows A Missed Call From Home While You're HOME... DON'T Call Back 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If you wake up at night and your phone shows a missed call from your own home number, and you're already home, don't call back. I learned that last winter, alone in my parents' old house.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 188,
+   "views": 726,
+   "likes": 17,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-18T18:00:08Z",
+   "duration": "PT1M19S",
+   "estimatedMinutesWatched": 22,
+   "averageViewDuration": 31,
+   "averageViewPercentage": 39.77,
+   "subscribersGained": 2,
+   "shares": 0
+  },
+  {
    "video_id": "rHLtZYbn0jA",
    "story": "009-line-four",
    "kind": "short",
@@ -360,33 +397,11 @@
    "publish_at": null,
    "published": "2026-11-16T06:00:11Z",
    "duration": "PT1M12S",
-   "estimatedMinutesWatched": 152,
+   "estimatedMinutesWatched": 153,
    "averageViewDuration": 32,
    "averageViewPercentage": 44.94,
    "subscribersGained": 5,
    "shares": 0
-  },
-  {
-   "video_id": "bLGjOkDbhSE",
-   "story": "011-green-door",
-   "kind": "short",
-   "slot": "short_1",
-   "title": "If Your Phone Shows A Missed Call From Home While You're HOME... DON'T Call Back 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "If you wake up at night and your phone shows a missed call from your own home number, and you're already home, don't call back. I learned that last winter, alone in my parents' old house.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 188,
-   "views": 538,
-   "likes": 12,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-18T18:00:08Z",
-   "duration": "PT1M19S"
   },
   {
    "video_id": "BCwWdSW3dVE",
@@ -411,7 +426,7 @@
    "duration": "PT1M27S",
    "estimatedMinutesWatched": 251,
    "averageViewDuration": 55,
-   "averageViewPercentage": 63.99,
+   "averageViewPercentage": 64.2,
    "subscribersGained": 5,
    "shares": 0
   },
@@ -429,17 +444,17 @@
     "suspense"
    ],
    "words": 225,
-   "views": 434,
+   "views": 436,
    "likes": 7,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-17T00:00:04Z",
    "duration": "PT1M36S",
-   "estimatedMinutesWatched": 167,
-   "averageViewDuration": 59,
-   "averageViewPercentage": 62.28,
-   "subscribersGained": 1,
+   "estimatedMinutesWatched": 194,
+   "averageViewDuration": 62,
+   "averageViewPercentage": 65.61,
+   "subscribersGained": 2,
    "shares": 0
   },
   {
@@ -456,18 +471,40 @@
     "suspense"
    ],
    "words": 218,
-   "views": 418,
+   "views": 419,
    "likes": 9,
    "comments": 2,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-17T06:00:04Z",
    "duration": "PT1M40S",
-   "estimatedMinutesWatched": 106,
-   "averageViewDuration": 44,
-   "averageViewPercentage": 44.75,
+   "estimatedMinutesWatched": 141,
+   "averageViewDuration": 43,
+   "averageViewPercentage": 43.67,
    "subscribersGained": 1,
    "shares": 0
+  },
+  {
+   "video_id": "k9XkUVdYs84",
+   "story": "013-room-418",
+   "kind": "short",
+   "slot": "short_2",
+   "title": "If Your Cat Meows At Your Front Door At 3 AM... DON'T Let Her In 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If you wake up at three in the morning and hear your cat meowing outside your front door, begging to be let in, don't open it. Not until you've checked one thing first. I almost didn't check.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 180,
+   "views": 415,
+   "likes": 18,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-20T21:00:39Z",
+   "duration": "PT1M13S"
   },
   {
    "video_id": "UYjNqmJtev8",
@@ -524,6 +561,33 @@
    "shares": 0
   },
   {
+   "video_id": "zZWvFeLe9uo",
+   "story": "008-home-alone-three",
+   "kind": "short",
+   "slot": "short_2",
+   "title": "My Night Guard Job Came With 3 RULES. Rule 3: Never Count The Mannequins TWICE 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "My first night as a security guard at the old department store, my boss handed me a note with three rules. One. There are twelve mannequins on the second floor. Two. If you ever count thirteen, walk out calmly. Don't run",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 181,
+   "views": 283,
+   "likes": 1,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-14T21:00:09Z",
+   "duration": "PT1M26S",
+   "estimatedMinutesWatched": 59,
+   "averageViewDuration": 33,
+   "averageViewPercentage": 39.33,
+   "subscribersGained": 0,
+   "shares": 0
+  },
+  {
    "video_id": "qLQOLToKM24",
    "story": "006-sixth-rule",
    "kind": "short",
@@ -551,33 +615,6 @@
    "shares": 0
   },
   {
-   "video_id": "zZWvFeLe9uo",
-   "story": "008-home-alone-three",
-   "kind": "short",
-   "slot": "short_2",
-   "title": "My Night Guard Job Came With 3 RULES. Rule 3: Never Count The Mannequins TWICE 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "My first night as a security guard at the old department store, my boss handed me a note with three rules. One. There are twelve mannequins on the second floor. Two. If you ever count thirteen, walk out calmly. Don't run",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 181,
-   "views": 282,
-   "likes": 1,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-14T21:00:09Z",
-   "duration": "PT1M26S",
-   "estimatedMinutesWatched": 59,
-   "averageViewDuration": 33,
-   "averageViewPercentage": 39.33,
-   "subscribersGained": 0,
-   "shares": 0
-  },
-  {
    "video_id": "GRHcxItT2Do",
    "story": "010-stopped-minute",
    "kind": "short",
@@ -599,9 +636,9 @@
    "publish_at": null,
    "published": "2026-11-17T03:00:30Z",
    "duration": "PT1M40S",
-   "estimatedMinutesWatched": 59,
-   "averageViewDuration": 45,
-   "averageViewPercentage": 45.47,
+   "estimatedMinutesWatched": 79,
+   "averageViewDuration": 46,
+   "averageViewPercentage": 46.1,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -633,6 +670,28 @@
    "shares": 0
   },
   {
+   "video_id": "NVfUqFlhsGc",
+   "story": "013-room-418",
+   "kind": "short",
+   "slot": "short_5",
+   "title": "My Son Waves Goodbye To The Back Seat Every Morning. He Rides ALONE 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "Every morning when I drop my son off at school, he climbs out of the car, turns around, and waves goodbye to the empty back seat. Bye, he says. See you after school. He's six. He rides alone.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 184,
+   "views": 121,
+   "likes": 1,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-21T06:00:38Z",
+   "duration": "PT1M16S"
+  },
+  {
    "video_id": "fL2P5Wpx6g8",
    "story": "008-home-alone-three",
    "kind": "short",
@@ -655,8 +714,35 @@
    "duration": "PT1M35S",
    "estimatedMinutesWatched": 23,
    "averageViewDuration": 37,
-   "averageViewPercentage": 39.73,
+   "averageViewPercentage": 39.08,
    "subscribersGained": 1,
+   "shares": 0
+  },
+  {
+   "video_id": "GaRoLSrwdYw",
+   "story": "011-green-door",
+   "kind": "short",
+   "slot": "short_3",
+   "title": "The Babysitter Texted That The Kids Were Asleep. We Don't Have KIDS 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "My husband and I were out for our anniversary dinner when my phone buzzed. A number I didn't know. Kids are asleep! The little one asked when you'd be home. Enjoy your night!",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 182,
+   "views": 107,
+   "likes": 6,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-19T00:00:16Z",
+   "duration": "PT1M23S",
+   "estimatedMinutesWatched": 5,
+   "averageViewDuration": 29,
+   "averageViewPercentage": 36.09,
+   "subscribersGained": 0,
    "shares": 0
   },
   {
@@ -681,8 +767,8 @@
    "published": "2026-11-14T00:00:20Z",
    "duration": "PT1M18S",
    "estimatedMinutesWatched": 28,
-   "averageViewDuration": 37,
-   "averageViewPercentage": 48.04,
+   "averageViewDuration": 38,
+   "averageViewPercentage": 49.05,
    "subscribersGained": 1,
    "shares": 0
   },
@@ -735,32 +821,32 @@
    "published": "2026-11-12T03:00:06Z",
    "duration": "PT1M31S",
    "estimatedMinutesWatched": 50,
-   "averageViewDuration": 65,
-   "averageViewPercentage": 71.86,
+   "averageViewDuration": 64,
+   "averageViewPercentage": 70.44,
    "subscribersGained": 0,
    "shares": 0
   },
   {
-   "video_id": "GaRoLSrwdYw",
+   "video_id": "_tS1046AHkE",
    "story": "011-green-door",
    "kind": "short",
-   "slot": "short_3",
-   "title": "The Babysitter Texted That The Kids Were Asleep. We Don't Have KIDS 😨 #shorts #horror #scarystories",
+   "slot": "short_5",
+   "title": "My Night Job At The Ski Lift Came With 3 RULES. Rule 3: Never Help Anyone Off After 9 PM 😨 #shorts #horror #scarystories",
    "thumbnail_text": null,
-   "hook": "My husband and I were out for our anniversary dinner when my phone buzzed. A number I didn't know. Kids are asleep! The little one asked when you'd be home. Enjoy your night!",
+   "hook": "My night job at the ski lift came with three rules. One. The last chair goes up at nine. Two. After nine, every chair that comes down must be empty. Three. If one isn't, never help them off.",
    "moods": [
     "eerie",
     "mystery",
     "suspense"
    ],
-   "words": 182,
-   "views": 85,
-   "likes": 6,
+   "words": 188,
+   "views": 83,
+   "likes": 2,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
-   "published": "2026-11-19T00:00:16Z",
-   "duration": "PT1M23S"
+   "published": "2026-11-19T06:00:35Z",
+   "duration": "PT1M17S"
   },
   {
    "video_id": "nZvdc6yOV7M",
@@ -790,26 +876,25 @@
    "shares": 0
   },
   {
-   "video_id": "_tS1046AHkE",
-   "story": "011-green-door",
+   "video_id": "1mwIm7M7RUk",
+   "story": "012-mile-marker",
    "kind": "short",
-   "slot": "short_5",
-   "title": "My Night Job At The Ski Lift Came With 3 RULES. Rule 3: Never Help Anyone Off After 9 PM 😨 #shorts #horror #scarystories",
+   "slot": "short_4",
+   "title": "We Got A Christmas Card From Our New Neighbors. That House Has Been Empty For 20 YEARS 😨 #shorts #horror #scarystories",
    "thumbnail_text": null,
-   "hook": "My night job at the ski lift came with three rules. One. The last chair goes up at nine. Two. After nine, every chair that comes down must be empty. Three. If one isn't, never help them off.",
+   "hook": "Yesterday a Christmas card came through our mail slot. A glossy family photo. Happy holidays from your new neighbors at number fourteen. Mom, dad, two little boys, all in matching red sweaters, smiling on a porch.",
    "moods": [
     "eerie",
-    "mystery",
-    "suspense"
+    "mystery"
    ],
-   "words": 188,
-   "views": 74,
+   "words": 184,
+   "views": 63,
    "likes": 2,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
-   "published": "2026-11-19T06:00:35Z",
-   "duration": "PT1M17S"
+   "published": "2026-11-20T03:00:32Z",
+   "duration": "PT1M18S"
   },
   {
    "video_id": "_3bfT0EchZQ",
@@ -833,10 +918,32 @@
    "published": "2026-11-11T06:00:30Z",
    "duration": "PT1M27S",
    "estimatedMinutesWatched": 37,
-   "averageViewDuration": 68,
-   "averageViewPercentage": 78.76,
+   "averageViewDuration": 66,
+   "averageViewPercentage": 76.47,
    "subscribersGained": 0,
    "shares": 0
+  },
+  {
+   "video_id": "tn-9HW4FzyE",
+   "story": "013-room-418",
+   "kind": "short",
+   "slot": "short_1",
+   "title": "If Your Dog Refuses To Walk Past Your Neighbor's House... DON'T Make Him 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If your dog suddenly refuses to walk past one house on your street, plants his feet and won't move, don't drag him. Turn around and go home. Dogs know who lives in a house. Sometimes better than you do.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 193,
+   "views": 58,
+   "likes": 3,
+   "comments": 1,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-20T18:00:07Z",
+   "duration": "PT1M17S"
   },
   {
    "video_id": "m6PxwLZxji8",
@@ -922,6 +1029,28 @@
    "shares": 0
   },
   {
+   "video_id": "i28-B1Gi-Cs",
+   "story": "013-room-418",
+   "kind": "short",
+   "slot": "short_3",
+   "title": "If Someone Knocks On Your Hotel Room At 3 AM Saying 'Housekeeping'... DON'T Answer 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If you're staying in a hotel and someone knocks on your door at three in the morning and says housekeeping, don't answer. Don't open the door. Don't even say no thank you. Just stay very still.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 183,
+   "views": 50,
+   "likes": 1,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-21T00:00:24Z",
+   "duration": "PT1M15S"
+  },
+  {
    "video_id": "7AJyLmYKH8M",
    "story": "004-maple-court-machine",
    "kind": "short",
@@ -969,9 +1098,9 @@
    "publish_at": null,
    "published": "2026-11-17T18:00:34Z",
    "duration": "PT1M43S",
-   "estimatedMinutesWatched": 9,
-   "averageViewDuration": 46,
-   "averageViewPercentage": 45.35,
+   "estimatedMinutesWatched": 12,
+   "averageViewDuration": 52,
+   "averageViewPercentage": 51.11,
    "subscribersGained": 1,
    "shares": 0
   },
@@ -1030,25 +1159,49 @@
    "shares": 0
   },
   {
-   "video_id": "1mwIm7M7RUk",
+   "video_id": "pMHdN93csW4",
    "story": "012-mile-marker",
    "kind": "short",
-   "slot": "short_4",
-   "title": "We Got A Christmas Card From Our New Neighbors. That House Has Been Empty For 20 YEARS 😨 #shorts #horror #scarystories",
+   "slot": "short_2",
+   "title": "If Your Cat Hisses At You When You Come Home... DON'T Go Upstairs 😨 #shorts #horror #scarystories",
    "thumbnail_text": null,
-   "hook": "Yesterday a Christmas card came through our mail slot. A glossy family photo. Happy holidays from your new neighbors at number fourteen. Mom, dad, two little boys, all in matching red sweaters, smiling on a porch.",
+   "hook": "If your cat, the sweetest cat in the world, hisses at you when you walk in the front door, don't go upstairs. Don't call out. Just walk back out the way you came. Quietly.",
    "moods": [
     "eerie",
-    "mystery"
+    "mystery",
+    "suspense"
    ],
-   "words": 184,
+   "words": 181,
    "views": 29,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
-   "published": "2026-11-20T03:00:32Z",
-   "duration": "PT1M18S"
+   "published": "2026-11-19T21:00:13Z",
+   "duration": "PT1M17S"
+  },
+  {
+   "video_id": "6Eusak8JrW8",
+   "story": "013-room-418",
+   "kind": "short",
+   "slot": "short_4",
+   "title": "We Hear A Train Behind Our House Every Night At 2 AM. The Tracks Were Torn Up In 1985 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "Every night at two in the morning, a train goes past our farmhouse. We hear the whistle, the rumble, the windows rattling in their frames. The tracks behind our house were torn up in 1985.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "somber",
+    "suspense"
+   ],
+   "words": 188,
+   "views": 29,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-21T03:00:17Z",
+   "duration": "PT1M19S"
   },
   {
    "video_id": "ZSMDYian53U",
@@ -1106,6 +1259,28 @@
    "shares": 0
   },
   {
+   "video_id": "8BYSt6TB0V0",
+   "story": "012-mile-marker",
+   "kind": "short",
+   "slot": "short_3",
+   "title": "If You Hear Kids Playing In Your Backyard At Midnight... DON'T Look Out The Window 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If you hear children laughing in your backyard at midnight, and your own children are asleep, don't look out the window. Don't open the curtains. Whatever is out there wants to know which window is yours.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 185,
+   "views": 26,
+   "likes": 3,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-20T00:00:16Z",
+   "duration": "PT1M19S"
+  },
+  {
    "video_id": "Pzl8mM4oqSY",
    "story": "006-sixth-rule",
    "kind": "short",
@@ -1131,28 +1306,6 @@
    "averageViewPercentage": 56.68,
    "subscribersGained": 0,
    "shares": 0
-  },
-  {
-   "video_id": "pMHdN93csW4",
-   "story": "012-mile-marker",
-   "kind": "short",
-   "slot": "short_2",
-   "title": "If Your Cat Hisses At You When You Come Home... DON'T Go Upstairs 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "If your cat, the sweetest cat in the world, hisses at you when you walk in the front door, don't go upstairs. Don't call out. Just walk back out the way you came. Quietly.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 181,
-   "views": 23,
-   "likes": 0,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-19T21:00:13Z",
-   "duration": "PT1M17S"
   },
   {
    "video_id": "zFZVe6GgKJg",
@@ -1291,26 +1444,26 @@
    "shares": 0
   },
   {
-   "video_id": "8BYSt6TB0V0",
+   "video_id": "zc965wundQ0",
    "story": "012-mile-marker",
    "kind": "short",
-   "slot": "short_3",
-   "title": "If You Hear Kids Playing In Your Backyard At Midnight... DON'T Look Out The Window 😨 #shorts #horror #scarystories",
+   "slot": "short_5",
+   "title": "My Night Job At The Bakery Came With 3 RULES. Rule 3: Always Bake One Extra LOAF 😨 #shorts #horror #scarystories",
    "thumbnail_text": null,
-   "hook": "If you hear children laughing in your backyard at midnight, and your own children are asleep, don't look out the window. Don't open the curtains. Whatever is out there wants to know which window is yours.",
+   "hook": "My night job at the old bakery came with three rules taped above the ovens. One. Lock the back door at midnight. Two. Never answer anyone who knocks before four. Three. Always bake one extra loaf, and leave it by the bac",
    "moods": [
     "eerie",
     "mystery",
     "suspense"
    ],
-   "words": 185,
-   "views": 11,
+   "words": 194,
+   "views": 12,
    "likes": 1,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
-   "published": "2026-11-20T00:00:16Z",
-   "duration": "PT1M19S"
+   "published": "2026-11-20T06:00:10Z",
+   "duration": "PT1M24S"
   },
   {
    "video_id": "c6ycYgDefZk",
@@ -1501,28 +1654,6 @@
    "shares": 0
   },
   {
-   "video_id": "zc965wundQ0",
-   "story": "012-mile-marker",
-   "kind": "short",
-   "slot": "short_5",
-   "title": "My Night Job At The Bakery Came With 3 RULES. Rule 3: Always Bake One Extra LOAF 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "My night job at the old bakery came with three rules taped above the ovens. One. Lock the back door at midnight. Two. Never answer anyone who knocks before four. Three. Always bake one extra loaf, and leave it by the bac",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 194,
-   "views": 3,
-   "likes": 1,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-20T06:00:10Z",
-   "duration": "PT1M24S"
-  },
-  {
    "video_id": "f7U8POPdZgM",
    "story": "002-channel-nine",
    "kind": "short",
@@ -1626,7 +1757,12 @@
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-15T01:00:26Z",
-   "duration": "PT27M57S"
+   "duration": "PT27M57S",
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 1,
+   "averageViewPercentage": 0.06,
+   "subscribersGained": 0,
+   "shares": 0
   },
   {
    "video_id": "TQWeMcW4wx4",
@@ -1761,6 +1897,29 @@
    "publish_at": null,
    "published": "2026-11-20T01:00:11Z",
    "duration": "PT11M34S"
+  },
+  {
+   "video_id": "8IVaQjCjIdI",
+   "story": "013-room-418",
+   "kind": "long",
+   "slot": "long",
+   "title": "THE WAKE UP CALL FROM ROOM 418 | A Late Night Hotel Horror Story",
+   "thumbnail_text": "ROOM 418?",
+   "hook": "At two forty in the morning, the switchboard at the front desk lit up with a call from Room 418. A man's voice, polite and tired, asked for a wake up call at six. Please don't let me oversleep, he said. Not this time. I ",
+   "moods": [
+    "eerie",
+    "mystery",
+    "somber",
+    "suspense"
+   ],
+   "words": 1648,
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-21T01:00:05Z",
+   "duration": "PT11M53S"
   },
   {
    "video_id": "uQ199J2dWoY",
