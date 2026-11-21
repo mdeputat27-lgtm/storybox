@@ -1,81 +1,81 @@
-run: 33  status: success  commit: 527dfc4c0eb294dbbe131043dabf284e47785937
-  px = list(im.getdata())
-[storybox] long: scene 13/18
-/home/runner/work/storybox/storybox/build.py:144: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] long: scene 14/18
-/home/runner/work/storybox/storybox/build.py:144: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] long: scene 15/18
-/home/runner/work/storybox/storybox/build.py:144: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] long: scene 16/18
-/home/runner/work/storybox/storybox/build.py:144: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] long: scene 17/18
-/home/runner/work/storybox/storybox/build.py:144: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] long: scene 18/18
-/home/runner/work/storybox/storybox/build.py:144: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] long: done -> stories/013-room-418/out/long.mp4 (11.9 min)
-channel: storybox
+run: 34  status: success  commit: aed24b20643902c94a61fe3d96d0bc722f3218e1
+[storybox] sleep: scene 11/34
+[storybox] sleep: scene 12/34
+[storybox] sleep: scene 13/34
+[storybox] sleep: scene 14/34
+[storybox] sleep: scene 15/34
+[storybox] sleep: scene 16/34
+[storybox] sleep: scene 17/34
+[storybox] sleep: scene 18/34
+[storybox] sleep: scene 19/34
+[storybox] sleep: scene 20/34
+[storybox] sleep: scene 21/34
+[storybox] sleep: scene 22/34
+[storybox] sleep: scene 23/34
+[storybox] sleep: scene 24/34
+[storybox] sleep: scene 25/34
+[storybox] sleep: scene 26/34
+[storybox] sleep: scene 27/34
+[storybox] sleep: scene 28/34
+[storybox] sleep: scene 29/34
+[storybox] sleep: scene 30/34
+[storybox] sleep: scene 31/34
+[storybox] sleep: scene 32/34
+[storybox] sleep: scene 33/34
+[storybox] sleep: scene 34/34
+[storybox] sleep: mixing audio
+[storybox] sleep: done -> sleep/010-shepherds-hut/out/long.mp4 (120.6 min, story 30.1 min)
+channel: moonlit
   long.mp4: 2%
-  long.mp4: 5%
+  long.mp4: 4%
+  long.mp4: 6%
   long.mp4: 8%
-  long.mp4: 11%
-  long.mp4: 14%
-  long.mp4: 16%
+  long.mp4: 10%
+  long.mp4: 13%
+  long.mp4: 15%
+  long.mp4: 17%
   long.mp4: 19%
-  long.mp4: 22%
-  long.mp4: 25%
+  long.mp4: 21%
+  long.mp4: 24%
+  long.mp4: 26%
   long.mp4: 28%
   long.mp4: 30%
-  long.mp4: 33%
-  long.mp4: 36%
+  long.mp4: 32%
+  long.mp4: 35%
+  long.mp4: 37%
   long.mp4: 39%
-  long.mp4: 42%
-  long.mp4: 44%
-  long.mp4: 47%
+  long.mp4: 41%
+  long.mp4: 43%
+  long.mp4: 45%
+  long.mp4: 48%
   long.mp4: 50%
-  long.mp4: 53%
+  long.mp4: 52%
+  long.mp4: 54%
   long.mp4: 56%
-  long.mp4: 58%
+  long.mp4: 59%
   long.mp4: 61%
-  long.mp4: 64%
+  long.mp4: 63%
+  long.mp4: 65%
   long.mp4: 67%
   long.mp4: 70%
-  long.mp4: 73%
-  long.mp4: 75%
+  long.mp4: 72%
+  long.mp4: 74%
+  long.mp4: 76%
   long.mp4: 78%
-  long.mp4: 81%
-  long.mp4: 84%
+  long.mp4: 80%
+  long.mp4: 83%
+  long.mp4: 85%
   long.mp4: 87%
   long.mp4: 89%
-  long.mp4: 92%
-  long.mp4: 95%
+  long.mp4: 91%
+  long.mp4: 94%
+  long.mp4: 96%
   long.mp4: 98%
-  uploaded long.mp4 -> https://youtu.be/8IVaQjCjIdI (scheduled for 2026-11-21T01:00:00Z UTC)
-  short_1.mp4: 24%
-  short_1.mp4: 48%
-  short_1.mp4: 72%
-  short_1.mp4: 96%
-  uploaded short_1.mp4 -> https://youtu.be/tn-9HW4FzyE (scheduled for 2026-11-20T18:00:00Z UTC)
-  short_2.mp4: 27%
-  short_2.mp4: 54%
-  short_2.mp4: 82%
-  uploaded short_2.mp4 -> https://youtu.be/k9XkUVdYs84 (scheduled for 2026-11-20T21:00:00Z UTC)
-  short_3.mp4: 26%
-  short_3.mp4: 53%
-  short_3.mp4: 80%
-  uploaded short_3.mp4 -> https://youtu.be/i28-B1Gi-Cs (scheduled for 2026-11-21T00:00:00Z UTC)
-  short_4.mp4: 20%
-  short_4.mp4: 41%
-  short_4.mp4: 61%
-  short_4.mp4: 82%
-  uploaded short_4.mp4 -> https://youtu.be/6Eusak8JrW8 (scheduled for 2026-11-21T03:00:00Z UTC)
-  short_5.mp4: 26%
-  short_5.mp4: 52%
-  short_5.mp4: 79%
-  uploaded short_5.mp4 -> https://youtu.be/NVfUqFlhsGc (scheduled for 2026-11-21T06:00:00Z UTC)
-{"long": "8IVaQjCjIdI", "short_1": "tn-9HW4FzyE", "short_2": "k9XkUVdYs84", "short_3": "i28-B1Gi-Cs", "short_4": "6Eusak8JrW8", "short_5": "NVfUqFlhsGc"}
+  uploaded long.mp4 -> https://youtu.be/9hHcsS3WE7k (scheduled for 2026-11-21T23:00:00Z UTC)
+  short_1.mp4: 75%
+  uploaded short_1.mp4 -> https://youtu.be/VqBoqFUmdtI (scheduled for 2026-11-22T00:00:00Z UTC)
+  short_2.mp4: 77%
+  uploaded short_2.mp4 -> https://youtu.be/AHBaHQYYoWs (scheduled for 2026-11-22T02:00:00Z UTC)
+  short_3.mp4: 87%
+  uploaded short_3.mp4 -> https://youtu.be/DIS5ai2f5qQ (scheduled for 2026-11-22T04:00:00Z UTC)
+{"long": "9hHcsS3WE7k", "short_1": "VqBoqFUmdtI", "short_2": "AHBaHQYYoWs", "short_3": "DIS5ai2f5qQ"}
