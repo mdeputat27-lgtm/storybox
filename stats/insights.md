@@ -182,3 +182,20 @@ Applied today:
    "housekeeping" at 3 AM), 2 impossible titles (ghost train / tracks torn up in 1985, son waves at empty back seat / rides ALONE).
    No RULES Short this time.
 3. NOTE for 014 (Saturday compilation): 013 ends with "Tomorrow night: three stories about the things that knock after midnight."
+
+## 2026-11-21 — our data (applied to story 014, Saturday compilation)
+Shorts, total views: Mom's 4 RULES 1265, Dog Sleeping At Bedroom Door 1145 (2 days), Dog Already Inside 1143, Dog DON'T Open 1129,
+Bedroom Door 1118, Name Whispered 1023, Snowman WINDOW 1000.
+Story 013 after its first day: Cat Meows At Front Door At 3 AM DON'T Let Her In 415 (fastest of the set), Son Waves At Back Seat 121,
+Dog Won't Walk Past Neighbor's House 58, Hotel Housekeeping 50, Ghost Train 29.
+- Pet + "If ... DON'T" still leads, but not every dog Short wins: the dog one with a neighbor (not the home) stalled at 58.
+  The winners all happen INSIDE the viewer's own home (door, bedroom, front door at 3 AM).
+- Second-person + home + 3 AM time stamp = best day-1 start (cat at the door 415).
+- Long videos: 012 and 013 at 1 view each. Long format still gets no impressions; last Saturday's compilation got 2.
+Applied today:
+1. Compilation "3 Creepy Midnight Knocking Horror Stories | Don't Knock Back" (keeps 013's promise of knocks after midnight):
+   The Wall (apartment knock-back), Three Knocks (grandmother answers to save the girl), Under The Floor (father knocks back,
+   becomes something else). 40 scenes, 1301 / 1310 / 1337 words. Tease for 015: a second staircase that appears after midnight.
+2. Shorts all set inside the home: cat on chest DON'T move her, dog digging DON'T dig it up, own car parked outside DON'T go out,
+   Mom's goodnight texts from a buried phone, snow angel with no FOOTPRINTS. No RULES.
+3. NOTE for 015 (Sunday): open with the second staircase in grandmother's house that only appears after midnight.
