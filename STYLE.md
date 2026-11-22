@@ -45,6 +45,7 @@ Channel: English horror / mystery / folk-legend stories. Titles: "THE <NOUN PHRA
 
 ## Cost control (overrides older instructions, including the daily task prompt)
 - Scene images use FLUX.2 klein (cheap); only the thumbnail uses FLUX.2 dev.
+- Shorts mix (from 2026-11-22): NO RULES Shorts; 3 "If ... DON'T ..." warnings (2 with pets) + 2 impossible titles.
 - Long video: 16-20 scenes (about 90-110 words each). Shorts: 5 scenes each. About 45 images per day in total.
 - Generated images are cached in CI, so re-running a build does not pay for images again.
 

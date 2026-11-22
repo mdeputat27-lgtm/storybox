@@ -199,3 +199,11 @@ Applied today:
 2. Shorts all set inside the home: cat on chest DON'T move her, dog digging DON'T dig it up, own car parked outside DON'T go out,
    Mom's goodnight texts from a buried phone, snow angel with no FOOTPRINTS. No RULES.
 3. NOTE for 015 (Sunday): open with the second staircase in grandmother's house that only appears after midnight.
+
+## 2026-11-22 — weekly review (applies from story 015)
+- Week 15-21 Nov: channel views +11,795 (8,009 -> 19,804). 4 of the top-5 Shorts are second-person pet/home warnings.
+- RULES Shorts are dead now: 7 RULES Shorts this week got 250, 83, 36, 34, 15, 12, 9 views. STOP making RULES Shorts.
+- New Shorts mix: 3 "If ... DON'T ..." warnings (2 with pets) + 2 impossible titles built on one vivid object (snowman 1,000).
+- Long videos: make the long video the "full story" of the best Short of the last 7 days (same hook in title and scene 1),
+  so Shorts viewers recognise it. Keep the impostor/twist structure.
+- Saturday compilation: if 014 has < 20 views after a week, drop the format and make a normal long video on Saturdays.
