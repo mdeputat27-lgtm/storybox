@@ -1,0 +1,13 @@
+created playlist 🌙 Full Sleep Stories (2 Hours) | Moonlit Tales -> https://www.youtube.com/playlist?list=PLPjMzv3IRp9o
+Traceback (most recent call last):
+  File "/home/runner/work/storybox/storybox/sleep_playlists.py", line 118, in <module>
+    main()
+  File "/home/runner/work/storybox/storybox/sleep_playlists.py", line 104, in main
+    "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
+                                                               ^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/googleapiclient/_helpers.py", line 130, in positional_wrapper
+    return wrapped(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/googleapiclient/http.py", line 1018, in execute
+    raise HttpError(resp, content, uri=self.uri)
+googleapiclient.errors.HttpError: <HttpError 409 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=snippet&alt=json returned "The operation was aborted.". Details: "[{'domain': 'youtube.CoreErrorDomain', 'reason': 'SERVICE_UNAVAILABLE'}]">
