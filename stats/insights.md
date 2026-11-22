@@ -207,3 +207,17 @@ Applied today:
 - Long videos: make the long video the "full story" of the best Short of the last 7 days (same hook in title and scene 1),
   so Shorts viewers recognise it. Keep the impostor/twist structure.
 - Saturday compilation: if 014 has < 20 views after a week, drop the format and make a normal long video on Saturdays.
+
+## 2026-11-22 — our data (applied to story 015)
+Shorts, last 7 days, total views: Dog Sleeping At Bedroom Door 1284, Dog Already Inside 1177, Snowman WINDOW 1016, Missed Call From Home 732,
+Cat Meows At Front Door At 3 AM 595 (2 days), Son Waves At Back Seat 285.
+Story 014 after day 1: Snow Angel No FOOTPRINTS 236 (impossible title + one object, best of the set), Own Car Parked Outside 231, Cat On Chest 169.
+- Impossible title on one vivid object keeps working (snowman 1016, snow angel 236 day 1). Two per set stays.
+- Long videos: 014 compilation at 0 views, 011-013 at 0-1. Applying the weekly rule: long = full story of the best Short of the week.
+Applied today:
+1. Long: "IF YOUR DOG SLEEPS IN FRONT OF YOUR BEDROOM DOOR... DON'T MAKE HIM MOVE" — same hook as the 1284-view Short, set in
+   grandmother's farmhouse with the second staircase (keeps 014's promise). Twist: grandmother saves her, and 20 years later
+   grandmother's voice is the one calling down the stairs for the next girl. 18 scenes, 1706 words, 3 chapters.
+2. Shorts: 3 home warnings (dog won't enter dark kitchen, cat moves kittens into bed, shower running when you live alone) +
+   2 impossible objects (Christmas ornament with photos of us sleeping, muddy boots one step closer each night). No RULES.
+3. NOTE for 016: tease promises the full story of the cat waiting at the front door at 3 AM (595-view Short, 2nd best recent).
