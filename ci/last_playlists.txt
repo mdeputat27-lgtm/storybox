@@ -1,13 +1,62 @@
-created playlist 🌙 Full Sleep Stories (2 Hours) | Moonlit Tales -> https://www.youtube.com/playlist?list=PLPjMzv3IRp9o
-Traceback (most recent call last):
-  File "/home/runner/work/storybox/storybox/sleep_playlists.py", line 118, in <module>
-    main()
-  File "/home/runner/work/storybox/storybox/sleep_playlists.py", line 104, in main
-    "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
-                                                               ^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/googleapiclient/_helpers.py", line 130, in positional_wrapper
-    return wrapped(*args, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/googleapiclient/http.py", line 1018, in execute
-    raise HttpError(resp, content, uri=self.uri)
-googleapiclient.errors.HttpError: <HttpError 409 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=snippet&alt=json returned "The operation was aborted.". Details: "[{'domain': 'youtube.CoreErrorDomain', 'reason': 'SERVICE_UNAVAILABLE'}]">
+  + long          The Lamplighter's Quiet Round | Cozy Sleep Story with Rain Sounds
+created playlist 🌧️ Sleep Stories with Rain Sounds -> https://www.youtube.com/playlist?list=PLKvpFhSsp6qI
+  + rain          The Lamplighter's Quiet Round | Cozy Sleep Story with Rain Sounds
+created playlist 🌙 One-Minute Sleep Shorts | Can't Sleep? Start Here -> https://www.youtube.com/playlist?list=PLQXRFirvs3Bg
+  + shorts        Can't sleep? Let an old lamplighter walk you home 🌙 #shorts #sleepstor
+  + shorts        One minute of rain, lamplight and calm 🌧️ #shorts #sleepstory
+  + shorts        The coziest way to end your day 🔥 #shorts #sleepstory
+  + long          The Snowbound Inn | Cozy Winter Sleep Story with Fireplace Sounds
+created playlist 🔥 Cozy Fireside Sleep Stories -> https://www.youtube.com/playlist?list=PLFbuf3T1rot0
+  + fire          The Snowbound Inn | Cozy Winter Sleep Story with Fireplace Sounds
+  + shorts        Can't sleep? Spend one minute at a snowy mountain inn ❄️ #shorts #slee
+  + shorts        One minute by a crackling fire while it snows 🔥 #shorts #sleepstory
+  + shorts        The quietest sound in the world is snow falling ❄️ #shorts #sleepstory
+  + long          The Slow Boat Home | Cozy Summer Sleep Story with River Sounds
+created playlist 🌊 Sleep Stories with River & Water Sounds -> https://www.youtube.com/playlist?list=PLLIjV6h73UAI
+  + river         The Slow Boat Home | Cozy Summer Sleep Story with River Sounds
+  + shorts        Can't sleep? Drift down a quiet river for one minute 🌙 #shorts #sleeps
+  + shorts        Fall asleep to the sound of a river under the stars ✨ #shorts #sleepst
+  + shorts        The coziest bed in the world is on a little boat 🛶 #shorts #sleepstory
+  + long          The Little Observatory | Starry Summer Sleep Story with Night Sounds
+created playlist ✨ Starry Summer Night Sleep Stories -> https://www.youtube.com/playlist?list=PLJ4bhcP7FAbY
+  + forest_night  The Little Observatory | Starry Summer Sleep Story with Night Sounds
+  + shorts        Can't sleep? Count shooting stars with me for one minute 🌠 #shorts #sl
+  + shorts        One minute of crickets, stars and a sleepy hedgehog 🦔 #shorts #sleepst
+  + shorts        Looking at stars is the best way to fall asleep ✨ #shorts #sleepstory
+  + long          The Night Train North | Cozy Sleep Story with Rain Sounds
+  + rain          The Night Train North | Cozy Sleep Story with Rain Sounds
+  + shorts        Can't sleep? Ride a cozy night train through the rain 🚂 #shorts #sleep
+  + shorts        The most relaxing sound in the world: rain on a train window 🌧️ #short
+  + shorts        Tea, lemon cake and a sleeper train through the hills ☕ #shorts #sleep
+  + long          The Lighthouse Keeper's Evening | Cozy Sleep Story with Soft Wind Soun
+created playlist 🍃 Sleep Stories with Soft Wind Sounds -> https://www.youtube.com/playlist?list=PLdDkaWhZIzvw
+  + wind          The Lighthouse Keeper's Evening | Cozy Sleep Story with Soft Wind Soun
+  + shorts        Can't sleep? Watch the lighthouse turn for one minute 🌊 #shorts #sleep
+  + shorts        One minute of calm with a sleepy lighthouse cat 🐈 #shorts #sleepstory
+  + shorts        The quietest job in the world: keeping the lighthouse ✨ #shorts #sleep
+  + long          The Winter Bookshop | Cozy Snowy Sleep Story with Fireplace Sounds
+  + fire          The Winter Bookshop | Cozy Snowy Sleep Story with Fireplace Sounds
+  + shorts        Can't sleep? Spend one minute in a cozy bookshop while it snows 📚 #sho
+  + shorts        One minute of tea, snow and a little robin 🐦 #shorts #sleepstory
+  + shorts        Before bed, ask a book for a goodnight 📖 #shorts #sleepstory
+  + long          The Mountain Tea House | Autumn Sleep Story with Stream Sounds
+  + river         The Mountain Tea House | Autumn Sleep Story with Stream Sounds
+  + shorts        Can't sleep? Sit by a mountain stream for one minute 🍁 #shorts #sleeps
+  + shorts        One minute of the most relaxing sound: a mountain stream 💧 #shorts #sl
+  + shorts        The slowest, calmest cup of tea in the mountains 🍵 #shorts #sleepstory
+  + long          The Rainy Glasshouse | Cozy Spring Sleep Story with Rain on Glass
+  + rain          The Rainy Glasshouse | Cozy Spring Sleep Story with Rain on Glass
+  + shorts        Can't sleep? Listen to rain on a glass roof for one minute 🌿 #shorts #
+  + shorts        One minute of calm with a 100-year-old tortoise 🐢 #shorts #sleepstory
+  + shorts        This flower opens only one night a year 🌙 #shorts #sleepstory
+  + long          The Shepherd's Hut | Summer Sleep Story with Night Sounds & Crickets
+  + forest_night  The Shepherd's Hut | Summer Sleep Story with Night Sounds & Crickets
+  + shorts        Can't sleep? Count real sheep with me for one minute 🐑 #shorts #sleeps
+  + shorts        One minute of crickets, stars and a sleeping sheepdog ✨ #shorts #sleep
+  + shorts        The best supper in the world is on a hut step at sunset 🌅 #shorts #sle
+  + long          The Windmill on the Hill | Cozy Autumn Sleep Story with Soft Wind Soun
+  + wind          The Windmill on the Hill | Cozy Autumn Sleep Story with Soft Wind Soun
+  + shorts        Can't sleep? Listen to an old windmill for one minute 🌾 #shorts #sleep
+  + shorts        One minute of wind in the chimney and a crackling fire 🔥 #shorts #slee
+  + shorts        Fresh bread, stew and a windy autumn night 🍞 #shorts #sleepstory
+moonlit playlists: added 55, 0 left
