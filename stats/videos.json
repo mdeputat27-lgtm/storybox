@@ -1,33 +1,6 @@
 {
- "collected_at": "2026-11-21T14:23Z",
+ "collected_at": "2026-11-22T14:23Z",
  "videos": [
-  {
-   "video_id": "4BnvsoPCLXo",
-   "story": "005-three-oh-seven",
-   "kind": "short",
-   "slot": "short_4",
-   "title": "Mom Left Me 4 RULES For Babysitting My Brother Tonight 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "My parents went out for dinner and left me with my little brother Noah. Taped to the fridge, in Mom's handwriting, were four rules. Rule one. Noah stays in bed after ten, no matter what he hears.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 198,
-   "views": 1265,
-   "likes": 33,
-   "comments": 2,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-12T06:00:15Z",
-   "duration": "PT1M24S",
-   "estimatedMinutesWatched": 561,
-   "averageViewDuration": 53,
-   "averageViewPercentage": 63.66,
-   "subscribersGained": 11,
-   "shares": 1
-  },
   {
    "video_id": "UCqzKmVzX24",
    "story": "012-mile-marker",
@@ -43,13 +16,45 @@
     "suspense"
    ],
    "words": 186,
-   "views": 1145,
-   "likes": 41,
+   "views": 1284,
+   "likes": 47,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-19T18:00:16Z",
-   "duration": "PT1M19S"
+   "duration": "PT1M19S",
+   "estimatedMinutesWatched": 631,
+   "averageViewDuration": 51,
+   "averageViewPercentage": 65.57,
+   "subscribersGained": 11,
+   "shares": 0
+  },
+  {
+   "video_id": "4BnvsoPCLXo",
+   "story": "005-three-oh-seven",
+   "kind": "short",
+   "slot": "short_4",
+   "title": "Mom Left Me 4 RULES For Babysitting My Brother Tonight 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "My parents went out for dinner and left me with my little brother Noah. Taped to the fridge, in Mom's handwriting, were four rules. Rule one. Noah stays in bed after ten, no matter what he hears.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 198,
+   "views": 1266,
+   "likes": 33,
+   "comments": 2,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-12T06:00:15Z",
+   "duration": "PT1M24S",
+   "estimatedMinutesWatched": 561,
+   "averageViewDuration": 53,
+   "averageViewPercentage": 63.66,
+   "subscribersGained": 11,
+   "shares": 1
   },
   {
    "video_id": "tGGJXjiTfI8",
@@ -65,17 +70,17 @@
     "suspense"
    ],
    "words": 191,
-   "views": 1143,
-   "likes": 45,
+   "views": 1177,
+   "likes": 46,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-18T21:00:26Z",
    "duration": "PT1M19S",
-   "estimatedMinutesWatched": 146,
-   "averageViewDuration": 48,
-   "averageViewPercentage": 61.68,
-   "subscribersGained": 1,
+   "estimatedMinutesWatched": 476,
+   "averageViewDuration": 43,
+   "averageViewPercentage": 55.17999999999999,
+   "subscribersGained": 13,
    "shares": 0
   },
   {
@@ -127,9 +132,9 @@
    "publish_at": null,
    "published": "2026-11-16T03:00:09Z",
    "duration": "PT1M11S",
-   "estimatedMinutesWatched": 403,
+   "estimatedMinutesWatched": 405,
    "averageViewDuration": 35,
-   "averageViewPercentage": 49.62,
+   "averageViewPercentage": 49.51,
    "subscribersGained": 9,
    "shares": 1
   },
@@ -147,16 +152,16 @@
     "suspense"
    ],
    "words": 202,
-   "views": 1023,
+   "views": 1027,
    "likes": 26,
    "comments": 3,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-17T21:00:05Z",
    "duration": "PT1M21S",
-   "estimatedMinutesWatched": 421,
+   "estimatedMinutesWatched": 451,
    "averageViewDuration": 45,
-   "averageViewPercentage": 56.66,
+   "averageViewPercentage": 56.64,
    "subscribersGained": 5,
    "shares": 0
   },
@@ -174,17 +179,17 @@
     "suspense"
    ],
    "words": 183,
-   "views": 1000,
-   "likes": 20,
+   "views": 1016,
+   "likes": 21,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-19T03:00:33Z",
    "duration": "PT1M15S",
-   "estimatedMinutesWatched": 23,
-   "averageViewDuration": 31,
-   "averageViewPercentage": 41.7,
-   "subscribersGained": 0,
+   "estimatedMinutesWatched": 343,
+   "averageViewDuration": 36,
+   "averageViewPercentage": 48.23,
+   "subscribersGained": 5,
    "shares": 0
   },
   {
@@ -363,17 +368,17 @@
     "suspense"
    ],
    "words": 188,
-   "views": 726,
-   "likes": 17,
+   "views": 732,
+   "likes": 18,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-18T18:00:08Z",
    "duration": "PT1M19S",
-   "estimatedMinutesWatched": 22,
-   "averageViewDuration": 31,
-   "averageViewPercentage": 39.77,
-   "subscribersGained": 2,
+   "estimatedMinutesWatched": 122,
+   "averageViewDuration": 29,
+   "averageViewPercentage": 37.61,
+   "subscribersGained": 5,
    "shares": 0
   },
   {
@@ -399,9 +404,31 @@
    "duration": "PT1M12S",
    "estimatedMinutesWatched": 153,
    "averageViewDuration": 32,
-   "averageViewPercentage": 44.94,
+   "averageViewPercentage": 44.57,
    "subscribersGained": 5,
    "shares": 0
+  },
+  {
+   "video_id": "k9XkUVdYs84",
+   "story": "013-room-418",
+   "kind": "short",
+   "slot": "short_2",
+   "title": "If Your Cat Meows At Your Front Door At 3 AM... DON'T Let Her In 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If you wake up at three in the morning and hear your cat meowing outside your front door, begging to be let in, don't open it. Not until you've checked one thing first. I almost didn't check.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 180,
+   "views": 595,
+   "likes": 20,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-20T21:00:39Z",
+   "duration": "PT1M13S"
   },
   {
    "video_id": "BCwWdSW3dVE",
@@ -453,7 +480,7 @@
    "duration": "PT1M36S",
    "estimatedMinutesWatched": 194,
    "averageViewDuration": 62,
-   "averageViewPercentage": 65.61,
+   "averageViewPercentage": 65.26,
    "subscribersGained": 2,
    "shares": 0
   },
@@ -478,33 +505,11 @@
    "publish_at": null,
    "published": "2026-11-17T06:00:04Z",
    "duration": "PT1M40S",
-   "estimatedMinutesWatched": 141,
+   "estimatedMinutesWatched": 143,
    "averageViewDuration": 43,
-   "averageViewPercentage": 43.67,
+   "averageViewPercentage": 43.58,
    "subscribersGained": 1,
    "shares": 0
-  },
-  {
-   "video_id": "k9XkUVdYs84",
-   "story": "013-room-418",
-   "kind": "short",
-   "slot": "short_2",
-   "title": "If Your Cat Meows At Your Front Door At 3 AM... DON'T Let Her In 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "If you wake up at three in the morning and hear your cat meowing outside your front door, begging to be let in, don't open it. Not until you've checked one thing first. I almost didn't check.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 180,
-   "views": 415,
-   "likes": 18,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-20T21:00:39Z",
-   "duration": "PT1M13S"
   },
   {
    "video_id": "UYjNqmJtev8",
@@ -561,6 +566,28 @@
    "shares": 0
   },
   {
+   "video_id": "NVfUqFlhsGc",
+   "story": "013-room-418",
+   "kind": "short",
+   "slot": "short_5",
+   "title": "My Son Waves Goodbye To The Back Seat Every Morning. He Rides ALONE 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "Every morning when I drop my son off at school, he climbs out of the car, turns around, and waves goodbye to the empty back seat. Bye, he says. See you after school. He's six. He rides alone.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 184,
+   "views": 285,
+   "likes": 3,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-21T06:00:38Z",
+   "duration": "PT1M16S"
+  },
+  {
    "video_id": "zZWvFeLe9uo",
    "story": "008-home-alone-three",
    "kind": "short",
@@ -581,9 +608,9 @@
    "publish_at": null,
    "published": "2026-11-14T21:00:09Z",
    "duration": "PT1M26S",
-   "estimatedMinutesWatched": 59,
-   "averageViewDuration": 33,
-   "averageViewPercentage": 39.33,
+   "estimatedMinutesWatched": 62,
+   "averageViewDuration": 34,
+   "averageViewPercentage": 39.94,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -637,10 +664,77 @@
    "published": "2026-11-17T03:00:30Z",
    "duration": "PT1M40S",
    "estimatedMinutesWatched": 79,
-   "averageViewDuration": 46,
-   "averageViewPercentage": 46.1,
+   "averageViewDuration": 45,
+   "averageViewPercentage": 45.18,
    "subscribersGained": 0,
    "shares": 0
+  },
+  {
+   "video_id": "3Fb4wWQqi_s",
+   "story": "014-midnight-knocks",
+   "kind": "short",
+   "slot": "short_5",
+   "title": "There's A Snow Angel In Our Yard Every Morning. There Are Never Any FOOTPRINTS 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "Every morning this winter, there's been a snow angel in our backyard. One perfect snow angel, right in the middle of the lawn. And there are never any footprints. Not going in. Not coming out. Just smooth, untouched snow",
+   "moods": [
+    "eerie",
+    "mystery",
+    "somber",
+    "suspense"
+   ],
+   "words": 203,
+   "views": 236,
+   "likes": 2,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-22T06:00:36Z",
+   "duration": "PT1M26S"
+  },
+  {
+   "video_id": "-kNDRhT8GUg",
+   "story": "014-midnight-knocks",
+   "kind": "short",
+   "slot": "short_3",
+   "title": "If You See Your Own Car Parked Outside Your House At Night... DON'T Go Out 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If you ever look out your window at night and see your own car parked across the street, don't go out. Don't grab your keys. Don't check your driveway first. Just close the curtains and stay away from the glass.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 189,
+   "views": 231,
+   "likes": 12,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-22T00:00:24Z",
+   "duration": "PT1M15S"
+  },
+  {
+   "video_id": "AjwjacN8Jh4",
+   "story": "014-midnight-knocks",
+   "kind": "short",
+   "slot": "short_1",
+   "title": "If Your Cat Sleeps On Your Chest Every Night... DON'T Move Her 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If your cat starts sleeping on your chest every single night, heavy and still, staring at the dark beside your bed, don't push her off. She isn't being needy. She's guarding you. I found that out the one night I moved he",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 200,
+   "views": 169,
+   "likes": 10,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-21T18:00:25Z",
+   "duration": "PT1M17S"
   },
   {
    "video_id": "EJH9gqLwMlg",
@@ -670,26 +764,26 @@
    "shares": 0
   },
   {
-   "video_id": "NVfUqFlhsGc",
+   "video_id": "i28-B1Gi-Cs",
    "story": "013-room-418",
    "kind": "short",
-   "slot": "short_5",
-   "title": "My Son Waves Goodbye To The Back Seat Every Morning. He Rides ALONE 😨 #shorts #horror #scarystories",
+   "slot": "short_3",
+   "title": "If Someone Knocks On Your Hotel Room At 3 AM Saying 'Housekeeping'... DON'T Answer 😨 #shorts #horror #scarystories",
    "thumbnail_text": null,
-   "hook": "Every morning when I drop my son off at school, he climbs out of the car, turns around, and waves goodbye to the empty back seat. Bye, he says. See you after school. He's six. He rides alone.",
+   "hook": "If you're staying in a hotel and someone knocks on your door at three in the morning and says housekeeping, don't answer. Don't open the door. Don't even say no thank you. Just stay very still.",
    "moods": [
     "eerie",
     "mystery",
     "suspense"
    ],
-   "words": 184,
-   "views": 121,
-   "likes": 1,
+   "words": 183,
+   "views": 130,
+   "likes": 4,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
-   "published": "2026-11-21T06:00:38Z",
-   "duration": "PT1M16S"
+   "published": "2026-11-21T00:00:24Z",
+   "duration": "PT1M15S"
   },
   {
    "video_id": "fL2P5Wpx6g8",
@@ -732,17 +826,17 @@
     "suspense"
    ],
    "words": 182,
-   "views": 107,
+   "views": 109,
    "likes": 6,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-19T00:00:16Z",
    "duration": "PT1M23S",
-   "estimatedMinutesWatched": 5,
-   "averageViewDuration": 29,
-   "averageViewPercentage": 36.09,
-   "subscribersGained": 0,
+   "estimatedMinutesWatched": 21,
+   "averageViewDuration": 38,
+   "averageViewPercentage": 46.15,
+   "subscribersGained": 1,
    "shares": 0
   },
   {
@@ -800,6 +894,29 @@
    "shares": 0
   },
   {
+   "video_id": "6Eusak8JrW8",
+   "story": "013-room-418",
+   "kind": "short",
+   "slot": "short_4",
+   "title": "We Hear A Train Behind Our House Every Night At 2 AM. The Tracks Were Torn Up In 1985 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "Every night at two in the morning, a train goes past our farmhouse. We hear the whistle, the rumble, the windows rattling in their frames. The tracks behind our house were torn up in 1985.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "somber",
+    "suspense"
+   ],
+   "words": 188,
+   "views": 99,
+   "likes": 4,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-21T03:00:17Z",
+   "duration": "PT1M19S"
+  },
+  {
    "video_id": "r2cqX5egAUk",
    "story": "005-three-oh-seven",
    "kind": "short",
@@ -846,7 +963,12 @@
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-19T06:00:35Z",
-   "duration": "PT1M17S"
+   "duration": "PT1M17S",
+   "estimatedMinutesWatched": 35,
+   "averageViewDuration": 61,
+   "averageViewPercentage": 80.28,
+   "subscribersGained": 3,
+   "shares": 0
   },
   {
    "video_id": "nZvdc6yOV7M",
@@ -876,6 +998,28 @@
    "shares": 0
   },
   {
+   "video_id": "tn-9HW4FzyE",
+   "story": "013-room-418",
+   "kind": "short",
+   "slot": "short_1",
+   "title": "If Your Dog Refuses To Walk Past Your Neighbor's House... DON'T Make Him 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If your dog suddenly refuses to walk past one house on your street, plants his feet and won't move, don't drag him. Turn around and go home. Dogs know who lives in a house. Sometimes better than you do.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 193,
+   "views": 77,
+   "likes": 3,
+   "comments": 1,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-20T18:00:07Z",
+   "duration": "PT1M17S"
+  },
+  {
    "video_id": "1mwIm7M7RUk",
    "story": "012-mile-marker",
    "kind": "short",
@@ -888,13 +1032,18 @@
     "mystery"
    ],
    "words": 184,
-   "views": 63,
+   "views": 66,
    "likes": 2,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-20T03:00:32Z",
-   "duration": "PT1M18S"
+   "duration": "PT1M18S",
+   "estimatedMinutesWatched": 11,
+   "averageViewDuration": 65,
+   "averageViewPercentage": 84.23,
+   "subscribersGained": 0,
+   "shares": 0
   },
   {
    "video_id": "_3bfT0EchZQ",
@@ -922,28 +1071,6 @@
    "averageViewPercentage": 76.47,
    "subscribersGained": 0,
    "shares": 0
-  },
-  {
-   "video_id": "tn-9HW4FzyE",
-   "story": "013-room-418",
-   "kind": "short",
-   "slot": "short_1",
-   "title": "If Your Dog Refuses To Walk Past Your Neighbor's House... DON'T Make Him 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "If your dog suddenly refuses to walk past one house on your street, plants his feet and won't move, don't drag him. Turn around and go home. Dogs know who lives in a house. Sometimes better than you do.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 193,
-   "views": 58,
-   "likes": 3,
-   "comments": 1,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-20T18:00:07Z",
-   "duration": "PT1M17S"
   },
   {
    "video_id": "m6PxwLZxji8",
@@ -1029,28 +1156,6 @@
    "shares": 0
   },
   {
-   "video_id": "i28-B1Gi-Cs",
-   "story": "013-room-418",
-   "kind": "short",
-   "slot": "short_3",
-   "title": "If Someone Knocks On Your Hotel Room At 3 AM Saying 'Housekeeping'... DON'T Answer 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "If you're staying in a hotel and someone knocks on your door at three in the morning and says housekeeping, don't answer. Don't open the door. Don't even say no thank you. Just stay very still.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 183,
-   "views": 50,
-   "likes": 1,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-21T00:00:24Z",
-   "duration": "PT1M15S"
-  },
-  {
    "video_id": "7AJyLmYKH8M",
    "story": "004-maple-court-machine",
    "kind": "short",
@@ -1098,10 +1203,37 @@
    "publish_at": null,
    "published": "2026-11-17T18:00:34Z",
    "duration": "PT1M43S",
-   "estimatedMinutesWatched": 12,
-   "averageViewDuration": 52,
-   "averageViewPercentage": 51.11,
+   "estimatedMinutesWatched": 15,
+   "averageViewDuration": 55,
+   "averageViewPercentage": 54.29999999999999,
    "subscribersGained": 1,
+   "shares": 0
+  },
+  {
+   "video_id": "pMHdN93csW4",
+   "story": "012-mile-marker",
+   "kind": "short",
+   "slot": "short_2",
+   "title": "If Your Cat Hisses At You When You Come Home... DON'T Go Upstairs 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If your cat, the sweetest cat in the world, hisses at you when you walk in the front door, don't go upstairs. Don't call out. Just walk back out the way you came. Quietly.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 181,
+   "views": 35,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-19T21:00:13Z",
+   "duration": "PT1M17S",
+   "estimatedMinutesWatched": 6,
+   "averageViewDuration": 51,
+   "averageViewPercentage": 66.8,
+   "subscribersGained": 0,
    "shares": 0
   },
   {
@@ -1159,49 +1291,53 @@
    "shares": 0
   },
   {
-   "video_id": "pMHdN93csW4",
+   "video_id": "8BYSt6TB0V0",
    "story": "012-mile-marker",
    "kind": "short",
-   "slot": "short_2",
-   "title": "If Your Cat Hisses At You When You Come Home... DON'T Go Upstairs 😨 #shorts #horror #scarystories",
+   "slot": "short_3",
+   "title": "If You Hear Kids Playing In Your Backyard At Midnight... DON'T Look Out The Window 😨 #shorts #horror #scarystories",
    "thumbnail_text": null,
-   "hook": "If your cat, the sweetest cat in the world, hisses at you when you walk in the front door, don't go upstairs. Don't call out. Just walk back out the way you came. Quietly.",
+   "hook": "If you hear children laughing in your backyard at midnight, and your own children are asleep, don't look out the window. Don't open the curtains. Whatever is out there wants to know which window is yours.",
    "moods": [
     "eerie",
     "mystery",
     "suspense"
    ],
-   "words": 181,
-   "views": 29,
-   "likes": 0,
+   "words": 185,
+   "views": 30,
+   "likes": 3,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
-   "published": "2026-11-19T21:00:13Z",
-   "duration": "PT1M17S"
+   "published": "2026-11-20T00:00:16Z",
+   "duration": "PT1M19S",
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 36,
+   "averageViewPercentage": 46.52,
+   "subscribersGained": 0,
+   "shares": 0
   },
   {
-   "video_id": "6Eusak8JrW8",
-   "story": "013-room-418",
+   "video_id": "dlWtCBDGeGM",
+   "story": "014-midnight-knocks",
    "kind": "short",
-   "slot": "short_4",
-   "title": "We Hear A Train Behind Our House Every Night At 2 AM. The Tracks Were Torn Up In 1985 😨 #shorts #horror #scarystories",
+   "slot": "short_2",
+   "title": "If Your Dog Keeps Digging In The Same Spot In The Yard... DON'T Dig It Up 😨 #shorts #horror #scarystories",
    "thumbnail_text": null,
-   "hook": "Every night at two in the morning, a train goes past our farmhouse. We hear the whistle, the rumble, the windows rattling in their frames. The tracks behind our house were torn up in 1985.",
+   "hook": "If your dog keeps digging in the same spot in your yard, night after night, and you keep filling it in, and he keeps digging it back up, don't finish the hole. Whatever he smells down there, leave it alone.",
    "moods": [
     "eerie",
     "mystery",
-    "somber",
     "suspense"
    ],
-   "words": 188,
+   "words": 192,
    "views": 29,
-   "likes": 0,
+   "likes": 2,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
-   "published": "2026-11-21T03:00:17Z",
-   "duration": "PT1M19S"
+   "published": "2026-11-21T21:00:28Z",
+   "duration": "PT1M22S"
   },
   {
    "video_id": "ZSMDYian53U",
@@ -1257,28 +1393,6 @@
    "averageViewPercentage": 247.08,
    "subscribersGained": 0,
    "shares": 0
-  },
-  {
-   "video_id": "8BYSt6TB0V0",
-   "story": "012-mile-marker",
-   "kind": "short",
-   "slot": "short_3",
-   "title": "If You Hear Kids Playing In Your Backyard At Midnight... DON'T Look Out The Window 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "If you hear children laughing in your backyard at midnight, and your own children are asleep, don't look out the window. Don't open the curtains. Whatever is out there wants to know which window is yours.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 185,
-   "views": 26,
-   "likes": 3,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-20T00:00:16Z",
-   "duration": "PT1M19S"
   },
   {
    "video_id": "Pzl8mM4oqSY",
@@ -1417,6 +1531,33 @@
    "shares": 0
   },
   {
+   "video_id": "zc965wundQ0",
+   "story": "012-mile-marker",
+   "kind": "short",
+   "slot": "short_5",
+   "title": "My Night Job At The Bakery Came With 3 RULES. Rule 3: Always Bake One Extra LOAF 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "My night job at the old bakery came with three rules taped above the ovens. One. Lock the back door at midnight. Two. Never answer anyone who knocks before four. Three. Always bake one extra loaf, and leave it by the bac",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 194,
+   "views": 13,
+   "likes": 1,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-20T06:00:10Z",
+   "duration": "PT1M24S",
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 66,
+   "averageViewPercentage": 78.91,
+   "subscribersGained": 0,
+   "shares": 0
+  },
+  {
    "video_id": "bNko9czcq6g",
    "story": "002-channel-nine",
    "kind": "short",
@@ -1444,28 +1585,6 @@
    "shares": 0
   },
   {
-   "video_id": "zc965wundQ0",
-   "story": "012-mile-marker",
-   "kind": "short",
-   "slot": "short_5",
-   "title": "My Night Job At The Bakery Came With 3 RULES. Rule 3: Always Bake One Extra LOAF 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "My night job at the old bakery came with three rules taped above the ovens. One. Lock the back door at midnight. Two. Never answer anyone who knocks before four. Three. Always bake one extra loaf, and leave it by the bac",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 194,
-   "views": 12,
-   "likes": 1,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-20T06:00:10Z",
-   "duration": "PT1M24S"
-  },
-  {
    "video_id": "c6ycYgDefZk",
    "story": "009-line-four",
    "kind": "short",
@@ -1487,8 +1606,8 @@
    "published": "2026-11-16T00:00:17Z",
    "duration": "PT1M17S",
    "estimatedMinutesWatched": 0,
-   "averageViewDuration": 0,
-   "averageViewPercentage": 0,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 24.94,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -1570,6 +1689,28 @@
    "averageViewPercentage": 60.61,
    "subscribersGained": 0,
    "shares": 0
+  },
+  {
+   "video_id": "iAIlbhlI9aM",
+   "story": "014-midnight-knocks",
+   "kind": "short",
+   "slot": "short_4",
+   "title": "My Mom Texts Me Goodnight Every Night At 11. Her Phone Was Buried With Her 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "Every night at eleven, my phone lights up with a text from my mom. Goodnight, sweetheart. Lock the doors. Love you. Same words she sent me every night for ten years. She died in March. Her phone was buried with her.",
+   "moods": [
+    "eerie",
+    "somber",
+    "suspense"
+   ],
+   "words": 194,
+   "views": 6,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-22T03:00:25Z",
+   "duration": "PT1M29S"
   },
   {
    "video_id": "Xo4bYvE3heI",
@@ -1896,7 +2037,12 @@
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-20T01:00:11Z",
-   "duration": "PT11M34S"
+   "duration": "PT11M34S",
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 2,
+   "averageViewPercentage": 0.34,
+   "subscribersGained": 0,
+   "shares": 0
   },
   {
    "video_id": "8IVaQjCjIdI",
@@ -1942,7 +2088,35 @@
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-19T01:00:21Z",
-   "duration": "PT11M25S"
+   "duration": "PT11M25S",
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "shares": 0
+  },
+  {
+   "video_id": "0g7xvfEZX4Q",
+   "story": "014-midnight-knocks",
+   "kind": "long",
+   "slot": "long",
+   "title": "3 Creepy Midnight Knocking Horror Stories | Don't Knock Back",
+   "thumbnail_text": "DON'T KNOCK BACK",
+   "hook": "Three stories tonight. The last one still keeps me up. The first one is about a wall. For eleven months, every night at midnight, I knocked twice on my bedroom wall to say goodnight to the old woman next door, and every ",
+   "moods": [
+    "eerie",
+    "mystery",
+    "somber",
+    "suspense"
+   ],
+   "words": 3948,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-22T01:00:17Z",
+   "duration": "PT27M42S"
   }
  ]
 }
