@@ -1,0 +1,41 @@
+name: Moonlit Tales playlists
+
+# Fill the Moonlit Tales playlists on demand (new videos are added automatically after each upload).
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["sleep_playlists.py", ".github/workflows/moonlit-playlists.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: storybox
+  cancel-in-progress: false
+
+jobs:
+  playlists:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Add videos to playlists
+        env:
+          YT2_CLIENT_ID: ${{ secrets.YT2_CLIENT_ID }}
+          YT2_CLIENT_SECRET: ${{ secrets.YT2_CLIENT_SECRET }}
+          YT2_REFRESH_TOKEN: ${{ secrets.YT2_REFRESH_TOKEN }}
+        run: python sleep_playlists.py --max 60 2>&1 | tee playlists.log
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "storybox-bot"
+          git config user.email "storybox-bot@users.noreply.github.com"
+          mkdir -p ci && cp playlists.log ci/last_playlists.txt 2>/dev/null || true
+          git add -f stats/moonlit_playlists.json ci/last_playlists.txt 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Moonlit playlists state [skip ci]" && git pull --rebase -q origin main && git push)

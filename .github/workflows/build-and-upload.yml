@@ -125,6 +125,16 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: python playlists.py --max 20 2>&1 | tee -a ci.log
 
+      - name: Add Moonlit Tales videos to playlists
+        if: success()
+        continue-on-error: true
+        env:
+          YT2_CLIENT_ID: ${{ secrets.YT2_CLIENT_ID }}
+          YT2_CLIENT_SECRET: ${{ secrets.YT2_CLIENT_SECRET }}
+          YT2_REFRESH_TOKEN: ${{ secrets.YT2_REFRESH_TOKEN }}
+        run: |
+          case "${{ steps.find.outputs.stories }}" in *sleep/*) python sleep_playlists.py --max 20 2>&1 | tee -a ci.log;; esac
+
       - name: TikTok release (Shorts + captions)
         if: success()
         env:
@@ -152,4 +162,5 @@ jobs:
           { echo "run: ${{ github.run_number }}  status: ${{ job.status }}  commit: ${{ github.sha }}"; tail -n 80 ci.log 2>/dev/null; } > ci/last_run.txt
           git add -f ci/last_run.txt
           git add -f stats/playlists.json 2>/dev/null || true
+          git add -f stats/moonlit_playlists.json 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "Record uploaded video IDs [skip ci]" && git pull --rebase -q origin main && git push)
