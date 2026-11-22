@@ -15,6 +15,7 @@ the rest are added on the next run. State lives in stats/moonlit_playlists.json.
 import argparse
 import json
 import sys
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -43,6 +44,18 @@ PLAYLISTS = {
                "One calm minute at a time: little moments from our full sleep stories. If one helps you relax, "
                "the full 2-hour story is waiting on the channel." + SUB),
 }
+
+
+def call(req, tries=6):
+    """YouTube often answers 409 SERVICE_UNAVAILABLE / 5xx for playlist writes in quick succession: retry."""
+    for i in range(tries):
+        try:
+            return req.execute()
+        except Exception as e:  # noqa: BLE001
+            if "quotaExceeded" in str(e) or i == tries - 1 or not any(
+                    c in str(e) for c in ("409", "SERVICE_UNAVAILABLE", "500", "503", "backendError")):
+                raise
+            time.sleep(5 * (i + 1))
 
 
 def items():
@@ -94,14 +107,16 @@ def main():
                 break
             if pl not in state["playlists"]:
                 name, desc = PLAYLISTS[pl]
-                res = yt.playlists().insert(part="snippet,status", body={
+                res = call(yt.playlists().insert(part="snippet,status", body={
                     "snippet": {"title": name, "description": desc, "defaultLanguage": "en"},
-                    "status": {"privacyStatus": "public"}}).execute()
+                    "status": {"privacyStatus": "public"}}))
                 state["playlists"][pl] = res["id"]
                 print(f"created playlist {name} -> https://www.youtube.com/playlist?list={res['id']}")
-            yt.playlistItems().insert(part="snippet", body={"snippet": {
+                time.sleep(5)   # a brand new playlist needs a moment before items can be added
+            call(yt.playlistItems().insert(part="snippet", body={"snippet": {
                 "playlistId": state["playlists"][pl],
-                "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
+                "resourceId": {"kind": "youtube#video", "videoId": vid}}}))
+            time.sleep(1.5)
             state["added"].append(key)
             n += 1
             print(f"  + {pl:13} {title[:70]}")
