@@ -116,6 +116,15 @@ jobs:
             python upload.py "$s" --privacy "${{ github.event.inputs.privacy || 'scheduled' }}" 2>&1 | tee -a ci.log
           done
 
+      - name: Add videos to playlists (after uploads, so it never takes their quota)
+        if: success()
+        continue-on-error: true
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python playlists.py --max 20 2>&1 | tee -a ci.log
+
       - name: TikTok release (Shorts + captions)
         if: success()
         env:
@@ -142,4 +151,5 @@ jobs:
           mkdir -p ci
           { echo "run: ${{ github.run_number }}  status: ${{ job.status }}  commit: ${{ github.sha }}"; tail -n 80 ci.log 2>/dev/null; } > ci/last_run.txt
           git add -f ci/last_run.txt
+          git add -f stats/playlists.json 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "Record uploaded video IDs [skip ci]" && git pull --rebase -q origin main && git push)

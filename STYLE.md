@@ -102,3 +102,8 @@ Shorts:
 - TikTok captions keep their comment question.
 Likes:
 - Never beg. At most once, combined with the end question: "If this one got to you, a like helps more people find it."
+
+## Playlists
+- playlists.py runs after each upload and files every StoryBox video into a themed playlist
+  (pets / "If ... DON'T" warnings / impossible / rules / full stories). Titles decide the playlist, so keep pet Shorts
+  naming the animal and warnings starting with "If ... DON'T".
