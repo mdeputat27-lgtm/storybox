@@ -1,81 +1,81 @@
-run: 36  status: success  commit: 24f2489f2f36c358ab9e41d26749f929fc7a5124
-[storybox] sleep: scene 20/33
-[storybox] sleep: scene 21/33
-[storybox] sleep: scene 22/33
-[storybox] sleep: scene 23/33
-[storybox] sleep: scene 24/33
-[storybox] sleep: scene 25/33
-[storybox] sleep: scene 26/33
-[storybox] sleep: scene 27/33
-[storybox] sleep: scene 28/33
-[storybox] sleep: scene 29/33
-[storybox] sleep: scene 30/33
-[storybox] sleep: scene 31/33
-[storybox] sleep: scene 32/33
-[storybox] sleep: scene 33/33
-[storybox] sleep: mixing audio
-[storybox] sleep: done -> sleep/011-windmill-on-the-hill/out/long.mp4 (120.2 min, story 29.7 min)
-channel: moonlit
-  long.mp4: 1%
-  long.mp4: 3%
+run: 37  status: success  commit: 54d6d2b3e65ae8081d305305657cdc4f18631cc0
+  px = list(im.getdata())
+[storybox] long: scene 18/18
+/home/runner/work/storybox/storybox/build.py:144: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  px = list(im.getdata())
+[storybox] long: done -> stories/015-second-staircase/out/long.mp4 (11.9 min)
+channel: storybox
+  long.mp4: 2%
   long.mp4: 5%
-  long.mp4: 7%
-  long.mp4: 9%
-  long.mp4: 10%
-  long.mp4: 12%
-  long.mp4: 14%
+  long.mp4: 8%
+  long.mp4: 11%
+  long.mp4: 13%
   long.mp4: 16%
-  long.mp4: 18%
   long.mp4: 19%
-  long.mp4: 21%
-  long.mp4: 23%
-  long.mp4: 25%
+  long.mp4: 22%
+  long.mp4: 24%
   long.mp4: 27%
-  long.mp4: 29%
   long.mp4: 30%
-  long.mp4: 32%
-  long.mp4: 34%
+  long.mp4: 33%
   long.mp4: 36%
   long.mp4: 38%
-  long.mp4: 39%
   long.mp4: 41%
-  long.mp4: 43%
-  long.mp4: 45%
+  long.mp4: 44%
   long.mp4: 47%
   long.mp4: 49%
-  long.mp4: 50%
   long.mp4: 52%
-  long.mp4: 54%
-  long.mp4: 56%
+  long.mp4: 55%
   long.mp4: 58%
-  long.mp4: 59%
-  long.mp4: 61%
+  long.mp4: 60%
   long.mp4: 63%
-  long.mp4: 65%
-  long.mp4: 67%
+  long.mp4: 66%
   long.mp4: 69%
-  long.mp4: 70%
   long.mp4: 72%
   long.mp4: 74%
-  long.mp4: 76%
-  long.mp4: 78%
-  long.mp4: 79%
-  long.mp4: 81%
+  long.mp4: 77%
+  long.mp4: 80%
   long.mp4: 83%
   long.mp4: 85%
-  long.mp4: 87%
-  long.mp4: 89%
-  long.mp4: 90%
-  long.mp4: 92%
+  long.mp4: 88%
+  long.mp4: 91%
   long.mp4: 94%
-  long.mp4: 96%
-  long.mp4: 98%
+  long.mp4: 97%
   long.mp4: 99%
-  uploaded long.mp4 -> https://youtu.be/IWNSkqzNbmA (scheduled for 2026-11-22T23:00:00Z UTC)
-  short_1.mp4: 84%
-  uploaded short_1.mp4 -> https://youtu.be/HVo2xgqGzIM (scheduled for 2026-11-23T00:00:00Z UTC)
-  short_2.mp4: 85%
-  uploaded short_2.mp4 -> https://youtu.be/4HDmv9ELYNM (scheduled for 2026-11-23T02:00:00Z UTC)
-  short_3.mp4: 87%
-  uploaded short_3.mp4 -> https://youtu.be/nS2T5-y2zCw (scheduled for 2026-11-23T04:00:00Z UTC)
-{"long": "IWNSkqzNbmA", "short_1": "HVo2xgqGzIM", "short_2": "4HDmv9ELYNM", "short_3": "nS2T5-y2zCw"}
+  uploaded long.mp4 -> https://youtu.be/jvdkND1yjVQ (scheduled for 2026-11-23T01:00:00Z UTC)
+  short_1.mp4: 27%
+  short_1.mp4: 55%
+  short_1.mp4: 83%
+  uploaded short_1.mp4 -> https://youtu.be/Kks3sk5FSVw (scheduled for 2026-11-22T18:00:00Z UTC)
+  short_2.mp4: 26%
+  short_2.mp4: 52%
+  short_2.mp4: 79%
+  uploaded short_2.mp4 -> https://youtu.be/7dDBWvRRgUM (scheduled for 2026-11-22T21:00:00Z UTC)
+  short_3.mp4: 23%
+  short_3.mp4: 47%
+  short_3.mp4: 71%
+  short_3.mp4: 95%
+  uploaded short_3.mp4 -> https://youtu.be/WMp8kfjZmvs (scheduled for 2026-11-23T00:00:00Z UTC)
+  short_4.mp4: 21%
+  short_4.mp4: 43%
+  short_4.mp4: 65%
+  short_4.mp4: 87%
+  uploaded short_4.mp4 -> https://youtu.be/pJn0vFCLJHg (scheduled for 2026-11-23T03:00:00Z UTC)
+  short_5.mp4: 22%
+  short_5.mp4: 45%
+  short_5.mp4: 68%
+  short_5.mp4: 91%
+  uploaded short_5.mp4 -> https://youtu.be/6km0ivo0cn4 (scheduled for 2026-11-23T06:00:00Z UTC)
+{"long": "jvdkND1yjVQ", "short_1": "Kks3sk5FSVw", "short_2": "7dDBWvRRgUM", "short_3": "WMp8kfjZmvs", "short_4": "pJn0vFCLJHg", "short_5": "6km0ivo0cn4"}
+created playlist 🎧 Full Horror Stories | Late Night Scary Stories -> PLAdqsG8zQZbg
+Traceback (most recent call last):
+  File "/home/runner/work/storybox/storybox/playlists.py", line 109, in <module>
+    main()
+  File "/home/runner/work/storybox/storybox/playlists.py", line 95, in main
+    "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
+                                                               ^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/googleapiclient/_helpers.py", line 130, in positional_wrapper
+    return wrapped(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/googleapiclient/http.py", line 1018, in execute
+    raise HttpError(resp, content, uri=self.uri)
+googleapiclient.errors.HttpError: <HttpError 409 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=snippet&alt=json returned "The operation was aborted.". Details: "[{'domain': 'youtube.CoreErrorDomain', 'reason': 'SERVICE_UNAVAILABLE'}]">
