@@ -221,3 +221,17 @@ Applied today:
 2. Shorts: 3 home warnings (dog won't enter dark kitchen, cat moves kittens into bed, shower running when you live alone) +
    2 impossible objects (Christmas ornament with photos of us sleeping, muddy boots one step closer each night). No RULES.
 3. NOTE for 016: tease promises the full story of the cat waiting at the front door at 3 AM (595-view Short, 2nd best recent).
+
+## 2026-11-23 — our data (applied to story 016)
+Shorts, total views: Dog Sleeping At Bedroom Door 1371, Cat Meows At Front Door At 3 AM 618, Dog Won't Go Into Kitchen After Dark 583
+(under 1 day: fastest start since the bedroom-door dog), Own Car Parked Outside 465, Snow Angel No FOOTPRINTS 373, Son Waves At Back Seat 297.
+015 others after day 1: Cat Carries Kittens 110 (later slots still early).
+- Dog + home + "If ... DON'T" + a reveal in the dark (kitchen window reflection) = strongest day-1 again.
+- Long videos: 015 (full story of the best Short) has 1 view so far, too early to judge. Keep the rule for a week, then compare.
+Applied today:
+1. Long: "IF YOUR CAT MEOWS AT YOUR FRONT DOOR AT 3 AM... DON'T LET HER IN" = full story of the 618-view Short (keeps 015's promise).
+   Impostor twist: the cat she let in the night her husband vanished was never Mabel (no microchip); it guards the door so he can't come home.
+   18 scenes, 1613 words, 3 chapters.
+2. Shorts: 3 home warnings (dog refuses to get on the bed, cat brings a child's sock every night, smoke detector chirping at 3 AM) +
+   2 impossible objects (dollhouse with one extra doll, skate marks scratched from under the pond ice). No RULES.
+3. NOTE for 017: tease promises the full story of seeing your own car parked outside at night (465-view Short), someone in the driver's seat.
