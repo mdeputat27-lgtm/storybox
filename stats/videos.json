@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-11-22T14:23Z",
+ "collected_at": "2026-11-23T14:41Z",
  "videos": [
   {
    "video_id": "UCqzKmVzX24",
@@ -16,16 +16,16 @@
     "suspense"
    ],
    "words": 186,
-   "views": 1284,
-   "likes": 47,
-   "comments": 0,
+   "views": 1371,
+   "likes": 46,
+   "comments": 2,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-19T18:00:16Z",
    "duration": "PT1M19S",
-   "estimatedMinutesWatched": 631,
-   "averageViewDuration": 51,
-   "averageViewPercentage": 65.57,
+   "estimatedMinutesWatched": 706,
+   "averageViewDuration": 52,
+   "averageViewPercentage": 66.77,
    "subscribersGained": 11,
    "shares": 0
   },
@@ -70,17 +70,17 @@
     "suspense"
    ],
    "words": 191,
-   "views": 1177,
+   "views": 1178,
    "likes": 46,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-18T21:00:26Z",
    "duration": "PT1M19S",
-   "estimatedMinutesWatched": 476,
+   "estimatedMinutesWatched": 485,
    "averageViewDuration": 43,
-   "averageViewPercentage": 55.17999999999999,
-   "subscribersGained": 13,
+   "averageViewPercentage": 55.21,
+   "subscribersGained": 14,
    "shares": 0
   },
   {
@@ -125,17 +125,17 @@
     "suspense"
    ],
    "words": 195,
-   "views": 1118,
+   "views": 1119,
    "likes": 35,
    "comments": 7,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-16T03:00:09Z",
    "duration": "PT1M11S",
-   "estimatedMinutesWatched": 405,
+   "estimatedMinutesWatched": 407,
    "averageViewDuration": 35,
-   "averageViewPercentage": 49.51,
-   "subscribersGained": 9,
+   "averageViewPercentage": 49.54,
+   "subscribersGained": 10,
    "shares": 1
   },
   {
@@ -152,16 +152,16 @@
     "suspense"
    ],
    "words": 202,
-   "views": 1027,
+   "views": 1030,
    "likes": 26,
    "comments": 3,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-17T21:00:05Z",
    "duration": "PT1M21S",
-   "estimatedMinutesWatched": 451,
+   "estimatedMinutesWatched": 453,
    "averageViewDuration": 45,
-   "averageViewPercentage": 56.64,
+   "averageViewPercentage": 56.42,
    "subscribersGained": 5,
    "shares": 0
   },
@@ -179,18 +179,18 @@
     "suspense"
    ],
    "words": 183,
-   "views": 1016,
-   "likes": 21,
+   "views": 1006,
+   "likes": 20,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-19T03:00:33Z",
    "duration": "PT1M15S",
-   "estimatedMinutesWatched": 343,
+   "estimatedMinutesWatched": 350,
    "averageViewDuration": 36,
-   "averageViewPercentage": 48.23,
+   "averageViewPercentage": 48.41,
    "subscribersGained": 5,
-   "shares": 0
+   "shares": 1
   },
   {
    "video_id": "2XpMQ_0ZWYA",
@@ -375,9 +375,9 @@
    "publish_at": null,
    "published": "2026-11-18T18:00:08Z",
    "duration": "PT1M19S",
-   "estimatedMinutesWatched": 122,
+   "estimatedMinutesWatched": 201,
    "averageViewDuration": 29,
-   "averageViewPercentage": 37.61,
+   "averageViewPercentage": 37.22,
    "subscribersGained": 5,
    "shares": 0
   },
@@ -422,13 +422,40 @@
     "suspense"
    ],
    "words": 180,
-   "views": 595,
-   "likes": 20,
+   "views": 618,
+   "likes": 22,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-20T21:00:39Z",
-   "duration": "PT1M13S"
+   "duration": "PT1M13S",
+   "estimatedMinutesWatched": 84,
+   "averageViewDuration": 42,
+   "averageViewPercentage": 58.87,
+   "subscribersGained": 1,
+   "shares": 0
+  },
+  {
+   "video_id": "Kks3sk5FSVw",
+   "story": "015-second-staircase",
+   "kind": "short",
+   "slot": "short_1",
+   "title": "If Your Dog Won't Go Into The Kitchen After Dark... DON'T Turn On The Light 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If your dog stops at the kitchen doorway after dark and won't go in, won't even put one paw on the tile, don't turn on the light. Just back away slowly. He isn't scared of the dark. He's seen something you haven't.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 207,
+   "views": 583,
+   "likes": 11,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-22T18:00:33Z",
+   "duration": "PT1M21S"
   },
   {
    "video_id": "BCwWdSW3dVE",
@@ -458,6 +485,28 @@
    "shares": 0
   },
   {
+   "video_id": "-kNDRhT8GUg",
+   "story": "014-midnight-knocks",
+   "kind": "short",
+   "slot": "short_3",
+   "title": "If You See Your Own Car Parked Outside Your House At Night... DON'T Go Out 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If you ever look out your window at night and see your own car parked across the street, don't go out. Don't grab your keys. Don't check your driveway first. Just close the curtains and stay away from the glass.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 189,
+   "views": 465,
+   "likes": 13,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-22T00:00:24Z",
+   "duration": "PT1M15S"
+  },
+  {
    "video_id": "eoagR3m1MM8",
    "story": "010-stopped-minute",
    "kind": "short",
@@ -478,9 +527,9 @@
    "publish_at": null,
    "published": "2026-11-17T00:00:04Z",
    "duration": "PT1M36S",
-   "estimatedMinutesWatched": 194,
+   "estimatedMinutesWatched": 196,
    "averageViewDuration": 62,
-   "averageViewPercentage": 65.26,
+   "averageViewPercentage": 65.12,
    "subscribersGained": 2,
    "shares": 0
   },
@@ -507,9 +556,32 @@
    "duration": "PT1M40S",
    "estimatedMinutesWatched": 143,
    "averageViewDuration": 43,
-   "averageViewPercentage": 43.58,
+   "averageViewPercentage": 43.38,
    "subscribersGained": 1,
    "shares": 0
+  },
+  {
+   "video_id": "3Fb4wWQqi_s",
+   "story": "014-midnight-knocks",
+   "kind": "short",
+   "slot": "short_5",
+   "title": "There's A Snow Angel In Our Yard Every Morning. There Are Never Any FOOTPRINTS 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "Every morning this winter, there's been a snow angel in our backyard. One perfect snow angel, right in the middle of the lawn. And there are never any footprints. Not going in. Not coming out. Just smooth, untouched snow",
+   "moods": [
+    "eerie",
+    "mystery",
+    "somber",
+    "suspense"
+   ],
+   "words": 203,
+   "views": 373,
+   "likes": 5,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-22T06:00:36Z",
+   "duration": "PT1M26S"
   },
   {
    "video_id": "UYjNqmJtev8",
@@ -579,13 +651,18 @@
     "suspense"
    ],
    "words": 184,
-   "views": 285,
-   "likes": 3,
+   "views": 297,
+   "likes": 4,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-21T06:00:38Z",
-   "duration": "PT1M16S"
+   "duration": "PT1M16S",
+   "estimatedMinutesWatched": 6,
+   "averageViewDuration": 21,
+   "averageViewPercentage": 27.72,
+   "subscribersGained": 0,
+   "shares": 0
   },
   {
    "video_id": "zZWvFeLe9uo",
@@ -608,9 +685,9 @@
    "publish_at": null,
    "published": "2026-11-14T21:00:09Z",
    "duration": "PT1M26S",
-   "estimatedMinutesWatched": 62,
+   "estimatedMinutesWatched": 64,
    "averageViewDuration": 34,
-   "averageViewPercentage": 39.94,
+   "averageViewPercentage": 40.43,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -670,51 +747,6 @@
    "shares": 0
   },
   {
-   "video_id": "3Fb4wWQqi_s",
-   "story": "014-midnight-knocks",
-   "kind": "short",
-   "slot": "short_5",
-   "title": "There's A Snow Angel In Our Yard Every Morning. There Are Never Any FOOTPRINTS 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "Every morning this winter, there's been a snow angel in our backyard. One perfect snow angel, right in the middle of the lawn. And there are never any footprints. Not going in. Not coming out. Just smooth, untouched snow",
-   "moods": [
-    "eerie",
-    "mystery",
-    "somber",
-    "suspense"
-   ],
-   "words": 203,
-   "views": 236,
-   "likes": 2,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-22T06:00:36Z",
-   "duration": "PT1M26S"
-  },
-  {
-   "video_id": "-kNDRhT8GUg",
-   "story": "014-midnight-knocks",
-   "kind": "short",
-   "slot": "short_3",
-   "title": "If You See Your Own Car Parked Outside Your House At Night... DON'T Go Out 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "If you ever look out your window at night and see your own car parked across the street, don't go out. Don't grab your keys. Don't check your driveway first. Just close the curtains and stay away from the glass.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 189,
-   "views": 231,
-   "likes": 12,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-22T00:00:24Z",
-   "duration": "PT1M15S"
-  },
-  {
    "video_id": "AjwjacN8Jh4",
    "story": "014-midnight-knocks",
    "kind": "short",
@@ -728,7 +760,7 @@
     "suspense"
    ],
    "words": 200,
-   "views": 169,
+   "views": 216,
    "likes": 10,
    "comments": 0,
    "privacy": "public",
@@ -777,13 +809,18 @@
     "suspense"
    ],
    "words": 183,
-   "views": 130,
+   "views": 136,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-21T00:00:24Z",
-   "duration": "PT1M15S"
+   "duration": "PT1M15S",
+   "estimatedMinutesWatched": 16,
+   "averageViewDuration": 49,
+   "averageViewPercentage": 66.24,
+   "subscribersGained": 0,
+   "shares": 0
   },
   {
    "video_id": "fL2P5Wpx6g8",
@@ -813,6 +850,28 @@
    "shares": 0
   },
   {
+   "video_id": "7dDBWvRRgUM",
+   "story": "015-second-staircase",
+   "kind": "short",
+   "slot": "short_2",
+   "title": "If Your Cat Carries Her Kittens Into Your Bed At Night... DON'T Take Them Back 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If your cat starts carrying her kittens into your bed in the middle of the night, one by one, don't take them back. A mother cat only moves her babies for one reason. Something near the old spot scared her.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 208,
+   "views": 110,
+   "likes": 2,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-22T21:00:03Z",
+   "duration": "PT1M14S"
+  },
+  {
    "video_id": "GaRoLSrwdYw",
    "story": "011-green-door",
    "kind": "short",
@@ -833,9 +892,9 @@
    "publish_at": null,
    "published": "2026-11-19T00:00:16Z",
    "duration": "PT1M23S",
-   "estimatedMinutesWatched": 21,
+   "estimatedMinutesWatched": 27,
    "averageViewDuration": 38,
-   "averageViewPercentage": 46.15,
+   "averageViewPercentage": 46.44,
    "subscribersGained": 1,
    "shares": 0
   },
@@ -908,13 +967,18 @@
     "suspense"
    ],
    "words": 188,
-   "views": 99,
+   "views": 103,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-21T03:00:17Z",
-   "duration": "PT1M19S"
+   "duration": "PT1M19S",
+   "estimatedMinutesWatched": 5,
+   "averageViewDuration": 31,
+   "averageViewPercentage": 39.34,
+   "subscribersGained": 0,
+   "shares": 0
   },
   {
    "video_id": "r2cqX5egAUk",
@@ -944,30 +1008,30 @@
    "shares": 0
   },
   {
-   "video_id": "_tS1046AHkE",
-   "story": "011-green-door",
+   "video_id": "tn-9HW4FzyE",
+   "story": "013-room-418",
    "kind": "short",
-   "slot": "short_5",
-   "title": "My Night Job At The Ski Lift Came With 3 RULES. Rule 3: Never Help Anyone Off After 9 PM 😨 #shorts #horror #scarystories",
+   "slot": "short_1",
+   "title": "If Your Dog Refuses To Walk Past Your Neighbor's House... DON'T Make Him 😨 #shorts #horror #scarystories",
    "thumbnail_text": null,
-   "hook": "My night job at the ski lift came with three rules. One. The last chair goes up at nine. Two. After nine, every chair that comes down must be empty. Three. If one isn't, never help them off.",
+   "hook": "If your dog suddenly refuses to walk past one house on your street, plants his feet and won't move, don't drag him. Turn around and go home. Dogs know who lives in a house. Sometimes better than you do.",
    "moods": [
     "eerie",
     "mystery",
     "suspense"
    ],
-   "words": 188,
+   "words": 193,
    "views": 83,
-   "likes": 2,
-   "comments": 0,
+   "likes": 3,
+   "comments": 2,
    "privacy": "public",
    "publish_at": null,
-   "published": "2026-11-19T06:00:35Z",
+   "published": "2026-11-20T18:00:07Z",
    "duration": "PT1M17S",
-   "estimatedMinutesWatched": 35,
-   "averageViewDuration": 61,
-   "averageViewPercentage": 80.28,
-   "subscribersGained": 3,
+   "estimatedMinutesWatched": 11,
+   "averageViewDuration": 29,
+   "averageViewPercentage": 38.73,
+   "subscribersGained": 1,
    "shares": 0
   },
   {
@@ -998,26 +1062,31 @@
    "shares": 0
   },
   {
-   "video_id": "tn-9HW4FzyE",
-   "story": "013-room-418",
+   "video_id": "_tS1046AHkE",
+   "story": "011-green-door",
    "kind": "short",
-   "slot": "short_1",
-   "title": "If Your Dog Refuses To Walk Past Your Neighbor's House... DON'T Make Him 😨 #shorts #horror #scarystories",
+   "slot": "short_5",
+   "title": "My Night Job At The Ski Lift Came With 3 RULES. Rule 3: Never Help Anyone Off After 9 PM 😨 #shorts #horror #scarystories",
    "thumbnail_text": null,
-   "hook": "If your dog suddenly refuses to walk past one house on your street, plants his feet and won't move, don't drag him. Turn around and go home. Dogs know who lives in a house. Sometimes better than you do.",
+   "hook": "My night job at the ski lift came with three rules. One. The last chair goes up at nine. Two. After nine, every chair that comes down must be empty. Three. If one isn't, never help them off.",
    "moods": [
     "eerie",
     "mystery",
     "suspense"
    ],
-   "words": 193,
-   "views": 77,
-   "likes": 3,
-   "comments": 1,
+   "words": 188,
+   "views": 82,
+   "likes": 2,
+   "comments": 0,
    "privacy": "public",
    "publish_at": null,
-   "published": "2026-11-20T18:00:07Z",
-   "duration": "PT1M17S"
+   "published": "2026-11-19T06:00:35Z",
+   "duration": "PT1M17S",
+   "estimatedMinutesWatched": 36,
+   "averageViewDuration": 57,
+   "averageViewPercentage": 74.55,
+   "subscribersGained": 3,
+   "shares": 0
   },
   {
    "video_id": "1mwIm7M7RUk",
@@ -1039,10 +1108,10 @@
    "publish_at": null,
    "published": "2026-11-20T03:00:32Z",
    "duration": "PT1M18S",
-   "estimatedMinutesWatched": 11,
-   "averageViewDuration": 65,
-   "averageViewPercentage": 84.23,
-   "subscribersGained": 0,
+   "estimatedMinutesWatched": 21,
+   "averageViewDuration": 45,
+   "averageViewPercentage": 58.78,
+   "subscribersGained": 1,
    "shares": 0
   },
   {
@@ -1183,6 +1252,55 @@
    "shares": 0
   },
   {
+   "video_id": "dlWtCBDGeGM",
+   "story": "014-midnight-knocks",
+   "kind": "short",
+   "slot": "short_2",
+   "title": "If Your Dog Keeps Digging In The Same Spot In The Yard... DON'T Dig It Up 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If your dog keeps digging in the same spot in your yard, night after night, and you keep filling it in, and he keeps digging it back up, don't finish the hole. Whatever he smells down there, leave it alone.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 192,
+   "views": 43,
+   "likes": 2,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-21T21:00:28Z",
+   "duration": "PT1M22S"
+  },
+  {
+   "video_id": "pMHdN93csW4",
+   "story": "012-mile-marker",
+   "kind": "short",
+   "slot": "short_2",
+   "title": "If Your Cat Hisses At You When You Come Home... DON'T Go Upstairs 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If your cat, the sweetest cat in the world, hisses at you when you walk in the front door, don't go upstairs. Don't call out. Just walk back out the way you came. Quietly.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 181,
+   "views": 37,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-19T21:00:13Z",
+   "duration": "PT1M17S",
+   "estimatedMinutesWatched": 11,
+   "averageViewDuration": 51,
+   "averageViewPercentage": 66.64,
+   "subscribersGained": 0,
+   "shares": 0
+  },
+  {
    "video_id": "uDgkL92Txrg",
    "story": "010-stopped-minute",
    "kind": "short",
@@ -1210,33 +1328,6 @@
    "shares": 0
   },
   {
-   "video_id": "pMHdN93csW4",
-   "story": "012-mile-marker",
-   "kind": "short",
-   "slot": "short_2",
-   "title": "If Your Cat Hisses At You When You Come Home... DON'T Go Upstairs 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "If your cat, the sweetest cat in the world, hisses at you when you walk in the front door, don't go upstairs. Don't call out. Just walk back out the way you came. Quietly.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 181,
-   "views": 35,
-   "likes": 0,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-19T21:00:13Z",
-   "duration": "PT1M17S",
-   "estimatedMinutesWatched": 6,
-   "averageViewDuration": 51,
-   "averageViewPercentage": 66.8,
-   "subscribersGained": 0,
-   "shares": 0
-  },
-  {
    "video_id": "Yl-AsKq-vgA",
    "story": "009-line-four",
    "kind": "short",
@@ -1258,8 +1349,8 @@
    "published": "2026-11-15T21:00:08Z",
    "duration": "PT1M24S",
    "estimatedMinutesWatched": 7,
-   "averageViewDuration": 29,
-   "averageViewPercentage": 35.35,
+   "averageViewDuration": 30,
+   "averageViewPercentage": 35.83,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -1304,40 +1395,18 @@
     "suspense"
    ],
    "words": 185,
-   "views": 30,
+   "views": 29,
    "likes": 3,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-20T00:00:16Z",
    "duration": "PT1M19S",
-   "estimatedMinutesWatched": 3,
-   "averageViewDuration": 36,
-   "averageViewPercentage": 46.52,
+   "estimatedMinutesWatched": 8,
+   "averageViewDuration": 34,
+   "averageViewPercentage": 44.08,
    "subscribersGained": 0,
    "shares": 0
-  },
-  {
-   "video_id": "dlWtCBDGeGM",
-   "story": "014-midnight-knocks",
-   "kind": "short",
-   "slot": "short_2",
-   "title": "If Your Dog Keeps Digging In The Same Spot In The Yard... DON'T Dig It Up 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "If your dog keeps digging in the same spot in your yard, night after night, and you keep filling it in, and he keeps digging it back up, don't finish the hole. Whatever he smells down there, leave it alone.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 192,
-   "views": 29,
-   "likes": 2,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-21T21:00:28Z",
-   "duration": "PT1M22S"
   },
   {
    "video_id": "ZSMDYian53U",
@@ -1393,6 +1462,28 @@
    "averageViewPercentage": 247.08,
    "subscribersGained": 0,
    "shares": 0
+  },
+  {
+   "video_id": "pJn0vFCLJHg",
+   "story": "015-second-staircase",
+   "kind": "short",
+   "slot": "short_4",
+   "title": "Our Christmas Tree Gets A New Ornament Every Night. Each One Has A Photo Of Us SLEEPING 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "Every morning this December, there's been one new ornament on our Christmas tree. Nobody in my family put it there. It's always the same kind, a little glass ball with a tiny photograph inside. And it's always a photo of",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 210,
+   "views": 25,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-23T03:00:37Z",
+   "duration": "PT1M24S"
   },
   {
    "video_id": "Pzl8mM4oqSY",
@@ -1551,9 +1642,9 @@
    "publish_at": null,
    "published": "2026-11-20T06:00:10Z",
    "duration": "PT1M24S",
-   "estimatedMinutesWatched": 1,
-   "averageViewDuration": 66,
-   "averageViewPercentage": 78.91,
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 74,
+   "averageViewPercentage": 88.95,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -1583,6 +1674,28 @@
    "averageViewPercentage": 27.88,
    "subscribersGained": 0,
    "shares": 0
+  },
+  {
+   "video_id": "iAIlbhlI9aM",
+   "story": "014-midnight-knocks",
+   "kind": "short",
+   "slot": "short_4",
+   "title": "My Mom Texts Me Goodnight Every Night At 11. Her Phone Was Buried With Her 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "Every night at eleven, my phone lights up with a text from my mom. Goodnight, sweetheart. Lock the doors. Love you. Same words she sent me every night for ten years. She died in March. Her phone was buried with her.",
+   "moods": [
+    "eerie",
+    "somber",
+    "suspense"
+   ],
+   "words": 194,
+   "views": 12,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-22T03:00:25Z",
+   "duration": "PT1M29S"
   },
   {
    "video_id": "c6ycYgDefZk",
@@ -1691,26 +1804,26 @@
    "shares": 0
   },
   {
-   "video_id": "iAIlbhlI9aM",
-   "story": "014-midnight-knocks",
+   "video_id": "WMp8kfjZmvs",
+   "story": "015-second-staircase",
    "kind": "short",
-   "slot": "short_4",
-   "title": "My Mom Texts Me Goodnight Every Night At 11. Her Phone Was Buried With Her 😨 #shorts #horror #scarystories",
+   "slot": "short_3",
+   "title": "If You Hear Your Shower Running When You Get Home And You Live Alone... DON'T Open The Curtain 😨 #shorts #horror #scarystories",
    "thumbnail_text": null,
-   "hook": "Every night at eleven, my phone lights up with a text from my mom. Goodnight, sweetheart. Lock the doors. Love you. Same words she sent me every night for ten years. She died in March. Her phone was buried with her.",
+   "hook": "If you come home and hear your shower running, and you live alone, don't open the curtain. Don't call out. Don't even go in. Walk back out the front door and call someone from your car. I didn't do any of that.",
    "moods": [
     "eerie",
-    "somber",
+    "mystery",
     "suspense"
    ],
-   "words": 194,
-   "views": 6,
+   "words": 209,
+   "views": 4,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
-   "published": "2026-11-22T03:00:25Z",
-   "duration": "PT1M29S"
+   "published": "2026-11-23T00:00:11Z",
+   "duration": "PT1M22S"
   },
   {
    "video_id": "Xo4bYvE3heI",
@@ -2068,6 +2181,29 @@
    "duration": "PT11M53S"
   },
   {
+   "video_id": "jvdkND1yjVQ",
+   "story": "015-second-staircase",
+   "kind": "long",
+   "slot": "long",
+   "title": "IF YOUR DOG SLEEPS IN FRONT OF YOUR BEDROOM DOOR... DON'T MAKE HIM MOVE | A Farmhouse Horror Story",
+   "thumbnail_text": "DON'T MAKE HIM MOVE",
+   "hook": "If your dog starts sleeping across your bedroom door every night, facing the hallway, don't make him move. My grandmother told me that on my first night in her farmhouse, and she said it the way other people say lock the",
+   "moods": [
+    "eerie",
+    "mystery",
+    "somber",
+    "suspense"
+   ],
+   "words": 1706,
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-23T01:00:27Z",
+   "duration": "PT11M53S"
+  },
+  {
    "video_id": "uQ199J2dWoY",
    "story": "011-green-door",
    "kind": "long",
@@ -2088,12 +2224,7 @@
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-19T01:00:21Z",
-   "duration": "PT11M25S",
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 0,
-   "averageViewPercentage": 0,
-   "subscribersGained": 0,
-   "shares": 0
+   "duration": "PT11M25S"
   },
   {
    "video_id": "0g7xvfEZX4Q",
@@ -2117,6 +2248,28 @@
    "publish_at": null,
    "published": "2026-11-22T01:00:17Z",
    "duration": "PT27M42S"
+  },
+  {
+   "video_id": "6km0ivo0cn4",
+   "story": "015-second-staircase",
+   "kind": "short",
+   "slot": "short_5",
+   "title": "Muddy Boots Appear In Our House Every Night. Each Morning They're One Step Closer To Our BED 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "Three weeks ago a pair of old work boots appeared on our front porch. Brown leather, caked in black mud, laces untied. They weren't ours. They were set neatly side by side on the mat, toes pointing at our front door.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 208,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-23T06:00:05Z",
+   "duration": "PT1M24S"
   }
  ]
 }

@@ -1,30 +1,30 @@
-impressions/CTR not available: <HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-01-01&endDate=2026-11-22&metrics=videoThumbnailImpressions%2CvideoThumbnailImpres
+impressions/CTR not available: <HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-01-01&endDate=2026-11-23&metrics=videoThumbnailImpressions%2CvideoThumbnailImpres
 analytics: deep metrics included
-  1284  short  If Your Dog Starts Sleeping In Front Of Your Bedroom Door... DON'T Mak
+  1371  short  If Your Dog Starts Sleeping In Front Of Your Bedroom Door... DON'T Mak
   1266  short  Mom Left Me 4 RULES For Babysitting My Brother Tonight 😨 #shorts #horr
-  1177  short  If Your Dog Is Already Waiting Inside When You Get Home... DON'T Go In
+  1178  short  If Your Dog Is Already Waiting Inside When You Get Home... DON'T Go In
   1129  short  If Your Dog Won't Come Inside At Night... DON'T Open The Door 😨 #short
-  1118  short  If You Wake Up And Your Bedroom Door Is Open... DON'T Close It 😨 #shor
-  1027  short  If You Hear Your Name Whispered From Under Your Bed... DON'T Answer 😨 
-  1016  short  Our Snowman Was Facing The Street Last Night. This Morning It Faces Ou
+  1119  short  If You Wake Up And Your Bedroom Door Is Open... DON'T Close It 😨 #shor
+  1030  short  If You Hear Your Name Whispered From Under Your Bed... DON'T Answer 😨 
+  1006  short  Our Snowman Was Facing The Street Last Night. This Morning It Faces Ou
    999  short  My New Apartment Came With 3 RULES Inside The Fridge 😨 #shorts #horror
    978  short  Grandma Called Me At 2 AM. She Was Asleep In The Next ROOM 😨 #shorts #
    961  short  Something Knocks On My Window Every Night. I Live On The 9th FLOOR 😨 #
 --- top long
-  275702/day  36m  MrBallen              They saw a tall dark figure, and someone died
-   87299/day  24m  Mr. Nightmare         3 Scary TRUE Home Alone Horror Stories
-   65330/day  24m  Mr. Nightmare         3 Scary TRUE Cold Night Horror Stories
-   26099/day 122m  Snook                 Horrifying True Stories From Reddit
-   15716/day  24m  Whispered Diaries     3 Creepy True Fire Lookout Horror Stories Vol. 2
-   15699/day 150m  Mort                  20 TRUE Horror Stories Animated (OCTOBER COMPILATION)
-    9629/day  35m  Night Time Spooks     10 True Thanksgiving Horror Stories
-    7972/day  73m  Mortis Media          7 True Disturbing & Terrifying Haunted House Scary Stories | Real Horr
+  238097/day  36m  MrBallen              They saw a tall dark figure, and someone died
+  197820/day  24m  Mr. Nightmare         3 Disturbing TRUE Sleepover Horror Stories
+   80145/day  24m  Mr. Nightmare         3 Scary TRUE Home Alone Horror Stories
+   61077/day  24m  Mr. Nightmare         3 Scary TRUE Cold Night Horror Stories
+   42316/day  28m  Whispered Diaries     3 Terrifying Lost at Night True Horror Stories
+   23876/day 122m  Snook                 Horrifying True Stories From Reddit
+   15261/day 150m  Mort                  20 TRUE Horror Stories Animated (OCTOBER COMPILATION)
+   14433/day  24m  Whispered Diaries     3 Creepy True Fire Lookout Horror Stories Vol. 2
 --- top short
-  588917/day   1m  Afterpast             He Built the Cheapest Town in America. Then the Sun Went Out....
-  560903/day   1m  Afterpast             He Sold the Most Famous Fried Chicken on Route 66. He Never Bought One
-  115200/day   1m  Afterpast             He Ran the Most Famous Circus in America. Police Opened His Last Wagon
-   93673/day   0m  AuraRoblox            His Sister SAVED Him From The Night Ice Cream TRUCK 🍦😱
-   63724/day   1m  Afterpast             He Opened the Biggest Water Park in Texas. He Never Touched the Water.
-   45312/day   0m  XY_black              Horror creepy Masha and the bear house 🏠#Masha #short
-   32701/day   0m  ParaBlack             Elephant 2028 #animation #memes #shorts
-   22289/day   1m  Seluna 👾              Orie Chef 🤯 #roblox #horror #scary #shorts #trending #creepy #scarysto
+  539147/day   1m  Afterpast             He Built the Cheapest Town in America. Then the Sun Went Out....
+  501240/day   1m  Afterpast             He Sold the Most Famous Fried Chicken on Route 66. He Never Bought One
+  106565/day   1m  Afterpast             He Ran the Most Famous Circus in America. Police Opened His Last Wagon
+   59656/day   1m  Afterpast             He Opened the Biggest Water Park in Texas. He Never Touched the Water.
+   45755/day   3m  ACMofficial           Mickey Mouse 5 | Short Horror Film
+   42585/day   0m  XY_black              Horror creepy Masha and the bear house 🏠#Masha #short
+   35636/day   0m  Ikhsan pribadi        foto-foto yang memiliki cerita seram
+   20869/day   1m  Seluna 👾              Orie Chef 🤯 #roblox #horror #scary #shorts #trending #creepy #scarysto
