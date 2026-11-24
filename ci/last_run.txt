@@ -1,81 +1,81 @@
-run: 39  status: success  commit: b866aa8dbe88dca9899251ea7b5ead5088139872
+run: 40  status: success  commit: f7e5956a51d6f442cb8c132813067f9664b7922e
+  long.mp4: 20%
+  long.mp4: 21%
+  long.mp4: 23%
+  long.mp4: 25%
+  long.mp4: 27%
+  long.mp4: 29%
+  long.mp4: 30%
+  long.mp4: 32%
+  long.mp4: 34%
+  long.mp4: 36%
   long.mp4: 38%
   long.mp4: 40%
+  long.mp4: 41%
   long.mp4: 43%
-  long.mp4: 46%
-  long.mp4: 48%
+  long.mp4: 45%
+  long.mp4: 47%
+  long.mp4: 49%
   long.mp4: 51%
+  long.mp4: 52%
   long.mp4: 54%
-  long.mp4: 57%
-  long.mp4: 59%
-  long.mp4: 62%
+  long.mp4: 56%
+  long.mp4: 58%
+  long.mp4: 60%
+  long.mp4: 61%
+  long.mp4: 63%
   long.mp4: 65%
   long.mp4: 67%
-  long.mp4: 70%
-  long.mp4: 73%
+  long.mp4: 69%
+  long.mp4: 71%
+  long.mp4: 72%
+  long.mp4: 74%
   long.mp4: 76%
   long.mp4: 78%
-  long.mp4: 81%
-  long.mp4: 84%
-  long.mp4: 86%
+  long.mp4: 80%
+  long.mp4: 82%
+  long.mp4: 83%
+  long.mp4: 85%
+  long.mp4: 87%
   long.mp4: 89%
+  long.mp4: 91%
   long.mp4: 92%
-  long.mp4: 95%
-  long.mp4: 97%
-  uploaded long.mp4 -> https://youtu.be/iU6FKzs04dY (scheduled for 2026-11-24T01:00:00Z UTC)
-  short_1.mp4: 23%
-  short_1.mp4: 47%
-  short_1.mp4: 70%
-  short_1.mp4: 94%
-  uploaded short_1.mp4 -> https://youtu.be/NjdKv3qAYCQ (scheduled for 2026-11-23T18:00:00Z UTC)
-  short_2.mp4: 23%
-  short_2.mp4: 47%
-  short_2.mp4: 70%
-  short_2.mp4: 94%
-  uploaded short_2.mp4 -> https://youtu.be/2WymcxUd_FU (scheduled for 2026-11-23T21:00:00Z UTC)
-  short_3.mp4: 27%
-  short_3.mp4: 54%
-  short_3.mp4: 82%
-  uploaded short_3.mp4 -> https://youtu.be/wjYFIC5OF8c (scheduled for 2026-11-24T00:00:00Z UTC)
-  short_4.mp4: 27%
-  short_4.mp4: 55%
-  short_4.mp4: 83%
-  uploaded short_4.mp4 -> https://youtu.be/WlUV2AcVLTI (scheduled for 2026-11-24T03:00:00Z UTC)
-  short_5.mp4: 19%
-  short_5.mp4: 38%
-  short_5.mp4: 57%
-  short_5.mp4: 76%
-  short_5.mp4: 96%
-  uploaded short_5.mp4 -> https://youtu.be/2gGIFgD3Q8s (scheduled for 2026-11-24T06:00:00Z UTC)
-{"long": "iU6FKzs04dY", "short_1": "NjdKv3qAYCQ", "short_2": "2WymcxUd_FU", "short_3": "wjYFIC5OF8c", "short_4": "WlUV2AcVLTI", "short_5": "2gGIFgD3Q8s"}
-  + impossible Never Answer The Third Knock 😨 #shorts #horror #scarystories
-  + long       THE VOICE ON CHANNEL NINE | An Oregon Fire Lookout Horror Story
-  + impossible My Smart Speaker Said Goodnight To Someone Else 😨 #shorts #horror #sca
-  + impossible The Dead Girl Opened Her Eyes In The Photo 😨 #shorts #horror #scarysto
-  + impossible I Signed A Motel Guest Book I'd Never Seen Before 😨 #shorts #horror #s
-  + impossible Something Was Tapping On Our Submarine 😨 #shorts #horror #scarystories
-  + impossible The Scarecrow Moved Closer Every Night 😨 #shorts #horror #scarystories
-  + long       THE DROWNED BELL OF CWM DDU | A Welsh Reservoir Horror Story
-  + impossible The Elevator Stopped At A Floor That Doesn't Exist 😨 #shorts #horror #
-  + impossible The Rainmaker Asked For One Name 😨 #shorts #horror #scarystories
-  + impossible The Baby Monitor Picked Up A Second Voice 😨 #shorts #horror #scarystor
-  + impossible Our Mars Base Counted One Extra Heartbeat 😨 #shorts #horror #scarystor
-  + impossible I Dug A Body Out Of The Bog. It Had My Face 😨 #shorts #horror #scaryst
-  + long       THE ANSWERING MACHINE ON MAPLE COURT | A Suburban Horror Story
-  + impossible My GPS Kept Adding The Same Detour Every Night 😨 #shorts #horror #scar
-  + impossible I Found Our 1995 Christmas Tape. Nobody Was Holding The Camera 😨 #shor
-  + impossible My Little Brother's Walkie Talkie Had A Third Voice 😨 #shorts #horror 
-  + impossible My Doorbell Camera Saw Something Every Night At 2 AM 😨 #shorts #horror
-created playlist 📜 Creepy RULES Horror Shorts -> PLQn3D-Cc5ZEI
-Traceback (most recent call last):
-  File "/home/runner/work/storybox/storybox/playlists.py", line 109, in <module>
-    main()
-  File "/home/runner/work/storybox/storybox/playlists.py", line 95, in main
-    "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
-                                                               ^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/googleapiclient/_helpers.py", line 130, in positional_wrapper
-    return wrapped(*args, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/googleapiclient/http.py", line 1018, in execute
-    raise HttpError(resp, content, uri=self.uri)
-googleapiclient.errors.HttpError: <HttpError 409 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=snippet&alt=json returned "The operation was aborted.". Details: "[{'domain': 'youtube.CoreErrorDomain', 'reason': 'SERVICE_UNAVAILABLE'}]">
+  long.mp4: 94%
+  long.mp4: 96%
+  long.mp4: 98%
+  uploaded long.mp4 -> https://youtu.be/51iAQi5pNp4 (scheduled for 2026-11-24T23:00:00Z UTC)
+  short_1.mp4: 76%
+  uploaded short_1.mp4 -> https://youtu.be/P5YwoCNZXpI (scheduled for 2026-11-25T00:00:00Z UTC)
+  short_2.mp4: 77%
+  uploaded short_2.mp4 -> https://youtu.be/tO8e7ARYCaU (scheduled for 2026-11-25T02:00:00Z UTC)
+  short_3.mp4: 84%
+  uploaded short_3.mp4 -> https://youtu.be/GhPczY6E0bY (scheduled for 2026-11-25T04:00:00Z UTC)
+{"long": "51iAQi5pNp4", "short_1": "P5YwoCNZXpI", "short_2": "tO8e7ARYCaU", "short_3": "GhPczY6E0bY"}
+  + rules      I Got A List Of Rules For My Night Shift At The Laundromat 😨 #shorts #
+  + long       THE DOG THAT GROWLED AT 3:07 | A Late Night Home Horror Story
+  + impossible My Dad Came Home TWICE Last Night 😨 #shorts #horror #scarystories
+created playlist 🐾 Pet Horror Shorts | When Your Pet Knows Something Is Wrong -> PLMkaj-wDa3wY
+  + pets       My Cat Stares At The CEILING Above My Bed Every Night 😨 #shorts #horro
+  + impossible My Little Sister Answers QUESTIONS In Her Sleep At 4 AM 😨 #shorts #hor
+  + rules      Mom Left Me 4 RULES For Babysitting My Brother Tonight 😨 #shorts #horr
+  + pets       If Your Dog Won't Come Inside At Night... DON'T Open The Door 😨 #short
+  + long       THE SIXTH HOUSE-SITTING RULE | A Late Night Home Horror Story
+  + pets       Our Parrot Started WHISPERING At 3 AM 😨 #shorts #horror #scarystories
+  + impossible Grandma Called Me At 2 AM. She Was Asleep In The Next ROOM 😨 #shorts #
+  + rules      My New Apartment Came With 3 RULES Inside The Fridge 😨 #shorts #horror
+  + impossible Something Knocks On My Window Every Night. I Live On The 9th FLOOR 😨 #
+  + impossible My Son Drew Our Family. There Were FIVE Of Us 😨 #shorts #horror #scary
+  + long       THE LETTER THAT CAME FORTY YEARS LATE | A Small Town Horror Story
+  + impossible My Husband Texted 'I'm Home'. He Was Asleep Next To ME 😨 #shorts #horr
+  + rules      Grandpa's Farm Had 3 RULES For Thanksgiving Night 😨 #shorts #horror #s
+  + pets       My Hamster's Wheel Spins Every Night At 3 AM. He Died Last WEEK 😨 #sho
+  + impossible Someone Rings Our Doorbell At 12:12. We Don't HAVE A Doorbell 😨 #short
+  + impossible I Got A Voicemail From Myself. It Was Recorded TOMORROW 😨 #shorts #hor
+  + long       3 Creepy Home Alone Horror Stories | Lock Your Door Tonight
+playlists: added 20, 53 left
+  + long          The Beekeeper's Lavender Evening | Summer Sleep Story with Crickets
+  + forest_night  The Beekeeper's Lavender Evening | Summer Sleep Story with Crickets
+  + shorts        Can't sleep? Listen to a lavender field full of bees for one minute 🐝 
+  + shorts        One minute of golden honey and a warm summer dusk 🍯 #shorts #sleepstor
+  + shorts        When the fireflies come out over the lavender ✨ #shorts #sleepstory
+moonlit playlists: added 5, 0 left
