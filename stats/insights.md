@@ -235,3 +235,19 @@ Applied today:
 2. Shorts: 3 home warnings (dog refuses to get on the bed, cat brings a child's sock every night, smoke detector chirping at 3 AM) +
    2 impossible objects (dollhouse with one extra doll, skate marks scratched from under the pond ice). No RULES.
 3. NOTE for 017: tease promises the full story of seeing your own car parked outside at night (465-view Short), someone in the driver's seat.
+
+## 2026-11-24 — our data (applied to story 017)
+Shorts, total views: Dog Sleeping At Bedroom Door 1373, Dog Already Inside 1177, Snowman WINDOW 1006, Dog Won't Go Into Kitchen 798,
+Cat Meows At Front Door 620, Own Car Parked Outside 468 (53% avg viewed, best retention of 014), Snow Angel 385.
+016 after day 1: Cat Brings A Little Sock 380 (best of the set: pet + a child's object + "we don't have kids"), Smoke Detector 90,
+Dog Refuses Bed 19 (posted last, still early), Dollhouse 11, Skate Marks 1.
+- Pet + one small domestic object + an impossible detail keeps winning day 1. Impossible-object Shorts without a pet start slowly this week.
+- Long videos still 0-1 views (015, 016). Keep the "full story of a top Short" rule until the 7-day check on 11-29.
+- New in build: motion.py animates Shorts (parallax + weather from the image prompt), so prompts now name light source + weather.
+Applied today:
+1. Long: "IF YOU SEE YOUR OWN CAR PARKED OUTSIDE YOUR HOUSE AT NIGHT... DON'T GO OUT" = full story of the 468-view Short (keeps 016's promise).
+   Impostor twist: the car comes closer each night; when Tom goes out, it takes his face and his house, and he is left in the driver's seat
+   wearing the previous victim's face, waving at the next man. 18 scenes, 1670 words, 3 chapters.
+2. Shorts: 3 warnings (dog growls at husband, cat meows up the chimney, Christmas lights blinking Morse) + 2 impossible objects
+   (wet umbrella when it hasn't rained, mailbox letters in my own handwriting). No RULES.
+3. NOTE for 018: tease promises the full story of the dog already waiting inside when you get home (1177-view Short), she left him at the kennel.
