@@ -294,9 +294,23 @@ def caption_y(img_path, cfg, fmt):
 
 
 # ---------------------------------------------------------------- video
-def scene_clip(img, audio, dur, cfg, idx, out):
+MOTION = json.loads((Path(__file__).parent / "config.json").read_text()).get("motion", True)
+HIT_SFX = {"impact": "impact", "scream": "impact", "glass": "impact", "thunder": "thunder"}
+
+
+def scene_clip(img, audio, dur, cfg, idx, out, sc=None, words=()):
     if out.exists():
         return
+    if MOTION is True or (MOTION == "shorts" and cfg["h"] > cfg["w"]):   # free code-only animation: depth parallax + fog/rain/snow/dust/flicker + shake on hits
+        try:
+            import motion
+            hits = [(_anchor_time(x.get("at", 0), words, dur), HIT_SFX[x["name"]])
+                    for x in (sc or {}).get("sfx", []) if x.get("name") in HIT_SFX]
+            motion.render(img, audio, dur, cfg, idx, out, sc, hits, fps=FPS)
+            return
+        except Exception as e:  # noqa: BLE001 - never lose a video because of the effects
+            log(f"motion failed for {out.name}, falling back to Ken Burns: {e}")
+            out.unlink(missing_ok=True)
     w, h = cfg["w"], cfg["h"]
     frames = int(round(dur * FPS))
     zmax = 1.16
@@ -517,7 +531,7 @@ def build(story_dir, name):
             mp3 = delayed
             words = [[a + lead, b + lead, x] for a, b, x in words]
         clip = work / f"clip_{i:02d}.mp4"
-        scene_clip(img, mp3, dur, cfg, i, clip)
+        scene_clip(img, mp3, dur, cfg, i, clip, sc, words)
         timeline.append((t, words, t + dur, caption_y(img, cfg, fmt)))
         scenes_t.append((t, t + dur, words))
         clips.append(clip)

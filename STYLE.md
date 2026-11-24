@@ -107,3 +107,10 @@ Likes:
 - playlists.py runs after each upload and files every StoryBox video into a themed playlist
   (pets / "If ... DON'T" warnings / impossible / rules / full stories). Titles decide the playlist, so keep pet Shorts
   naming the animal and warnings starting with "If ... DON'T".
+
+## Motion (free, code-only)
+- Shorts scenes are rendered by motion.py: depth parallax camera moves + atmosphere picked from the image prompt
+  (fog: fog/mist/forest/cemetery/road...; rain; snow; flicker: candle/lamp/fire/TV; otherwise slow dust).
+  Impact/scream/glass sfx shake the camera, thunder adds a lightning flash. Force effects with "fx": ["fog","rain"].
+- Write image prompts that name the light source and weather so the right effect is picked.
+- config.json "motion": "shorts" (long videos keep Ken Burns to save build minutes); true = everything, false = off.

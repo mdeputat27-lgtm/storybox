@@ -89,6 +89,12 @@ jobs:
           key: work-${{ hashFiles('stories/**/story.json', 'sleep/**/story.json') }}
           restore-keys: work-
 
+      - name: Cache depth model (motion effects)
+        uses: actions/cache@v4
+        with:
+          path: assets/models
+          key: midas-small-v21
+
       - name: Build videos
         env:
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}

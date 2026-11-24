@@ -4,3 +4,4 @@ __pycache__/
 *.pyc
 sleep/*/out/*
 !sleep/*/out/uploaded.json
+assets/models/
