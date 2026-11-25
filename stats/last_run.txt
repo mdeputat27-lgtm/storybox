@@ -1,6 +1,6 @@
-impressions/CTR not available: <HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-01-01&endDate=2026-11-24&metrics=videoThumbnailImpressions%2CvideoThumbnailImpres
+impressions/CTR not available: <HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-01-01&endDate=2026-11-25&metrics=videoThumbnailImpressions%2CvideoThumbnailImpres
 analytics: deep metrics included
-  1373  short  If Your Dog Starts Sleeping In Front Of Your Bedroom Door... DON'T Mak
+  1374  short  If Your Dog Starts Sleeping In Front Of Your Bedroom Door... DON'T Mak
   1266  short  Mom Left Me 4 RULES For Babysitting My Brother Tonight 😨 #shorts #horr
   1177  short  If Your Dog Is Already Waiting Inside When You Get Home... DON'T Go In
   1129  short  If Your Dog Won't Come Inside At Night... DON'T Open The Door 😨 #short
@@ -11,20 +11,20 @@ analytics: deep metrics included
    978  short  Grandma Called Me At 2 AM. She Was Asleep In The Next ROOM 😨 #shorts #
    961  short  Something Knocks On My Window Every Night. I Live On The 9th FLOOR 😨 #
 --- top long
-  211770/day  36m  MrBallen              They saw a tall dark figure, and someone died
-  164216/day  24m  Mr. Nightmare         3 Disturbing TRUE Sleepover Horror Stories
-   74136/day  24m  Mr. Nightmare         3 Scary TRUE Home Alone Horror Stories
-   57336/day  24m  Mr. Nightmare         3 Scary TRUE Cold Night Horror Stories
-   33842/day  28m  Whispered Diaries     3 Terrifying Lost at Night True Horror Stories
-   29957/day  96m  DreadRelic            The Dark Truth Behind This $200K Job Offer
-   28967/day  39m  MJV Animations        3 TRUE Bone Chilling Close Calls Horror Stories Animated
-   22040/day 122m  Snook                 Horrifying True Stories From Reddit
+  190427/day  36m  MrBallen              They saw a tall dark figure, and someone died
+  138527/day  24m  Mr. Nightmare         3 Disturbing TRUE Sleepover Horror Stories
+   68967/day  24m  Mr. Nightmare         3 Scary TRUE Home Alone Horror Stories
+   41048/day  55m  The Darr Diaries      Delhi Shastri Nagar House: Night I Will Never Forget | Real Horror | @
+   34585/day 147m  Snook                 Unsettling True Reddit Stories
+   27256/day  28m  Whispered Diaries     3 Terrifying Lost at Night True Horror Stories
+   26187/day  39m  MJV Animations        3 TRUE Bone Chilling Close Calls Horror Stories Animated
+   20447/day 122m  Snook                 Horrifying True Stories From Reddit
 --- top short
-  500494/day   1m  Afterpast             He Built the Cheapest Town in America. Then the Sun Went Out....
-  450459/day   1m  Afterpast             He Sold the Most Famous Fried Chicken on Route 66. He Never Bought One
-   98867/day   1m  Afterpast             He Ran the Most Famous Circus in America. Police Opened His Last Wagon
-   72465/day   0m  nojumpscareshere      Ranking the 5 Most INSANE Jumpscares 😱💀 #Shorts #horror #scaryvideos #
-   56341/day   1m  Afterpast             He Opened the Biggest Water Park in Texas. He Never Touched the Water.
-   44293/day   0m  ParaBlack             Panda 2030 #memes #animation
-   42958/day   3m  ACMofficial           Mickey Mouse 5 | Short Horror Film
-   40146/day   0m  XY_black              Horror creepy Masha and the bear house 🏠#Masha #short
+  463899/day   1m  Afterpast             He Built the Cheapest Town in America. Then the Sun Went Out....
+  408213/day   1m  Afterpast             He Sold the Most Famous Fried Chicken on Route 66. He Never Bought One
+   91963/day   1m  Afterpast             He Ran the Most Famous Circus in America. Police Opened His Last Wagon
+   73237/day   0m  ParaBlack             John Pork #shorts #memes #creepy
+   67258/day   0m  nojumpscareshere      Ranking the 5 Most INSANE Jumpscares 😱💀 #Shorts #horror #scaryvideos #
+   40581/day   3m  ACMofficial           Mickey Mouse 5 | Short Horror Film
+   27562/day   0m  ParaBlack             Elephant 2028 #animation #memes #shorts
+   18678/day   0m  XY_black              creepy and horror Masha and the bear house 🏠#short #horror
