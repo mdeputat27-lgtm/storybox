@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-11-25T14:43Z",
+ "collected_at": "2026-11-26T14:40Z",
  "videos": [
   {
    "video_id": "UCqzKmVzX24",
@@ -16,16 +16,16 @@
     "suspense"
    ],
    "words": 186,
-   "views": 1374,
+   "views": 1373,
    "likes": 46,
    "comments": 2,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-19T18:00:16Z",
    "duration": "PT1M19S",
-   "estimatedMinutesWatched": 849,
+   "estimatedMinutesWatched": 850,
    "averageViewDuration": 53,
-   "averageViewPercentage": 67.62,
+   "averageViewPercentage": 67.58,
    "subscribersGained": 16,
    "shares": 1
   },
@@ -125,7 +125,7 @@
     "suspense"
    ],
    "words": 195,
-   "views": 1119,
+   "views": 1121,
    "likes": 35,
    "comments": 7,
    "privacy": "public",
@@ -301,6 +301,28 @@
    "shares": 1
   },
   {
+   "video_id": "YkaUdYzCnqI",
+   "story": "017-own-car-outside",
+   "kind": "short",
+   "slot": "short_2",
+   "title": "If Your Cat Won't Stop Meowing At Your Fireplace... DON'T Light It 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If your cat starts sitting in front of your fireplace every night, meowing up into the chimney, don't light a fire to scare away whatever's up there. Just close the glass doors. And don't open the damper.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 192,
+   "views": 898,
+   "likes": 21,
+   "comments": 2,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-24T21:00:13Z",
+   "duration": "PT1M15S"
+  },
+  {
    "video_id": "91rkBRdTUTg",
    "story": "007-forty-years-late",
    "kind": "short",
@@ -328,6 +350,33 @@
    "shares": 0
   },
   {
+   "video_id": "2WymcxUd_FU",
+   "story": "016-dont-let-her-in",
+   "kind": "short",
+   "slot": "short_2",
+   "title": "If Your Cat Brings You A Little Sock Every Night... DON'T Look For The Other One 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If your cat starts bringing you a little sock every night, a child's sock, and you don't have children, don't go looking for the other one. Just thank her, and close your bedroom door. I didn't close mine.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 209,
+   "views": 844,
+   "likes": 24,
+   "comments": 2,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-23T21:00:36Z",
+   "duration": "PT1M26S",
+   "estimatedMinutesWatched": 139,
+   "averageViewDuration": 38,
+   "averageViewPercentage": 44.95,
+   "subscribersGained": 4,
+   "shares": 0
+  },
+  {
    "video_id": "Kks3sk5FSVw",
    "story": "015-second-staircase",
    "kind": "short",
@@ -341,17 +390,17 @@
     "suspense"
    ],
    "words": 207,
-   "views": 837,
+   "views": 841,
    "likes": 13,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-22T18:00:33Z",
    "duration": "PT1M21S",
-   "estimatedMinutesWatched": 337,
-   "averageViewDuration": 61,
-   "averageViewPercentage": 76.29,
-   "subscribersGained": 3,
+   "estimatedMinutesWatched": 405,
+   "averageViewDuration": 52,
+   "averageViewPercentage": 64.79,
+   "subscribersGained": 5,
    "shares": 0
   },
   {
@@ -380,28 +429,6 @@
    "averageViewPercentage": 49.1,
    "subscribersGained": 4,
    "shares": 0
-  },
-  {
-   "video_id": "2WymcxUd_FU",
-   "story": "016-dont-let-her-in",
-   "kind": "short",
-   "slot": "short_2",
-   "title": "If Your Cat Brings You A Little Sock Every Night... DON'T Look For The Other One 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "If your cat starts bringing you a little sock every night, a child's sock, and you don't have children, don't go looking for the other one. Just thank her, and close your bedroom door. I didn't close mine.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 209,
-   "views": 787,
-   "likes": 23,
-   "comments": 2,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-23T21:00:36Z",
-   "duration": "PT1M26S"
   },
   {
    "video_id": "bLGjOkDbhSE",
@@ -458,28 +485,6 @@
    "shares": 0
   },
   {
-   "video_id": "YkaUdYzCnqI",
-   "story": "017-own-car-outside",
-   "kind": "short",
-   "slot": "short_2",
-   "title": "If Your Cat Won't Stop Meowing At Your Fireplace... DON'T Light It 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "If your cat starts sitting in front of your fireplace every night, meowing up into the chimney, don't light a fire to scare away whatever's up there. Just close the glass doors. And don't open the damper.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 192,
-   "views": 629,
-   "likes": 19,
-   "comments": 2,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-24T21:00:13Z",
-   "duration": "PT1M15S"
-  },
-  {
    "video_id": "k9XkUVdYs84",
    "story": "013-room-418",
    "kind": "short",
@@ -493,7 +498,7 @@
     "suspense"
    ],
    "words": 180,
-   "views": 620,
+   "views": 622,
    "likes": 22,
    "comments": 0,
    "privacy": "public",
@@ -502,7 +507,7 @@
    "duration": "PT1M13S",
    "estimatedMinutesWatched": 221,
    "averageViewDuration": 41,
-   "averageViewPercentage": 56.48,
+   "averageViewPercentage": 56.50999999999999,
    "subscribersGained": 5,
    "shares": 1
   },
@@ -547,16 +552,16 @@
     "suspense"
    ],
    "words": 189,
-   "views": 469,
+   "views": 470,
    "likes": 13,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-22T00:00:24Z",
    "duration": "PT1M15S",
-   "estimatedMinutesWatched": 186,
+   "estimatedMinutesWatched": 191,
    "averageViewDuration": 39,
-   "averageViewPercentage": 52.400000000000006,
+   "averageViewPercentage": 52.800000000000004,
    "subscribersGained": 2,
    "shares": 0
   },
@@ -629,16 +634,16 @@
     "suspense"
    ],
    "words": 203,
-   "views": 387,
+   "views": 388,
    "likes": 5,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-22T06:00:36Z",
    "duration": "PT1M26S",
-   "estimatedMinutesWatched": 106,
-   "averageViewDuration": 30,
-   "averageViewPercentage": 35.87,
+   "estimatedMinutesWatched": 119,
+   "averageViewDuration": 32,
+   "averageViewPercentage": 37.51,
    "subscribersGained": 2,
    "shares": 0
   },
@@ -710,16 +715,16 @@
     "suspense"
    ],
    "words": 184,
-   "views": 298,
+   "views": 300,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-21T06:00:38Z",
    "duration": "PT1M16S",
-   "estimatedMinutesWatched": 86,
-   "averageViewDuration": 28,
-   "averageViewPercentage": 38.14,
+   "estimatedMinutesWatched": 88,
+   "averageViewDuration": 29,
+   "averageViewPercentage": 38.76,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -819,16 +824,16 @@
     "suspense"
    ],
    "words": 200,
-   "views": 218,
+   "views": 219,
    "likes": 10,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-21T18:00:25Z",
    "duration": "PT1M17S",
-   "estimatedMinutesWatched": 66,
+   "estimatedMinutesWatched": 68,
    "averageViewDuration": 33,
-   "averageViewPercentage": 43.6,
+   "averageViewPercentage": 43.74,
    "subscribersGained": 3,
    "shares": 0
   },
@@ -853,10 +858,10 @@
    "publish_at": null,
    "published": "2026-11-22T21:00:03Z",
    "duration": "PT1M14S",
-   "estimatedMinutesWatched": 36,
-   "averageViewDuration": 47,
-   "averageViewPercentage": 63.629999999999995,
-   "subscribersGained": 1,
+   "estimatedMinutesWatched": 72,
+   "averageViewDuration": 49,
+   "averageViewPercentage": 66.27,
+   "subscribersGained": 3,
    "shares": 0
   },
   {
@@ -873,13 +878,18 @@
     "suspense"
    ],
    "words": 196,
-   "views": 172,
+   "views": 178,
    "likes": 8,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-24T00:00:01Z",
-   "duration": "PT1M18S"
+   "duration": "PT1M18S",
+   "estimatedMinutesWatched": 28,
+   "averageViewDuration": 35,
+   "averageViewPercentage": 45.31,
+   "subscribersGained": 1,
+   "shares": 0
   },
   {
    "video_id": "EJH9gqLwMlg",
@@ -922,16 +932,16 @@
     "suspense"
    ],
    "words": 183,
-   "views": 138,
+   "views": 140,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-21T00:00:24Z",
    "duration": "PT1M15S",
-   "estimatedMinutesWatched": 50,
-   "averageViewDuration": 41,
-   "averageViewPercentage": 54.669999999999995,
+   "estimatedMinutesWatched": 51,
+   "averageViewDuration": 40,
+   "averageViewPercentage": 54.24,
    "subscribersGained": 1,
    "shares": 0
   },
@@ -1004,16 +1014,16 @@
     "suspense"
    ],
    "words": 188,
-   "views": 108,
+   "views": 109,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-21T03:00:17Z",
    "duration": "PT1M19S",
-   "estimatedMinutesWatched": 25,
-   "averageViewDuration": 29,
-   "averageViewPercentage": 37.88,
+   "estimatedMinutesWatched": 29,
+   "averageViewDuration": 31,
+   "averageViewPercentage": 39.76,
    "subscribersGained": 1,
    "shares": 0
   },
@@ -1099,6 +1109,28 @@
    "shares": 0
   },
   {
+   "video_id": "Trc7GamSMBA",
+   "story": "017-own-car-outside",
+   "kind": "short",
+   "slot": "short_1",
+   "title": "If Your Dog Growls At Your Husband When He Gets Home... DON'T Let Him Hug You 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If your dog has loved your husband his whole life, and one night he growls at him the second he walks through the door, don't let your husband hug you. Don't even let him close. Your dog knows something you don't.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 205,
+   "views": 96,
+   "likes": 6,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-24T18:00:03Z",
+   "duration": "PT1M24S"
+  },
+  {
    "video_id": "tn-9HW4FzyE",
    "story": "013-room-418",
    "kind": "short",
@@ -1112,7 +1144,7 @@
     "suspense"
    ],
    "words": 193,
-   "views": 83,
+   "views": 84,
    "likes": 3,
    "comments": 2,
    "privacy": "public",
@@ -1329,16 +1361,16 @@
     "suspense"
    ],
    "words": 210,
-   "views": 49,
+   "views": 50,
    "likes": 1,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-23T03:00:37Z",
    "duration": "PT1M24S",
-   "estimatedMinutesWatched": 2,
-   "averageViewDuration": 14,
-   "averageViewPercentage": 17.29,
+   "estimatedMinutesWatched": 9,
+   "averageViewDuration": 26,
+   "averageViewPercentage": 31.16,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -1383,40 +1415,40 @@
     "suspense"
    ],
    "words": 192,
-   "views": 47,
+   "views": 48,
    "likes": 2,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-21T21:00:28Z",
    "duration": "PT1M22S",
-   "estimatedMinutesWatched": 19,
-   "averageViewDuration": 38,
-   "averageViewPercentage": 46.75,
+   "estimatedMinutesWatched": 23,
+   "averageViewDuration": 39,
+   "averageViewPercentage": 48.46,
    "subscribersGained": 0,
    "shares": 0
   },
   {
-   "video_id": "Trc7GamSMBA",
+   "video_id": "ENu8hRcWZtk",
    "story": "017-own-car-outside",
    "kind": "short",
-   "slot": "short_1",
-   "title": "If Your Dog Growls At Your Husband When He Gets Home... DON'T Let Him Hug You 😨 #shorts #horror #scarystories",
+   "slot": "short_4",
+   "title": "There's A Wet Umbrella By Our Front Door Every Morning. It Hasn't Rained In A MONTH 😨 #shorts #horror #scarystories",
    "thumbnail_text": null,
-   "hook": "If your dog has loved your husband his whole life, and one night he growls at him the second he walks through the door, don't let your husband hug you. Don't even let him close. Your dog knows something you don't.",
+   "hook": "Every morning for two weeks there's been a wet black umbrella leaning by our front door. Inside the house. Dripping on the mat. It isn't ours. And it hasn't rained in our town in over a month.",
    "moods": [
     "eerie",
     "mystery",
     "suspense"
    ],
-   "words": 205,
-   "views": 40,
-   "likes": 4,
+   "words": 197,
+   "views": 44,
+   "likes": 2,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
-   "published": "2026-11-24T18:00:03Z",
-   "duration": "PT1M24S"
+   "published": "2026-11-25T03:00:25Z",
+   "duration": "PT1M25S"
   },
   {
    "video_id": "pMHdN93csW4",
@@ -1432,7 +1464,7 @@
     "suspense"
    ],
    "words": 181,
-   "views": 39,
+   "views": 41,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -1473,6 +1505,33 @@
    "shares": 0
   },
   {
+   "video_id": "NjdKv3qAYCQ",
+   "story": "016-dont-let-her-in",
+   "kind": "short",
+   "slot": "short_1",
+   "title": "If Your Dog Suddenly Refuses To Get On Your Bed... DON'T Pull Back The Covers 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If your dog has slept on your bed every night for years, and one night he suddenly refuses to jump up, don't pull back the covers to see why. Just leave the room. Quietly. He isn't being stubborn. He's being polite.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 209,
+   "views": 36,
+   "likes": 3,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-23T18:00:23Z",
+   "duration": "PT1M28S",
+   "estimatedMinutesWatched": 6,
+   "averageViewDuration": 41,
+   "averageViewPercentage": 47.34,
+   "subscribersGained": 0,
+   "shares": 0
+  },
+  {
    "video_id": "Yl-AsKq-vgA",
    "story": "009-line-four",
    "kind": "short",
@@ -1498,28 +1557,6 @@
    "averageViewPercentage": 35.83,
    "subscribersGained": 0,
    "shares": 0
-  },
-  {
-   "video_id": "NjdKv3qAYCQ",
-   "story": "016-dont-let-her-in",
-   "kind": "short",
-   "slot": "short_1",
-   "title": "If Your Dog Suddenly Refuses To Get On Your Bed... DON'T Pull Back The Covers 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "If your dog has slept on your bed every night for years, and one night he suddenly refuses to jump up, don't pull back the covers to see why. Just leave the room. Quietly. He isn't being stubborn. He's being polite.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 209,
-   "views": 33,
-   "likes": 3,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-23T18:00:23Z",
-   "duration": "PT1M28S"
   },
   {
    "video_id": "aMXXbzIxmQI",
@@ -1598,9 +1635,36 @@
    "published": "2026-11-08T16:08:45Z",
    "duration": "PT12M17S",
    "estimatedMinutesWatched": 64,
-   "averageViewDuration": 175,
-   "averageViewPercentage": 23.75,
+   "averageViewDuration": 167,
+   "averageViewPercentage": 22.72,
    "subscribersGained": 2,
+   "shares": 0
+  },
+  {
+   "video_id": "WlUV2AcVLTI",
+   "story": "016-dont-let-her-in",
+   "kind": "short",
+   "slot": "short_4",
+   "title": "My Daughter's Dollhouse Copies Our House Every Night. Last Night It Had One Extra DOLL 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "My daughter's dollhouse rearranges itself every night. Nobody touches it. But every morning the little dolls are standing exactly where each of us was in our real house at three in the morning. Every single time.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 199,
+   "views": 29,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-24T03:00:39Z",
+   "duration": "PT1M25S",
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 23.79,
+   "subscribersGained": 0,
    "shares": 0
   },
   {
@@ -1629,6 +1693,28 @@
    "averageViewPercentage": 247.08,
    "subscribersGained": 0,
    "shares": 0
+  },
+  {
+   "video_id": "Mp5hYhrE1Tk",
+   "story": "017-own-car-outside",
+   "kind": "short",
+   "slot": "short_3",
+   "title": "If Your Christmas Lights Start Blinking Out A Message At Night... DON'T Answer It 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If the Christmas lights on your house start blinking at night, slow and fast, slow and fast, like a message, don't answer it. Don't flick your porch light back. It isn't saying hello. It's asking.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 200,
+   "views": 27,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-25T00:00:34Z",
+   "duration": "PT1M26S"
   },
   {
    "video_id": "Pzl8mM4oqSY",
@@ -1713,28 +1799,6 @@
    "shares": 0
   },
   {
-   "video_id": "WlUV2AcVLTI",
-   "story": "016-dont-let-her-in",
-   "kind": "short",
-   "slot": "short_4",
-   "title": "My Daughter's Dollhouse Copies Our House Every Night. Last Night It Had One Extra DOLL 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "My daughter's dollhouse rearranges itself every night. Nobody touches it. But every morning the little dolls are standing exactly where each of us was in our real house at three in the morning. Every single time.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 199,
-   "views": 20,
-   "likes": 0,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-24T03:00:39Z",
-   "duration": "PT1M25S"
-  },
-  {
    "video_id": "iAIlbhlI9aM",
    "story": "014-midnight-knocks",
    "kind": "short",
@@ -1748,16 +1812,16 @@
     "suspense"
    ],
    "words": 194,
-   "views": 18,
+   "views": 19,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-22T03:00:25Z",
    "duration": "PT1M29S",
-   "estimatedMinutesWatched": 4,
-   "averageViewDuration": 48,
-   "averageViewPercentage": 54.76,
+   "estimatedMinutesWatched": 7,
+   "averageViewDuration": 49,
+   "averageViewPercentage": 55.27000000000001,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -1814,28 +1878,6 @@
    "averageViewPercentage": 77.13,
    "subscribersGained": 0,
    "shares": 0
-  },
-  {
-   "video_id": "ENu8hRcWZtk",
-   "story": "017-own-car-outside",
-   "kind": "short",
-   "slot": "short_4",
-   "title": "There's A Wet Umbrella By Our Front Door Every Morning. It Hasn't Rained In A MONTH 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "Every morning for two weeks there's been a wet black umbrella leaning by our front door. Inside the house. Dripping on the mat. It isn't ours. And it hasn't rained in our town in over a month.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 197,
-   "views": 15,
-   "likes": 1,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-25T03:00:25Z",
-   "duration": "PT1M25S"
   },
   {
    "video_id": "zc965wundQ0",
@@ -1905,13 +1947,45 @@
     "suspense"
    ],
    "words": 208,
-   "views": 11,
+   "views": 12,
    "likes": 1,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-23T06:00:05Z",
-   "duration": "PT1M24S"
+   "duration": "PT1M24S",
+   "estimatedMinutesWatched": 5,
+   "averageViewDuration": 54,
+   "averageViewPercentage": 65.29,
+   "subscribersGained": 0,
+   "shares": 0
+  },
+  {
+   "video_id": "2gGIFgD3Q8s",
+   "story": "016-dont-let-her-in",
+   "kind": "short",
+   "slot": "short_5",
+   "title": "Fresh Skate Marks Appear On Our Frozen Pond Every Morning. Nobody Here Owns SKATES 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "Every morning this winter there have been fresh skate marks on the frozen pond behind our house. Long curving lines, loops, figure eights, all over the ice. Nobody in our family skates. Nobody in our family even owns ska",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 203,
+   "views": 12,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-24T06:00:37Z",
+   "duration": "PT1M19S",
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 41,
+   "averageViewPercentage": 52.11,
+   "subscribersGained": 0,
+   "shares": 0
   },
   {
    "video_id": "c6ycYgDefZk",
@@ -1939,28 +2013,6 @@
    "averageViewPercentage": 24.94,
    "subscribersGained": 0,
    "shares": 0
-  },
-  {
-   "video_id": "Mp5hYhrE1Tk",
-   "story": "017-own-car-outside",
-   "kind": "short",
-   "slot": "short_3",
-   "title": "If Your Christmas Lights Start Blinking Out A Message At Night... DON'T Answer It 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "If the Christmas lights on your house start blinking at night, slow and fast, slow and fast, like a message, don't answer it. Don't flick your porch light back. It isn't saying hello. It's asking.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 200,
-   "views": 9,
-   "likes": 0,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-25T00:00:34Z",
-   "duration": "PT1M26S"
   },
   {
    "video_id": "5K-BDQ2xMVA",
@@ -2015,26 +2067,31 @@
    "shares": 0
   },
   {
-   "video_id": "2gGIFgD3Q8s",
-   "story": "016-dont-let-her-in",
+   "video_id": "WMp8kfjZmvs",
+   "story": "015-second-staircase",
    "kind": "short",
-   "slot": "short_5",
-   "title": "Fresh Skate Marks Appear On Our Frozen Pond Every Morning. Nobody Here Owns SKATES 😨 #shorts #horror #scarystories",
+   "slot": "short_3",
+   "title": "If You Hear Your Shower Running When You Get Home And You Live Alone... DON'T Open The Curtain 😨 #shorts #horror #scarystories",
    "thumbnail_text": null,
-   "hook": "Every morning this winter there have been fresh skate marks on the frozen pond behind our house. Long curving lines, loops, figure eights, all over the ice. Nobody in our family skates. Nobody in our family even owns ska",
+   "hook": "If you come home and hear your shower running, and you live alone, don't open the curtain. Don't call out. Don't even go in. Walk back out the front door and call someone from your car. I didn't do any of that.",
    "moods": [
     "eerie",
     "mystery",
     "suspense"
    ],
-   "words": 203,
+   "words": 209,
    "views": 8,
-   "likes": 0,
-   "comments": 0,
+   "likes": 1,
+   "comments": 1,
    "privacy": "public",
    "publish_at": null,
-   "published": "2026-11-24T06:00:37Z",
-   "duration": "PT1M19S"
+   "published": "2026-11-23T00:00:11Z",
+   "duration": "PT1M22S",
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 18.72,
+   "subscribersGained": 0,
+   "shares": 0
   },
   {
    "video_id": "O1EktpWAYuo",
@@ -2060,33 +2117,6 @@
    "estimatedMinutesWatched": 1,
    "averageViewDuration": 29,
    "averageViewPercentage": 60.61,
-   "subscribersGained": 0,
-   "shares": 0
-  },
-  {
-   "video_id": "WMp8kfjZmvs",
-   "story": "015-second-staircase",
-   "kind": "short",
-   "slot": "short_3",
-   "title": "If You Hear Your Shower Running When You Get Home And You Live Alone... DON'T Open The Curtain 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "If you come home and hear your shower running, and you live alone, don't open the curtain. Don't call out. Don't even go in. Walk back out the front door and call someone from your car. I didn't do any of that.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 209,
-   "views": 7,
-   "likes": 1,
-   "comments": 1,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-23T00:00:11Z",
-   "duration": "PT1M22S",
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 12,
-   "averageViewPercentage": 15.659999999999998,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -2284,6 +2314,28 @@
    "shares": 0
   },
   {
+   "video_id": "eGtEqVFWMUY",
+   "story": "017-own-car-outside",
+   "kind": "short",
+   "slot": "short_5",
+   "title": "Our Mailbox Flag Goes Up Every Night At 3 AM. Inside Is A Letter In My Own HANDWRITING 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "Every morning this month, the little red flag on our mailbox has been up. Every morning there's one letter inside. No stamp. No address. Just my name on the envelope. Written in my own handwriting.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 197,
+   "views": 2,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-25T06:00:01Z",
+   "duration": "PT1M22S"
+  },
+  {
    "video_id": "TQWeMcW4wx4",
    "story": "003-drowned-bell",
    "kind": "short",
@@ -2471,29 +2523,12 @@
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-23T01:00:27Z",
-   "duration": "PT11M53S"
-  },
-  {
-   "video_id": "eGtEqVFWMUY",
-   "story": "017-own-car-outside",
-   "kind": "short",
-   "slot": "short_5",
-   "title": "Our Mailbox Flag Goes Up Every Night At 3 AM. Inside Is A Letter In My Own HANDWRITING 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "Every morning this month, the little red flag on our mailbox has been up. Every morning there's one letter inside. No stamp. No address. Just my name on the envelope. Written in my own handwriting.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 197,
-   "views": 1,
-   "likes": 0,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-25T06:00:01Z",
-   "duration": "PT1M22S"
+   "duration": "PT11M53S",
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "shares": 0
   },
   {
    "video_id": "uQ199J2dWoY",
