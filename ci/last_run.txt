@@ -1,81 +1,81 @@
-run: 42  status: success  commit: 0498b6ca89fb83f8a131186937f2b1692bd7bd50
+run: 43  status: success  commit: f499569be9bb0a7970ed24d963d79ee597170781
+  long.mp4: 11%
   long.mp4: 13%
-  long.mp4: 15%
-  long.mp4: 17%
+  long.mp4: 16%
   long.mp4: 19%
-  long.mp4: 21%
-  long.mp4: 23%
-  long.mp4: 25%
+  long.mp4: 22%
+  long.mp4: 24%
   long.mp4: 27%
-  long.mp4: 29%
-  long.mp4: 31%
+  long.mp4: 30%
   long.mp4: 33%
   long.mp4: 35%
-  long.mp4: 37%
-  long.mp4: 39%
+  long.mp4: 38%
   long.mp4: 41%
-  long.mp4: 43%
   long.mp4: 44%
   long.mp4: 46%
-  long.mp4: 48%
-  long.mp4: 50%
+  long.mp4: 49%
   long.mp4: 52%
-  long.mp4: 54%
-  long.mp4: 56%
-  long.mp4: 58%
+  long.mp4: 55%
+  long.mp4: 57%
   long.mp4: 60%
-  long.mp4: 62%
-  long.mp4: 64%
+  long.mp4: 63%
   long.mp4: 66%
-  long.mp4: 68%
-  long.mp4: 70%
-  long.mp4: 72%
+  long.mp4: 69%
+  long.mp4: 71%
   long.mp4: 74%
-  long.mp4: 76%
-  long.mp4: 78%
+  long.mp4: 77%
   long.mp4: 80%
   long.mp4: 82%
-  long.mp4: 84%
-  long.mp4: 86%
-  long.mp4: 87%
-  long.mp4: 89%
+  long.mp4: 85%
+  long.mp4: 88%
   long.mp4: 91%
   long.mp4: 93%
-  long.mp4: 95%
-  long.mp4: 97%
+  long.mp4: 96%
   long.mp4: 99%
-  uploaded long.mp4 -> https://youtu.be/sT1W-onm8Pg (scheduled for 2026-11-27T23:00:00Z UTC)
-  short_1.mp4: 84%
-  uploaded short_1.mp4 -> https://youtu.be/VBSUcbLxjCk (scheduled for 2026-11-28T00:00:00Z UTC)
-  short_2.mp4: 84%
-  uploaded short_2.mp4 -> https://youtu.be/qFUPQpL_AOg (scheduled for 2026-11-28T02:00:00Z UTC)
-  short_3.mp4: 86%
-  uploaded short_3.mp4 -> https://youtu.be/ww9fK13ydZw (scheduled for 2026-11-28T04:00:00Z UTC)
-{"long": "sT1W-onm8Pg", "short_1": "VBSUcbLxjCk", "short_2": "qFUPQpL_AOg", "short_3": "ww9fK13ydZw"}
-  + warnings   If You Wake Up And Your Bedroom Door Is Open... DON'T Close It 😨 #shor
-  + pets       My Cat Waits By The Front Door At 6 PM Every Day. I Get Home At 8 😨 #s
-  + long       THE HOUSE WHERE THE CLOCKS STOP AT 3:14 | A Late Night Home Horror Sto
-  + impossible Mom Called Me Down For Dinner. She's In Another COUNTRY 😨 #shorts #hor
-  + rules      Grandma's House Came With 3 RULES For The Mirror Upstairs 😨 #shorts #h
-  + pets       My Dog Barks At My Closet Every Night. Last Night It Barked BACK 😨 #sh
-  + rules      Our Cabin Rental Came With 3 RULES. Rule 3: Don't Count The BEDS 😨 #sh
-  + warnings   If You Hear Your Name Whispered From Under Your Bed... DON'T Answer 😨 
-  + long       THE DOOR THAT WASN'T IN OUR BASEMENT | A Late Night Home Horror Story
-  + warnings   If Your Phone Shows A Missed Call From Home While You're HOME... DON'T
-  + pets       If Your Dog Is Already Waiting Inside When You Get Home... DON'T Go In
-  + impossible The Babysitter Texted That The Kids Were Asleep. We Don't Have KIDS 😨 
-  + impossible Our Snowman Was Facing The Street Last Night. This Morning It Faces Ou
-  + rules      My Night Job At The Ski Lift Came With 3 RULES. Rule 3: Never Help Any
-  + long       THE HITCHHIKER AT EVERY MILE MARKER | A Winter Highway Horror Story
-  + pets       If Your Dog Starts Sleeping In Front Of Your Bedroom Door... DON'T Mak
-  + pets       If Your Cat Hisses At You When You Come Home... DON'T Go Upstairs 😨 #s
-  + warnings   If You Hear Kids Playing In Your Backyard At Midnight... DON'T Look Ou
-  + impossible We Got A Christmas Card From Our New Neighbors. That House Has Been Em
-  + rules      My Night Job At The Bakery Came With 3 RULES. Rule 3: Always Bake One 
-playlists: added 20, 30 left
-  + long          The Lake Cabin | Cozy Autumn Sleep Story with Gentle Water Sounds
-  + river         The Lake Cabin | Cozy Autumn Sleep Story with Gentle Water Sounds
-  + shorts        Can't sleep? Row across a mirror-still lake for one minute 🛶 #shorts #
-  + shorts        One minute of the northern lights over a misty lake 💚 #shorts #sleepst
-  + shorts        Falling asleep in a log cabin to the sound of a lake 🌙 #shorts #sleeps
-moonlit playlists: added 5, 0 left
+  uploaded long.mp4 -> https://youtu.be/l48_zJyclOg (scheduled for 2026-11-28T01:00:00Z UTC)
+  short_1.mp4: 22%
+  short_1.mp4: 45%
+  short_1.mp4: 68%
+  short_1.mp4: 90%
+  uploaded short_1.mp4 -> https://youtu.be/RBQV02NyOCQ (scheduled for 2026-11-27T18:00:00Z UTC)
+  short_2.mp4: 26%
+  short_2.mp4: 53%
+  short_2.mp4: 79%
+  uploaded short_2.mp4 -> https://youtu.be/hzaupS5rzZE (scheduled for 2026-11-27T21:00:00Z UTC)
+  short_3.mp4: 30%
+  short_3.mp4: 60%
+  short_3.mp4: 90%
+  uploaded short_3.mp4 -> https://youtu.be/FAtIg9ubAdw (scheduled for 2026-11-28T00:00:00Z UTC)
+  short_4.mp4: 24%
+  short_4.mp4: 48%
+  short_4.mp4: 72%
+  short_4.mp4: 96%
+  uploaded short_4.mp4 -> https://youtu.be/UFimwU1LnMU (scheduled for 2026-11-28T03:00:00Z UTC)
+  short_5.mp4: 19%
+  short_5.mp4: 38%
+  short_5.mp4: 58%
+  short_5.mp4: 77%
+  short_5.mp4: 96%
+  uploaded short_5.mp4 -> https://youtu.be/n6tFlfHOfEE (scheduled for 2026-11-28T06:00:00Z UTC)
+{"long": "l48_zJyclOg", "short_1": "RBQV02NyOCQ", "short_2": "hzaupS5rzZE", "short_3": "FAtIg9ubAdw", "short_4": "UFimwU1LnMU", "short_5": "n6tFlfHOfEE"}
+  + long       THE WAKE UP CALL FROM ROOM 418 | A Late Night Hotel Horror Story
+  + pets       If Your Dog Refuses To Walk Past Your Neighbor's House... DON'T Make H
+  + pets       If Your Cat Meows At Your Front Door At 3 AM... DON'T Let Her In 😨 #sh
+  + warnings   If Someone Knocks On Your Hotel Room At 3 AM Saying 'Housekeeping'... 
+  + impossible We Hear A Train Behind Our House Every Night At 2 AM. The Tracks Were 
+  + impossible My Son Waves Goodbye To The Back Seat Every Morning. He Rides ALONE 😨 
+  + long       3 Creepy Midnight Knocking Horror Stories | Don't Knock Back
+  + pets       If Your Cat Sleeps On Your Chest Every Night... DON'T Move Her 😨 #shor
+  + pets       If Your Dog Keeps Digging In The Same Spot In The Yard... DON'T Dig It
+  + warnings   If You See Your Own Car Parked Outside Your House At Night... DON'T Go
+  + impossible My Mom Texts Me Goodnight Every Night At 11. Her Phone Was Buried With
+  + impossible There's A Snow Angel In Our Yard Every Morning. There Are Never Any FO
+  + long       IF YOUR DOG SLEEPS IN FRONT OF YOUR BEDROOM DOOR... DON'T MAKE HIM MOV
+  + pets       If Your Dog Won't Go Into The Kitchen After Dark... DON'T Turn On The 
+  + pets       If Your Cat Carries Her Kittens Into Your Bed At Night... DON'T Take T
+  + warnings   If You Hear Your Shower Running When You Get Home And You Live Alone..
+  + impossible Our Christmas Tree Gets A New Ornament Every Night. Each One Has A Pho
+  + impossible Muddy Boots Appear In Our House Every Night. Each Morning They're One 
+  + long       IF YOUR CAT MEOWS AT YOUR FRONT DOOR AT 3 AM... DON'T LET HER IN | A W
+  + pets       If Your Dog Suddenly Refuses To Get On Your Bed... DON'T Pull Back The
+playlists: added 20, 16 left
