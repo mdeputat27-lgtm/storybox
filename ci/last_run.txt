@@ -1,81 +1,81 @@
-run: 41  status: success  commit: c974186d8c34fc7b1532c0957664f0d9573f7b01
-  long.mp4: 24%
-  long.mp4: 26%
+run: 42  status: success  commit: 0498b6ca89fb83f8a131186937f2b1692bd7bd50
+  long.mp4: 13%
+  long.mp4: 15%
+  long.mp4: 17%
+  long.mp4: 19%
+  long.mp4: 21%
+  long.mp4: 23%
+  long.mp4: 25%
+  long.mp4: 27%
   long.mp4: 29%
-  long.mp4: 32%
-  long.mp4: 34%
+  long.mp4: 31%
+  long.mp4: 33%
+  long.mp4: 35%
   long.mp4: 37%
-  long.mp4: 40%
-  long.mp4: 42%
-  long.mp4: 45%
+  long.mp4: 39%
+  long.mp4: 41%
+  long.mp4: 43%
+  long.mp4: 44%
+  long.mp4: 46%
   long.mp4: 48%
   long.mp4: 50%
-  long.mp4: 53%
+  long.mp4: 52%
+  long.mp4: 54%
   long.mp4: 56%
   long.mp4: 58%
-  long.mp4: 61%
+  long.mp4: 60%
+  long.mp4: 62%
   long.mp4: 64%
   long.mp4: 66%
-  long.mp4: 69%
+  long.mp4: 68%
+  long.mp4: 70%
   long.mp4: 72%
   long.mp4: 74%
-  long.mp4: 77%
+  long.mp4: 76%
+  long.mp4: 78%
   long.mp4: 80%
   long.mp4: 82%
-  long.mp4: 85%
-  long.mp4: 88%
-  long.mp4: 90%
+  long.mp4: 84%
+  long.mp4: 86%
+  long.mp4: 87%
+  long.mp4: 89%
+  long.mp4: 91%
   long.mp4: 93%
-  long.mp4: 96%
-  long.mp4: 98%
-  uploaded long.mp4 -> https://youtu.be/B41pyifUaQ0 (scheduled for 2026-11-25T01:00:00Z UTC)
-  short_1.mp4: 18%
-  short_1.mp4: 37%
-  short_1.mp4: 56%
-  short_1.mp4: 74%
-  short_1.mp4: 93%
-  uploaded short_1.mp4 -> https://youtu.be/Trc7GamSMBA (scheduled for 2026-11-24T18:00:00Z UTC)
-  short_2.mp4: 27%
-  short_2.mp4: 54%
-  short_2.mp4: 81%
-  uploaded short_2.mp4 -> https://youtu.be/YkaUdYzCnqI (scheduled for 2026-11-24T21:00:00Z UTC)
-  short_3.mp4: 22%
-  short_3.mp4: 45%
-  short_3.mp4: 67%
-  short_3.mp4: 90%
-  uploaded short_3.mp4 -> https://youtu.be/Mp5hYhrE1Tk (scheduled for 2026-11-25T00:00:00Z UTC)
-  short_4.mp4: 15%
-  short_4.mp4: 30%
-  short_4.mp4: 45%
-  short_4.mp4: 60%
-  short_4.mp4: 75%
-  short_4.mp4: 90%
-  uploaded short_4.mp4 -> https://youtu.be/ENu8hRcWZtk (scheduled for 2026-11-25T03:00:00Z UTC)
-  short_5.mp4: 20%
-  short_5.mp4: 40%
-  short_5.mp4: 61%
-  short_5.mp4: 81%
-  uploaded short_5.mp4 -> https://youtu.be/eGtEqVFWMUY (scheduled for 2026-11-25T06:00:00Z UTC)
-{"long": "B41pyifUaQ0", "short_1": "Trc7GamSMBA", "short_2": "YkaUdYzCnqI", "short_3": "Mp5hYhrE1Tk", "short_4": "ENu8hRcWZtk", "short_5": "eGtEqVFWMUY"}
-  + impossible My Twin Sister Called To Wish Me Happy Birthday. She Was Sitting Acros
-  + rules      My Night Guard Job Came With 3 RULES. Rule 3: Never Count The Mannequi
-  + pets       My Cat Brings Me A Gift Every Night. Last Night It Was A Key To My HOU
-  + rules      My Ice Fishing Cabin Came With 3 RULES. Rule 3: Check The Snow For FOO
-  + impossible My Daughter's Imaginary Friend Lives Under Our Porch. He Carved Her NA
-  + long       THE CALLER ON LINE FOUR | A Late Night Radio Horror Story
-  + impossible My Brother Waved At Me From His Bedroom Window. He Was Sitting Next To
-  + rules      My Night Job At The Library Came With 3 RULES. Rule 2: Don't SHUSH Any
-  + rules      I Took A Job As A Lighthouse Keeper. Rule 1: The Light Must Never Face
-created playlist 🚪 If You... DON'T | Horror Warning Shorts -> PLWi1FD9byBB0
-Traceback (most recent call last):
-  File "/home/runner/work/storybox/storybox/playlists.py", line 109, in <module>
-    main()
-  File "/home/runner/work/storybox/storybox/playlists.py", line 95, in main
-    "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
-                                                               ^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/googleapiclient/_helpers.py", line 130, in positional_wrapper
-    return wrapped(*args, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/googleapiclient/http.py", line 1018, in execute
-    raise HttpError(resp, content, uri=self.uri)
-googleapiclient.errors.HttpError: <HttpError 409 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=snippet&alt=json returned "The operation was aborted.". Details: "[{'domain': 'youtube.CoreErrorDomain', 'reason': 'SERVICE_UNAVAILABLE'}]">
+  long.mp4: 95%
+  long.mp4: 97%
+  long.mp4: 99%
+  uploaded long.mp4 -> https://youtu.be/sT1W-onm8Pg (scheduled for 2026-11-27T23:00:00Z UTC)
+  short_1.mp4: 84%
+  uploaded short_1.mp4 -> https://youtu.be/VBSUcbLxjCk (scheduled for 2026-11-28T00:00:00Z UTC)
+  short_2.mp4: 84%
+  uploaded short_2.mp4 -> https://youtu.be/qFUPQpL_AOg (scheduled for 2026-11-28T02:00:00Z UTC)
+  short_3.mp4: 86%
+  uploaded short_3.mp4 -> https://youtu.be/ww9fK13ydZw (scheduled for 2026-11-28T04:00:00Z UTC)
+{"long": "sT1W-onm8Pg", "short_1": "VBSUcbLxjCk", "short_2": "qFUPQpL_AOg", "short_3": "ww9fK13ydZw"}
+  + warnings   If You Wake Up And Your Bedroom Door Is Open... DON'T Close It 😨 #shor
+  + pets       My Cat Waits By The Front Door At 6 PM Every Day. I Get Home At 8 😨 #s
+  + long       THE HOUSE WHERE THE CLOCKS STOP AT 3:14 | A Late Night Home Horror Sto
+  + impossible Mom Called Me Down For Dinner. She's In Another COUNTRY 😨 #shorts #hor
+  + rules      Grandma's House Came With 3 RULES For The Mirror Upstairs 😨 #shorts #h
+  + pets       My Dog Barks At My Closet Every Night. Last Night It Barked BACK 😨 #sh
+  + rules      Our Cabin Rental Came With 3 RULES. Rule 3: Don't Count The BEDS 😨 #sh
+  + warnings   If You Hear Your Name Whispered From Under Your Bed... DON'T Answer 😨 
+  + long       THE DOOR THAT WASN'T IN OUR BASEMENT | A Late Night Home Horror Story
+  + warnings   If Your Phone Shows A Missed Call From Home While You're HOME... DON'T
+  + pets       If Your Dog Is Already Waiting Inside When You Get Home... DON'T Go In
+  + impossible The Babysitter Texted That The Kids Were Asleep. We Don't Have KIDS 😨 
+  + impossible Our Snowman Was Facing The Street Last Night. This Morning It Faces Ou
+  + rules      My Night Job At The Ski Lift Came With 3 RULES. Rule 3: Never Help Any
+  + long       THE HITCHHIKER AT EVERY MILE MARKER | A Winter Highway Horror Story
+  + pets       If Your Dog Starts Sleeping In Front Of Your Bedroom Door... DON'T Mak
+  + pets       If Your Cat Hisses At You When You Come Home... DON'T Go Upstairs 😨 #s
+  + warnings   If You Hear Kids Playing In Your Backyard At Midnight... DON'T Look Ou
+  + impossible We Got A Christmas Card From Our New Neighbors. That House Has Been Em
+  + rules      My Night Job At The Bakery Came With 3 RULES. Rule 3: Always Bake One 
+playlists: added 20, 30 left
+  + long          The Lake Cabin | Cozy Autumn Sleep Story with Gentle Water Sounds
+  + river         The Lake Cabin | Cozy Autumn Sleep Story with Gentle Water Sounds
+  + shorts        Can't sleep? Row across a mirror-still lake for one minute 🛶 #shorts #
+  + shorts        One minute of the northern lights over a misty lake 💚 #shorts #sleepst
+  + shorts        Falling asleep in a log cabin to the sound of a lake 🌙 #shorts #sleeps
+moonlit playlists: added 5, 0 left
