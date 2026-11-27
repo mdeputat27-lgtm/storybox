@@ -251,3 +251,20 @@ Applied today:
 2. Shorts: 3 warnings (dog growls at husband, cat meows up the chimney, Christmas lights blinking Morse) + 2 impossible objects
    (wet umbrella when it hasn't rained, mailbox letters in my own handwriting). No RULES.
 3. NOTE for 018: tease promises the full story of the dog already waiting inside when you get home (1177-view Short), she left him at the kennel.
+
+## 2026-11-27 — our data (applied to story 018; no stories on 11-25/11-26, the worker session was down)
+Shorts, total views: Dog Sleeping At Bedroom Door 1373, Dog Already Inside 1177, Snowman WINDOW 1006,
+Cat Meows At Fireplace 918 (017, best start since the bedroom-door dog), Cat Brings A Little Sock 848 (016).
+017 others: Dog Growls At Husband 102, Wet Umbrella 69, Christmas Lights Morse 31, Mailbox Letters 2.
+016 others: Smoke Detector 178, Dog Refuses Bed 37, Dollhouse 29, Skate Marks 12.
+- Cats + one cosy domestic object (fireplace, sock) are now the strongest new Shorts. Christmas setting helps (fireplace + stockings).
+- Impossible-object Shorts without a pet keep starting slowly (2-69). Keep 2 per set but make them Christmas objects.
+- Long videos: 015-017 at 0-1 views after 3-7 days; the "full story of a top Short" rule has not moved long views yet. Re-check 11-29.
+- 014 compilation: 0 views after 7 days, so per the 11-22 rule the Saturday compilation is dropped; 11-28 gets a normal long video.
+Applied today:
+1. Long: "IF YOUR DOG IS ALREADY WAITING INSIDE WHEN YOU GET HOME... DON'T GO IN" = full story of the 1177-view Short (keeps 017's promise).
+   Not a guard-the-door twist like 016: the thing lives in whatever house it is let into. Dana moves out; months later it waits, as the
+   new family's golden retriever, behind their door while their real dog is at the kennel. 18 scenes, 1612 words, 3 chapters.
+2. Shorts: 3 warnings (cat guards one unknown Christmas present, dog brings your shoes at 2 AM, phone takes photos at 3:12) +
+   2 Christmas impossible objects (advent calendar with a 25th door, snow globe house with the attic light on). No RULES.
+3. NOTE for 019 (Saturday, normal long): full story of the cat meowing up the chimney (918-view Short), as promised in 018's tease.
