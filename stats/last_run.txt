@@ -1,30 +1,30 @@
-impressions/CTR not available: <HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-01-01&endDate=2026-11-26&metrics=videoThumbnailImpressions%2CvideoThumbnailImpres
+impressions/CTR not available: <HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-01-01&endDate=2026-11-27&metrics=videoThumbnailImpressions%2CvideoThumbnailImpres
 analytics: deep metrics included
   1373  short  If Your Dog Starts Sleeping In Front Of Your Bedroom Door... DON'T Mak
   1266  short  Mom Left Me 4 RULES For Babysitting My Brother Tonight 😨 #shorts #horr
   1177  short  If Your Dog Is Already Waiting Inside When You Get Home... DON'T Go In
   1129  short  If Your Dog Won't Come Inside At Night... DON'T Open The Door 😨 #short
-  1121  short  If You Wake Up And Your Bedroom Door Is Open... DON'T Close It 😨 #shor
+  1122  short  If You Wake Up And Your Bedroom Door Is Open... DON'T Close It 😨 #shor
   1030  short  If You Hear Your Name Whispered From Under Your Bed... DON'T Answer 😨 
   1006  short  Our Snowman Was Facing The Street Last Night. This Morning It Faces Ou
    999  short  My New Apartment Came With 3 RULES Inside The Fridge 😨 #shorts #horror
    978  short  Grandma Called Me At 2 AM. She Was Asleep In The Next ROOM 😨 #shorts #
    961  short  Something Knocks On My Window Every Night. I Live On The 9th FLOOR 😨 #
 --- top long
-  197571/day  21m  Mr. Nightmare         3 Disturbing TRUE Thanksgiving Horror Stories
-  172497/day  36m  MrBallen              They saw a tall dark figure, and someone died
-  121460/day  24m  Mr. Nightmare         3 Disturbing TRUE Sleepover Horror Stories
-   97401/day  26m  Mr. Nightmare         5 Disturbing TRUE Road Trip Horror Stories
-   64540/day  24m  Mr. Nightmare         3 Scary TRUE Home Alone Horror Stories
-   37383/day  55m  The Darr Diaries      Delhi Shastri Nagar House: Night I Will Never Forget | Real Horror | @
-   30804/day 147m  Snook                 Unsettling True Reddit Stories
-   23658/day  39m  MJV Animations        3 TRUE Bone Chilling Close Calls Horror Stories Animated
+  165927/day  21m  Mr. Nightmare         3 Disturbing TRUE Thanksgiving Horror Stories
+  157169/day  36m  MrBallen              They saw a tall dark figure, and someone died
+  108600/day  24m  Mr. Nightmare         3 Disturbing TRUE Sleepover Horror Stories
+   89464/day  26m  Mr. Nightmare         5 Disturbing TRUE Road Trip Horror Stories
+   34336/day  55m  The Darr Diaries      Delhi Shastri Nagar House: Night I Will Never Forget | Real Horror | @
+   27711/day 147m  Snook                 Unsettling True Reddit Stories
+   21435/day  39m  MJV Animations        3 TRUE Bone Chilling Close Calls Horror Stories Animated
+   21185/day  28m  Whispered Diaries     3 Terrifying Lost at Night True Horror Stories
 --- top short
-  370801/day   1m  Afterpast             He Sold the Most Famous Fried Chicken on Route 66. He Never Bought One
-   63150/day   0m  nojumpscareshere      Ranking the 5 Most INSANE Jumpscares 😱💀 #Shorts #horror #scaryvideos #
-   56166/day   1m  AuraRoblox            Never Talk Into The Playground TUBE After DARK 😱
-   55066/day   0m  ParaBlack             John Pork #shorts #memes #creepy
-   38793/day   3m  ACMofficial           Mickey Mouse 5 | Short Horror Film
-   27309/day   0m  ParaBlack             Mr. Mascot #shorts #memes #creepy
-   26345/day   0m  ParaBlack             Elephant 2028 #animation #memes #shorts
-   18099/day   0m  XY_black              creepy and horror Masha and the bear house 🏠#short #horror
+   70552/day   1m  AuraRoblox            Never Talk Into The Playground TUBE After DARK 😱
+   65850/day   0m  Ikhsan pribadi        foto foto yang memiliki cerita menyeramkan
+   46343/day   0m  ParaBlack             John Pork #shorts #memes #creepy
+   18749/day   0m  ParaBlack             Mr. Mascot #shorts #memes #creepy
+   15336/day   1m  Seluna 👾              Orie Chef 🤯 #roblox #horror #scary #shorts #trending #creepy #scarysto
+   15246/day   0m  nojumpscareshere      Ranking the 5 SCARIEST Unexpected Moments Caught on Camera #Shorts#Sca
+   11548/day   0m  nojumpscareshere      Ranking 5 SCARIEST Skinwalkers Caught on Camera #CreepyFootage #Horror
+   11222/day   1m  Rule Town             In This Town, You Must Wave Back at the Tall Man  #roblox #shorts

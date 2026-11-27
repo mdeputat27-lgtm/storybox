@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-11-26T14:40Z",
+ "collected_at": "2026-11-27T14:33Z",
  "videos": [
   {
    "video_id": "UCqzKmVzX24",
@@ -23,9 +23,9 @@
    "publish_at": null,
    "published": "2026-11-19T18:00:16Z",
    "duration": "PT1M19S",
-   "estimatedMinutesWatched": 850,
+   "estimatedMinutesWatched": 851,
    "averageViewDuration": 53,
-   "averageViewPercentage": 67.58,
+   "averageViewPercentage": 67.6,
    "subscribersGained": 16,
    "shares": 1
   },
@@ -125,7 +125,7 @@
     "suspense"
    ],
    "words": 195,
-   "views": 1121,
+   "views": 1122,
    "likes": 35,
    "comments": 7,
    "privacy": "public",
@@ -314,13 +314,18 @@
     "suspense"
    ],
    "words": 192,
-   "views": 898,
+   "views": 918,
    "likes": 21,
    "comments": 2,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-24T21:00:13Z",
-   "duration": "PT1M15S"
+   "duration": "PT1M15S",
+   "estimatedMinutesWatched": 104,
+   "averageViewDuration": 31,
+   "averageViewPercentage": 41.64,
+   "subscribersGained": 2,
+   "shares": 0
   },
   {
    "video_id": "91rkBRdTUTg",
@@ -363,17 +368,17 @@
     "suspense"
    ],
    "words": 209,
-   "views": 844,
+   "views": 848,
    "likes": 24,
    "comments": 2,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-23T21:00:36Z",
    "duration": "PT1M26S",
-   "estimatedMinutesWatched": 139,
-   "averageViewDuration": 38,
-   "averageViewPercentage": 44.95,
-   "subscribersGained": 4,
+   "estimatedMinutesWatched": 372,
+   "averageViewDuration": 42,
+   "averageViewPercentage": 49.15,
+   "subscribersGained": 6,
    "shares": 0
   },
   {
@@ -390,17 +395,17 @@
     "suspense"
    ],
    "words": 207,
-   "views": 841,
+   "views": 840,
    "likes": 13,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-22T18:00:33Z",
    "duration": "PT1M21S",
-   "estimatedMinutesWatched": 405,
-   "averageViewDuration": 52,
-   "averageViewPercentage": 64.79,
-   "subscribersGained": 5,
+   "estimatedMinutesWatched": 418,
+   "averageViewDuration": 51,
+   "averageViewPercentage": 63.32,
+   "subscribersGained": 6,
    "shares": 0
   },
   {
@@ -552,7 +557,7 @@
     "suspense"
    ],
    "words": 189,
-   "views": 470,
+   "views": 473,
    "likes": 13,
    "comments": 0,
    "privacy": "public",
@@ -561,7 +566,7 @@
    "duration": "PT1M15S",
    "estimatedMinutesWatched": 191,
    "averageViewDuration": 39,
-   "averageViewPercentage": 52.800000000000004,
+   "averageViewPercentage": 52.95000000000001,
    "subscribersGained": 2,
    "shares": 0
   },
@@ -634,7 +639,7 @@
     "suspense"
    ],
    "words": 203,
-   "views": 388,
+   "views": 389,
    "likes": 5,
    "comments": 0,
    "privacy": "public",
@@ -851,16 +856,16 @@
     "suspense"
    ],
    "words": 208,
-   "views": 181,
+   "views": 183,
    "likes": 6,
    "comments": 3,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-22T21:00:03Z",
    "duration": "PT1M14S",
-   "estimatedMinutesWatched": 72,
+   "estimatedMinutesWatched": 75,
    "averageViewDuration": 49,
-   "averageViewPercentage": 66.27,
+   "averageViewPercentage": 66.51,
    "subscribersGained": 3,
    "shares": 0
   },
@@ -885,9 +890,9 @@
    "publish_at": null,
    "published": "2026-11-24T00:00:01Z",
    "duration": "PT1M18S",
-   "estimatedMinutesWatched": 28,
-   "averageViewDuration": 35,
-   "averageViewPercentage": 45.31,
+   "estimatedMinutesWatched": 62,
+   "averageViewDuration": 37,
+   "averageViewPercentage": 48.7,
    "subscribersGained": 1,
    "shares": 0
   },
@@ -1023,7 +1028,7 @@
    "duration": "PT1M19S",
    "estimatedMinutesWatched": 29,
    "averageViewDuration": 31,
-   "averageViewPercentage": 39.76,
+   "averageViewPercentage": 39.41,
    "subscribersGained": 1,
    "shares": 0
   },
@@ -1082,6 +1087,33 @@
    "shares": 0
   },
   {
+   "video_id": "Trc7GamSMBA",
+   "story": "017-own-car-outside",
+   "kind": "short",
+   "slot": "short_1",
+   "title": "If Your Dog Growls At Your Husband When He Gets Home... DON'T Let Him Hug You 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If your dog has loved your husband his whole life, and one night he growls at him the second he walks through the door, don't let your husband hug you. Don't even let him close. Your dog knows something you don't.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 205,
+   "views": 102,
+   "likes": 6,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-24T18:00:03Z",
+   "duration": "PT1M24S",
+   "estimatedMinutesWatched": 17,
+   "averageViewDuration": 41,
+   "averageViewPercentage": 49.2,
+   "subscribersGained": 0,
+   "shares": 0
+  },
+  {
    "video_id": "r2cqX5egAUk",
    "story": "005-three-oh-seven",
    "kind": "short",
@@ -1107,28 +1139,6 @@
    "averageViewPercentage": 70.44,
    "subscribersGained": 0,
    "shares": 0
-  },
-  {
-   "video_id": "Trc7GamSMBA",
-   "story": "017-own-car-outside",
-   "kind": "short",
-   "slot": "short_1",
-   "title": "If Your Dog Growls At Your Husband When He Gets Home... DON'T Let Him Hug You 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "If your dog has loved your husband his whole life, and one night he growls at him the second he walks through the door, don't let your husband hug you. Don't even let him close. Your dog knows something you don't.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 205,
-   "views": 96,
-   "likes": 6,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-24T18:00:03Z",
-   "duration": "PT1M24S"
   },
   {
    "video_id": "tn-9HW4FzyE",
@@ -1209,6 +1219,33 @@
    "averageViewDuration": 57,
    "averageViewPercentage": 74.55,
    "subscribersGained": 3,
+   "shares": 0
+  },
+  {
+   "video_id": "ENu8hRcWZtk",
+   "story": "017-own-car-outside",
+   "kind": "short",
+   "slot": "short_4",
+   "title": "There's A Wet Umbrella By Our Front Door Every Morning. It Hasn't Rained In A MONTH 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "Every morning for two weeks there's been a wet black umbrella leaning by our front door. Inside the house. Dripping on the mat. It isn't ours. And it hasn't rained in our town in over a month.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 197,
+   "views": 69,
+   "likes": 2,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-25T03:00:25Z",
+   "duration": "PT1M25S",
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 24.64,
+   "subscribersGained": 0,
    "shares": 0
   },
   {
@@ -1429,28 +1466,6 @@
    "shares": 0
   },
   {
-   "video_id": "ENu8hRcWZtk",
-   "story": "017-own-car-outside",
-   "kind": "short",
-   "slot": "short_4",
-   "title": "There's A Wet Umbrella By Our Front Door Every Morning. It Hasn't Rained In A MONTH 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "Every morning for two weeks there's been a wet black umbrella leaning by our front door. Inside the house. Dripping on the mat. It isn't ours. And it hasn't rained in our town in over a month.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 197,
-   "views": 44,
-   "likes": 2,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-25T03:00:25Z",
-   "duration": "PT1M25S"
-  },
-  {
    "video_id": "pMHdN93csW4",
    "story": "012-mile-marker",
    "kind": "short",
@@ -1474,6 +1489,33 @@
    "estimatedMinutesWatched": 14,
    "averageViewDuration": 43,
    "averageViewPercentage": 56.269999999999996,
+   "subscribersGained": 0,
+   "shares": 0
+  },
+  {
+   "video_id": "NjdKv3qAYCQ",
+   "story": "016-dont-let-her-in",
+   "kind": "short",
+   "slot": "short_1",
+   "title": "If Your Dog Suddenly Refuses To Get On Your Bed... DON'T Pull Back The Covers 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If your dog has slept on your bed every night for years, and one night he suddenly refuses to jump up, don't pull back the covers to see why. Just leave the room. Quietly. He isn't being stubborn. He's being polite.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 209,
+   "views": 37,
+   "likes": 3,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-23T18:00:23Z",
+   "duration": "PT1M28S",
+   "estimatedMinutesWatched": 14,
+   "averageViewDuration": 48,
+   "averageViewPercentage": 55.11000000000001,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -1502,33 +1544,6 @@
    "averageViewDuration": 55,
    "averageViewPercentage": 54.29999999999999,
    "subscribersGained": 1,
-   "shares": 0
-  },
-  {
-   "video_id": "NjdKv3qAYCQ",
-   "story": "016-dont-let-her-in",
-   "kind": "short",
-   "slot": "short_1",
-   "title": "If Your Dog Suddenly Refuses To Get On Your Bed... DON'T Pull Back The Covers 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "If your dog has slept on your bed every night for years, and one night he suddenly refuses to jump up, don't pull back the covers to see why. Just leave the room. Quietly. He isn't being stubborn. He's being polite.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 209,
-   "views": 36,
-   "likes": 3,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-23T18:00:23Z",
-   "duration": "PT1M28S",
-   "estimatedMinutesWatched": 6,
-   "averageViewDuration": 41,
-   "averageViewPercentage": 47.34,
-   "subscribersGained": 0,
    "shares": 0
   },
   {
@@ -1586,6 +1601,33 @@
    "shares": 0
   },
   {
+   "video_id": "Mp5hYhrE1Tk",
+   "story": "017-own-car-outside",
+   "kind": "short",
+   "slot": "short_3",
+   "title": "If Your Christmas Lights Start Blinking Out A Message At Night... DON'T Answer It 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If the Christmas lights on your house start blinking at night, slow and fast, slow and fast, like a message, don't answer it. Don't flick your porch light back. It isn't saying hello. It's asking.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 200,
+   "views": 31,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-25T00:00:34Z",
+   "duration": "PT1M26S",
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 21.98,
+   "subscribersGained": 0,
+   "shares": 0
+  },
+  {
    "video_id": "8BYSt6TB0V0",
    "story": "012-mile-marker",
    "kind": "short",
@@ -1607,8 +1649,8 @@
    "published": "2026-11-20T00:00:16Z",
    "duration": "PT1M19S",
    "estimatedMinutesWatched": 9,
-   "averageViewDuration": 33,
-   "averageViewPercentage": 42.48,
+   "averageViewDuration": 32,
+   "averageViewPercentage": 41.08,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -1661,9 +1703,9 @@
    "publish_at": null,
    "published": "2026-11-24T03:00:39Z",
    "duration": "PT1M25S",
-   "estimatedMinutesWatched": 4,
-   "averageViewDuration": 20,
-   "averageViewPercentage": 23.79,
+   "estimatedMinutesWatched": 8,
+   "averageViewDuration": 31,
+   "averageViewPercentage": 36.91,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -1693,28 +1735,6 @@
    "averageViewPercentage": 247.08,
    "subscribersGained": 0,
    "shares": 0
-  },
-  {
-   "video_id": "Mp5hYhrE1Tk",
-   "story": "017-own-car-outside",
-   "kind": "short",
-   "slot": "short_3",
-   "title": "If Your Christmas Lights Start Blinking Out A Message At Night... DON'T Answer It 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "If the Christmas lights on your house start blinking at night, slow and fast, slow and fast, like a message, don't answer it. Don't flick your porch light back. It isn't saying hello. It's asking.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 200,
-   "views": 27,
-   "likes": 0,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-25T00:00:34Z",
-   "duration": "PT1M26S"
   },
   {
    "video_id": "Pzl8mM4oqSY",
@@ -1793,8 +1813,8 @@
    "published": "2026-11-08T11:45:43Z",
    "duration": "PT5M44S",
    "estimatedMinutesWatched": 23,
-   "averageViewDuration": 77,
-   "averageViewPercentage": 22.49,
+   "averageViewDuration": 73,
+   "averageViewPercentage": 21.32,
    "subscribersGained": 1,
    "shares": 0
   },
@@ -1955,8 +1975,8 @@
    "published": "2026-11-23T06:00:05Z",
    "duration": "PT1M24S",
    "estimatedMinutesWatched": 5,
-   "averageViewDuration": 54,
-   "averageViewPercentage": 65.29,
+   "averageViewDuration": 44,
+   "averageViewPercentage": 52.849999999999994,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -1981,9 +2001,9 @@
    "publish_at": null,
    "published": "2026-11-24T06:00:37Z",
    "duration": "PT1M19S",
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 41,
-   "averageViewPercentage": 52.11,
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 65,
+   "averageViewPercentage": 82.94,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -2089,7 +2109,7 @@
    "duration": "PT1M22S",
    "estimatedMinutesWatched": 1,
    "averageViewDuration": 15,
-   "averageViewPercentage": 18.72,
+   "averageViewPercentage": 19.3,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -2115,8 +2135,8 @@
    "published": "2026-11-08T16:09:56Z",
    "duration": "PT49S",
    "estimatedMinutesWatched": 1,
-   "averageViewDuration": 29,
-   "averageViewPercentage": 60.61,
+   "averageViewDuration": 24,
+   "averageViewPercentage": 49.49,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -2199,6 +2219,34 @@
    "estimatedMinutesWatched": 0,
    "averageViewDuration": 19,
    "averageViewPercentage": 2.55,
+   "subscribersGained": 0,
+   "shares": 0
+  },
+  {
+   "video_id": "8IVaQjCjIdI",
+   "story": "013-room-418",
+   "kind": "long",
+   "slot": "long",
+   "title": "THE WAKE UP CALL FROM ROOM 418 | A Late Night Hotel Horror Story",
+   "thumbnail_text": "ROOM 418?",
+   "hook": "At two forty in the morning, the switchboard at the front desk lit up with a call from Room 418. A man's voice, polite and tired, asked for a wake up call at six. Please don't let me oversleep, he said. Not this time. I ",
+   "moods": [
+    "eerie",
+    "mystery",
+    "somber",
+    "suspense"
+   ],
+   "words": 1648,
+   "views": 3,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-21T01:00:05Z",
+   "duration": "PT11M53S",
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 33,
+   "averageViewPercentage": 4.63,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -2471,34 +2519,6 @@
    "estimatedMinutesWatched": 0,
    "averageViewDuration": 2,
    "averageViewPercentage": 0.34,
-   "subscribersGained": 0,
-   "shares": 0
-  },
-  {
-   "video_id": "8IVaQjCjIdI",
-   "story": "013-room-418",
-   "kind": "long",
-   "slot": "long",
-   "title": "THE WAKE UP CALL FROM ROOM 418 | A Late Night Hotel Horror Story",
-   "thumbnail_text": "ROOM 418?",
-   "hook": "At two forty in the morning, the switchboard at the front desk lit up with a call from Room 418. A man's voice, polite and tired, asked for a wake up call at six. Please don't let me oversleep, he said. Not this time. I ",
-   "moods": [
-    "eerie",
-    "mystery",
-    "somber",
-    "suspense"
-   ],
-   "words": 1648,
-   "views": 1,
-   "likes": 0,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-21T01:00:05Z",
-   "duration": "PT11M53S",
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 33,
-   "averageViewPercentage": 4.63,
    "subscribersGained": 0,
    "shares": 0
   },
