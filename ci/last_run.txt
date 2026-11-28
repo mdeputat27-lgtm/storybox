@@ -1,81 +1,81 @@
-run: 45  status: success  commit: f89b0223406f99936c114668851ee79f91405929
-[storybox] sleep: scene 32/33
-[storybox] sleep: scene 33/33
-[storybox] sleep: mixing audio
-[storybox] sleep: done -> sleep/015-hut-above-the-clouds/out/long.mp4 (120.3 min, story 29.8 min)
-channel: moonlit
-  long.mp4: 2%
-  long.mp4: 4%
+run: 46  status: success  commit: 65901ed3b283d5a79421113571f8fd004efaa0c3
+  px = list(im.getdata())
+[storybox] long: scene 14/18
+/home/runner/work/storybox/storybox/build.py:148: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  px = list(im.getdata())
+[storybox] long: scene 15/18
+/home/runner/work/storybox/storybox/build.py:148: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  px = list(im.getdata())
+[storybox] long: scene 16/18
+/home/runner/work/storybox/storybox/build.py:148: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  px = list(im.getdata())
+[storybox] long: scene 17/18
+/home/runner/work/storybox/storybox/build.py:148: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  px = list(im.getdata())
+[storybox] long: scene 18/18
+/home/runner/work/storybox/storybox/build.py:148: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  px = list(im.getdata())
+[storybox] long: done -> stories/019-chimney-meow/out/long.mp4 (9.8 min)
+channel: storybox
+  long.mp4: 3%
   long.mp4: 6%
-  long.mp4: 8%
-  long.mp4: 11%
+  long.mp4: 9%
   long.mp4: 13%
-  long.mp4: 15%
-  long.mp4: 17%
-  long.mp4: 20%
+  long.mp4: 16%
+  long.mp4: 19%
   long.mp4: 22%
-  long.mp4: 24%
   long.mp4: 26%
   long.mp4: 29%
-  long.mp4: 31%
-  long.mp4: 33%
+  long.mp4: 32%
   long.mp4: 35%
-  long.mp4: 37%
-  long.mp4: 40%
+  long.mp4: 39%
   long.mp4: 42%
-  long.mp4: 44%
-  long.mp4: 46%
-  long.mp4: 49%
-  long.mp4: 51%
-  long.mp4: 53%
+  long.mp4: 45%
+  long.mp4: 48%
+  long.mp4: 52%
   long.mp4: 55%
   long.mp4: 58%
-  long.mp4: 60%
-  long.mp4: 62%
-  long.mp4: 64%
-  long.mp4: 66%
-  long.mp4: 69%
+  long.mp4: 61%
+  long.mp4: 65%
+  long.mp4: 68%
   long.mp4: 71%
-  long.mp4: 73%
-  long.mp4: 75%
+  long.mp4: 74%
   long.mp4: 78%
-  long.mp4: 80%
-  long.mp4: 82%
+  long.mp4: 81%
   long.mp4: 84%
   long.mp4: 87%
-  long.mp4: 89%
   long.mp4: 91%
-  long.mp4: 93%
-  long.mp4: 95%
-  long.mp4: 98%
-  uploaded long.mp4 -> https://youtu.be/NVA4VbrXjvI (scheduled for 2026-11-28T23:00:00Z UTC)
-  short_1.mp4: 89%
-  uploaded short_1.mp4 -> https://youtu.be/hslDsQVji2Q (scheduled for 2026-11-29T00:00:00Z UTC)
-  short_2.mp4: 85%
-  uploaded short_2.mp4 -> https://youtu.be/dAAknyIo1Ts (scheduled for 2026-11-29T02:00:00Z UTC)
-  short_3.mp4: 76%
-  uploaded short_3.mp4 -> https://youtu.be/pS1lZW1cY84 (scheduled for 2026-11-29T04:00:00Z UTC)
-{"long": "NVA4VbrXjvI", "short_1": "hslDsQVji2Q", "short_2": "dAAknyIo1Ts", "short_3": "pS1lZW1cY84"}
-  + pets       If Your Cat Brings You A Little Sock Every Night... DON'T Look For The
-  + warnings   If Your Smoke Detector Starts Chirping At 3 AM... DON'T Climb Up To Ch
-  + impossible My Daughter's Dollhouse Copies Our House Every Night. Last Night It Ha
-  + impossible Fresh Skate Marks Appear On Our Frozen Pond Every Morning. Nobody Here
-  + long       IF YOU SEE YOUR OWN CAR PARKED OUTSIDE YOUR HOUSE AT NIGHT... DON'T GO
-  + pets       If Your Dog Growls At Your Husband When He Gets Home... DON'T Let Him 
-  + pets       If Your Cat Won't Stop Meowing At Your Fireplace... DON'T Light It 😨 #
-  + warnings   If Your Christmas Lights Start Blinking Out A Message At Night... DON'
-  + impossible There's A Wet Umbrella By Our Front Door Every Morning. It Hasn't Rain
-  + impossible Our Mailbox Flag Goes Up Every Night At 3 AM. Inside Is A Letter In My
-  + long       IF YOUR DOG IS ALREADY WAITING INSIDE WHEN YOU GET HOME... DON'T GO IN
-  + pets       If Your Cat Won't Stop Guarding One Present Under Your Christmas Tree.
-  + pets       If Your Dog Brings You Your Shoes In The Middle Of The Night... DON'T 
-  + warnings   If Your Phone Takes A Photo By Itself In The Middle Of The Night... DO
-  + impossible Our Advent Calendar Has 24 Doors. This Morning It Had 25 😨 #shorts #ho
-  + impossible Our Snow Globe Has A Tiny Copy Of Our House. Last Night A Light Came O
-playlists: added 16, 0 left
-  + long          The Hut Above the Clouds | Mountain Sleep Story with Soft Wind Sounds
-  + wind          The Hut Above the Clouds | Mountain Sleep Story with Soft Wind Sounds
-  + shorts        Can't sleep? Watch a sea of clouds fill the valley for one minute ☁️ #
-  + shorts        One minute of mountain wind and a sky full of stars ✨ #shorts #sleepst
-  + shorts        The warmest bed in the mountains (and a dog on your feet) 🐕 #shorts #s
-moonlit playlists: added 5, 0 left
+  long.mp4: 94%
+  long.mp4: 97%
+  uploaded long.mp4 -> https://youtu.be/djF4Bup0DNs (scheduled for 2026-11-29T01:00:00Z UTC)
+  short_1.mp4: 21%
+  short_1.mp4: 43%
+  short_1.mp4: 65%
+  short_1.mp4: 87%
+  uploaded short_1.mp4 -> https://youtu.be/LWADDsKhy4Q (scheduled for 2026-11-28T18:00:00Z UTC)
+  short_2.mp4: 20%
+  short_2.mp4: 41%
+  short_2.mp4: 62%
+  short_2.mp4: 82%
+  uploaded short_2.mp4 -> https://youtu.be/7Innh_NQkOE (scheduled for 2026-11-28T21:00:00Z UTC)
+  short_3.mp4: 22%
+  short_3.mp4: 45%
+  short_3.mp4: 68%
+  short_3.mp4: 90%
+  uploaded short_3.mp4 -> https://youtu.be/gJ6mrWWx0Cw (scheduled for 2026-11-29T00:00:00Z UTC)
+  short_4.mp4: 27%
+  short_4.mp4: 54%
+  short_4.mp4: 81%
+  uploaded short_4.mp4 -> https://youtu.be/DDE2J3MDjHA (scheduled for 2026-11-29T03:00:00Z UTC)
+  short_5.mp4: 31%
+  short_5.mp4: 62%
+  short_5.mp4: 94%
+  uploaded short_5.mp4 -> https://youtu.be/m0pgwSQxu2A (scheduled for 2026-11-29T06:00:00Z UTC)
+{"long": "djF4Bup0DNs", "short_1": "LWADDsKhy4Q", "short_2": "7Innh_NQkOE", "short_3": "gJ6mrWWx0Cw", "short_4": "DDE2J3MDjHA", "short_5": "m0pgwSQxu2A"}
+  + long       MY CAT WOULDN'T STOP MEOWING UP OUR CHIMNEY. SOMETHING UP THERE MEOWED
+  + warnings   If A Highway Rest Stop Is Completely Empty At 3 AM... DON'T Use The Re
+  + impossible I Worked Nights In A Hospital Laundry. One Gown Was Always Folded Befo
+  + impossible Why Does Our Town Ring The Church Bell Thirteen Times At The First Sno
+  + impossible 'Don't Wave Back At The Swimmer,' Grandpa Said About The Frozen Lake #
+  + pets       Day 3 Of Cat-Sitting For My Neighbor: Her Cat Keeps Bringing Me Her Ke
+playlists: added 6, 0 left
