@@ -1,0 +1,553 @@
+{
+  "title": "MY CAT WOULDN'T STOP MEOWING UP OUR CHIMNEY. SOMETHING UP THERE MEOWED BACK | A Christmas Horror Story",
+  "description": "Every night in December, Nora's cat sits at the fireplace and meows up into the dark. The night her husband finally strikes a match, the cat attacks him, and Nora looks up the chimney first.\n\nWould you have looked up that chimney? Tell me in the comments, and if you've ever had a pet react to something you couldn't see, share it below.\n\nA new story every night on StoryBox. This story is fiction.",
+  "tags": [
+    "horror story",
+    "scary stories",
+    "christmas horror",
+    "cat",
+    "fireplace",
+    "chimney",
+    "ghost story",
+    "creepy",
+    "StoryBox",
+    "winter horror"
+  ],
+  "thumbnail_text": "DON'T LIGHT IT",
+  "thumbnail_image": "horror movie poster, on the RIGHT side a pale soot-covered faceless figure with glowing pale eyes crouching inside a dark brick fireplace, holding a small rusted tin toy cat out toward the viewer, a grey tabby cat silhouette on the hearth, pitch black misty background on the left, dramatic red rim light, highly detailed, no text",
+  "style": "dark cinematic horror film still, old brick house in Duluth Minnesota in December, fireplace and Christmas stockings, warm lamp and ember light against cold blue snowy windows, moody low-key lighting, 35mm film photography, highly detailed, no text",
+  "voice": "en-US-AvaNeural",
+  "scenes": [
+    {
+      "chapter": "Part 1: The Stockings",
+      "text": "By the time we found out who was living in our chimney, she had been up there for ninety-three years. And the only one in our house who knew was the cat. If your cat starts sitting at your fireplace every night, meowing up into the dark, don't light a fire to scare away whatever is up there. My husband almost did. If he had, I wouldn't be telling you this story, and neither of us would be alive to hear it.",
+      "image": "a grey tabby cat sitting on a stone hearth staring up into a dark empty fireplace, Christmas stockings hanging from the mantel, lit by one small table lamp, snow at the window",
+      "mood": "eerie",
+      "shot": "low-angle",
+      "ambience": "wind"
+    },
+    {
+      "text": "My name is Nora. Last October my husband Mark and I bought a narrow brick house from 1928 on a hill in Duluth, Minnesota, the kind with a real wood fireplace and a mantel deep enough for six stockings. We hung ours the first week of December. That was the week Pepper, our grey tabby, started her nightly watch. What she was talking to up there would turn out to be the saddest thing I have ever found. If you're listening with the lights off, subscribe. There's a new story every night.",
+      "image": "a narrow old red brick house on a snowy hill at dusk, grey frozen lake far below, warm yellow windows, light snow falling",
+      "mood": "mystery",
+      "shot": "wide",
+      "ambience": "wind"
+    },
+    {
+      "text": "The first night, I thought she had seen a mouse. She sat on the hearth with her tail wrapped around her paws, staring straight up the flue. Then she started to meow. Not her dinner meow, not her let me out meow. Short, soft little calls, with long pauses between them, like a question. Like she was waiting for an answer. Mark laughed and took a picture. I didn't laugh. Because every time she paused, she tilted her head, the way she does when I call her name from another room.",
+      "image": "extreme close-up of a grey tabby cat's face looking straight up into darkness, green eyes reflecting the dim glow of a table lamp",
+      "mood": "eerie",
+      "shot": "close-up"
+    },
+    {
+      "text": "By the end of the week she was there every night from ten until two. And the fireplace started to change. Little falls of soot came down into the empty grate, even with the damper shut tight. Once I thought I saw small black handprints on the inside of the firebox, but when I looked again they were only smudges. In the mornings there were tiny grey footprints across the hearth stones. Pepper's, Mark said. But Pepper's paws are not shaped like that. Those prints had toes.",
+      "image": "tiny bare grey soot footprints crossing old stone hearth stones, pale grey dawn light from a frosted window",
+      "mood": "mystery",
+      "shot": "top-down"
+    },
+    {
+      "chapter": "Part 2: The Flue",
+      "text": "Mark decided it was a squirrel, or a raccoon, something that had climbed down from the roof and couldn't climb back out. He called a chimney company, and they said the earliest they could come was after New Year's. So on the twentieth of December, a Sunday night, he carried in an armful of birch logs and a box of long matches and said, Fine. Smoke will get it out of there. Pepper watched him stack the logs one by one, and the fur along her back stood straight up.",
+      "image": "a man's hands stacking white birch logs in a cold fireplace grate, a box of long matches on the hearth, warm lamp light, a cat's silhouette watching",
+      "mood": "suspense",
+      "shot": "close-up",
+      "sfx": [
+        {
+          "name": "footsteps",
+          "at": "carried in",
+          "vol": 0.5,
+          "len": 2.0
+        }
+      ]
+    },
+    {
+      "text": "He knelt down and struck a match. And Pepper went for him. I have had that cat for nine years, and she has never so much as scratched anyone. She yowled, a sound I didn't know she could make, and threw herself at his arm. The match fell on the hearth and went out. Mark swore and held up his wrist, three thin red lines across it. Pepper stood between him and the fireplace with her ears flat back, and she did not move. She would not let him near it.",
+      "image": "a grey tabby cat with arched back and flattened ears standing on a hearth between a kneeling man and a dark fireplace, a burnt-out match on the stones, lamp light",
+      "mood": "suspense",
+      "shot": "medium",
+      "sfx": [
+        {
+          "name": "impact",
+          "at": "threw herself",
+          "vol": 0.6,
+          "len": 1.0
+        }
+      ]
+    },
+    {
+      "text": "So I said, Wait. Before you light anything, let me look. I knelt on the cold stone, reached up into the firebox, and pulled the damper handle. It stuck, then gave with a long groan of old iron, and a cloud of soot came down over my hands. I turned on my phone's flashlight and pointed it up into the chimney. The beam went up maybe four feet, into black brick and cobwebs. And something up there moved. Something just out of the light shifted its weight.",
+      "image": "point of view looking up a narrow dark brick chimney flue, a phone flashlight beam cutting through falling soot and cobwebs",
+      "mood": "suspense",
+      "shot": "pov",
+      "sfx": [
+        {
+          "name": "door_creak",
+          "at": "groan of old iron",
+          "vol": 0.6,
+          "len": 2.0
+        }
+      ]
+    },
+    {
+      "text": "Just above the damper, a pair of bare feet were hanging down in the dark. Small feet. A child's feet. Toes black with soot, swaying slowly from side to side, the way your feet swing when you sit on a wall that's too high for you. I couldn't scream. I couldn't move. And very softly, from somewhere far up in the chimney, came a little meow. Not from Pepper. Pepper was right beside me, silent, looking up. The meow came from above the feet.",
+      "image": "two small bare soot-blackened feet hanging down inside a dark brick chimney, lit from below by a phone flashlight beam",
+      "mood": "eerie",
+      "shot": "low-angle",
+      "sfx": [
+        {
+          "name": "whisper",
+          "at": "a little meow",
+          "vol": 0.4,
+          "len": 2.0
+        },
+        {
+          "name": "heartbeat",
+          "at": "I couldn't scream",
+          "vol": 0.5,
+          "len": 4.0
+        }
+      ]
+    },
+    {
+      "text": "When I could breathe again, I whispered, Hello? And the feet stopped swinging. Then they drew up, slowly, out of the light, the way a child pulls her feet under a blanket. Mark grabbed the phone and shone it up himself. There was nothing there. Just brick, and soot, and far above, a small grey square of night sky. But he had seen them too. He didn't say it. He just put the matches back in the kitchen drawer, and that night neither of us lit anything at all.",
+      "image": "silhouette of a man kneeling at a dark fireplace pointing a flashlight up the chimney, a woman standing behind him, a wide dim living room with an unlit Christmas tree",
+      "mood": "somber",
+      "shot": "wide"
+    },
+    {
+      "chapter": "Part 3: Lucy",
+      "text": "I spent the next morning at the county historical society, a little office above a bakery downtown. The woman there found our address in ten minutes. In January of 1931 the house belonged to a widower named Harlan, who worked nights at the ore docks. He had a daughter, Lucy, nine years old, and a grey cat she took everywhere. On the night of January the ninth, a pipe on the coal stove cracked, and the house filled with smoke while Lucy was home alone.",
+      "image": "a yellowed 1931 newspaper clipping on a wooden desk under a green banker's lamp, a magnifying glass beside it, grey snowy daylight from a tall window",
+      "mood": "somber",
+      "shot": "top-down"
+    },
+    {
+      "text": "The firemen came, and somebody ran to fetch her father from the docks. The fire was small. It never reached the upstairs. But they never found Lucy. The paper said she must have run out into the snow in her nightgown, confused by the smoke, and been lost on the hill. They searched the woods behind the house for a week. They searched the edge of the lake. The cat was found sitting on the hearth, the paper said, and it would not leave, and it would not stop crying.",
+      "image": "a snowy wooded hill behind old houses at grey dawn, distant 1930s searchers with lanterns among bare trees, heavy falling snow",
+      "mood": "somber",
+      "shot": "wide",
+      "ambience": "wind"
+    },
+    {
+      "text": "I drove home and stood in front of our fireplace for a long time. A frightened nine-year-old, alone, the house full of smoke, and her cat crying. Where do you hide when you're that scared? You hide somewhere small and high and dark. You climb. And the smoke rises with you, the way smoke does, and you can't climb back down. Pepper came and pressed against my legs. Up in the chimney, very faintly, something meowed. And Pepper meowed back, gently, the way she talks to me.",
+      "image": "a woman's hands resting on a cold stone mantel beside hanging Christmas stockings, soft grey afternoon light from a window",
+      "mood": "somber",
+      "shot": "close-up"
+    },
+    {
+      "text": "We called the chimney company again, and this time I told them a bird had died up there and the smell was coming into the house. It was a lie, but it got them out two days later. A young man named Eli climbed onto the roof with a camera on a long cable while Mark and I watched a little screen in the living room. Twelve feet down, the picture stopped. The flue was blocked. Something was packed in tight, wrapped in rotted cloth, under ninety years of soot.",
+      "image": "a small monitor showing grainy black and white camera footage from inside a dark chimney, on a coffee table in a living room lit by Christmas tree lights",
+      "mood": "mystery",
+      "shot": "medium"
+    },
+    {
+      "text": "Eli came down off the roof very pale. He said that if we had lit a fire that Sunday, with the flue blocked like that, the smoke and the gas would have had nowhere to go but into the house. Into our bedroom, right above the fireplace, while we slept. He said it happens to somebody every winter. He said, You folks are lucky you didn't light it. Mark looked at the three red scratches on his wrist, then at Pepper asleep on the hearth, and he didn't say a word.",
+      "image": "a snowy roof with an old brick chimney at grey midday, a worker's silhouette holding a long black cable, falling snow",
+      "mood": "somber",
+      "shot": "wide",
+      "ambience": "wind"
+    },
+    {
+      "text": "The police came, and then a quiet woman from the medical examiner's office, and they brought Lucy down the way you would lift something very old and very fragile. They let me see what came down with her. A tin wind-up toy, a little cat with a key in its side. And a hair ribbon that must once have been blue. She had climbed as high as she could with her toy, in the dark, and waited for someone to come. For ninety-three years she waited. The only one who ever answered her was a cat.",
+      "image": "close-up of a small rusted tin wind-up cat toy and a faded blue hair ribbon on a white cloth, soft candle light",
+      "mood": "somber",
+      "shot": "close-up"
+    },
+    {
+      "text": "Her father died in 1958, still believing his daughter had run off into the snow. That April we had Lucy buried beside him, in a small plot on the hill above the lake. Six people came. Mark and me, the woman from the historical society, Eli, a minister, and an old man named Walter whose mother had been Lucy's best friend. Walter told us Lucy's cat had been called Smoke. His mother always believed Lucy was still somewhere close, calling for him. Walter cried, and so did I.",
+      "image": "a small old cemetery on a hill above a grey lake on a cold April morning, thin melting snow, one new headstone, a few distant figures in dark coats",
+      "mood": "somber",
+      "shot": "wide",
+      "ambience": "wind",
+      "sfx": [
+        {
+          "name": "bell",
+          "at": "Six people came",
+          "vol": 0.3,
+          "len": 3.0
+        }
+      ]
+    },
+    {
+      "text": "Pepper stopped watching the chimney after that. For months the fireplace was just a fireplace. We lit our first fire in it on Christmas Eve the next year, with a new steel liner and a new cap, and it burned clean and bright. That night I woke at two in the morning and went downstairs for water. The fire was down to embers. And in the soft red light, Pepper was curled on the rug in front of it, purring, eyes half closed, the way she sleeps when someone is stroking her.",
+      "image": "a grey tabby cat curled asleep on a rug in front of glowing red fireplace embers at night, Christmas tree lights blurred in the background",
+      "mood": "eerie",
+      "shot": "low-angle",
+      "ambience": "fire"
+    },
+    {
+      "text": "Nobody was stroking her. But on the hearth stones beside her, in the fine grey ash, were tiny bare footprints, coming out of the fireplace and stopping right beside the rug, as if someone small had knelt there. On the mantel, the tin cat we had kept was wound up, its key still slowly turning. So if your cat sits at your fireplace every night, meowing up into the dark, don't light it. Look first. Someone up there may have been waiting a very long time for an answer. Would you have looked up that chimney? Tell me in the comments. If this one got to you, a like helps more people find it. Tomorrow night: a dog who refuses to go into the kitchen after dark, and why he was right.",
+      "image": "tiny bare footprints in fine grey ash leading out of a fireplace to a rug where a cat sleeps, a small tin toy cat on the mantel above, red ember glow",
+      "mood": "eerie",
+      "shot": "medium",
+      "ambience": "fire",
+      "sfx": [
+        {
+          "name": "clock",
+          "at": "slowly turning",
+          "vol": 0.4,
+          "len": 3.0
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "If A Highway Rest Stop Is Completely Empty At 3 AM... DON'T Use The Restroom 👀 #shorts #creepy #storytime",
+      "description": "Mile marker 212, three in the morning, one car in the lot. Would you have gone in? 👇",
+      "tags": [
+        "shorts",
+        "horror",
+        "scary stories",
+        "creepy",
+        "horror shorts",
+        "StoryBox",
+        "rest stop",
+        "road trip",
+        "night drive"
+      ],
+      "style": "vertical composition, empty highway rest stop at night under buzzing sodium-orange lights, flat Nebraska plains, 1990s photo look, harsh orange and black, highly detailed, no text",
+      "voice": "en-US-GuyNeural",
+      "tiktok_caption": "Empty rest stop, 3 AM. Every stall had the same boots under the door.\nWould you have gone in?\n#horrortok #scarystories #creepy #roadtrip #fyp",
+      "tiktok_cover_text": "MILE MARKER 212",
+      "scenes": [
+        {
+          "text": "If you pull into a highway rest stop at three in the morning and yours is the only car in the lot, don't go into the restroom. Even if the lights are on. Even if you really have to go. Get back on the road.",
+          "image": "a single car parked in an empty highway rest stop lot at night under sodium-orange lights, a small restroom building glowing",
+          "mood": "eerie",
+          "shot": "wide",
+          "ambience": "wind"
+        },
+        {
+          "text": "I was driving home from my brother's, somewhere in Nebraska, around three. Empty lot, buzzing orange lights, a vending machine glowing by the door. I bought a coffee. The machine gave me my change in old quarters, every one of them from 1998.",
+          "image": "a man's hand holding old quarters in front of a glowing vending machine at night, orange light",
+          "mood": "mystery",
+          "shot": "close-up",
+          "sfx": [
+            {
+              "name": "car",
+              "at": "driving home",
+              "vol": 0.4,
+              "len": 3.0
+            }
+          ]
+        },
+        {
+          "text": "The men's room was clean. Too clean. Every stall door was shut. And under every single one I could see a pair of boots, the same brown work boots, standing perfectly still, toes pointing at me. Nobody breathed. Nobody moved.",
+          "image": "a row of closed restroom stall doors under flickering fluorescent tubes, identical brown work boots visible under each door",
+          "mood": "suspense",
+          "shot": "low-angle",
+          "sfx": [
+            {
+              "name": "heartbeat",
+              "at": "Nobody breathed",
+              "vol": 0.5,
+              "len": 3.0
+            }
+          ]
+        },
+        {
+          "text": "I backed out slowly and walked to my car without running, the way you're supposed to with a bear. I didn't look back until I was on the ramp. In the mirror, the restroom door stood open. Somebody was standing in it, waving.",
+          "image": "a rear-view mirror at night showing a lit restroom doorway far behind with a dark figure standing in it, orange highway lights",
+          "mood": "suspense",
+          "shot": "pov",
+          "sfx": [
+            {
+              "name": "footsteps",
+              "at": "walked to my car",
+              "vol": 0.5,
+              "len": 2.0
+            },
+            {
+              "name": "door_creak",
+              "at": "door stood open",
+              "vol": 0.5,
+              "len": 2.0
+            }
+          ]
+        },
+        {
+          "text": "At home I looked it up. Mile marker 212. It closed in 1998, after a trucker went missing there. There's nothing at that exit now but a field. I still have the coffee receipt. It's dated March 1998.",
+          "image": "a crumpled paper receipt on a kitchen table under a single lamp at dawn, an old quarter beside it",
+          "mood": "eerie",
+          "shot": "top-down"
+        }
+      ]
+    },
+    {
+      "title": "I Worked Nights In A Hospital Laundry. One Gown Was Always Folded Before I Got There #shorts #horrorstory #paranormal",
+      "description": "I work alone, eleven to seven. Who do you think was folding it?",
+      "tags": [
+        "shorts",
+        "horror",
+        "scary stories",
+        "creepy",
+        "horror shorts",
+        "StoryBox",
+        "night shift",
+        "hospital",
+        "laundry"
+      ],
+      "style": "vertical composition, hospital basement laundry room at night under sickly green fluorescent tubes, industrial dryers, clinical cold green tint, grainy security-camera feel, highly detailed, no text",
+      "voice": "en-GB-SoniaNeural",
+      "tiktok_caption": "Every night one gown was already folded when I got to work. I work alone.\nWho was folding it?\n#horrortok #nightshift #scarystories #creepy #fyp",
+      "tiktok_cover_text": "WHO FOLDED IT",
+      "scenes": [
+        {
+          "text": "I worked nights in the laundry room under St. Brigid's Hospital, eleven till seven, alone. Every night when I came in, one gown was already folded on the table. Perfectly. Corners tucked the way my nan taught me, and nobody else does.",
+          "image": "a single neatly folded hospital gown on a steel folding table in an empty basement laundry room, green fluorescent light",
+          "mood": "mystery",
+          "shot": "medium",
+          "ambience": "drone"
+        },
+        {
+          "text": "I asked the day shift. Nobody had touched it. I asked security. The door log showed nobody in or out after the day crew left at ten. So I started leaving the gown in the dryer on purpose, and setting my phone to record.",
+          "image": "a phone propped against a detergent bottle recording a row of industrial dryers, green fluorescent glow",
+          "mood": "mystery",
+          "shot": "close-up"
+        },
+        {
+          "text": "On the video, the room is empty under the green lights for hours. Then at ten past three, the dryer door swings open by itself, and the gown floats out, and someone I can't see folds it, slowly, tucking the corners.",
+          "image": "grainy phone video frame of a hospital gown floating out of an open dryer in an empty laundry room, green light",
+          "mood": "eerie",
+          "shot": "wide",
+          "sfx": [
+            {
+              "name": "door_creak",
+              "at": "dryer door swings open",
+              "vol": 0.5,
+              "len": 2.0
+            }
+          ]
+        },
+        {
+          "text": "I showed my supervisor. She watched it twice, then asked me what time my shift ended. I said seven. She said no, love. You clock out at three. You've clocked out at three every night for the last month.",
+          "image": "two women's silhouettes looking at a glowing phone screen in a dim hospital corridor, green fluorescent light",
+          "mood": "suspense",
+          "shot": "medium"
+        },
+        {
+          "text": "I checked my badge history. She was right. Three in the morning, every night, the same minute. I don't remember leaving. I don't remember the drive home. And tonight, on the folding table, there's a gown with my name sewn into the collar.",
+          "image": "close-up of a hospital gown collar with a name stitched into it, on a steel table, green light",
+          "mood": "eerie",
+          "shot": "close-up",
+          "sfx": [
+            {
+              "name": "clock",
+              "at": "the same minute",
+              "vol": 0.4,
+              "len": 3.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why Does Our Town Ring The Church Bell Thirteen Times At The First Snow? ❄️ #shorts #creepypasta #scarystories",
+      "description": "Count the bells. If you hear a fourteenth, stay inside. What would you do if someone knocked?",
+      "tags": [
+        "shorts",
+        "horror",
+        "scary stories",
+        "creepy",
+        "horror shorts",
+        "StoryBox",
+        "small town",
+        "snow",
+        "church bell"
+      ],
+      "style": "vertical composition, tiny Montana mountain town on a cold blue winter night, heavy snowfall, old white wooden church, deep blue and black palette, glowing windows, highly detailed, no text",
+      "voice": "en-US-AndrewNeural",
+      "tiktok_caption": "My town rings the church bell 13 times at the first snow. This year it rang 14.\nWhat would you do if someone knocked?\n#horrortok #creepypasta #smalltown #scarystories #fyp",
+      "tiktok_cover_text": "THE 14TH BELL",
+      "scenes": [
+        {
+          "text": "In Marrow Creek, Montana, when the first snow falls, the church bell rings thirteen times at midnight, and everyone in town turns on every light in their house. I moved there last winter. Nobody would tell me why.",
+          "image": "an old white wooden church bell tower in a tiny mountain town at midnight, heavy snow falling, every house window lit",
+          "mood": "mystery",
+          "shot": "wide",
+          "ambience": "wind"
+        },
+        {
+          "text": "They just smiled and said, Leave your lights on, hon. Count the bells. If you ever hear a fourteenth, stay inside till morning. Don't open the door, no matter who knocks. No matter whose voice it is.",
+          "image": "an old woman's hands pressing a porch light switch beside a frosted door at night, cold blue light",
+          "mood": "suspense",
+          "shot": "close-up"
+        },
+        {
+          "text": "This year the snow came on November ninth. At midnight I stood at my window and counted. Eleven. Twelve. Thirteen. And then, after a long silence, a fourteenth. Every light on Main Street went out at once.",
+          "image": "point of view from a dark window onto a snowy main street at midnight as all the house lights go dark, blue snow",
+          "mood": "eerie",
+          "shot": "pov",
+          "sfx": [
+            {
+              "name": "bell",
+              "at": "I stood at my window and counted",
+              "vol": 0.6,
+              "len": 6.0
+            }
+          ]
+        },
+        {
+          "text": "Then the knocking started. Not on my door. On theirs. Up and down the street, door after door, gentle and patient, and people inside crying, begging it to go away, saying please, not this year, we kept the lights on.",
+          "image": "a row of dark snow-covered houses at night, footprints in deep snow leading from door to door, cold blue moonlight",
+          "mood": "suspense",
+          "shot": "wide",
+          "sfx": [
+            {
+              "name": "knock",
+              "at": "the knocking started",
+              "vol": 0.6,
+              "len": 3.0
+            }
+          ]
+        },
+        {
+          "text": "I watched them all from my window, and I finally remembered. I didn't move here last winter. I came down out of the hills in the first snow, and the bell rang a fourteenth time for me. I'm the one knocking.",
+          "image": "a tall dark figure standing in deep snow at the end of a small town street at night, back to camera, blue snowfall",
+          "mood": "eerie",
+          "shot": "medium",
+          "ambience": "wind"
+        }
+      ]
+    },
+    {
+      "title": "'Don't Wave Back At The Swimmer,' Grandpa Said About The Frozen Lake #shorts #horror #storytime",
+      "description": "Grandpa's old Christmas tapes all show the same woman on the ice. Would you have waved?",
+      "tags": [
+        "shorts",
+        "horror",
+        "scary stories",
+        "creepy",
+        "horror shorts",
+        "StoryBox",
+        "frozen lake",
+        "grandpa",
+        "family history"
+      ],
+      "style": "vertical composition, frozen northern lake at dusk filmed on grainy 1990s camcorder tape, washed-out colors, timestamp-video feel, ice-fishing huts, soft VHS blur, highly detailed, no text",
+      "voice": "en-US-BrianNeural",
+      "tiktok_caption": "Grandpa always said: don't wave back at the woman swimming on the frozen lake.\nWould you have waved?\n#horrortok #scarystories #storytime #lakelife #fyp",
+      "tiktok_cover_text": "DON'T WAVE BACK",
+      "scenes": [
+        {
+          "text": "Every winter, Grandpa's cabin on Lake Vermilion froze in, and every winter, at dusk, there was a swimmer out past the ice-fishing huts. A woman in a white cap, swimming slowly where the ice was a foot thick. Don't wave back, Grandpa said.",
+          "image": "a frozen lake at dusk with small ice-fishing huts, a tiny pale figure in a white swim cap far out on the ice, grainy camcorder look",
+          "mood": "eerie",
+          "shot": "wide",
+          "ambience": "wind"
+        },
+        {
+          "text": "I was ten. I asked him why. He just pulled the curtains and turned up the radio. He had old camcorder tapes of every Christmas at the cabin, and on every single one, if you look past the huts, she's out there.",
+          "image": "an old man's hands pulling thick plaid curtains closed over a cabin window at dusk, warm lamp light inside",
+          "mood": "mystery",
+          "shot": "close-up"
+        },
+        {
+          "text": "Grandpa died last month, in the cabin, in his chair by the window. The ranger who found him said the curtains were open, and his hand was still raised, like he'd been waving at somebody out on the ice.",
+          "image": "an empty armchair beside an open cabin window overlooking a frozen lake at grey dawn, curtains pulled back",
+          "mood": "somber",
+          "shot": "medium"
+        },
+        {
+          "text": "Clearing out the cabin, I found Grandma's photo on his nightstand. I'd never met her. She drowned in that lake in 1967, the winter before they were married. In the photo she's wearing a white swim cap, laughing.",
+          "image": "an old faded 1960s photograph of a laughing young woman in a white swim cap, on a wooden nightstand by candle light",
+          "mood": "somber",
+          "shot": "close-up"
+        },
+        {
+          "text": "On my last night I put his final tape in the old camcorder. He'd filmed the lake at dusk, the evening he died. Two swimmers now, side by side, far out past the huts. And one of them turns and waves at the camera.",
+          "image": "grainy camcorder frame of a frozen lake at dusk with two small pale swimmers side by side far out on the ice",
+          "mood": "eerie",
+          "shot": "pov",
+          "sfx": [
+            {
+              "name": "wind",
+              "at": "Two swimmers now",
+              "vol": 0.4,
+              "len": 4.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Day 3 Of Cat-Sitting For My Neighbor: Her Cat Keeps Bringing Me Her Keys 🚪 #shorts #scarystories #cats",
+      "description": "She said don't go into her apartment. Her cat disagreed. Would you have opened the door?",
+      "tags": [
+        "shorts",
+        "horror",
+        "scary stories",
+        "creepy",
+        "horror shorts",
+        "StoryBox",
+        "cat",
+        "pets",
+        "apartment",
+        "neighbor"
+      ],
+      "style": "vertical composition, old city apartment building at night, warm amber lamplight, brass fixtures, narrow hallway with patterned carpet, cozy but uneasy, film grain, highly detailed, no text",
+      "voice": "en-US-EmmaNeural",
+      "tiktok_caption": "My neighbor asked me to cat-sit and never go into her apartment. Her cat kept bringing me her keys.\nWould you have opened the door?\n#horrortok #cattok #scarystories #creepy #fyp",
+      "tiktok_cover_text": "DAY 3",
+      "scenes": [
+        {
+          "text": "My neighbor Ruth, from 4B, asked me to watch her cat Biscuit while she visited her sister for a week. Biscuit could stay with me, she said. Just don't go into my apartment. I'll be back Sunday.",
+          "image": "an orange cat sitting in front of a closed apartment door marked 4B in a narrow hallway lit by a warm amber wall lamp",
+          "mood": "mystery",
+          "shot": "medium"
+        },
+        {
+          "text": "Day one, Biscuit sat by my door all night, staring at the hallway. Day two, I woke up and her keys were on my pillow. Ruth's keys, on a little brass cat keyring. I'd never had them. She never gave them to me.",
+          "image": "a ring of old keys with a small brass cat charm lying on a white pillow in morning lamplight",
+          "mood": "mystery",
+          "shot": "close-up"
+        },
+        {
+          "text": "I put them in a drawer. Day three, they were on my pillow again, and Biscuit was sitting next to them, meowing, patting them with her paw. And through the wall, from 4B, I heard Ruth's TV switch on.",
+          "image": "an orange cat patting a ring of keys with its paw on a bed, a wall behind with faint TV glow seeping under a lamp",
+          "mood": "suspense",
+          "shot": "low-angle"
+        },
+        {
+          "text": "I called Ruth. Her phone rang and rang, and then, faintly, through the wall, I heard it ringing in her apartment. So I took the keys, and the cat, and I unlocked her door.",
+          "image": "a woman's hand turning a key in an apartment door lock, an orange cat at her feet, amber hallway light",
+          "mood": "suspense",
+          "shot": "close-up",
+          "sfx": [
+            {
+              "name": "phone",
+              "at": "Her phone rang",
+              "vol": 0.5,
+              "len": 3.0
+            },
+            {
+              "name": "door_creak",
+              "at": "unlocked her door",
+              "vol": 0.5,
+              "len": 2.0
+            }
+          ]
+        },
+        {
+          "text": "Ruth's suitcase was by the door, still packed, her coat folded on top. The TV was on, the lamp was on, the room smelled like her perfume. And from the dark bedroom, Ruth's voice called cheerfully, Did you feed her? Biscuit hissed.",
+          "image": "a packed suitcase with a folded coat by an apartment door, a lamp-lit living room with a flickering TV, a dark open bedroom doorway beyond",
+          "mood": "eerie",
+          "shot": "wide",
+          "sfx": [
+            {
+              "name": "whisper",
+              "at": "Did you feed her",
+              "vol": 0.4,
+              "len": 2.0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "publish": {
+    "privacy": "scheduled",
+    "attempt": 1
+  }
+}

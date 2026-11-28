@@ -275,3 +275,19 @@ Applied today:
 - Risk: repetitive, template-looking uploads hurt reach and can block monetization ("inauthentic content").
 - From story 019: follow the new "Variety" section in STYLE.md (max 1 "If ... DON'T" per day, 5 different title formats,
   4+ settings, varied twists, 3+ narrator voices, per-Short visual style, rotated emoji/hashtags, fresh descriptions).
+
+## 2026-11-28 — our data (applied to story 019, first day of the Variety rules)
+Shorts, total views: Cat Meows At Fireplace 924 (017, 40% avg viewed), Cat Brings A Little Sock 850, Dog Won't Go Into Kitchen 841 (63% viewed),
+Cat Carries Kittens 183, Smoke Detector 179. 018 after day 1: Cat Guards Present 55, Phone Photos 44, Advent Door 25 19, Dog Brings Shoes 4, Snow Globe 0.
+- 018's Shorts (all one "If Your [pet]..." template) started the weakest of any set; confirms the variety reset.
+- Long videos still 0-1 views (015-018). Keep "full story of a top Short" one more day; judge on 11-29 as planned.
+- Saturday compilation stays dropped (014 got 0 views); 11-28 is a normal long video.
+Applied today:
+1. Long: "MY CAT WOULDN'T STOP MEOWING UP OUR CHIMNEY. SOMETHING UP THERE MEOWED BACK" = full story of the 924-view Short (018's promise),
+   confession title instead of "IF ... DON'T". Protective-ghost twist (Lucy, lost in the chimney in 1931, kept them from lighting a blocked flue);
+   sad/kind ending. 18 scenes, 1644 words, voice Ava. Tease: full story of the kitchen dog (841 views, best retention).
+2. Shorts, 5 formats / 5 worlds / 5 voices / 5 looks: "If" warning (empty rest stop, road, Guy, sodium orange, wrong-detail ending);
+   confession (hospital laundry, Sonia, green fluorescent, time-loop); question (small-town bell, Andrew, cold blue snow, narrator is the danger);
+   quote (frozen lake + grandpa's tapes, Brian, 1990s camcorder, sad ending); day-number (cat-sitting a neighbor's cat, Emma, amber lamp, open ending).
+   Pets: 2 (long + Day 3 cat). No impostor twist.
+3. Fresh descriptions without the shared "Full stories on StoryBox" block; rotated emoji (👀, none, ❄️, none, 🚪) and hashtags.
