@@ -268,3 +268,10 @@ Applied today:
 2. Shorts: 3 warnings (cat guards one unknown Christmas present, dog brings your shoes at 2 AM, phone takes photos at 3:12) +
    2 Christmas impossible objects (advent calendar with a 25th door, snow globe house with the attic light on). No RULES.
 3. NOTE for 019 (Saturday, normal long): full story of the cat meowing up the chimney (918-view Short), as promised in 018's tease.
+
+## 2026-11-28 — views dropped (owner noticed); variety reset
+- Daily channel views: +1,274 (11-25) -> +475 (11-26) -> +68 (11-27). Two days without uploads (worker down 11-25/26) cut the Shorts feed,
+  and the newest Shorts mostly start under 100 views. Titles had become one template ("If Your [pet]... DON'T [x] 😨 #shorts #horror ...").
+- Risk: repetitive, template-looking uploads hurt reach and can block monetization ("inauthentic content").
+- From story 019: follow the new "Variety" section in STYLE.md (max 1 "If ... DON'T" per day, 5 different title formats,
+  4+ settings, varied twists, 3+ narrator voices, per-Short visual style, rotated emoji/hashtags, fresh descriptions).

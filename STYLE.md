@@ -45,7 +45,7 @@ Channel: English horror / mystery / folk-legend stories. Titles: "THE <NOUN PHRA
 
 ## Cost control (overrides older instructions, including the daily task prompt)
 - Scene images use FLUX.2 klein (cheap); only the thumbnail uses FLUX.2 dev.
-- Shorts mix (from 2026-11-22): NO RULES Shorts; 3 "If ... DON'T ..." warnings (2 with pets) + 2 impossible titles.
+- Shorts mix: see "Variety" below (it overrides the older 2026-11-22 mix).
 - Long video: 16-20 scenes (about 90-110 words each). Shorts: 5 scenes each. About 45 images per day in total.
 - Generated images are cached in CI, so re-running a build does not pay for images again.
 
@@ -114,3 +114,26 @@ Likes:
   Impact/scream/glass sfx shake the camera, thunder adds a lightning flash. Force effects with "fx": ["fog","rain"].
 - Write image prompts that name the light source and weather so the right effect is picked.
 - config.json "motion": "shorts" (long videos keep Ken Burns to save build minutes); true = everything, false = off.
+
+## Variety (from 2026-11-28 - overrides older Shorts-mix rules and the learning loop when they conflict)
+Why: views fell after a week of near-identical Shorts, and YouTube can refuse or remove monetization for
+"inauthentic" (mass-produced, template, repetitive) content. Every day must look made by a person, not a template.
+- Title formats: AT MOST 1 "If ... DON'T ..." title per day. The other Shorts each use a DIFFERENT format, chosen from:
+  first-person confession ("I Worked The Night Shift At A Gas Station. One Customer Paid In 1987 Coins"),
+  a question ("Why Does My Neighbor Mow His Lawn At 3 AM?"), a quote/dialogue ("'Don't Look At The Third Car,' The Conductor Said"),
+  a time/number hook ("Day 4 In The New House: The Kids' Drawings Changed"), a reveal statement ("The Babysitter Wasn't Talking To The Baby").
+  Never two Shorts with the same title pattern on the same day. Do not reuse a title skeleton from the last 7 days.
+- Pets: at most 2 pet stories per day (pets are a strength, not the only topic).
+- Settings: each day covers at least 4 different worlds out of: home, work/night shift, road/car, school/college, hospital,
+  camping/woods, small town, travel/hotel/airport, water/sea/lake, winter/mountains, city apartment, old family history.
+- Twists: vary them. No more than 1 "impostor / it wasn't really X" twist per day. Others: protective ghost, time loop,
+  the narrator is the danger, a helpful warning, an unanswered open ending, a sad/kind ending, a rational-looking ending with one wrong detail.
+- Narrator: set "voice" on EVERY Short and on the long video, matching who tells the story; use at least 3 different voices per day:
+  men: en-US-ChristopherNeural, en-US-AndrewNeural, en-US-BrianNeural, en-US-GuyNeural, en-GB-RyanNeural;
+  women: en-US-AvaNeural, en-US-EmmaNeural, en-US-JennyNeural, en-GB-SoniaNeural. A woman narrator says "I" as a woman, etc.
+- Look: each Short gets its own "style" string (vary palette/era: cold blue winter night, warm amber candlelight,
+  grainy 1990s camcorder, foggy grey daylight, sodium-orange streetlight, green hospital fluorescent). Not the same style twice a day.
+- Titles: vary the emoji (😨 👀 😰 🕯️ 🚪 ❄️ or none) and the hashtags (3-4, rotate: #shorts plus some of #horror #scarystories
+  #creepy #horrorstory #storytime #paranormal #creepypasta #fyp). Not identical title endings every day.
+- Descriptions: write each one fresh (1-2 sentences of tease + the comment question); no copy-paste blocks between Shorts.
+- Before committing, check the 5 new titles against the last 7 days of titles; rewrite any that share their first 3 words or their skeleton.

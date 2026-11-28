@@ -37,6 +37,10 @@ FORMATS = {
                   rate="+4%", pitch="-4Hz", pad=0.35, words_per_caption=1),
 }
 
+VOICES = {"en-US-ChristopherNeural", "en-US-AndrewNeural", "en-US-BrianNeural", "en-US-GuyNeural",
+          "en-US-AvaNeural", "en-US-EmmaNeural", "en-US-JennyNeural", "en-GB-RyanNeural", "en-GB-SoniaNeural"}
+
+
 def targets(story):
     """Videos a story produces: 'long' plus one entry per Short ('short' or 'short_1'..'short_N')."""
     out = ["long"]
@@ -496,8 +500,10 @@ def make_thumbnail(img, text, out, accent=(230, 20, 30)):
 def build(story_dir, name):
     story = json.loads((story_dir / "story.json").read_text())
     fmt = kind(name)
-    cfg = FORMATS[fmt]
     spec = spec_for(story, name)
+    cfg = dict(FORMATS[fmt])
+    if spec.get("voice") in VOICES:     # variety: narrator voice chosen per story / per Short
+        cfg["voice"] = spec["voice"]
     work = story_dir / "out" / f"work_{name}"
     work.mkdir(parents=True, exist_ok=True)
     seed_base = random.Random(story["title"] + ("" if name in ("long", "short") else name)).randint(1, 10_000)
