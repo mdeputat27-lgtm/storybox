@@ -297,3 +297,20 @@ Applied today:
 - Best: pet + one domestic object (fireplace 924, sock 850, kitchen 841). Non-pet impossible objects start at 0-70.
 - Long videos 0-1 views for the whole week; "full story of a top Short" did not help. Drop that rule; keep longs varied.
 - 019 is the first set under the Variety rules (5 title formats, 5 voices). Judge it on 12-01/12-02 against 016-018.
+
+## 2026-11-29 — our data (applied to story 020)
+- 019 day 1 (under 24 h, weak signal): Swimmer 16, Rest Stop 11, Day 3 Cat-Sitting 7, Church Bell 5, Hospital Laundry 4.
+  Slower than 018's day 1 (55/44); too early to judge Variety, re-check 12-01. 019 long 0.
+- Competitors (14 days): top Shorts are kid/parent + monster with an ironic hook ("Mom HATED His LEGOS... Until The Monster STEPPED On One"),
+  "In This Town, Never..." rules, siblings saving each other; top longs are "3/5 ... Horror Stories" themed compilations (Thanksgiving, sleepover,
+  road trip) — note they say TRUE; we don't. Our own 014 compilation still got 0, so no compilation yet.
+- Pet + domestic object still the only reliable winner for us (fireplace 929, sock 849, kitchen 842).
+Applied today:
+1. Long: "WHY MY DOG STOPPED GOING INTO THE KITCHEN AFTER DARK" = full story of the 842-view / 63%-retention Short (019's promise; last one under
+   that rule). Reveal-style title, not "IF ... DON'T". Entity in dark glass that needs your hand on the switch; it-follows open ending. 18 scenes,
+   1664 words, voice Christopher. Tease: a lighthouse logbook that writes itself one night ahead (not tied to a Short).
+2. Shorts: If + cat (photo whose face gets closer, Jenny, amber candle); reveal (first-grade drawings of the same tall man, Ava, foggy classroom —
+   kid angle from competitors); time (4:12 baby-monitor lullaby is the narrator's own future voice, Andrew, night-vision); question (night ferry
+   to an unmapped island, Ryan, grey fog sea, the one impostor twist); confession (snowplow driver and her dead dad's 3 flashes, Emma, blizzard
+   strobes, sad/kind). 5 worlds: home, school, nursery, sea/travel, mountain road. Pets: 2.
+3. Kept fresh descriptions and rotated emoji (😰, none, 👀, 🌊, none).

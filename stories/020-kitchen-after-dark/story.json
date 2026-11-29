@@ -1,0 +1,493 @@
+{
+  "title": "WHY MY DOG STOPPED GOING INTO THE KITCHEN AFTER DARK | A Winter Horror Story",
+  "description": "Every night after ten, Ben's dog Rocky stops at the kitchen doorway and stares at the black window over the sink. The old man who sold Ben the house knows why, and he says one thing: don't touch the light switch after dark.\n\nWould you have turned on the light? Tell me in the comments, and if your dog has ever refused to go into a room, tell me what happened.\n\nA new story every night on StoryBox. This story is fiction.",
+  "tags": [
+    "horror story",
+    "scary stories",
+    "dog",
+    "kitchen",
+    "reflection",
+    "winter horror",
+    "creepy",
+    "StoryBox",
+    "night horror",
+    "ghost story"
+  ],
+  "thumbnail_text": "DON'T TOUCH THE SWITCH",
+  "thumbnail_image": "horror movie poster, on the RIGHT side a very tall thin grey faceless figure with glowing pale eyes seen inside a black kitchen window reflection, one impossibly long hand reaching toward an old light switch held out toward the viewer, a shepherd dog silhouette in a doorway, pitch black misty background on the left, dramatic red rim light, highly detailed, no text",
+  "style": "dark cinematic horror film still, small split-level house in snowy pine woods outside Spokane in winter, dark kitchen with a big black window, cold moonlight and a single hallway lamp, moody low-key lighting, 35mm film photography, highly detailed, no text",
+  "voice": "en-US-ChristopherNeural",
+  "scenes": [
+    {
+      "chapter": "Part 1: The Doorway",
+      "text": "My dog has never been afraid of anything. So when he stopped at the kitchen doorway one night and would not go in, I should have listened. If your dog stops at the kitchen doorway after dark and won't go in, won't put a single paw on the tile, don't turn on the light. Back away. He isn't scared of the dark. He has seen what's waiting in it. I learned that from Rocky. It took me eleven nights, and a hand on the light switch that was not mine.",
+      "image": "a big shepherd dog standing frozen in a dark kitchen doorway at night, hackles raised, staring at a black window over the sink, faint hallway lamp light behind",
+      "mood": "eerie",
+      "shot": "low-angle"
+    },
+    {
+      "text": "I'm Ben. Two winters ago I bought a small split-level house at the end of a gravel road outside Spokane, Washington. It was just me and Rocky, a ninety-pound shepherd mix from the shelter who once chased a black bear off the porch. The kitchen was the reason I bought the place, a big window over the sink looking out at the pine woods. By February I would have given anything to brick that window shut. If you're listening in the dark right now, subscribe. There's a new story every night.",
+      "image": "a small split-level house at the end of a snowy gravel road in pine woods at dusk, one big kitchen window glowing yellow",
+      "mood": "mystery",
+      "shot": "wide",
+      "ambience": "wind"
+    },
+    {
+      "text": "It started in January. Every night after ten, Rocky would follow me down the hall to the kitchen and stop dead at the doorway. Hackles up. Ears forward. Staring into the dark kitchen, at the big black window over the sink. I figured it was deer in the yard, or his own reflection. So I'd step past him, flick on the light, show him the empty kitchen and say, See? Nobody here, buddy. Rocky never believed me. He would look at the window, and then at me, like I was the stupid one.",
+      "image": "a man's hand flicking on an old kitchen light switch beside a doorway, a dog's nose and paws stopped at the edge of the tile floor",
+      "mood": "suspense",
+      "shot": "close-up"
+    },
+    {
+      "text": "In daylight he was fine. He'd sprawl on the kitchen floor in a square of sunshine and snore. But the moment the window went black, he got up and left, and he would not come back until morning. I moved his water bowl into the hall. I tried treats on the tile, his favorite tennis ball. Nothing. And I started to notice small things too. The kitchen was always colder than the rest of the house at night. And the light switch, every time I touched it after dark, was cold as a coin.",
+      "image": "a red tennis ball and dog treats left untouched on dark kitchen tiles, a cold blue moonlit window above the sink",
+      "mood": "mystery",
+      "shot": "top-down"
+    },
+    {
+      "text": "So I did what anybody would do. I propped my phone on the counter, pointed it at the dark kitchen, and left it recording overnight. In the morning I scrolled through hours of nothing. The window black. The fridge light blinking. And then, at fourteen minutes past two, something changed in the window. In the reflection, the light switch by the doorway moved. The little toggle flipped up, in the glass. On the real wall, the switch never moved at all, and the light never came on.",
+      "image": "a phone propped on a kitchen counter at night recording a black window that reflects the dark room and a pale light switch",
+      "mood": "eerie",
+      "shot": "medium",
+      "sfx": [
+        {
+          "name": "clock",
+          "at": "fourteen minutes past two",
+          "vol": 0.4,
+          "len": 3.0
+        }
+      ]
+    },
+    {
+      "text": "Rocky started sleeping across the kitchen doorway after that, between the kitchen and the hall, like a fence. Some nights he growled at the window from there, low and steady, for an hour. Then one afternoon my nearest neighbor, an old woman named Mrs. Pruitt, stopped me at the mailboxes. She asked how the dog liked the kitchen. Then she said, Did they tell you why Walt sold? He painted that window black, you know. From the inside. I remembered the flakes of black paint I had scraped off the glass the day I moved in.",
+      "image": "an old woman in a wool coat standing by rural mailboxes on a snowy gravel road in grey afternoon light, pine trees behind",
+      "mood": "mystery",
+      "shot": "wide",
+      "ambience": "wind"
+    },
+    {
+      "chapter": "Part 2: The Reflection",
+      "text": "Walt Ardell was eighty-eight and lived in a care home across town. He didn't ask who I was. He looked at me for a long time, and his hands shook on the blanket, and he said, Your dog won't go in after dark, will he? He'd had a dog too. A collie named Duchess. Walt told me it lives in the glass. In dark glass, at night, when the kitchen turns into a mirror. It can't come through on its own, he said. It can only do what you do. It needs you to turn on the light.",
+      "image": "an old man's trembling hands on a blanket in a care home room, grey winter daylight from a window, a framed photo of a collie on the nightstand",
+      "mood": "somber",
+      "shot": "close-up"
+    },
+    {
+      "text": "Every night your hand goes to that switch, Walt said, its hand goes to the switch in the glass. And every night it stands a little closer to the right place. When its hand and your hand are on the same switch at the same time, he stopped. Then he told me about his wife, June. Winter of 1979. She went into the kitchen at night for a glass of milk while Duchess barked and barked. Walt heard the switch click. The light came on. And June was gone.",
+      "image": "a yellowed 1979 photograph of a smiling woman in a kitchen, lying on a care home table beside a glass of water, dim lamp light",
+      "mood": "somber",
+      "shot": "top-down"
+    },
+    {
+      "text": "The police decided June had left him. Walt knew better. He painted the window black that same night, and he painted it again every spring for forty years. No dark glass, no door, he said. When I asked why he sold the house, he laughed without any sound. Because I got old, son. Because climbing a ladder with a paint can got hard, and the bank didn't care about any of it. Then he grabbed my wrist, hard. Don't you touch that switch after dark. Let the dog tell you.",
+      "image": "an old man's bony hand gripping a younger man's wrist across a care home bed, grey light, shallow focus",
+      "mood": "suspense",
+      "shot": "close-up"
+    },
+    {
+      "text": "I drove home telling myself he was a sad old man with a sad old story. I bought a can of black paint and couldn't bring myself to open it. Instead I put a strip of duct tape over the switch and plugged in a little motion lamp in the hall. That night Rocky stopped at the doorway, the way he always did. And for the first time I didn't reach for the light. I just stood beside him in the dark and looked where he was looking. At the window. At the kitchen in the black glass.",
+      "image": "a man and a big dog standing side by side in a dark kitchen doorway, seen from behind, a black window ahead faintly reflecting them",
+      "mood": "suspense",
+      "shot": "medium"
+    },
+    {
+      "text": "I could see it all reflected. The fridge. The table. Rocky in the doorway, and me beside him. And right behind my reflection, so tall its head bent against the ceiling, stood a thin grey figure. Its long arm reached along the wall to the switch in the glass. Its fingers were resting on it, light and patient. In the reflection, there was no tape on the switch. It wasn't looking at the switch, either. It was looking at me. I backed away without breathing, and Rocky backed away with me.",
+      "image": "a dark kitchen window reflecting the room and, behind a man's reflection, a very tall thin grey faceless figure with a long hand on a light switch",
+      "mood": "eerie",
+      "shot": "pov",
+      "sfx": [
+        {
+          "name": "heartbeat",
+          "at": "without breathing",
+          "vol": 0.6,
+          "len": 4.0
+        }
+      ]
+    },
+    {
+      "text": "That's when I understood the phone video. Eleven nights of me walking past Rocky to that same switch. Eleven nights of it moving a little closer, learning where to stand. I didn't wait for morning. I went out in the snow with a flashlight in my teeth and screwed a sheet of plywood over that window from the outside, in the wind, at midnight. When I came back in, Rocky walked straight into the dark kitchen, lay down on the tile, and fell asleep.",
+      "image": "a man screwing a sheet of plywood over a house window from outside at midnight, flashlight beam, heavy snow and wind in pine trees",
+      "mood": "suspense",
+      "shot": "wide",
+      "ambience": "wind",
+      "sfx": [
+        {
+          "name": "impact",
+          "at": "screwed a sheet of plywood",
+          "vol": 0.5,
+          "len": 1.0
+        }
+      ]
+    },
+    {
+      "chapter": "Part 3: The Switch",
+      "text": "For six weeks, nothing happened. Rocky slept in the kitchen again. I cooked with the light on and laughed about it, a little. I even called Walt to tell him, but the care home said he had passed in his sleep. Then March came, and the thaw, and the wind off the mountains. The plywood warped in the wet and started to rattle at night. On the twentieth of March a storm came through, and at ten o'clock the power went out across the whole road.",
+      "image": "a dark house in a spring storm at night, rain and wind lashing pine trees, warped plywood over one window",
+      "mood": "suspense",
+      "shot": "wide",
+      "ambience": "rain",
+      "sfx": [
+        {
+          "name": "thunder",
+          "at": "the power went out",
+          "vol": 0.6,
+          "len": 4.0
+        }
+      ]
+    },
+    {
+      "text": "In the black, Rocky started barking. Not growling. Barking, again and again, from the kitchen doorway. I found him there with my flashlight. The storm had torn the plywood off. The window was bare and black again, rain streaming down it. Rocky pressed his whole body against my legs, pushing me back. And when my flashlight beam hit the glass, the window shone like a mirror, and I saw the kitchen, and Rocky, and me, and right behind me, close enough to touch, the tall grey thing.",
+      "image": "point of view of a flashlight beam hitting a rain-streaked black kitchen window that reflects a man, a dog and a tall thin figure close behind him",
+      "mood": "eerie",
+      "shot": "pov",
+      "ambience": "rain"
+    },
+    {
+      "text": "Its hand was already on the switch in the glass. Waiting for mine. It needs you, Walt said. And my hand was halfway up the wall. I don't remember deciding to reach for it. I only remember Rocky's teeth closing gently on my sleeve, and pulling. He dragged me backwards down the hall, out the front door, into the storm, and he did not let go until we were both in the truck. We slept there, soaked, with the engine running. At three in the morning, through the windshield, I watched the kitchen light come on.",
+      "image": "a pickup truck in a dark driveway in the rain at night, a man and dog inside, across the yard one house window suddenly lit",
+      "mood": "suspense",
+      "shot": "wide",
+      "ambience": "rain",
+      "sfx": [
+        {
+          "name": "car",
+          "at": "the engine running",
+          "vol": 0.4,
+          "len": 4.0
+        }
+      ]
+    },
+    {
+      "text": "Nobody was inside. The power was still out on the whole road. In the morning I went back in with Rocky. The kitchen light was on, the switch was up, and the duct tape lay curled on the floor. And on the inside of the window, pressed into the fog on the glass, there was a handprint. Long and narrow, with fingers far too long, as if something had stood at the window all night trying to see out. I packed that day. I sold the house to a developer who promised to tear it down.",
+      "image": "a long narrow handprint with impossibly long fingers on a fogged kitchen window from the inside, grey dawn light, a light switch flipped up beside it",
+      "mood": "eerie",
+      "shot": "close-up"
+    },
+    {
+      "text": "Rocky and I live in an apartment in town now, with a kitchen that has no window at all. For months it was just a kitchen. I told myself it was the house, or the old man, or the storm. Then last week, at ten past ten, Rocky stopped at the living room doorway. Hackles up. Ears forward. Staring at the big black screen of the TV, switched off on the wall, where you can see the whole room reflected. The couch. The lamp. Me. And behind me, something tall, bent against the ceiling.",
+      "image": "a dark city apartment living room at night, a big black switched-off TV screen reflecting a couch, a lamp and a shepherd dog in the doorway",
+      "mood": "eerie",
+      "shot": "medium"
+    },
+    {
+      "text": "It didn't live in that house. It lives in dark glass, and it goes with whoever it has learned. I keep every lamp on all night now, and Rocky sleeps across the bedroom door. So if your dog stops at a doorway after dark and stares at a black window, a dark TV, the glass of your oven, don't reach for the light. Let him tell you. Would you have turned on the light? Tell me in the comments. If this one got to you, a like helps more people find it. Tomorrow night: a lighthouse logbook that keeps writing itself, one night ahead.",
+      "image": "a shepherd dog lying across a bedroom doorway in a lamp-lit apartment at night, a dark window glass glinting at the end of the hall",
+      "mood": "eerie",
+      "shot": "low-angle"
+    }
+  ],
+  "shorts": [
+    {
+      "title": "If Your Cat Keeps Knocking The Same Photo Off The Shelf... DON'T Put It Back 😰 #shorts #paranormal #creepy",
+      "description": "She walks past six other frames to knock that one down. Would you have put it back? 👇",
+      "tags": [
+        "shorts",
+        "horror",
+        "scary stories",
+        "creepy",
+        "horror shorts",
+        "StoryBox",
+        "cat",
+        "pets",
+        "old photo"
+      ],
+      "style": "vertical composition, cosy old living room at night lit by warm amber candlelight, wooden bookshelf with framed vintage photographs, deep shadows, film grain, highly detailed, no text",
+      "voice": "en-US-JennyNeural",
+      "tiktok_caption": "My cat knocks one photo off the shelf every night. The face in it keeps getting closer.\nWould you have put it back?\n#horrortok #cattok #scarystories #creepy #fyp",
+      "tiktok_cover_text": "COVER ITS EYES",
+      "scenes": [
+        {
+          "text": "If your cat keeps knocking the same framed photo off the shelf, every night, always that one, don't keep putting it back up. Leave it face down. She isn't being naughty. She's covering its eyes.",
+          "image": "a black and white cat on a wooden bookshelf pawing one framed photo toward the edge, warm candle light",
+          "mood": "mystery",
+          "shot": "low-angle"
+        },
+        {
+          "text": "It's a photo of my grandparents' farmhouse from 1952. Grandma gave it to me before she died. Every night Mochi climbs the bookshelf, walks past six other frames, and paws that one off, face down, onto the rug.",
+          "image": "a framed photograph lying face down on a patterned rug at night, a cat's tail disappearing out of frame, amber light",
+          "mood": "mystery",
+          "shot": "top-down",
+          "sfx": [
+            {
+              "name": "glass",
+              "at": "face down, onto the rug",
+              "vol": 0.3,
+              "len": 1.0
+            }
+          ]
+        },
+        {
+          "text": "One morning I looked at it closely. In the upstairs window of the farmhouse, behind the curtain, there's a pale face. I'd never noticed it before. And I swear, in the old photo, it used to be much farther from the glass.",
+          "image": "extreme close-up of an old 1952 photograph of a farmhouse, a faint pale face behind the curtain of an upstairs window, morning light",
+          "mood": "eerie",
+          "shot": "close-up"
+        },
+        {
+          "text": "Every time I put it back up, the face is closer. Pressed flat against the window now. Last night I stood it up again, and Mochi hissed at me, then at the photo, and hid under the bed until dawn.",
+          "image": "a cat's glowing eyes peering out from under a bed in a dark bedroom, a framed photo standing on a shelf in candle light",
+          "mood": "suspense",
+          "shot": "low-angle"
+        },
+        {
+          "text": "This morning the frame was back on the shelf, upright. Mochi never touched it. In the photo, the upstairs window is empty now, the curtain open. And on my bedroom window, from the outside, there's a pale handprint.",
+          "image": "a pale handprint on the outside of a frosted bedroom window at grey dawn, seen from inside",
+          "mood": "eerie",
+          "shot": "medium"
+        }
+      ]
+    },
+    {
+      "title": "Every Kid In My First-Grade Class Drew The Same Tall Man Behind Their Family #shorts #horrorstory #scarystories",
+      "description": "Twenty-two family drawings, one extra figure in all of them. Who do you think he is?",
+      "tags": [
+        "shorts",
+        "horror",
+        "scary stories",
+        "creepy",
+        "horror shorts",
+        "StoryBox",
+        "school",
+        "teacher",
+        "drawings"
+      ],
+      "style": "vertical composition, small elementary classroom on a foggy grey morning, pale daylight through tall windows, crayon drawings pinned to a corkboard, washed-out colors, highly detailed, no text",
+      "voice": "en-US-AvaNeural",
+      "tiktok_caption": "I asked my first-graders to draw their families. All 22 drew the same tall man behind them.\nWho do you think he is?\n#horrortok #teachertok #scarystories #creepy #fyp",
+      "tiktok_cover_text": "WHO IS HE",
+      "scenes": [
+        {
+          "text": "I teach first grade in a little school outside Portland. On Monday I asked the kids to draw their families. Twenty-two drawings. Twenty-two families. And behind every single one, the same tall grey man.",
+          "image": "a stack of children's crayon family drawings on a classroom desk, each with a tall grey figure behind the family, grey morning light",
+          "mood": "mystery",
+          "shot": "top-down"
+        },
+        {
+          "text": "Same long arms. Same black coat. No face, just a scribble of grey. Some kids put him behind Mom. Some behind the baby. One girl drew him leaning down to whisper in her little brother's ear.",
+          "image": "close-up of a child's crayon drawing of a tall faceless grey man bending over a small boy, pinned on a corkboard",
+          "mood": "eerie",
+          "shot": "close-up",
+          "sfx": [
+            {
+              "name": "whisper",
+              "at": "to whisper",
+              "vol": 0.3,
+              "len": 2.0
+            }
+          ]
+        },
+        {
+          "text": "I asked them who he was. They looked at each other, then at me, like I'd asked something silly. A boy named Theo said, He's the one who stands there. Everybody has one. Don't you? Then they all went back to coloring.",
+          "image": "rows of small empty classroom chairs facing a teacher's desk on a foggy morning, tiny backpacks on hooks",
+          "mood": "suspense",
+          "shot": "wide"
+        },
+        {
+          "text": "I called the parents. Some laughed. Some went quiet. One mother whispered, Did my son draw him too? and hung up. That night I couldn't sleep. I kept wanting to look over my shoulder, and not letting myself.",
+          "image": "a woman's hand holding a phone at a kitchen table at night, a crayon drawing beside it, a single lamp",
+          "mood": "suspense",
+          "shot": "close-up"
+        },
+        {
+          "text": "This morning my own daughter, Ruby, six, handed me a drawing before school. Me at the kitchen table, smiling. And behind me, the tall grey man, both long hands resting gently on my shoulders. She'd drawn him smiling too.",
+          "image": "a child's crayon drawing held in a woman's hands, a smiling mother at a table with a tall grey figure's long hands on her shoulders",
+          "mood": "eerie",
+          "shot": "pov"
+        }
+      ]
+    },
+    {
+      "title": "At 4:12 Every Morning, Someone Sings To Our Baby Through The Monitor 👀 #shorts #creepypasta #paranormal",
+      "description": "We're both in bed when it starts. We checked. Would you go into the nursery?",
+      "tags": [
+        "shorts",
+        "horror",
+        "scary stories",
+        "creepy",
+        "horror shorts",
+        "StoryBox",
+        "baby monitor",
+        "nursery",
+        "lullaby"
+      ],
+      "style": "vertical composition, grainy black and white night-vision baby monitor footage, grey-green tint, a dim nursery at night, soft video noise, highly detailed, no text",
+      "voice": "en-US-AndrewNeural",
+      "tiktok_caption": "Every morning at 4:12 someone sings to our baby through the monitor. We're both in bed.\nWould you go into the nursery?\n#horrortok #creepypasta #momtok #scarystories #fyp",
+      "tiktok_cover_text": "4:12 AM",
+      "scenes": [
+        {
+          "text": "At four twelve every morning, the baby monitor crackles, and someone starts singing to our daughter. A slow, sweet lullaby. My wife and I are both in bed when it happens. We've checked. We're always both in bed.",
+          "image": "a baby monitor glowing on a dark nightstand beside a bed with two sleeping people, a clock reading 4:12",
+          "mood": "eerie",
+          "shot": "close-up",
+          "sfx": [
+            {
+              "name": "clock",
+              "at": "four twelve every morning",
+              "vol": 0.4,
+              "len": 3.0
+            }
+          ]
+        },
+        {
+          "text": "On the night-vision screen, Lily's crib looks fine. She's asleep, smiling. Nobody's in the room. Nothing moves. But the singing is right there, close to the microphone, like whoever's singing is leaning over her crib.",
+          "image": "night-vision monitor view of a baby sleeping in a crib in an empty nursery, grey-green grainy image",
+          "mood": "mystery",
+          "shot": "top-down"
+        },
+        {
+          "text": "I recorded it and played it for my mom. She went pale and put her cup down. She said it's the song her grandmother sang in the old country. Nobody's sung it in sixty years. Nobody alive even knows the words.",
+          "image": "an older woman's hands holding a phone at a kitchen table in grey morning light, a cup of tea going cold",
+          "mood": "somber",
+          "shot": "close-up"
+        },
+        {
+          "text": "Last night I sat in the nursery in the dark, waiting. At four twelve the monitor on my lap crackled, and the singing started, and I realized the voice wasn't in the room at all. Only in the monitor.",
+          "image": "a man sitting in a rocking chair in a dark nursery holding a glowing baby monitor, a crib in shadow",
+          "mood": "suspense",
+          "shot": "medium"
+        },
+        {
+          "text": "And I know the voice now. It's mine. Older, tired, but mine. Singing a song I don't know yet. And before it stops, the old voice whispers to Lily, Grandpa's here. Grandpa's always here.",
+          "image": "close-up of a baby monitor speaker glowing green in the dark, a man's hand trembling beside it",
+          "mood": "eerie",
+          "shot": "close-up",
+          "sfx": [
+            {
+              "name": "whisper",
+              "at": "whispers to Lily",
+              "vol": 0.4,
+              "len": 2.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Has Anyone Else Taken A Night Ferry That Stopped At An Island Not On Any Map? 🌊 #shorts #storytime #creepy",
+      "description": "Half the passengers got off into the fog. They were back for the morning boat. Would you have stayed in your seat?",
+      "tags": [
+        "shorts",
+        "horror",
+        "scary stories",
+        "creepy",
+        "horror shorts",
+        "StoryBox",
+        "ferry",
+        "sea",
+        "island",
+        "travel"
+      ],
+      "style": "vertical composition, old ferry crossing a cold grey northern sea at night in thick fog, yellow deck lamps, wet steel, muted grey-green palette, highly detailed, no text",
+      "voice": "en-GB-RyanNeural",
+      "tiktok_caption": "Our night ferry stopped at an island that isn't on any map. Half the passengers got off.\nWould you have stayed in your seat?\n#horrortok #storytime #scarystories #creepy #fyp",
+      "tiktok_cover_text": "STAY IN YOUR SEAT",
+      "scenes": [
+        {
+          "text": "Last October I took the late ferry from Oban out to the islands. Twenty passengers, maybe. Halfway across, the fog came down, the engines slowed, and we stopped at a little stone pier that isn't on any map.",
+          "image": "an old ferry stopped beside a small stone pier in thick night fog on a grey sea, yellow deck lamps",
+          "mood": "mystery",
+          "shot": "wide",
+          "ambience": "wind"
+        },
+        {
+          "text": "A deckhand walked down the rows saying quietly, Stay in your seat, stay in your seat. But half the passengers stood up, smiling, like they'd been waiting all their lives, and walked off into the fog. Nobody stopped them.",
+          "image": "ferry passengers walking down a wet gangway into thick fog, seen from behind, lamp light",
+          "mood": "suspense",
+          "shot": "medium",
+          "sfx": [
+            {
+              "name": "footsteps",
+              "at": "walked off into the fog",
+              "vol": 0.5,
+              "len": 3.0
+            }
+          ]
+        },
+        {
+          "text": "I stayed. The ferry sat there twenty minutes. On the pier, through the fog, I could see them standing in a row, all facing the water, perfectly still. Then the horn blew, and we pulled away without them.",
+          "image": "a row of silhouetted people standing still at the end of a foggy stone pier facing the dark sea at night",
+          "mood": "eerie",
+          "shot": "pov"
+        },
+        {
+          "text": "Nobody said a word the rest of the crossing. When we docked, I asked the deckhand who they were. He didn't look at me. He said, Don't worry about them, pal. They're always back for the morning boat.",
+          "image": "a weathered deckhand coiling wet rope on a ferry deck at night, face turned away, a foggy harbor behind",
+          "mood": "somber",
+          "shot": "close-up"
+        },
+        {
+          "text": "He was right. Next morning they were all on the dock, waiting to board. Same coats, same bags. Smiling. But not one of them blinked. And every one of them was still dripping wet with seawater.",
+          "image": "a crowd of smiling people in coats waiting on a grey harbor dock in morning fog, water dripping from their sleeves",
+          "mood": "eerie",
+          "shot": "wide"
+        }
+      ]
+    },
+    {
+      "title": "I Plowed A Mountain Pass For Twelve Winters. One Car Always Flashed Its Lights Three Times #shorts #horror #creepy",
+      "description": "Every storm, the same little blue car, three flashes. Would you have flashed back?",
+      "tags": [
+        "shorts",
+        "horror",
+        "scary stories",
+        "creepy",
+        "horror shorts",
+        "StoryBox",
+        "snowplow",
+        "mountain pass",
+        "winter",
+        "dad"
+      ],
+      "style": "vertical composition, snowy mountain pass at night in a blizzard, cold blue darkness cut by orange snowplow strobe lights and headlight beams, heavy falling snow, highly detailed, no text",
+      "voice": "en-US-EmmaNeural",
+      "tiktok_caption": "Every storm on the pass, one little blue car flashed its lights at my plow three times. My dad did that.\nWould you have flashed back?\n#horrortok #storytime #scarystories #wintertok #fyp",
+      "tiktok_cover_text": "3 FLASHES",
+      "scenes": [
+        {
+          "text": "I drove a snowplow over Hollis Pass for twelve winters, always the night shift. And in every bad storm, somewhere near the top, a little blue car came down the other way and flashed its headlights at me. Three times.",
+          "image": "a snowplow with orange strobe lights climbing a mountain pass in a night blizzard, small headlights approaching from above",
+          "mood": "mystery",
+          "shot": "wide",
+          "ambience": "wind",
+          "sfx": [
+            {
+              "name": "car",
+              "at": "came down the other way",
+              "vol": 0.4,
+              "len": 3.0
+            }
+          ]
+        },
+        {
+          "text": "Always the same car. A blue hatchback, old, one fog light out. I could never see the driver through the snow. Three flashes, and gone, down into the dark. The other drivers said they'd never seen it.",
+          "image": "an old small blue hatchback with one fog light out passing in heavy snow at night, headlights flaring",
+          "mood": "eerie",
+          "shot": "medium"
+        },
+        {
+          "text": "My dad used to flash his lights three times when he drove past my school. It meant I love you. He died on Hollis Pass in a storm when I was nine. In a little blue hatchback, with one fog light out.",
+          "image": "an old faded family photo of a man leaning on a blue hatchback, tucked into a snowplow sun visor, dashboard glow",
+          "mood": "somber",
+          "shot": "close-up"
+        },
+        {
+          "text": "Last winter, my last storm before I retired, it came down the pass again. Three flashes. And for the first time, with my hands shaking on the wheel, I flashed back. Three times. I love you too.",
+          "image": "a woman's gloved hands gripping a snowplow steering wheel at night, headlight glare in the snowy windshield",
+          "mood": "somber",
+          "shot": "pov"
+        },
+        {
+          "text": "In the mirror, the little car stopped. Then its lights went out. When the storm cleared, I drove back up. Fresh tire tracks turned off the road, right to his little roadside cross, and stopped. Just stopped.",
+          "image": "fresh tire tracks in deep snow ending at a small wooden roadside cross on a mountain pass at grey dawn",
+          "mood": "somber",
+          "shot": "wide",
+          "ambience": "wind"
+        }
+      ]
+    }
+  ],
+  "publish": {
+    "privacy": "scheduled",
+    "attempt": 1
+  }
+}
