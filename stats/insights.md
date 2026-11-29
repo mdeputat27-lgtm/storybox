@@ -291,3 +291,9 @@ Applied today:
    quote (frozen lake + grandpa's tapes, Brian, 1990s camcorder, sad ending); day-number (cat-sitting a neighbor's cat, Emma, amber lamp, open ending).
    Pets: 2 (long + Day 3 cat). No impostor twist.
 3. Fresh descriptions without the shared "Full stories on StoryBox" block; rotated emoji (👀, none, ❄️, none, 🚪) and hashtags.
+
+## 2026-11-29 — weekly review
+- Week 22-28 Nov: +5,544 views (previous week +11,795). Subscribers from videos 92 -> 177.
+- Best: pet + one domestic object (fireplace 924, sock 850, kitchen 841). Non-pet impossible objects start at 0-70.
+- Long videos 0-1 views for the whole week; "full story of a top Short" did not help. Drop that rule; keep longs varied.
+- 019 is the first set under the Variety rules (5 title formats, 5 voices). Judge it on 12-01/12-02 against 016-018.
