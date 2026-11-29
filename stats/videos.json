@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-11-28T14:24Z",
+ "collected_at": "2026-11-29T14:26Z",
  "videos": [
   {
    "video_id": "UCqzKmVzX24",
@@ -16,7 +16,7 @@
     "suspense"
    ],
    "words": 186,
-   "views": 1383,
+   "views": 1387,
    "likes": 46,
    "comments": 2,
    "privacy": "public",
@@ -125,7 +125,7 @@
     "suspense"
    ],
    "words": 195,
-   "views": 1123,
+   "views": 1124,
    "likes": 35,
    "comments": 7,
    "privacy": "public",
@@ -152,7 +152,7 @@
     "suspense"
    ],
    "words": 202,
-   "views": 1030,
+   "views": 1031,
    "likes": 26,
    "comments": 3,
    "privacy": "public",
@@ -314,16 +314,16 @@
     "suspense"
    ],
    "words": 192,
-   "views": 924,
+   "views": 929,
    "likes": 22,
    "comments": 4,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-24T21:00:13Z",
    "duration": "PT1M15S",
-   "estimatedMinutesWatched": 272,
+   "estimatedMinutesWatched": 275,
    "averageViewDuration": 29,
-   "averageViewPercentage": 39.7,
+   "averageViewPercentage": 39.22,
    "subscribersGained": 6,
    "shares": 0
   },
@@ -368,16 +368,16 @@
     "suspense"
    ],
    "words": 209,
-   "views": 850,
+   "views": 849,
    "likes": 24,
    "comments": 2,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-23T21:00:36Z",
    "duration": "PT1M26S",
-   "estimatedMinutesWatched": 394,
-   "averageViewDuration": 40,
-   "averageViewPercentage": 47.47,
+   "estimatedMinutesWatched": 397,
+   "averageViewDuration": 41,
+   "averageViewPercentage": 47.96,
    "subscribersGained": 7,
    "shares": 0
   },
@@ -395,16 +395,16 @@
     "suspense"
    ],
    "words": 207,
-   "views": 841,
+   "views": 842,
    "likes": 13,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-22T18:00:33Z",
    "duration": "PT1M21S",
-   "estimatedMinutesWatched": 422,
+   "estimatedMinutesWatched": 423,
    "averageViewDuration": 51,
-   "averageViewPercentage": 63.46000000000001,
+   "averageViewPercentage": 63.53,
    "subscribersGained": 6,
    "shares": 0
   },
@@ -422,7 +422,7 @@
     "suspense"
    ],
    "words": 186,
-   "views": 794,
+   "views": 795,
    "likes": 9,
    "comments": 0,
    "privacy": "public",
@@ -530,7 +530,7 @@
     "suspense"
    ],
    "words": 209,
-   "views": 521,
+   "views": 522,
    "likes": 25,
    "comments": 0,
    "privacy": "public",
@@ -566,7 +566,7 @@
    "duration": "PT1M15S",
    "estimatedMinutesWatched": 192,
    "averageViewDuration": 39,
-   "averageViewPercentage": 53.1,
+   "averageViewPercentage": 52.93,
    "subscribersGained": 2,
    "shares": 0
   },
@@ -584,7 +584,7 @@
     "suspense"
    ],
    "words": 225,
-   "views": 438,
+   "views": 440,
    "likes": 7,
    "comments": 0,
    "privacy": "public",
@@ -611,7 +611,7 @@
     "suspense"
    ],
    "words": 218,
-   "views": 419,
+   "views": 420,
    "likes": 9,
    "comments": 2,
    "privacy": "public",
@@ -774,7 +774,7 @@
     "suspense"
    ],
    "words": 209,
-   "views": 282,
+   "views": 283,
    "likes": 9,
    "comments": 0,
    "privacy": "public",
@@ -802,7 +802,7 @@
     "suspense"
    ],
    "words": 232,
-   "views": 252,
+   "views": 253,
    "likes": 3,
    "comments": 0,
    "privacy": "public",
@@ -829,7 +829,7 @@
     "suspense"
    ],
    "words": 200,
-   "views": 219,
+   "views": 220,
    "likes": 10,
    "comments": 0,
    "privacy": "public",
@@ -856,7 +856,7 @@
     "suspense"
    ],
    "words": 208,
-   "views": 183,
+   "views": 184,
    "likes": 6,
    "comments": 3,
    "privacy": "public",
@@ -937,7 +937,7 @@
     "suspense"
    ],
    "words": 183,
-   "views": 141,
+   "views": 142,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
@@ -1100,7 +1100,7 @@
     "suspense"
    ],
    "words": 205,
-   "views": 103,
+   "views": 104,
    "likes": 6,
    "comments": 0,
    "privacy": "public",
@@ -1108,8 +1108,8 @@
    "published": "2026-11-24T18:00:03Z",
    "duration": "PT1M24S",
    "estimatedMinutesWatched": 46,
-   "averageViewDuration": 48,
-   "averageViewPercentage": 57.78,
+   "averageViewDuration": 46,
+   "averageViewPercentage": 55.93,
    "subscribersGained": 2,
    "shares": 0
   },
@@ -1154,8 +1154,8 @@
     "suspense"
    ],
    "words": 193,
-   "views": 85,
-   "likes": 3,
+   "views": 87,
+   "likes": 4,
    "comments": 2,
    "privacy": "public",
    "publish_at": null,
@@ -1242,9 +1242,9 @@
    "publish_at": null,
    "published": "2026-11-25T03:00:25Z",
    "duration": "PT1M25S",
-   "estimatedMinutesWatched": 8,
-   "averageViewDuration": 24,
-   "averageViewPercentage": 28.99,
+   "estimatedMinutesWatched": 12,
+   "averageViewDuration": 21,
+   "averageViewPercentage": 25.730000000000004,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -1275,6 +1275,28 @@
    "shares": 0
   },
   {
+   "video_id": "RBQV02NyOCQ",
+   "story": "018-already-inside",
+   "kind": "short",
+   "slot": "short_1",
+   "title": "If Your Cat Won't Stop Guarding One Present Under Your Christmas Tree... DON'T Open It 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If your cat starts sleeping curled around one present under your Christmas tree, and hisses at anyone who comes near it, don't open that present. Don't even pick it up. Your cat isn't guarding it from you. She's guarding",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 201,
+   "views": 66,
+   "likes": 2,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-27T18:00:00Z",
+   "duration": "PT1M30S"
+  },
+  {
    "video_id": "_3bfT0EchZQ",
    "story": "004-maple-court-machine",
    "kind": "short",
@@ -1302,6 +1324,28 @@
    "shares": 0
   },
   {
+   "video_id": "FAtIg9ubAdw",
+   "story": "018-already-inside",
+   "kind": "short",
+   "slot": "short_3",
+   "title": "If Your Phone Takes A Photo By Itself In The Middle Of The Night... DON'T Look At It 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If you wake up and there's a new photo in your phone that you don't remember taking, timestamped three in the morning, don't open it. Delete it. And whatever you do, don't check the ones before it.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 190,
+   "views": 62,
+   "likes": 3,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-28T00:00:04Z",
+   "duration": "PT1M22S"
+  },
+  {
    "video_id": "m6PxwLZxji8",
    "story": "005-three-oh-seven",
    "kind": "short",
@@ -1327,28 +1371,6 @@
    "averageViewPercentage": 95.49,
    "subscribersGained": 1,
    "shares": 0
-  },
-  {
-   "video_id": "RBQV02NyOCQ",
-   "story": "018-already-inside",
-   "kind": "short",
-   "slot": "short_1",
-   "title": "If Your Cat Won't Stop Guarding One Present Under Your Christmas Tree... DON'T Open It 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "If your cat starts sleeping curled around one present under your Christmas tree, and hisses at anyone who comes near it, don't open that present. Don't even pick it up. Your cat isn't guarding it from you. She's guarding",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 201,
-   "views": 55,
-   "likes": 2,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-27T18:00:00Z",
-   "duration": "PT1M30S"
   },
   {
    "video_id": "1Fmg81PneTI",
@@ -1447,7 +1469,7 @@
     "suspense"
    ],
    "words": 200,
-   "views": 48,
+   "views": 49,
    "likes": 9,
    "comments": 0,
    "privacy": "public",
@@ -1474,7 +1496,7 @@
     "suspense"
    ],
    "words": 192,
-   "views": 48,
+   "views": 49,
    "likes": 2,
    "comments": 0,
    "privacy": "public",
@@ -1486,28 +1508,6 @@
    "averageViewPercentage": 47.45,
    "subscribersGained": 0,
    "shares": 0
-  },
-  {
-   "video_id": "FAtIg9ubAdw",
-   "story": "018-already-inside",
-   "kind": "short",
-   "slot": "short_3",
-   "title": "If Your Phone Takes A Photo By Itself In The Middle Of The Night... DON'T Look At It 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "If you wake up and there's a new photo in your phone that you don't remember taking, timestamped three in the morning, don't open it. Delete it. And whatever you do, don't check the ones before it.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 190,
-   "views": 44,
-   "likes": 2,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-28T00:00:04Z",
-   "duration": "PT1M22S"
   },
   {
    "video_id": "pMHdN93csW4",
@@ -1523,7 +1523,7 @@
     "suspense"
    ],
    "words": 181,
-   "views": 41,
+   "views": 44,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -1550,7 +1550,7 @@
     "suspense"
    ],
    "words": 209,
-   "views": 38,
+   "views": 40,
    "likes": 3,
    "comments": 0,
    "privacy": "public",
@@ -1577,7 +1577,7 @@
     "suspense"
    ],
    "words": 219,
-   "views": 36,
+   "views": 37,
    "likes": 1,
    "comments": 0,
    "privacy": "public",
@@ -1631,7 +1631,7 @@
     "suspense"
    ],
    "words": 135,
-   "views": 32,
+   "views": 33,
    "likes": 1,
    "comments": 0,
    "privacy": "public",
@@ -1665,9 +1665,9 @@
    "publish_at": null,
    "published": "2026-11-25T00:00:34Z",
    "duration": "PT1M26S",
-   "estimatedMinutesWatched": 7,
-   "averageViewDuration": 25,
-   "averageViewPercentage": 30.010000000000005,
+   "estimatedMinutesWatched": 8,
+   "averageViewDuration": 22,
+   "averageViewPercentage": 26.49,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -1808,6 +1808,28 @@
    "shares": 0
   },
   {
+   "video_id": "UFimwU1LnMU",
+   "story": "018-already-inside",
+   "kind": "short",
+   "slot": "short_4",
+   "title": "Our Advent Calendar Has 24 Doors. This Morning It Had 25 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "We've had the same wooden advent calendar since I was a kid. A little painted house with twenty four tiny doors. This morning, when my daughter went to open number five, she counted. There were twenty five.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 194,
+   "views": 24,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-28T03:00:00Z",
+   "duration": "PT1M22S"
+  },
+  {
    "video_id": "zFZVe6GgKJg",
    "story": "004-maple-court-machine",
    "kind": "short",
@@ -1890,26 +1912,26 @@
    "shares": 0
   },
   {
-   "video_id": "UFimwU1LnMU",
-   "story": "018-already-inside",
+   "video_id": "DDE2J3MDjHA",
+   "story": "019-chimney-meow",
    "kind": "short",
    "slot": "short_4",
-   "title": "Our Advent Calendar Has 24 Doors. This Morning It Had 25 😨 #shorts #horror #scarystories",
+   "title": "'Don't Wave Back At The Swimmer,' Grandpa Said About The Frozen Lake #shorts #horror #storytime",
    "thumbnail_text": null,
-   "hook": "We've had the same wooden advent calendar since I was a kid. A little painted house with twenty four tiny doors. This morning, when my daughter went to open number five, she counted. There were twenty five.",
+   "hook": "Every winter, Grandpa's cabin on Lake Vermilion froze in, and every winter, at dusk, there was a swimmer out past the ice-fishing huts. A woman in a white cap, swimming slowly where the ice was a foot thick. Don't wave b",
    "moods": [
     "eerie",
     "mystery",
-    "suspense"
+    "somber"
    ],
-   "words": 194,
-   "views": 19,
+   "words": 206,
+   "views": 16,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
-   "published": "2026-11-28T03:00:00Z",
-   "duration": "PT1M22S"
+   "published": "2026-11-29T03:00:02Z",
+   "duration": "PT1M5S"
   },
   {
    "video_id": "WRv6rcIY1R0",
@@ -1966,6 +1988,33 @@
    "shares": 0
   },
   {
+   "video_id": "6km0ivo0cn4",
+   "story": "015-second-staircase",
+   "kind": "short",
+   "slot": "short_5",
+   "title": "Muddy Boots Appear In Our House Every Night. Each Morning They're One Step Closer To Our BED 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "Three weeks ago a pair of old work boots appeared on our front porch. Brown leather, caked in black mud, laces untied. They weren't ours. They were set neatly side by side on the mat, toes pointing at our front door.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 208,
+   "views": 14,
+   "likes": 1,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-23T06:00:05Z",
+   "duration": "PT1M24S",
+   "estimatedMinutesWatched": 5,
+   "averageViewDuration": 41,
+   "averageViewPercentage": 49.73,
+   "subscribersGained": 0,
+   "shares": 0
+  },
+  {
    "video_id": "zc965wundQ0",
    "story": "012-mile-marker",
    "kind": "short",
@@ -1989,6 +2038,33 @@
    "estimatedMinutesWatched": 4,
    "averageViewDuration": 51,
    "averageViewPercentage": 61.3,
+   "subscribersGained": 0,
+   "shares": 0
+  },
+  {
+   "video_id": "WMp8kfjZmvs",
+   "story": "015-second-staircase",
+   "kind": "short",
+   "slot": "short_3",
+   "title": "If You Hear Your Shower Running When You Get Home And You Live Alone... DON'T Open The Curtain 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If you come home and hear your shower running, and you live alone, don't open the curtain. Don't call out. Don't even go in. Walk back out the front door and call someone from your car. I didn't do any of that.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 209,
+   "views": 13,
+   "likes": 1,
+   "comments": 2,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-23T00:00:11Z",
+   "duration": "PT1M22S",
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 23,
+   "averageViewPercentage": 28.300000000000004,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -2020,60 +2096,6 @@
    "shares": 0
   },
   {
-   "video_id": "WMp8kfjZmvs",
-   "story": "015-second-staircase",
-   "kind": "short",
-   "slot": "short_3",
-   "title": "If You Hear Your Shower Running When You Get Home And You Live Alone... DON'T Open The Curtain 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "If you come home and hear your shower running, and you live alone, don't open the curtain. Don't call out. Don't even go in. Walk back out the front door and call someone from your car. I didn't do any of that.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 209,
-   "views": 12,
-   "likes": 1,
-   "comments": 2,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-23T00:00:11Z",
-   "duration": "PT1M22S",
-   "estimatedMinutesWatched": 2,
-   "averageViewDuration": 23,
-   "averageViewPercentage": 28.300000000000004,
-   "subscribersGained": 0,
-   "shares": 0
-  },
-  {
-   "video_id": "6km0ivo0cn4",
-   "story": "015-second-staircase",
-   "kind": "short",
-   "slot": "short_5",
-   "title": "Muddy Boots Appear In Our House Every Night. Each Morning They're One Step Closer To Our BED 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "Three weeks ago a pair of old work boots appeared on our front porch. Brown leather, caked in black mud, laces untied. They weren't ours. They were set neatly side by side on the mat, toes pointing at our front door.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 208,
-   "views": 12,
-   "likes": 1,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-23T06:00:05Z",
-   "duration": "PT1M24S",
-   "estimatedMinutesWatched": 5,
-   "averageViewDuration": 41,
-   "averageViewPercentage": 49.73,
-   "subscribersGained": 0,
-   "shares": 0
-  },
-  {
    "video_id": "2gGIFgD3Q8s",
    "story": "016-dont-let-her-in",
    "kind": "short",
@@ -2099,6 +2121,28 @@
    "averageViewPercentage": 75.53,
    "subscribersGained": 0,
    "shares": 0
+  },
+  {
+   "video_id": "LWADDsKhy4Q",
+   "story": "019-chimney-meow",
+   "kind": "short",
+   "slot": "short_1",
+   "title": "If A Highway Rest Stop Is Completely Empty At 3 AM... DON'T Use The Restroom 👀 #shorts #creepy #storytime",
+   "thumbnail_text": null,
+   "hook": "If you pull into a highway rest stop at three in the morning and yours is the only car in the lot, don't go into the restroom. Even if the lights are on. Even if you really have to go. Get back on the road.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 209,
+   "views": 11,
+   "likes": 3,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-28T18:00:36Z",
+   "duration": "PT1M22S"
   },
   {
    "video_id": "5K-BDQ2xMVA",
@@ -2180,6 +2224,28 @@
    "shares": 0
   },
   {
+   "video_id": "hzaupS5rzZE",
+   "story": "018-already-inside",
+   "kind": "short",
+   "slot": "short_2",
+   "title": "If Your Dog Brings You Your Shoes In The Middle Of The Night... DON'T Ignore Him 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If your dog wakes you up in the middle of the night by dropping your shoes on your bed, don't push him away and go back to sleep. Put them on. Grab your keys. He isn't playing. He's trying to get you out.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 205,
+   "views": 8,
+   "likes": 1,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-27T21:00:24Z",
+   "duration": "PT1M29S"
+  },
+  {
    "video_id": "O1EktpWAYuo",
    "story": "002-channel-nine",
    "kind": "short",
@@ -2205,6 +2271,50 @@
    "averageViewPercentage": 49.49,
    "subscribersGained": 0,
    "shares": 0
+  },
+  {
+   "video_id": "m0pgwSQxu2A",
+   "story": "019-chimney-meow",
+   "kind": "short",
+   "slot": "short_5",
+   "title": "Day 3 Of Cat-Sitting For My Neighbor: Her Cat Keeps Bringing Me Her Keys 🚪 #shorts #scarystories #cats",
+   "thumbnail_text": null,
+   "hook": "My neighbor Ruth, from 4B, asked me to watch her cat Biscuit while she visited her sister for a week. Biscuit could stay with me, she said. Just don't go into my apartment. I'll be back Sunday.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 195,
+   "views": 7,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-29T06:00:39Z",
+   "duration": "PT1M1S"
+  },
+  {
+   "video_id": "gJ6mrWWx0Cw",
+   "story": "019-chimney-meow",
+   "kind": "short",
+   "slot": "short_3",
+   "title": "Why Does Our Town Ring The Church Bell Thirteen Times At The First Snow? ❄️ #shorts #creepypasta #scarystories",
+   "thumbnail_text": null,
+   "hook": "In Marrow Creek, Montana, when the first snow falls, the church bell rings thirteen times at midnight, and everyone in town turns on every light in their house. I moved there last winter. Nobody would tell me why.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 193,
+   "views": 5,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-29T00:00:30Z",
+   "duration": "PT1M6S"
   },
   {
    "video_id": "f7U8POPdZgM",
@@ -2234,26 +2344,54 @@
    "shares": 0
   },
   {
-   "video_id": "hzaupS5rzZE",
-   "story": "018-already-inside",
-   "kind": "short",
-   "slot": "short_2",
-   "title": "If Your Dog Brings You Your Shoes In The Middle Of The Night... DON'T Ignore Him 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "If your dog wakes you up in the middle of the night by dropping your shoes on your bed, don't push him away and go back to sleep. Put them on. Grab your keys. He isn't playing. He's trying to get you out.",
+   "video_id": "8IVaQjCjIdI",
+   "story": "013-room-418",
+   "kind": "long",
+   "slot": "long",
+   "title": "THE WAKE UP CALL FROM ROOM 418 | A Late Night Hotel Horror Story",
+   "thumbnail_text": "ROOM 418?",
+   "hook": "At two forty in the morning, the switchboard at the front desk lit up with a call from Room 418. A man's voice, polite and tired, asked for a wake up call at six. Please don't let me oversleep, he said. Not this time. I ",
    "moods": [
     "eerie",
     "mystery",
+    "somber",
     "suspense"
    ],
-   "words": 205,
+   "words": 1648,
    "views": 4,
    "likes": 1,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
-   "published": "2026-11-27T21:00:24Z",
-   "duration": "PT1M29S"
+   "published": "2026-11-21T01:00:05Z",
+   "duration": "PT11M53S",
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 33,
+   "averageViewPercentage": 4.63,
+   "subscribersGained": 0,
+   "shares": 0
+  },
+  {
+   "video_id": "7Innh_NQkOE",
+   "story": "019-chimney-meow",
+   "kind": "short",
+   "slot": "short_2",
+   "title": "I Worked Nights In A Hospital Laundry. One Gown Was Always Folded Before I Got There #shorts #horrorstory #paranormal",
+   "thumbnail_text": null,
+   "hook": "I worked nights in the laundry room under St. Brigid's Hospital, eleven till seven, alone. Every night when I came in, one gown was already folded on the table. Perfectly. Corners tucked the way my nan taught me, and nob",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 209,
+   "views": 4,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-28T21:00:05Z",
+   "duration": "PT1M17S"
   },
   {
    "video_id": "Xo4bYvE3heI",
@@ -2338,61 +2476,6 @@
    "shares": 0
   },
   {
-   "video_id": "8IVaQjCjIdI",
-   "story": "013-room-418",
-   "kind": "long",
-   "slot": "long",
-   "title": "THE WAKE UP CALL FROM ROOM 418 | A Late Night Hotel Horror Story",
-   "thumbnail_text": "ROOM 418?",
-   "hook": "At two forty in the morning, the switchboard at the front desk lit up with a call from Room 418. A man's voice, polite and tired, asked for a wake up call at six. Please don't let me oversleep, he said. Not this time. I ",
-   "moods": [
-    "eerie",
-    "mystery",
-    "somber",
-    "suspense"
-   ],
-   "words": 1648,
-   "views": 3,
-   "likes": 0,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-21T01:00:05Z",
-   "duration": "PT11M53S",
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 33,
-   "averageViewPercentage": 4.63,
-   "subscribersGained": 0,
-   "shares": 0
-  },
-  {
-   "video_id": "eGtEqVFWMUY",
-   "story": "017-own-car-outside",
-   "kind": "short",
-   "slot": "short_5",
-   "title": "Our Mailbox Flag Goes Up Every Night At 3 AM. Inside Is A Letter In My Own HANDWRITING 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "Every morning this month, the little red flag on our mailbox has been up. Every morning there's one letter inside. No stamp. No address. Just my name on the envelope. Written in my own handwriting.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 197,
-   "views": 3,
-   "likes": 0,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-25T06:00:01Z",
-   "duration": "PT1M22S",
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 44,
-   "averageViewPercentage": 54.66,
-   "subscribersGained": 0,
-   "shares": 0
-  },
-  {
    "video_id": "UgC-4FyZcLQ",
    "story": "003-drowned-bell",
    "kind": "long",
@@ -2417,6 +2500,33 @@
    "estimatedMinutesWatched": 0,
    "averageViewDuration": 19,
    "averageViewPercentage": 2.8,
+   "subscribersGained": 0,
+   "shares": 0
+  },
+  {
+   "video_id": "TQWeMcW4wx4",
+   "story": "003-drowned-bell",
+   "kind": "short",
+   "slot": "short_4",
+   "title": "Our Mars Base Counted One Extra Heartbeat 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "There are six of us on Ares Base, the first colony on Mars. Every morning the computer runs a health check and reads out our heartbeats. Six names. Six numbers. For two hundred days, it never changed.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 181,
+   "views": 2,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-10T03:00:09Z",
+   "duration": "PT1M26S",
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 7,
+   "averageViewPercentage": 9.25,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -2477,29 +2587,29 @@
    "shares": 0
   },
   {
-   "video_id": "TQWeMcW4wx4",
-   "story": "003-drowned-bell",
+   "video_id": "eGtEqVFWMUY",
+   "story": "017-own-car-outside",
    "kind": "short",
-   "slot": "short_4",
-   "title": "Our Mars Base Counted One Extra Heartbeat 😨 #shorts #horror #scarystories",
+   "slot": "short_5",
+   "title": "Our Mailbox Flag Goes Up Every Night At 3 AM. Inside Is A Letter In My Own HANDWRITING 😨 #shorts #horror #scarystories",
    "thumbnail_text": null,
-   "hook": "There are six of us on Ares Base, the first colony on Mars. Every morning the computer runs a health check and reads out our heartbeats. Six names. Six numbers. For two hundred days, it never changed.",
+   "hook": "Every morning this month, the little red flag on our mailbox has been up. Every morning there's one letter inside. No stamp. No address. Just my name on the envelope. Written in my own handwriting.",
    "moods": [
     "eerie",
     "mystery",
     "suspense"
    ],
-   "words": 181,
-   "views": 1,
+   "words": 197,
+   "views": 2,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
-   "published": "2026-11-10T03:00:09Z",
-   "duration": "PT1M26S",
+   "published": "2026-11-25T06:00:01Z",
+   "duration": "PT1M22S",
    "estimatedMinutesWatched": 0,
-   "averageViewDuration": 7,
-   "averageViewPercentage": 9.25,
+   "averageViewDuration": 44,
+   "averageViewPercentage": 54.66,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -2644,6 +2754,51 @@
    "shares": 0
   },
   {
+   "video_id": "l48_zJyclOg",
+   "story": "018-already-inside",
+   "kind": "long",
+   "slot": "long",
+   "title": "IF YOUR DOG IS ALREADY WAITING INSIDE WHEN YOU GET HOME... DON'T GO IN | A Winter Farmhouse Horror Story",
+   "thumbnail_text": "DON'T GO IN",
+   "hook": "If you come home late and your dog is already waiting for you behind the front door, wagging, happy, and you know you didn't leave him there, don't go inside. Don't kneel down. Don't hug him. Turn around and go back to y",
+   "moods": [
+    "eerie",
+    "mystery",
+    "somber",
+    "suspense"
+   ],
+   "words": 1612,
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-28T01:00:18Z",
+   "duration": "PT11M21S"
+  },
+  {
+   "video_id": "n6tFlfHOfEE",
+   "story": "018-already-inside",
+   "kind": "short",
+   "slot": "short_5",
+   "title": "Our Snow Globe Has A Tiny Copy Of Our House. Last Night A Light Came On In The ATTIC 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "My grandmother left me a snow globe with a tiny copy of our house inside. Every detail. The porch. The red door. The little round attic window. Last night, after everyone went to bed, a light came on in that attic window",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 200,
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-28T06:00:23Z",
+   "duration": "PT1M23S"
+  },
+  {
    "video_id": "uQ199J2dWoY",
    "story": "011-green-door",
    "kind": "long",
@@ -2736,49 +2891,27 @@
    "duration": "PT11M5S"
   },
   {
-   "video_id": "l48_zJyclOg",
-   "story": "018-already-inside",
+   "video_id": "djF4Bup0DNs",
+   "story": "019-chimney-meow",
    "kind": "long",
    "slot": "long",
-   "title": "IF YOUR DOG IS ALREADY WAITING INSIDE WHEN YOU GET HOME... DON'T GO IN | A Winter Farmhouse Horror Story",
-   "thumbnail_text": "DON'T GO IN",
-   "hook": "If you come home late and your dog is already waiting for you behind the front door, wagging, happy, and you know you didn't leave him there, don't go inside. Don't kneel down. Don't hug him. Turn around and go back to y",
+   "title": "MY CAT WOULDN'T STOP MEOWING UP OUR CHIMNEY. SOMETHING UP THERE MEOWED BACK | A Christmas Horror Story",
+   "thumbnail_text": "DON'T LIGHT IT",
+   "hook": "By the time we found out who was living in our chimney, she had been up there for ninety-three years. And the only one in our house who knew was the cat. If your cat starts sitting at your fireplace every night, meowing ",
    "moods": [
     "eerie",
     "mystery",
     "somber",
     "suspense"
    ],
-   "words": 1612,
+   "words": 1644,
    "views": 0,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
-   "published": "2026-11-28T01:00:18Z",
-   "duration": "PT11M21S"
-  },
-  {
-   "video_id": "n6tFlfHOfEE",
-   "story": "018-already-inside",
-   "kind": "short",
-   "slot": "short_5",
-   "title": "Our Snow Globe Has A Tiny Copy Of Our House. Last Night A Light Came On In The ATTIC 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "My grandmother left me a snow globe with a tiny copy of our house inside. Every detail. The porch. The red door. The little round attic window. Last night, after everyone went to bed, a light came on in that attic window",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 200,
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-28T06:00:23Z",
-   "duration": "PT1M23S"
+   "published": "2026-11-29T01:00:01Z",
+   "duration": "PT9M48S"
   }
  ]
 }

@@ -1,30 +1,30 @@
-impressions/CTR not available: <HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-01-01&endDate=2026-11-28&metrics=videoThumbnailImpressions%2CvideoThumbnailImpres
+impressions/CTR not available: <HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-01-01&endDate=2026-11-29&metrics=videoThumbnailImpressions%2CvideoThumbnailImpres
 analytics: deep metrics included
-  1383  short  If Your Dog Starts Sleeping In Front Of Your Bedroom Door... DON'T Mak
+  1387  short  If Your Dog Starts Sleeping In Front Of Your Bedroom Door... DON'T Mak
   1268  short  Mom Left Me 4 RULES For Babysitting My Brother Tonight 😨 #shorts #horr
   1179  short  If Your Dog Is Already Waiting Inside When You Get Home... DON'T Go In
   1130  short  If Your Dog Won't Come Inside At Night... DON'T Open The Door 😨 #short
-  1123  short  If You Wake Up And Your Bedroom Door Is Open... DON'T Close It 😨 #shor
-  1030  short  If You Hear Your Name Whispered From Under Your Bed... DON'T Answer 😨 
+  1124  short  If You Wake Up And Your Bedroom Door Is Open... DON'T Close It 😨 #shor
+  1031  short  If You Hear Your Name Whispered From Under Your Bed... DON'T Answer 😨 
   1008  short  Our Snowman Was Facing The Street Last Night. This Morning It Faces Ou
   1000  short  My New Apartment Came With 3 RULES Inside The Fridge 😨 #shorts #horror
    978  short  Grandma Called Me At 2 AM. She Was Asleep In The Next ROOM 😨 #shorts #
    961  short  Something Knocks On My Window Every Night. I Live On The 9th FLOOR 😨 #
 --- top long
-  144492/day  36m  MrBallen              They saw a tall dark figure, and someone died
-  142593/day  21m  Mr. Nightmare         3 Disturbing TRUE Thanksgiving Horror Stories
-   97753/day  24m  Mr. Nightmare         3 Disturbing TRUE Sleepover Horror Stories
-   82725/day  26m  Mr. Nightmare         5 Disturbing TRUE Road Trip Horror Stories
-   31341/day  55m  The Darr Diaries      Delhi Shastri Nagar House: Night I Will Never Forget | Real Horror | @
-   24987/day 147m  Snook                 Unsettling True Reddit Stories
-   19717/day  39m  MJV Animations        3 TRUE Bone Chilling Close Calls Horror Stories Animated
-   19340/day  28m  Whispered Diaries     3 Terrifying Lost at Night True Horror Stories
+  133851/day  36m  MrBallen              They saw a tall dark figure, and someone died
+  124664/day  21m  Mr. Nightmare         3 Disturbing TRUE Thanksgiving Horror Stories
+   89000/day  24m  Mr. Nightmare         3 Disturbing TRUE Sleepover Horror Stories
+   76987/day  26m  Mr. Nightmare         5 Disturbing TRUE Road Trip Horror Stories
+   22749/day 147m  Snook                 Unsettling True Reddit Stories
+   19789/day  30m  MJV Animations        3 True Terrifying Everyday Horror Stories Animated
+   18371/day  39m  MJV Animations        3 TRUE Bone Chilling Close Calls Horror Stories Animated
+   17658/day  28m  Whispered Diaries     3 Terrifying Lost at Night True Horror Stories
 --- top short
-   47114/day   1m  AuraRoblox            Never Talk Into The Playground TUBE After DARK 😱
-   41912/day   0m  ParaBlack             John Pork #shorts #memes #creepy
-   41306/day   0m  DAS_anomaly           Everything they know about the Jupiter 2011 Incident #creepy #jupiter 
-   23737/day   1m  Last Night POV        The 1965 Cop Who Kept Criminals in Jars | Creepy Horror Story #Shorts
-   22766/day   1m  Seluna 👾              The Closet Game 😨 #horror #roblox #scary #shorts #trending #creepy #fy
-   15155/day   0m  nojumpscareshere      Ranking the 5 SCARIEST Unexpected Moments Caught on Camera #Shorts#Sca
-   15142/day   0m  ParaBlack             Mr. Mascot #shorts #memes #creepy
-   14600/day   1m  Seluna 👾              Orie Chef 🤯 #roblox #horror #scary #shorts #trending #creepy #scarysto
+  721068/day   2m  Kip Stories           "In This Town, Never Let the Monsters Know You Can See Them #roblox #r
+  326912/day   1m  AuraRoblox            Mom HATED His LEGOS On The Floor… Until The Monster STEPPED On One 😱
+  242887/day   2m  Kip Stories           In This Town, You Have to Be Dead Silent #robloxhorror
+   84530/day   1m  AuraRoblox            His Sister SAVED Him From The HAUNTED Swing
+   65982/day   0m  LACSUS                MASHA AND BEAR REAL LIFE #mashaandbear #scarystories #shorts
+   50700/day   0m  DAS_anomaly           Everything they know about the Jupiter 2011 Incident #creepy #jupiter 
+   40682/day   0m  ParaBlack             John Pork #shorts #memes #creepy
+   35971/day   1m  AuraRoblox            Never Talk Into The Playground TUBE After DARK 😱
