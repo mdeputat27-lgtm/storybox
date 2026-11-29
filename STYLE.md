@@ -137,3 +137,12 @@ Why: views fell after a week of near-identical Shorts, and YouTube can refuse or
   #creepy #horrorstory #storytime #paranormal #creepypasta #fyp). Not identical title endings every day.
 - Descriptions: write each one fresh (1-2 sentences of tease + the comment question); no copy-paste blocks between Shorts.
 - Before committing, check the 5 new titles against the last 7 days of titles; rewrite any that share their first 3 words or their skeleton.
+
+## Long video schedule (from 2026-11-30 - overrides the daily task prompt and older rules)
+- Long videos ONLY on Monday, Wednesday and Friday (Kyiv date of writing). Owner approved on 2026-11-29: long videos get
+  almost no views, so they are reduced to 3 per week to save cost.
+- Tuesday, Thursday, Saturday, Sunday: Shorts-only day. Write stories/NNN-slug/story.json with "title" (internal set name,
+  e.g. "Shorts set: highway rest stop, hospital laundry..."), "long": false, NO "scenes"/thumbnail fields, and "shorts" (5, as usual).
+  Validation on these days: build.targets(story) == ["short_1", ..., "short_5"]. Shorts descriptions then link to the newest long video automatically.
+- A long video's closing tease promises the NEXT long video (2-3 days later), not "tomorrow night".
+- The Saturday compilation is gone (dropped 2026-11-27).

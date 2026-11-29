@@ -43,7 +43,8 @@ VOICES = {"en-US-ChristopherNeural", "en-US-AndrewNeural", "en-US-BrianNeural", 
 
 def targets(story):
     """Videos a story produces: 'long' plus one entry per Short ('short' or 'short_1'..'short_N')."""
-    out = ["long"]
+    # Shorts-only days (no long video): the story has no "scenes" or sets "long": false
+    out = ["long"] if story.get("scenes") and story.get("long", True) else []
     if story.get("shorts"):
         out += [f"short_{i + 1}" for i in range(len(story["shorts"]))]
     elif story.get("short"):

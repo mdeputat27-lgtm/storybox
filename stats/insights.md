@@ -314,3 +314,4 @@ Applied today:
    to an unmapped island, Ryan, grey fog sea, the one impostor twist); confession (snowplow driver and her dead dad's 3 flashes, Emma, blizzard
    strobes, sad/kind). 5 worlds: home, school, nursery, sea/travel, mountain road. Pets: 2.
 3. Kept fresh descriptions and rotated emoji (😰, none, 👀, 🌊, none).
+- 2026-11-29: owner approved long videos only Mon/Wed/Fri (see STYLE.md "Long video schedule"). Other days = 5 Shorts only.

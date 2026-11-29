@@ -107,6 +107,18 @@ def upload(yt, video, meta, privacy, thumb=None, publish_at=None):
     return vid
 
 
+def latest_long(sd, story, done):
+    """(title, id) of this story's long video, or on Shorts-only days the newest long video of the channel."""
+    if done.get("long"):
+        return story["title"].split("|")[0].strip().title(), done["long"]
+    for other in sorted(sd.parent.glob("*/out/uploaded.json"), reverse=True):
+        st = json.loads((other.parent.parent / "story.json").read_text())
+        vid = json.loads(other.read_text()).get("long")
+        if vid and st.get("channel", "storybox") == story.get("channel", "storybox"):
+            return st["title"].split("|")[0].strip().title(), vid
+    return None
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("story_dir")
@@ -143,10 +155,9 @@ def main():
         credits = out / f"credits_{fmt}.txt"
         if credits.exists() and credits.read_text().strip():
             meta["description"] += "\n\n———\n" + credits.read_text().strip()
-        if fmt != "long" and done.get("long"):
-            long_title = story["title"].split("|")[0].strip().title()
-            meta["description"] = (f"▶ Full story: {long_title}\nhttps://youtu.be/{done['long']}\n\n"
-                                   + meta["description"])
+        link = latest_long(sd, story, done) if fmt != "long" else None
+        if link:
+            meta["description"] = f"▶ Full story: {link[0]}\nhttps://youtu.be/{link[1]}\n\n" + meta["description"]
         thumb = out / "long_thumb.jpg" if fmt == "long" else None
         try:
             when = long_slot if fmt == "long" else next(short_slots, None)
