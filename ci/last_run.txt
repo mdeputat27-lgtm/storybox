@@ -1,81 +1,81 @@
-run: 47  status: success  commit: e75ffaaef92eb7c1b46d78935ed17702297afbe5
-[storybox] sleep: scene 22/32
-[storybox] sleep: scene 23/32
-[storybox] sleep: scene 24/32
-[storybox] sleep: scene 25/32
-[storybox] sleep: scene 26/32
-[storybox] sleep: scene 27/32
-[storybox] sleep: scene 28/32
-[storybox] sleep: scene 29/32
-[storybox] sleep: scene 30/32
-[storybox] sleep: scene 31/32
-[storybox] sleep: scene 32/32
-[storybox] sleep: mixing audio
-[storybox] sleep: done -> sleep/016-night-baker/out/long.mp4 (120.2 min, story 29.7 min)
-channel: moonlit
-  long.mp4: 1%
-  long.mp4: 3%
+run: 48  status: success  commit: 0ad509d50f49857dad5aae1209b5b636c6738d0d
+/home/runner/work/storybox/storybox/build.py:148: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  px = list(im.getdata())
+[storybox] long: scene 15/18
+/home/runner/work/storybox/storybox/build.py:148: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  px = list(im.getdata())
+[storybox] long: scene 16/18
+/home/runner/work/storybox/storybox/build.py:148: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  px = list(im.getdata())
+[storybox] long: scene 17/18
+/home/runner/work/storybox/storybox/build.py:148: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  px = list(im.getdata())
+[storybox] long: scene 18/18
+/home/runner/work/storybox/storybox/build.py:148: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  px = list(im.getdata())
+[storybox] long: done -> stories/020-kitchen-after-dark/out/long.mp4 (11.0 min)
+channel: storybox
+  long.mp4: 2%
   long.mp4: 5%
-  long.mp4: 7%
-  long.mp4: 9%
+  long.mp4: 8%
   long.mp4: 11%
-  long.mp4: 13%
-  long.mp4: 15%
+  long.mp4: 14%
   long.mp4: 17%
-  long.mp4: 19%
-  long.mp4: 21%
+  long.mp4: 20%
   long.mp4: 23%
-  long.mp4: 25%
-  long.mp4: 27%
+  long.mp4: 26%
   long.mp4: 29%
-  long.mp4: 30%
   long.mp4: 32%
-  long.mp4: 34%
-  long.mp4: 36%
+  long.mp4: 35%
   long.mp4: 38%
-  long.mp4: 40%
-  long.mp4: 42%
+  long.mp4: 41%
   long.mp4: 44%
-  long.mp4: 46%
-  long.mp4: 48%
+  long.mp4: 47%
   long.mp4: 50%
-  long.mp4: 52%
-  long.mp4: 54%
+  long.mp4: 53%
   long.mp4: 56%
-  long.mp4: 58%
-  long.mp4: 60%
-  long.mp4: 61%
-  long.mp4: 63%
+  long.mp4: 59%
+  long.mp4: 62%
   long.mp4: 65%
-  long.mp4: 67%
-  long.mp4: 69%
+  long.mp4: 68%
   long.mp4: 71%
-  long.mp4: 73%
-  long.mp4: 75%
+  long.mp4: 74%
   long.mp4: 77%
-  long.mp4: 79%
-  long.mp4: 81%
+  long.mp4: 80%
   long.mp4: 83%
-  long.mp4: 85%
-  long.mp4: 87%
+  long.mp4: 86%
   long.mp4: 89%
-  long.mp4: 91%
   long.mp4: 92%
-  long.mp4: 94%
-  long.mp4: 96%
+  long.mp4: 95%
   long.mp4: 98%
-  uploaded long.mp4 -> https://youtu.be/NZGF0DLJqpQ (scheduled for 2026-11-29T23:00:00Z UTC)
-  short_1.mp4: 80%
-  uploaded short_1.mp4 -> https://youtu.be/4p8yyjNzM_U (scheduled for 2026-11-30T00:00:00Z UTC)
-  short_2.mp4: 85%
-  uploaded short_2.mp4 -> https://youtu.be/pfwIucpHcpk (scheduled for 2026-11-30T02:00:00Z UTC)
-  short_3.mp4: 89%
-  uploaded short_3.mp4 -> https://youtu.be/JEoxjxv2IDI (scheduled for 2026-11-30T04:00:00Z UTC)
-{"long": "NZGF0DLJqpQ", "short_1": "4p8yyjNzM_U", "short_2": "pfwIucpHcpk", "short_3": "JEoxjxv2IDI"}
-playlists: nothing new
-  + long          The Night Baker | Cozy Rainy Sleep Story with Rain Sounds
-  + rain          The Night Baker | Cozy Rainy Sleep Story with Rain Sounds
-  + shorts        Can't sleep? Spend one minute in a bakery on a rainy night 🍞 #shorts #
-  + shorts        Have you ever heard bread sing? 🎶 #shorts #sleepstory
-  + shorts        Falling asleep to the rain above a warm bakery 🌧️ #shorts #sleepstory
-moonlit playlists: added 5, 0 left
+  uploaded long.mp4 -> https://youtu.be/Qoq-p8L-ec8 (scheduled for 2026-11-30T01:00:00Z UTC)
+  short_1.mp4: 23%
+  short_1.mp4: 47%
+  short_1.mp4: 71%
+  short_1.mp4: 95%
+  uploaded short_1.mp4 -> https://youtu.be/xDI12-lkdnA (scheduled for 2026-11-29T18:00:00Z UTC)
+  short_2.mp4: 36%
+  short_2.mp4: 73%
+  uploaded short_2.mp4 -> https://youtu.be/QPljSc3QqQE (scheduled for 2026-11-29T21:00:00Z UTC)
+  short_3.mp4: 28%
+  short_3.mp4: 57%
+  short_3.mp4: 86%
+  uploaded short_3.mp4 -> https://youtu.be/IlvFX_DEos8 (scheduled for 2026-11-30T00:00:00Z UTC)
+  short_4.mp4: 21%
+  short_4.mp4: 42%
+  short_4.mp4: 64%
+  short_4.mp4: 85%
+  uploaded short_4.mp4 -> https://youtu.be/H-4JAQWWxkw (scheduled for 2026-11-30T03:00:00Z UTC)
+  short_5.mp4: 24%
+  short_5.mp4: 49%
+  short_5.mp4: 73%
+  short_5.mp4: 98%
+  uploaded short_5.mp4 -> https://youtu.be/GydvGqlo0t8 (scheduled for 2026-11-30T06:00:00Z UTC)
+{"long": "Qoq-p8L-ec8", "short_1": "xDI12-lkdnA", "short_2": "QPljSc3QqQE", "short_3": "IlvFX_DEos8", "short_4": "H-4JAQWWxkw", "short_5": "GydvGqlo0t8"}
+  + long       WHY MY DOG STOPPED GOING INTO THE KITCHEN AFTER DARK | A Winter Horror
+  + pets       If Your Cat Keeps Knocking The Same Photo Off The Shelf... DON'T Put I
+  + impossible Every Kid In My First-Grade Class Drew The Same Tall Man Behind Their 
+  + impossible At 4:12 Every Morning, Someone Sings To Our Baby Through The Monitor 👀
+  + impossible Has Anyone Else Taken A Night Ferry That Stopped At An Island Not On A
+  + impossible I Plowed A Mountain Pass For Twelve Winters. One Car Always Flashed It
+playlists: added 6, 0 left
