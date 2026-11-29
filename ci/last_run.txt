@@ -1,81 +1,81 @@
-run: 46  status: success  commit: 65901ed3b283d5a79421113571f8fd004efaa0c3
-  px = list(im.getdata())
-[storybox] long: scene 14/18
-/home/runner/work/storybox/storybox/build.py:148: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] long: scene 15/18
-/home/runner/work/storybox/storybox/build.py:148: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] long: scene 16/18
-/home/runner/work/storybox/storybox/build.py:148: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] long: scene 17/18
-/home/runner/work/storybox/storybox/build.py:148: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] long: scene 18/18
-/home/runner/work/storybox/storybox/build.py:148: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] long: done -> stories/019-chimney-meow/out/long.mp4 (9.8 min)
-channel: storybox
+run: 47  status: success  commit: e75ffaaef92eb7c1b46d78935ed17702297afbe5
+[storybox] sleep: scene 22/32
+[storybox] sleep: scene 23/32
+[storybox] sleep: scene 24/32
+[storybox] sleep: scene 25/32
+[storybox] sleep: scene 26/32
+[storybox] sleep: scene 27/32
+[storybox] sleep: scene 28/32
+[storybox] sleep: scene 29/32
+[storybox] sleep: scene 30/32
+[storybox] sleep: scene 31/32
+[storybox] sleep: scene 32/32
+[storybox] sleep: mixing audio
+[storybox] sleep: done -> sleep/016-night-baker/out/long.mp4 (120.2 min, story 29.7 min)
+channel: moonlit
+  long.mp4: 1%
   long.mp4: 3%
-  long.mp4: 6%
+  long.mp4: 5%
+  long.mp4: 7%
   long.mp4: 9%
+  long.mp4: 11%
   long.mp4: 13%
-  long.mp4: 16%
+  long.mp4: 15%
+  long.mp4: 17%
   long.mp4: 19%
-  long.mp4: 22%
-  long.mp4: 26%
+  long.mp4: 21%
+  long.mp4: 23%
+  long.mp4: 25%
+  long.mp4: 27%
   long.mp4: 29%
+  long.mp4: 30%
   long.mp4: 32%
-  long.mp4: 35%
-  long.mp4: 39%
+  long.mp4: 34%
+  long.mp4: 36%
+  long.mp4: 38%
+  long.mp4: 40%
   long.mp4: 42%
-  long.mp4: 45%
+  long.mp4: 44%
+  long.mp4: 46%
   long.mp4: 48%
+  long.mp4: 50%
   long.mp4: 52%
-  long.mp4: 55%
+  long.mp4: 54%
+  long.mp4: 56%
   long.mp4: 58%
+  long.mp4: 60%
   long.mp4: 61%
+  long.mp4: 63%
   long.mp4: 65%
-  long.mp4: 68%
+  long.mp4: 67%
+  long.mp4: 69%
   long.mp4: 71%
-  long.mp4: 74%
-  long.mp4: 78%
+  long.mp4: 73%
+  long.mp4: 75%
+  long.mp4: 77%
+  long.mp4: 79%
   long.mp4: 81%
-  long.mp4: 84%
+  long.mp4: 83%
+  long.mp4: 85%
   long.mp4: 87%
+  long.mp4: 89%
   long.mp4: 91%
+  long.mp4: 92%
   long.mp4: 94%
-  long.mp4: 97%
-  uploaded long.mp4 -> https://youtu.be/djF4Bup0DNs (scheduled for 2026-11-29T01:00:00Z UTC)
-  short_1.mp4: 21%
-  short_1.mp4: 43%
-  short_1.mp4: 65%
-  short_1.mp4: 87%
-  uploaded short_1.mp4 -> https://youtu.be/LWADDsKhy4Q (scheduled for 2026-11-28T18:00:00Z UTC)
-  short_2.mp4: 20%
-  short_2.mp4: 41%
-  short_2.mp4: 62%
-  short_2.mp4: 82%
-  uploaded short_2.mp4 -> https://youtu.be/7Innh_NQkOE (scheduled for 2026-11-28T21:00:00Z UTC)
-  short_3.mp4: 22%
-  short_3.mp4: 45%
-  short_3.mp4: 68%
-  short_3.mp4: 90%
-  uploaded short_3.mp4 -> https://youtu.be/gJ6mrWWx0Cw (scheduled for 2026-11-29T00:00:00Z UTC)
-  short_4.mp4: 27%
-  short_4.mp4: 54%
-  short_4.mp4: 81%
-  uploaded short_4.mp4 -> https://youtu.be/DDE2J3MDjHA (scheduled for 2026-11-29T03:00:00Z UTC)
-  short_5.mp4: 31%
-  short_5.mp4: 62%
-  short_5.mp4: 94%
-  uploaded short_5.mp4 -> https://youtu.be/m0pgwSQxu2A (scheduled for 2026-11-29T06:00:00Z UTC)
-{"long": "djF4Bup0DNs", "short_1": "LWADDsKhy4Q", "short_2": "7Innh_NQkOE", "short_3": "gJ6mrWWx0Cw", "short_4": "DDE2J3MDjHA", "short_5": "m0pgwSQxu2A"}
-  + long       MY CAT WOULDN'T STOP MEOWING UP OUR CHIMNEY. SOMETHING UP THERE MEOWED
-  + warnings   If A Highway Rest Stop Is Completely Empty At 3 AM... DON'T Use The Re
-  + impossible I Worked Nights In A Hospital Laundry. One Gown Was Always Folded Befo
-  + impossible Why Does Our Town Ring The Church Bell Thirteen Times At The First Sno
-  + impossible 'Don't Wave Back At The Swimmer,' Grandpa Said About The Frozen Lake #
-  + pets       Day 3 Of Cat-Sitting For My Neighbor: Her Cat Keeps Bringing Me Her Ke
-playlists: added 6, 0 left
+  long.mp4: 96%
+  long.mp4: 98%
+  uploaded long.mp4 -> https://youtu.be/NZGF0DLJqpQ (scheduled for 2026-11-29T23:00:00Z UTC)
+  short_1.mp4: 80%
+  uploaded short_1.mp4 -> https://youtu.be/4p8yyjNzM_U (scheduled for 2026-11-30T00:00:00Z UTC)
+  short_2.mp4: 85%
+  uploaded short_2.mp4 -> https://youtu.be/pfwIucpHcpk (scheduled for 2026-11-30T02:00:00Z UTC)
+  short_3.mp4: 89%
+  uploaded short_3.mp4 -> https://youtu.be/JEoxjxv2IDI (scheduled for 2026-11-30T04:00:00Z UTC)
+{"long": "NZGF0DLJqpQ", "short_1": "4p8yyjNzM_U", "short_2": "pfwIucpHcpk", "short_3": "JEoxjxv2IDI"}
+playlists: nothing new
+  + long          The Night Baker | Cozy Rainy Sleep Story with Rain Sounds
+  + rain          The Night Baker | Cozy Rainy Sleep Story with Rain Sounds
+  + shorts        Can't sleep? Spend one minute in a bakery on a rainy night 🍞 #shorts #
+  + shorts        Have you ever heard bread sing? 🎶 #shorts #sleepstory
+  + shorts        Falling asleep to the rain above a warm bakery 🌧️ #shorts #sleepstory
+moonlit playlists: added 5, 0 left
