@@ -168,3 +168,12 @@ Everything below is about the FIRST SECOND and about finishing/looping.
   ("the old woman slowly raises her eyes to the camera", "the closet door creaks open two inches", "headlights flash three times").
   No camera tricks, no new characters, no text. When config.json "animated_hooks" is true, build.py turns scene 1 into ~5 s of
   real AI video (hooks.py, model config "hook_model"), then the free code motion continues from its last frame.
+
+## Stock footage (Pixabay, free - from 2026-12-01)
+- A scene may set "stock": "<2-4 precise English words>" to use real free footage instead of its AI image. Always keep "image"
+  too: it is the fallback when nothing matches (a clip must share at least 2 query words with its Pixabay tags).
+- Only for scenes WITHOUT story characters: weather, exteriors, roads, forests, water, empty rooms, light sources.
+  Good queries: "rain window night", "foggy forest night", "empty road night", "candle flame dark", "snow falling night",
+  "dark corridor flashlight", "storm lightning sky". Always include a darkness word (night/dark/storm/fog).
+- Shorts: at most 1 stock scene out of 4, never scene 1 (scene 1 is the animated hook).
+- Long videos: 4-6 stock scenes out of 16-20 (establishing shots, transitions, chapter openings). Never two stock scenes in a row.

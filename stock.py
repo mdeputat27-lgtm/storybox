@@ -26,14 +26,19 @@ def fetch(query, dest, min_dur=4, seed=0, vertical=False):
                                 timeout=60) as r:
         hits = json.loads(r.read()).get("hits", [])
     cands = []
+    words = {w for w in query.lower().split() if len(w) > 2}
     for h in hits:
         if h.get("duration", 0) < min_dur:
+            continue
+        tags = set(h.get("tags", "").lower().replace(",", " ").split())
+        overlap = len(words & tags)
+        if words and overlap < min(2, len(words)):   # must really match the query, not just be popular
             continue
         for size in ("large", "medium"):
             v = h.get("videos", {}).get(size) or {}
             if v.get("url") and v.get("height", 0) >= 720:
                 ratio = v["height"] / max(v.get("width", 1), 1)
-                score = (ratio if vertical else 0) + v["height"] / 4000
+                score = overlap * 2 + (ratio if vertical else 0) + v["height"] / 4000
                 cands.append((score, v["url"]))
                 break
     if not cands:
