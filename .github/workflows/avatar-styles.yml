@@ -1,0 +1,28 @@
+name: Avatar styles
+
+on:
+  workflow_dispatch:
+    inputs:
+      photo_b64:
+        description: "small reference photo, base64 JPEG (not stored in the repo)"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  styles:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate styles
+        env:
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          AVATAR_PHOTO_B64: ${{ inputs.photo_b64 }}
+        run: python3 tools/avatar_styles.py
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete avatar-styles -y --cleanup-tag 2>/dev/null || true
+          gh release create avatar-styles avatar_out/*.png --title "Narrator avatar styles" --notes "Pick one"
