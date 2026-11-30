@@ -1,0 +1,34 @@
+name: Stock video demo
+
+# Builds demo/stock-demo (a Short made from free Pixabay footage) and publishes it as the "stock-demo" release.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  demo:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Build demo Short
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: |
+          [ -n "$PIXABAY_API_KEY" ] || { echo "::error::PIXABAY_API_KEY secret is missing"; exit 1; }
+          python build.py demo/stock-demo --only short_1
+          ls -la demo/stock-demo/out demo/stock-demo/out/work_short_1
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete stock-demo -y --cleanup-tag 2>/dev/null || true
+          gh release create stock-demo demo/stock-demo/out/short_1.mp4 --title "Stock video demo" --notes "Short built from free Pixabay stock footage"

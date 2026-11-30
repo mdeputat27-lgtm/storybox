@@ -1,0 +1,92 @@
+{
+  "title": "Stock video demo",
+  "long": false,
+  "shorts": [
+    {
+      "title": "Never Answer The Third Knock \ud83d\ude28 #shorts #horror #scarystories",
+      "description": "Some rules exist for a reason.\n\nFull stories on StoryBox \ud83c\udfa7\n\n#shorts #horrorstory #scarystories #creepy",
+      "tags": [
+        "shorts",
+        "horror",
+        "scary stories",
+        "creepy",
+        "horror shorts",
+        "StoryBox"
+      ],
+      "style": "dark cinematic horror film still, vertical composition, moody low-key lighting, muted cold desaturated colors, 35mm film photography, highly detailed, no text",
+      "scenes": [
+        {
+          "text": "My grandmother had one rule in her house. If someone knocks three times after midnight, you do not answer.",
+          "image": "old woman with stern face in a dark cottage kitchen lit by a single candle",
+          "mood": "suspense",
+          "ambience": "clock",
+          "stock": "candle flame darkness"
+        },
+        {
+          "text": "I was nineteen when I stayed there alone. At exactly one a.m., someone knocked. Once. Twice. Three times.",
+          "image": "old wooden front door at night seen from a dark hallway, faint light under the door",
+          "mood": "suspense",
+          "sfx": [
+            {
+              "name": "knock",
+              "at": "Once",
+              "vol": 0.9
+            }
+          ],
+          "ambience": "wind",
+          "stock": "old wooden door night"
+        },
+        {
+          "text": "Then I heard her voice. My grandmother's voice. Sweetheart, it's me. I forgot my key. Please let me in. It's so cold.",
+          "image": "young woman pressing her ear against a dark wooden door, terrified expression",
+          "mood": "suspense",
+          "ambience": "wind",
+          "sfx": [
+            {
+              "name": "heartbeat",
+              "at": "Please",
+              "vol": 0.6,
+              "len": 5
+            }
+          ],
+          "stock": "dark hallway house"
+        },
+        {
+          "text": "I almost opened it. Then I remembered. We buried my grandmother two days ago.",
+          "image": "fresh grave in a misty village cemetery at night with a single wilted bouquet",
+          "mood": "suspense",
+          "sfx": [
+            {
+              "name": "impact",
+              "at": "We buried",
+              "vol": 0.8
+            },
+            {
+              "name": "thunder",
+              "at": "two days ago",
+              "vol": 0.5
+            }
+          ],
+          "stock": "cemetery fog night"
+        },
+        {
+          "text": "The knocking stopped. And from the other side of the door, her voice whispered. Good girl. You remembered.",
+          "image": "dark silhouette of an old woman standing outside a cottage door in the fog, seen through a window",
+          "mood": "suspense",
+          "ambience": "wind",
+          "sfx": [
+            {
+              "name": "whisper",
+              "at": "Good girl",
+              "vol": 0.6,
+              "len": 3
+            }
+          ],
+          "stock": "fog forest night"
+        }
+      ],
+      "hook_text": "SHE KNOCKED THREE TIMES",
+      "voice": "en-US-AvaNeural"
+    }
+  ]
+}

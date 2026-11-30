@@ -5,3 +5,4 @@ __pycache__/
 sleep/*/out/*
 !sleep/*/out/uploaded.json
 assets/models/
+demo/*/out/

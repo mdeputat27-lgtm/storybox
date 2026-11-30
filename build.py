@@ -342,6 +342,21 @@ def _with_animated_hook(img, anim, audio, dur, cfg, idx, out, sc, hits, motion):
     base.unlink(missing_ok=True)
 
 
+def stock_scene_clip(video, audio, dur, cfg, out):
+    """Stock footage scene: fill the frame, loop if short, same grade as the AI scenes."""
+    if out.exists():
+        return
+    w, h = cfg["w"], cfg["h"]
+    run(["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", str(video), "-i", str(audio),
+         "-filter_complex",
+         f"[0:v]scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},fps={FPS},setsar=1,"
+         "eq=contrast=1.08:saturation=0.7:brightness=-0.04,vignette=PI/4.5,"
+         f"fade=t=out:st={max(dur - 0.5, 0):.3f}:d=0.5,format=yuv420p[v];"
+         f"[1:a]apad,atrim=0:{dur:.3f},aresample=48000[a]",
+         "-map", "[v]", "-map", "[a]", "-t", f"{dur:.3f}", "-r", str(FPS),
+         "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-b:a", "192k", "-ac", "2", str(out)])
+
+
 def scene_clip(img, audio, dur, cfg, idx, out, sc=None, words=()):
     if out.exists():
         return
@@ -559,11 +574,24 @@ def build(story_dir, name):
     for i, sc in enumerate(spec["scenes"]):
         log(f"{name}: scene {i + 1}/{len(spec['scenes'])}")
         img = work / f"img_{i:02d}.jpg"
-        prompt = f"{sc['image']}, {shot_for(sc, i)}, {spec['style']}"
-        fetch_image(prompt, cfg["img_w"], cfg["img_h"], seed_base + i, img)
+        stock_clip = work / f"stock_{i:02d}.mp4"
+        use_stock = False
+        if sc.get("stock"):   # real free stock footage (Pixabay) instead of an AI image
+            try:
+                import stock
+                use_stock = stock.fetch(sc["stock"], stock_clip, seed=seed_base + i, vertical=fmt == "short")
+            except Exception as e:  # noqa: BLE001
+                log(f"{name}: stock video for scene {i + 1} failed ({e}), using an AI image")
+            if use_stock and not img.exists():   # a still of the clip for caption placement
+                run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "1", "-i", str(stock_clip), "-frames:v", "1",
+                     "-vf", f"scale={cfg['w']}:{cfg['h']}:force_original_aspect_ratio=increase,crop={cfg['w']}:{cfg['h']}",
+                     str(img)])
+        if not use_stock:
+            prompt = f"{sc['image']}, {shot_for(sc, i)}, {spec['style']}"
+            fetch_image(prompt, cfg["img_w"], cfg["img_h"], seed_base + i, img)
         prev = work / f"img_{i - 1:02d}.jpg"
         # if the frame is nearly identical to the previous one, re-roll once with another framing
-        if i > 0 and prev.exists() and not (work / f"img_{i:02d}.checked").exists():
+        if not use_stock and i > 0 and prev.exists() and not (work / f"img_{i:02d}.checked").exists():
             sim = similarity(img, prev)
             if sim > 0.80:
                 log(f"{name}: scene {i + 1} too similar to previous ({sim:.0%}), regenerating with a new shot")
@@ -584,7 +612,10 @@ def build(story_dir, name):
             mp3 = delayed
             words = [[a + lead, b + lead, x] for a, b, x in words]
         clip = work / f"clip_{i:02d}.mp4"
-        scene_clip(img, mp3, dur, cfg, i, clip, sc, words)
+        if use_stock:
+            stock_scene_clip(stock_clip, mp3, dur, cfg, clip)
+        else:
+            scene_clip(img, mp3, dur, cfg, i, clip, sc, words)
         timeline.append((t, words, t + dur, caption_y(img, cfg, fmt)))
         scenes_t.append((t, t + dur, words))
         clips.append(clip)

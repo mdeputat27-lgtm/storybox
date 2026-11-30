@@ -85,6 +85,7 @@ jobs:
             stories/*/out/work_*/img_*.jpg
             stories/*/out/work_*/thumb_bg.jpg
             stories/*/out/work_*/anim_*.mp4
+            stories/*/out/work_*/stock_*.mp4
             sleep/*/out/work_*/img_*.jpg
             sleep/*/out/work_*/thumb_bg.jpg
           key: work-${{ hashFiles('stories/**/story.json', 'sleep/**/story.json') }}
@@ -101,6 +102,7 @@ jobs:
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           HF_API_KEY_ID: ${{ secrets.HF_API_KEY_ID }}
           HF_API_KEY_SECRET: ${{ secrets.HF_API_KEY_SECRET }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: |
           set -o pipefail
           for s in ${{ steps.find.outputs.stories }}; do
