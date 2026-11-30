@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-11-29T14:26Z",
+ "collected_at": "2026-11-30T14:47Z",
  "videos": [
   {
    "video_id": "UCqzKmVzX24",
@@ -16,16 +16,16 @@
     "suspense"
    ],
    "words": 186,
-   "views": 1387,
+   "views": 1388,
    "likes": 46,
    "comments": 2,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-19T18:00:16Z",
    "duration": "PT1M19S",
-   "estimatedMinutesWatched": 851,
+   "estimatedMinutesWatched": 853,
    "averageViewDuration": 53,
-   "averageViewPercentage": 67.6,
+   "averageViewPercentage": 67.28,
    "subscribersGained": 16,
    "shares": 1
   },
@@ -50,7 +50,7 @@
    "publish_at": null,
    "published": "2026-11-12T06:00:15Z",
    "duration": "PT1M24S",
-   "estimatedMinutesWatched": 561,
+   "estimatedMinutesWatched": 562,
    "averageViewDuration": 53,
    "averageViewPercentage": 63.66,
    "subscribersGained": 11,
@@ -77,9 +77,9 @@
    "publish_at": null,
    "published": "2026-11-18T21:00:26Z",
    "duration": "PT1M19S",
-   "estimatedMinutesWatched": 504,
-   "averageViewDuration": 44,
-   "averageViewPercentage": 55.74,
+   "estimatedMinutesWatched": 505,
+   "averageViewDuration": 43,
+   "averageViewPercentage": 55.669999999999995,
    "subscribersGained": 15,
    "shares": 0
   },
@@ -106,7 +106,7 @@
    "duration": "PT1M20S",
    "estimatedMinutesWatched": 313,
    "averageViewDuration": 32,
-   "averageViewPercentage": 40.2,
+   "averageViewPercentage": 40.15,
    "subscribersGained": 8,
    "shares": 0
   },
@@ -125,7 +125,7 @@
     "suspense"
    ],
    "words": 195,
-   "views": 1124,
+   "views": 1125,
    "likes": 35,
    "comments": 7,
    "privacy": "public",
@@ -134,7 +134,7 @@
    "duration": "PT1M11S",
    "estimatedMinutesWatched": 409,
    "averageViewDuration": 35,
-   "averageViewPercentage": 49.57,
+   "averageViewPercentage": 49.56,
    "subscribersGained": 10,
    "shares": 1
   },
@@ -188,7 +188,7 @@
    "duration": "PT1M15S",
    "estimatedMinutesWatched": 357,
    "averageViewDuration": 36,
-   "averageViewPercentage": 49.13,
+   "averageViewPercentage": 49.05,
    "subscribersGained": 6,
    "shares": 1
   },
@@ -215,7 +215,7 @@
    "duration": "PT1M19S",
    "estimatedMinutesWatched": 176,
    "averageViewDuration": 30,
-   "averageViewPercentage": 38.28,
+   "averageViewPercentage": 38.2,
    "subscribersGained": 4,
    "shares": 0
   },
@@ -233,7 +233,7 @@
     "suspense"
    ],
    "words": 207,
-   "views": 978,
+   "views": 979,
    "likes": 32,
    "comments": 0,
    "privacy": "public",
@@ -296,7 +296,7 @@
    "duration": "PT1M21S",
    "estimatedMinutesWatched": 220,
    "averageViewDuration": 29,
-   "averageViewPercentage": 36.51,
+   "averageViewPercentage": 36.43,
    "subscribersGained": 6,
    "shares": 1
   },
@@ -321,9 +321,9 @@
    "publish_at": null,
    "published": "2026-11-24T21:00:13Z",
    "duration": "PT1M15S",
-   "estimatedMinutesWatched": 275,
+   "estimatedMinutesWatched": 279,
    "averageViewDuration": 29,
-   "averageViewPercentage": 39.22,
+   "averageViewPercentage": 39.41,
    "subscribersGained": 6,
    "shares": 0
   },
@@ -348,9 +348,9 @@
    "publish_at": null,
    "published": "2026-11-13T18:00:17Z",
    "duration": "PT1M25S",
-   "estimatedMinutesWatched": 413,
+   "estimatedMinutesWatched": 414,
    "averageViewDuration": 62,
-   "averageViewPercentage": 73.21,
+   "averageViewPercentage": 73.12,
    "subscribersGained": 2,
    "shares": 0
   },
@@ -377,7 +377,7 @@
    "duration": "PT1M26S",
    "estimatedMinutesWatched": 397,
    "averageViewDuration": 41,
-   "averageViewPercentage": 47.96,
+   "averageViewPercentage": 47.98,
    "subscribersGained": 7,
    "shares": 0
   },
@@ -402,9 +402,9 @@
    "publish_at": null,
    "published": "2026-11-22T18:00:33Z",
    "duration": "PT1M21S",
-   "estimatedMinutesWatched": 423,
+   "estimatedMinutesWatched": 425,
    "averageViewDuration": 51,
-   "averageViewPercentage": 63.53,
+   "averageViewPercentage": 63.6,
    "subscribersGained": 6,
    "shares": 0
   },
@@ -483,9 +483,9 @@
    "publish_at": null,
    "published": "2026-11-16T06:00:11Z",
    "duration": "PT1M12S",
-   "estimatedMinutesWatched": 153,
+   "estimatedMinutesWatched": 154,
    "averageViewDuration": 32,
-   "averageViewPercentage": 44.57,
+   "averageViewPercentage": 44.53,
    "subscribersGained": 5,
    "shares": 0
   },
@@ -503,7 +503,7 @@
     "suspense"
    ],
    "words": 180,
-   "views": 623,
+   "views": 629,
    "likes": 22,
    "comments": 0,
    "privacy": "public",
@@ -539,7 +539,7 @@
    "duration": "PT1M27S",
    "estimatedMinutesWatched": 251,
    "averageViewDuration": 55,
-   "averageViewPercentage": 64.2,
+   "averageViewPercentage": 64.11,
    "subscribersGained": 5,
    "shares": 0
   },
@@ -557,14 +557,14 @@
     "suspense"
    ],
    "words": 189,
-   "views": 475,
+   "views": 476,
    "likes": 13,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-22T00:00:24Z",
    "duration": "PT1M15S",
-   "estimatedMinutesWatched": 192,
+   "estimatedMinutesWatched": 194,
    "averageViewDuration": 39,
    "averageViewPercentage": 52.93,
    "subscribersGained": 2,
@@ -591,9 +591,9 @@
    "publish_at": null,
    "published": "2026-11-17T00:00:04Z",
    "duration": "PT1M36S",
-   "estimatedMinutesWatched": 196,
+   "estimatedMinutesWatched": 197,
    "averageViewDuration": 62,
-   "averageViewPercentage": 65.12,
+   "averageViewPercentage": 65.33,
    "subscribersGained": 2,
    "shares": 0
   },
@@ -811,7 +811,7 @@
    "duration": "PT1M40S",
    "estimatedMinutesWatched": 80,
    "averageViewDuration": 44,
-   "averageViewPercentage": 44.7,
+   "averageViewPercentage": 44.26,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -829,7 +829,7 @@
     "suspense"
    ],
    "words": 200,
-   "views": 220,
+   "views": 221,
    "likes": 10,
    "comments": 0,
    "privacy": "public",
@@ -856,16 +856,16 @@
     "suspense"
    ],
    "words": 208,
-   "views": 184,
+   "views": 185,
    "likes": 6,
    "comments": 3,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-22T21:00:03Z",
    "duration": "PT1M14S",
-   "estimatedMinutesWatched": 75,
+   "estimatedMinutesWatched": 76,
    "averageViewDuration": 49,
-   "averageViewPercentage": 66.51,
+   "averageViewPercentage": 66.94,
    "subscribersGained": 3,
    "shares": 0
   },
@@ -891,8 +891,8 @@
    "published": "2026-11-24T00:00:01Z",
    "duration": "PT1M18S",
    "estimatedMinutesWatched": 64,
-   "averageViewDuration": 38,
-   "averageViewPercentage": 48.9,
+   "averageViewDuration": 37,
+   "averageViewPercentage": 48.47,
    "subscribersGained": 1,
    "shares": 0
   },
@@ -937,7 +937,7 @@
     "suspense"
    ],
    "words": 183,
-   "views": 142,
+   "views": 143,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
@@ -1107,9 +1107,9 @@
    "publish_at": null,
    "published": "2026-11-24T18:00:03Z",
    "duration": "PT1M24S",
-   "estimatedMinutesWatched": 46,
+   "estimatedMinutesWatched": 47,
    "averageViewDuration": 46,
-   "averageViewPercentage": 55.93,
+   "averageViewPercentage": 55.65,
    "subscribersGained": 2,
    "shares": 0
   },
@@ -1154,7 +1154,7 @@
     "suspense"
    ],
    "words": 193,
-   "views": 87,
+   "views": 89,
    "likes": 4,
    "comments": 2,
    "privacy": "public",
@@ -1162,8 +1162,8 @@
    "published": "2026-11-20T18:00:07Z",
    "duration": "PT1M17S",
    "estimatedMinutesWatched": 25,
-   "averageViewDuration": 36,
-   "averageViewPercentage": 46.84,
+   "averageViewDuration": 35,
+   "averageViewPercentage": 45.97,
    "subscribersGained": 1,
    "shares": 0
   },
@@ -1181,7 +1181,7 @@
     "suspense"
    ],
    "words": 182,
-   "views": 82,
+   "views": 83,
    "likes": 2,
    "comments": 0,
    "privacy": "public",
@@ -1244,7 +1244,7 @@
    "duration": "PT1M25S",
    "estimatedMinutesWatched": 12,
    "averageViewDuration": 21,
-   "averageViewPercentage": 25.730000000000004,
+   "averageViewPercentage": 25.1,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -1294,7 +1294,39 @@
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-27T18:00:00Z",
-   "duration": "PT1M30S"
+   "duration": "PT1M30S",
+   "estimatedMinutesWatched": 11,
+   "averageViewDuration": 28,
+   "averageViewPercentage": 32.1,
+   "subscribersGained": 0,
+   "shares": 0
+  },
+  {
+   "video_id": "FAtIg9ubAdw",
+   "story": "018-already-inside",
+   "kind": "short",
+   "slot": "short_3",
+   "title": "If Your Phone Takes A Photo By Itself In The Middle Of The Night... DON'T Look At It 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If you wake up and there's a new photo in your phone that you don't remember taking, timestamped three in the morning, don't open it. Delete it. And whatever you do, don't check the ones before it.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 190,
+   "views": 64,
+   "likes": 3,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-28T00:00:04Z",
+   "duration": "PT1M22S",
+   "estimatedMinutesWatched": 6,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 16.96,
+   "subscribersGained": 1,
+   "shares": 0
   },
   {
    "video_id": "_3bfT0EchZQ",
@@ -1324,28 +1356,6 @@
    "shares": 0
   },
   {
-   "video_id": "FAtIg9ubAdw",
-   "story": "018-already-inside",
-   "kind": "short",
-   "slot": "short_3",
-   "title": "If Your Phone Takes A Photo By Itself In The Middle Of The Night... DON'T Look At It 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "If you wake up and there's a new photo in your phone that you don't remember taking, timestamped three in the morning, don't open it. Delete it. And whatever you do, don't check the ones before it.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 190,
-   "views": 62,
-   "likes": 3,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-28T00:00:04Z",
-   "duration": "PT1M22S"
-  },
-  {
    "video_id": "m6PxwLZxji8",
    "story": "005-three-oh-seven",
    "kind": "short",
@@ -1366,9 +1376,9 @@
    "publish_at": null,
    "published": "2026-11-11T21:00:23Z",
    "duration": "PT1M20S",
-   "estimatedMinutesWatched": 35,
-   "averageViewDuration": 76,
-   "averageViewPercentage": 95.49,
+   "estimatedMinutesWatched": 36,
+   "averageViewDuration": 74,
+   "averageViewPercentage": 93.66,
    "subscribersGained": 1,
    "shares": 0
   },
@@ -1415,7 +1425,7 @@
     "suspense"
    ],
    "words": 1658,
-   "views": 50,
+   "views": 51,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -1558,8 +1568,8 @@
    "published": "2026-11-23T18:00:23Z",
    "duration": "PT1M28S",
    "estimatedMinutesWatched": 17,
-   "averageViewDuration": 51,
-   "averageViewPercentage": 58.21999999999999,
+   "averageViewDuration": 50,
+   "averageViewPercentage": 57.18,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -1720,8 +1730,8 @@
    "published": "2026-11-24T03:00:39Z",
    "duration": "PT1M25S",
    "estimatedMinutesWatched": 15,
-   "averageViewDuration": 42,
-   "averageViewPercentage": 49.43,
+   "averageViewDuration": 39,
+   "averageViewPercentage": 46.85,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -1827,7 +1837,34 @@
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-28T03:00:00Z",
-   "duration": "PT1M22S"
+   "duration": "PT1M22S",
+   "estimatedMinutesWatched": 5,
+   "averageViewDuration": 29,
+   "averageViewPercentage": 36.51,
+   "subscribersGained": 0,
+   "shares": 0
+  },
+  {
+   "video_id": "xDI12-lkdnA",
+   "story": "020-kitchen-after-dark",
+   "kind": "short",
+   "slot": "short_1",
+   "title": "If Your Cat Keeps Knocking The Same Photo Off The Shelf... DON'T Put It Back 😰 #shorts #paranormal #creepy",
+   "thumbnail_text": null,
+   "hook": "If your cat keeps knocking the same framed photo off the shelf, every night, always that one, don't keep putting it back up. Leave it face down. She isn't being naughty. She's covering its eyes.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 193,
+   "views": 24,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-29T18:00:39Z",
+   "duration": "PT1M15S"
   },
   {
    "video_id": "zFZVe6GgKJg",
@@ -1843,7 +1880,7 @@
     "suspense"
    ],
    "words": 199,
-   "views": 22,
+   "views": 23,
    "likes": 2,
    "comments": 0,
    "privacy": "public",
@@ -1855,6 +1892,28 @@
    "averageViewPercentage": 40.92,
    "subscribersGained": 0,
    "shares": 0
+  },
+  {
+   "video_id": "DDE2J3MDjHA",
+   "story": "019-chimney-meow",
+   "kind": "short",
+   "slot": "short_4",
+   "title": "'Don't Wave Back At The Swimmer,' Grandpa Said About The Frozen Lake #shorts #horror #storytime",
+   "thumbnail_text": null,
+   "hook": "Every winter, Grandpa's cabin on Lake Vermilion froze in, and every winter, at dusk, there was a swimmer out past the ice-fishing huts. A woman in a white cap, swimming slowly where the ice was a foot thick. Don't wave b",
+   "moods": [
+    "eerie",
+    "mystery",
+    "somber"
+   ],
+   "words": 206,
+   "views": 23,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-29T03:00:02Z",
+   "duration": "PT1M5S"
   },
   {
    "video_id": "hrN01B5inQU",
@@ -1871,7 +1930,7 @@
     "suspense"
    ],
    "words": 835,
-   "views": 20,
+   "views": 21,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -1905,33 +1964,34 @@
    "publish_at": null,
    "published": "2026-11-22T03:00:25Z",
    "duration": "PT1M29S",
-   "estimatedMinutesWatched": 8,
-   "averageViewDuration": 54,
-   "averageViewPercentage": 60.79,
+   "estimatedMinutesWatched": 9,
+   "averageViewDuration": 50,
+   "averageViewPercentage": 56.46,
    "subscribersGained": 0,
    "shares": 0
   },
   {
-   "video_id": "DDE2J3MDjHA",
-   "story": "019-chimney-meow",
+   "video_id": "IlvFX_DEos8",
+   "story": "020-kitchen-after-dark",
    "kind": "short",
-   "slot": "short_4",
-   "title": "'Don't Wave Back At The Swimmer,' Grandpa Said About The Frozen Lake #shorts #horror #storytime",
+   "slot": "short_3",
+   "title": "At 4:12 Every Morning, Someone Sings To Our Baby Through The Monitor 👀 #shorts #creepypasta #paranormal",
    "thumbnail_text": null,
-   "hook": "Every winter, Grandpa's cabin on Lake Vermilion froze in, and every winter, at dusk, there was a swimmer out past the ice-fishing huts. A woman in a white cap, swimming slowly where the ice was a foot thick. Don't wave b",
+   "hook": "At four twelve every morning, the baby monitor crackles, and someone starts singing to our daughter. A slow, sweet lullaby. My wife and I are both in bed when it happens. We've checked. We're always both in bed.",
    "moods": [
     "eerie",
     "mystery",
-    "somber"
+    "somber",
+    "suspense"
    ],
-   "words": 206,
+   "words": 187,
    "views": 16,
-   "likes": 0,
+   "likes": 1,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
-   "published": "2026-11-29T03:00:02Z",
-   "duration": "PT1M5S"
+   "published": "2026-11-30T00:00:20Z",
+   "duration": "PT1M4S"
   },
   {
    "video_id": "WRv6rcIY1R0",
@@ -1988,6 +2048,33 @@
    "shares": 0
   },
   {
+   "video_id": "WMp8kfjZmvs",
+   "story": "015-second-staircase",
+   "kind": "short",
+   "slot": "short_3",
+   "title": "If You Hear Your Shower Running When You Get Home And You Live Alone... DON'T Open The Curtain 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If you come home and hear your shower running, and you live alone, don't open the curtain. Don't call out. Don't even go in. Walk back out the front door and call someone from your car. I didn't do any of that.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 209,
+   "views": 14,
+   "likes": 1,
+   "comments": 2,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-23T00:00:11Z",
+   "duration": "PT1M22S",
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 25,
+   "averageViewPercentage": 30.67,
+   "subscribersGained": 0,
+   "shares": 0
+  },
+  {
    "video_id": "6km0ivo0cn4",
    "story": "015-second-staircase",
    "kind": "short",
@@ -2038,33 +2125,6 @@
    "estimatedMinutesWatched": 4,
    "averageViewDuration": 51,
    "averageViewPercentage": 61.3,
-   "subscribersGained": 0,
-   "shares": 0
-  },
-  {
-   "video_id": "WMp8kfjZmvs",
-   "story": "015-second-staircase",
-   "kind": "short",
-   "slot": "short_3",
-   "title": "If You Hear Your Shower Running When You Get Home And You Live Alone... DON'T Open The Curtain 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "If you come home and hear your shower running, and you live alone, don't open the curtain. Don't call out. Don't even go in. Walk back out the front door and call someone from your car. I didn't do any of that.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 209,
-   "views": 13,
-   "likes": 1,
-   "comments": 2,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-23T00:00:11Z",
-   "duration": "PT1M22S",
-   "estimatedMinutesWatched": 2,
-   "averageViewDuration": 23,
-   "averageViewPercentage": 28.300000000000004,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -2136,13 +2196,35 @@
     "suspense"
    ],
    "words": 209,
-   "views": 11,
+   "views": 12,
    "likes": 3,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-28T18:00:36Z",
    "duration": "PT1M22S"
+  },
+  {
+   "video_id": "m0pgwSQxu2A",
+   "story": "019-chimney-meow",
+   "kind": "short",
+   "slot": "short_5",
+   "title": "Day 3 Of Cat-Sitting For My Neighbor: Her Cat Keeps Bringing Me Her Keys 🚪 #shorts #scarystories #cats",
+   "thumbnail_text": null,
+   "hook": "My neighbor Ruth, from 4B, asked me to watch her cat Biscuit while she visited her sister for a week. Biscuit could stay with me, she said. Just don't go into my apartment. I'll be back Sunday.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 195,
+   "views": 10,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-29T06:00:39Z",
+   "duration": "PT1M1S"
   },
   {
    "video_id": "5K-BDQ2xMVA",
@@ -2163,9 +2245,9 @@
    "publish_at": null,
    "published": "2026-11-08T11:45:15Z",
    "duration": "PT49S",
-   "estimatedMinutesWatched": 1,
-   "averageViewDuration": 36,
-   "averageViewPercentage": 73.91,
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 31,
+   "averageViewPercentage": 63.92,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -2243,7 +2325,12 @@
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-27T21:00:24Z",
-   "duration": "PT1M29S"
+   "duration": "PT1M29S",
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 72,
+   "averageViewPercentage": 81.14,
+   "subscribersGained": 0,
+   "shares": 0
   },
   {
    "video_id": "O1EktpWAYuo",
@@ -2273,28 +2360,6 @@
    "shares": 0
   },
   {
-   "video_id": "m0pgwSQxu2A",
-   "story": "019-chimney-meow",
-   "kind": "short",
-   "slot": "short_5",
-   "title": "Day 3 Of Cat-Sitting For My Neighbor: Her Cat Keeps Bringing Me Her Keys 🚪 #shorts #scarystories #cats",
-   "thumbnail_text": null,
-   "hook": "My neighbor Ruth, from 4B, asked me to watch her cat Biscuit while she visited her sister for a week. Biscuit could stay with me, she said. Just don't go into my apartment. I'll be back Sunday.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 195,
-   "views": 7,
-   "likes": 0,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-29T06:00:39Z",
-   "duration": "PT1M1S"
-  },
-  {
    "video_id": "gJ6mrWWx0Cw",
    "story": "019-chimney-meow",
    "kind": "short",
@@ -2308,7 +2373,7 @@
     "suspense"
    ],
    "words": 193,
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -2337,9 +2402,9 @@
    "publish_at": null,
    "published": "2026-11-08T16:12:42Z",
    "duration": "PT54S",
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 12,
-   "averageViewPercentage": 22.27,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 24,
+   "averageViewPercentage": 45.69,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -2392,6 +2457,28 @@
    "publish_at": null,
    "published": "2026-11-28T21:00:05Z",
    "duration": "PT1M17S"
+  },
+  {
+   "video_id": "QPljSc3QqQE",
+   "story": "020-kitchen-after-dark",
+   "kind": "short",
+   "slot": "short_2",
+   "title": "Every Kid In My First-Grade Class Drew The Same Tall Man Behind Their Family #shorts #horrorstory #scarystories",
+   "thumbnail_text": null,
+   "hook": "I teach first grade in a little school outside Portland. On Monday I asked the kids to draw their families. Twenty-two drawings. Twenty-two families. And behind every single one, the same tall grey man.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 189,
+   "views": 4,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-29T21:00:22Z",
+   "duration": "PT1M13S"
   },
   {
    "video_id": "Xo4bYvE3heI",
@@ -2587,6 +2674,34 @@
    "shares": 0
   },
   {
+   "video_id": "jvdkND1yjVQ",
+   "story": "015-second-staircase",
+   "kind": "long",
+   "slot": "long",
+   "title": "IF YOUR DOG SLEEPS IN FRONT OF YOUR BEDROOM DOOR... DON'T MAKE HIM MOVE | A Farmhouse Horror Story",
+   "thumbnail_text": "DON'T MAKE HIM MOVE",
+   "hook": "If your dog starts sleeping across your bedroom door every night, facing the hallway, don't make him move. My grandmother told me that on my first night in her farmhouse, and she said it the way other people say lock the",
+   "moods": [
+    "eerie",
+    "mystery",
+    "somber",
+    "suspense"
+   ],
+   "words": 1706,
+   "views": 2,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-23T01:00:27Z",
+   "duration": "PT11M53S",
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "shares": 0
+  },
+  {
    "video_id": "eGtEqVFWMUY",
    "story": "017-own-car-outside",
    "kind": "short",
@@ -2612,6 +2727,29 @@
    "averageViewPercentage": 54.66,
    "subscribersGained": 0,
    "shares": 0
+  },
+  {
+   "video_id": "l48_zJyclOg",
+   "story": "018-already-inside",
+   "kind": "long",
+   "slot": "long",
+   "title": "IF YOUR DOG IS ALREADY WAITING INSIDE WHEN YOU GET HOME... DON'T GO IN | A Winter Farmhouse Horror Story",
+   "thumbnail_text": "DON'T GO IN",
+   "hook": "If you come home late and your dog is already waiting for you behind the front door, wagging, happy, and you know you didn't leave him there, don't go inside. Don't kneel down. Don't hug him. Turn around and go back to y",
+   "moods": [
+    "eerie",
+    "mystery",
+    "somber",
+    "suspense"
+   ],
+   "words": 1612,
+   "views": 2,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-28T01:00:18Z",
+   "duration": "PT11M21S"
   },
   {
    "video_id": "15OAFaPM26E",
@@ -2726,55 +2864,27 @@
    "shares": 0
   },
   {
-   "video_id": "jvdkND1yjVQ",
-   "story": "015-second-staircase",
+   "video_id": "iU6FKzs04dY",
+   "story": "016-dont-let-her-in",
    "kind": "long",
    "slot": "long",
-   "title": "IF YOUR DOG SLEEPS IN FRONT OF YOUR BEDROOM DOOR... DON'T MAKE HIM MOVE | A Farmhouse Horror Story",
-   "thumbnail_text": "DON'T MAKE HIM MOVE",
-   "hook": "If your dog starts sleeping across your bedroom door every night, facing the hallway, don't make him move. My grandmother told me that on my first night in her farmhouse, and she said it the way other people say lock the",
+   "title": "IF YOUR CAT MEOWS AT YOUR FRONT DOOR AT 3 AM... DON'T LET HER IN | A Winter Night Horror Story",
+   "thumbnail_text": "DON'T LET HER IN",
+   "hook": "If you wake up at three in the morning and hear your cat meowing outside your front door, begging to be let in, don't open it. Not until you've checked where your cat really is. I learned that two winters too late. Becau",
    "moods": [
     "eerie",
     "mystery",
     "somber",
     "suspense"
    ],
-   "words": 1706,
+   "words": 1613,
    "views": 1,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
-   "published": "2026-11-23T01:00:27Z",
-   "duration": "PT11M53S",
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 0,
-   "averageViewPercentage": 0,
-   "subscribersGained": 0,
-   "shares": 0
-  },
-  {
-   "video_id": "l48_zJyclOg",
-   "story": "018-already-inside",
-   "kind": "long",
-   "slot": "long",
-   "title": "IF YOUR DOG IS ALREADY WAITING INSIDE WHEN YOU GET HOME... DON'T GO IN | A Winter Farmhouse Horror Story",
-   "thumbnail_text": "DON'T GO IN",
-   "hook": "If you come home late and your dog is already waiting for you behind the front door, wagging, happy, and you know you didn't leave him there, don't go inside. Don't kneel down. Don't hug him. Turn around and go back to y",
-   "moods": [
-    "eerie",
-    "mystery",
-    "somber",
-    "suspense"
-   ],
-   "words": 1612,
-   "views": 1,
-   "likes": 0,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-28T01:00:18Z",
-   "duration": "PT11M21S"
+   "published": "2026-11-24T01:00:33Z",
+   "duration": "PT11M"
   },
   {
    "video_id": "n6tFlfHOfEE",
@@ -2797,6 +2907,75 @@
    "publish_at": null,
    "published": "2026-11-28T06:00:23Z",
    "duration": "PT1M23S"
+  },
+  {
+   "video_id": "djF4Bup0DNs",
+   "story": "019-chimney-meow",
+   "kind": "long",
+   "slot": "long",
+   "title": "MY CAT WOULDN'T STOP MEOWING UP OUR CHIMNEY. SOMETHING UP THERE MEOWED BACK | A Christmas Horror Story",
+   "thumbnail_text": "DON'T LIGHT IT",
+   "hook": "By the time we found out who was living in our chimney, she had been up there for ninety-three years. And the only one in our house who knew was the cat. If your cat starts sitting at your fireplace every night, meowing ",
+   "moods": [
+    "eerie",
+    "mystery",
+    "somber",
+    "suspense"
+   ],
+   "words": 1644,
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-29T01:00:01Z",
+   "duration": "PT9M48S"
+  },
+  {
+   "video_id": "Qoq-p8L-ec8",
+   "story": "020-kitchen-after-dark",
+   "kind": "long",
+   "slot": "long",
+   "title": "WHY MY DOG STOPPED GOING INTO THE KITCHEN AFTER DARK | A Winter Horror Story",
+   "thumbnail_text": "DON'T TOUCH THE SWITCH",
+   "hook": "My dog has never been afraid of anything. So when he stopped at the kitchen doorway one night and would not go in, I should have listened. If your dog stops at the kitchen doorway after dark and won't go in, won't put a ",
+   "moods": [
+    "eerie",
+    "mystery",
+    "somber",
+    "suspense"
+   ],
+   "words": 1664,
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-30T01:00:27Z",
+   "duration": "PT11M"
+  },
+  {
+   "video_id": "H-4JAQWWxkw",
+   "story": "020-kitchen-after-dark",
+   "kind": "short",
+   "slot": "short_4",
+   "title": "Has Anyone Else Taken A Night Ferry That Stopped At An Island Not On Any Map? 🌊 #shorts #storytime #creepy",
+   "thumbnail_text": null,
+   "hook": "Last October I took the late ferry from Oban out to the islands. Twenty passengers, maybe. Halfway across, the fog came down, the engines slowed, and we stopped at a little stone pier that isn't on any map.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "somber",
+    "suspense"
+   ],
+   "words": 189,
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-30T03:00:17Z",
+   "duration": "PT1M16S"
   },
   {
    "video_id": "uQ199J2dWoY",
@@ -2845,29 +3024,6 @@
    "duration": "PT27M42S"
   },
   {
-   "video_id": "iU6FKzs04dY",
-   "story": "016-dont-let-her-in",
-   "kind": "long",
-   "slot": "long",
-   "title": "IF YOUR CAT MEOWS AT YOUR FRONT DOOR AT 3 AM... DON'T LET HER IN | A Winter Night Horror Story",
-   "thumbnail_text": "DON'T LET HER IN",
-   "hook": "If you wake up at three in the morning and hear your cat meowing outside your front door, begging to be let in, don't open it. Not until you've checked where your cat really is. I learned that two winters too late. Becau",
-   "moods": [
-    "eerie",
-    "mystery",
-    "somber",
-    "suspense"
-   ],
-   "words": 1613,
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-24T01:00:33Z",
-   "duration": "PT11M"
-  },
-  {
    "video_id": "B41pyifUaQ0",
    "story": "017-own-car-outside",
    "kind": "long",
@@ -2891,27 +3047,26 @@
    "duration": "PT11M5S"
   },
   {
-   "video_id": "djF4Bup0DNs",
-   "story": "019-chimney-meow",
-   "kind": "long",
-   "slot": "long",
-   "title": "MY CAT WOULDN'T STOP MEOWING UP OUR CHIMNEY. SOMETHING UP THERE MEOWED BACK | A Christmas Horror Story",
-   "thumbnail_text": "DON'T LIGHT IT",
-   "hook": "By the time we found out who was living in our chimney, she had been up there for ninety-three years. And the only one in our house who knew was the cat. If your cat starts sitting at your fireplace every night, meowing ",
+   "video_id": "GydvGqlo0t8",
+   "story": "020-kitchen-after-dark",
+   "kind": "short",
+   "slot": "short_5",
+   "title": "I Plowed A Mountain Pass For Twelve Winters. One Car Always Flashed Its Lights Three Times #shorts #horror #creepy",
+   "thumbnail_text": null,
+   "hook": "I drove a snowplow over Hollis Pass for twelve winters, always the night shift. And in every bad storm, somewhere near the top, a little blue car came down the other way and flashed its headlights at me. Three times.",
    "moods": [
     "eerie",
     "mystery",
-    "somber",
-    "suspense"
+    "somber"
    ],
-   "words": 1644,
+   "words": 193,
    "views": 0,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
-   "published": "2026-11-29T01:00:01Z",
-   "duration": "PT9M48S"
+   "published": "2026-11-30T06:00:15Z",
+   "duration": "PT1M4S"
   }
  ]
 }
