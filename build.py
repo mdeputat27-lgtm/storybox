@@ -318,7 +318,7 @@ def _animate_hook(img, sc, anim):
     """Real AI video for the first seconds of a Short (Higgsfield); False when disabled or failing."""
     try:
         import hooks
-        return hooks.animate(img, hooks.hook_prompt(sc), anim, seconds=5)
+        return hooks.animate(img, hooks.hook_prompt(sc), anim, seconds=int(CONFIG.get("hook_seconds", 5)))
     except Exception as e:  # noqa: BLE001 - an animation failure must never cost the video
         log(f"animated hook failed, using code motion: {e}")
         return False
