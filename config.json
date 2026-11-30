@@ -6,5 +6,12 @@
   ],
   "thumbnail_model": "@cf/black-forest-labs/flux-2-dev",
   "tiktok_handle": "st0ry_b0x",
-  "motion": "shorts"
+  "motion": "shorts",
+  "animated_hooks": false,
+  "hook_model": "minimax/h3/image-to-video",
+  "hook_test_models": [
+    "minimax/h3/image-to-video",
+    "kling-video/v3.0-turbo/image-to-video",
+    "lightricks/ltx-2.5/image-to-video/fast"
+  ]
 }

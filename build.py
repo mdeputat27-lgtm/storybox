@@ -314,6 +314,34 @@ MOTION = json.loads((Path(__file__).parent / "config.json").read_text()).get("mo
 HIT_SFX = {"impact": "impact", "scream": "impact", "glass": "impact", "thunder": "thunder"}
 
 
+def _animate_hook(img, sc, anim):
+    """Real AI video for the first seconds of a Short (Higgsfield); False when disabled or failing."""
+    try:
+        import hooks
+        return hooks.animate(img, hooks.hook_prompt(sc), anim, seconds=5)
+    except Exception as e:  # noqa: BLE001 - an animation failure must never cost the video
+        log(f"animated hook failed, using code motion: {e}")
+        return False
+
+
+def _with_animated_hook(img, anim, audio, dur, cfg, idx, out, sc, hits, motion):
+    """Scene = AI clip for its first seconds, then code motion continues from the clip's last frame."""
+    w, h = cfg["w"], cfg["h"]
+    a_len = min(duration(anim), dur)
+    last = out.with_name(f"anim_{idx:02d}_last.jpg")
+    run(["ffmpeg", "-y", "-loglevel", "error", "-sseof", "-0.1", "-i", str(anim), "-frames:v", "1",
+         "-vf", f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h}", "-q:v", "2", str(last)])
+    base = out.with_name(out.stem + "_base.mp4")
+    motion.render(last, audio, dur, cfg, idx, base, sc, [(t, k) for t, k in hits if t > a_len], fps=FPS, fade_in=False)
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(base), "-i", str(anim), "-filter_complex",
+         f"[1:v]scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},fps={FPS},setpts=PTS-STARTPTS,"
+         f"eq=contrast=1.06:saturation=0.85,vignette=PI/4.5,trim=0:{a_len:.3f}[a];"
+         f"[0:v][a]overlay=eof_action=pass:enable='lt(t,{a_len:.3f})',format=yuv420p[v]",
+         "-map", "[v]", "-map", "0:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "copy",
+         "-t", f"{dur:.3f}", str(out)])
+    base.unlink(missing_ok=True)
+
+
 def scene_clip(img, audio, dur, cfg, idx, out, sc=None, words=()):
     if out.exists():
         return
@@ -322,7 +350,14 @@ def scene_clip(img, audio, dur, cfg, idx, out, sc=None, words=()):
             import motion
             hits = [(_anchor_time(x.get("at", 0), words, dur), HIT_SFX[x["name"]])
                     for x in (sc or {}).get("sfx", []) if x.get("name") in HIT_SFX]
-            motion.render(img, audio, dur, cfg, idx, out, sc, hits, fps=FPS)
+            short = cfg["h"] > cfg["w"]
+            # the very first frame of a Short must be fully visible (no fade from black)
+            fade_in = not (short and idx == 0)
+            anim = out.with_name(f"anim_{idx:02d}.mp4")
+            if short and idx == 0 and _animate_hook(img, sc or {}, anim):
+                _with_animated_hook(img, anim, audio, dur, cfg, idx, out, sc, hits, motion)
+            else:
+                motion.render(img, audio, dur, cfg, idx, out, sc, hits, fps=FPS, fade_in=fade_in)
             return
         except Exception as e:  # noqa: BLE001 - never lose a video because of the effects
             log(f"motion failed for {out.name}, falling back to Ken Burns: {e}")

@@ -1,0 +1,29 @@
+name: Animated hook test
+
+# Generates one 5 s test clip per model in config.json "hook_test_models" from assets/test/hook_test.jpg
+# and publishes them as the "hook-test" release, so the owner can compare models side by side.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate test clips
+        env:
+          HF_API_KEY_ID: ${{ secrets.HF_API_KEY_ID }}
+          HF_API_KEY_SECRET: ${{ secrets.HF_API_KEY_SECRET }}
+        run: |
+          [ -n "$HF_API_KEY_ID" ] && [ -n "$HF_API_KEY_SECRET" ] || { echo "::error::HF_API_KEY_ID / HF_API_KEY_SECRET secrets are missing"; exit 1; }
+          python3 hooks.py test assets/test/hook_test.jpg hook_test | tee hook_test.log
+          ls -la hook_test
+      - name: Publish clips
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete hook-test -y --cleanup-tag 2>/dev/null || true
+          gh release create hook-test hook_test/*.mp4 --title "Animated hook test" --notes-file hook_test.log

@@ -84,6 +84,7 @@ jobs:
           path: |
             stories/*/out/work_*/img_*.jpg
             stories/*/out/work_*/thumb_bg.jpg
+            stories/*/out/work_*/anim_*.mp4
             sleep/*/out/work_*/img_*.jpg
             sleep/*/out/work_*/thumb_bg.jpg
           key: work-${{ hashFiles('stories/**/story.json', 'sleep/**/story.json') }}
@@ -98,6 +99,8 @@ jobs:
       - name: Build videos
         env:
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          HF_API_KEY_ID: ${{ secrets.HF_API_KEY_ID }}
+          HF_API_KEY_SECRET: ${{ secrets.HF_API_KEY_SECRET }}
         run: |
           set -o pipefail
           for s in ${{ steps.find.outputs.stories }}; do

@@ -156,7 +156,7 @@ def _ease(t):
     return t * t * (3 - 2 * t)
 
 
-def render(img_path, audio, dur, cfg, idx, out, sc=None, hits_s=(), fps=30, extra_vf=""):
+def render(img_path, audio, dur, cfg, idx, out, sc=None, hits_s=(), fps=30, extra_vf="", fade_in=True):
     """Write a scene clip with depth parallax + atmosphere. hits_s: [(seconds, 'impact'|'thunder')]."""
     sc = sc or {}
     w, h = cfg["w"], cfg["h"]
@@ -179,7 +179,7 @@ def render(img_path, audio, dur, cfg, idx, out, sc=None, hits_s=(), fps=30, extr
            "-r", str(fps), "-i", "-", "-i", str(audio),
            "-filter_complex",
            f"[0:v]eq=contrast=1.06:saturation=0.85,vignette=PI/4.5,{extra_vf}"
-           f"fade=t=in:st=0:d=0.5,fade=t=out:st={max(dur - 0.5, 0):.3f}:d=0.5,format=yuv420p[v];"
+           f"{'fade=t=in:st=0:d=0.5,' if fade_in else ''}fade=t=out:st={max(dur - 0.5, 0):.3f}:d=0.5,format=yuv420p[v];"
            f"[1:a]apad,atrim=0:{dur:.3f},aresample=48000[a]",
            "-map", "[v]", "-map", "[a]", "-t", f"{dur:.3f}", "-r", str(fps),
            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-b:a", "192k", "-ac", "2",
