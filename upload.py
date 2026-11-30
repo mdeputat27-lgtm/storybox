@@ -147,8 +147,7 @@ def main():
         meta = dict(spec_for(story, fmt))
         for k in ("title", "description"):   # sleep stories: "{length}" -> real video length, e.g. "2 Hours"
             meta[k] = meta[k].replace("{length}", length or "Long")
-        if TIKTOK and ch["tiktok"]:
-            meta["description"] += f"\n\n🎬 Also on TikTok: @{TIKTOK} → https://www.tiktok.com/@{TIKTOK}"
+        # no TikTok link in YouTube descriptions (promoting another platform in every upload is a needless risk)
         chapters = out / f"chapters_{fmt}.txt"
         if chapters.exists() and chapters.read_text().strip():
             meta["description"] += "\n\nChapters:\n" + chapters.read_text().strip()
