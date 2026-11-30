@@ -1,0 +1,70 @@
+{
+  "title": "Trial Short v2",
+  "long": false,
+  "shorts": [
+    {
+      "title": "My Neighbor Waves At My Window Every Night At 2 AM. His House BURNED DOWN \ud83d\udc40 #shorts #creepy #storytime",
+      "description": "Some neighbors never really leave. Would you have turned around? \ud83d\udc47",
+      "tags": [
+        "shorts",
+        "horror",
+        "scary stories",
+        "creepy",
+        "storytime"
+      ],
+      "style": "cinematic horror film still, cold blue winter night, sodium-orange porch light accents, 35mm film grain, vertical composition, highly detailed, no text",
+      "voice": "en-US-BrianNeural",
+      "hook_text": "HE WAVES AT 2 AM",
+      "tiktok_cover_text": "HE WAVES BACK",
+      "scenes": [
+        {
+          "text": "Every night at two A.M., the porch light across the street turns on. Old Mr. Hale steps outside, and waves at my bedroom window.",
+          "image": "old man in a dark coat standing on a small wooden porch under a single yellow porch light, waving, across a snowy suburban street at night, seen from a second floor window",
+          "hook_motion": "the old man slowly raises his hand and waves toward the camera, the porch light flickers once, snow keeps falling",
+          "mood": "eerie",
+          "ambience": "wind"
+        },
+        {
+          "text": "For a week I pretended I was asleep. Tonight, I finally waved back. He smiled, and pointed at something behind me.",
+          "image": "young man standing at a dark bedroom window at night, hand raised in a small wave, cold blue moonlight on his face, snowy street outside",
+          "mood": "suspense",
+          "sfx": [
+            {
+              "name": "whisper",
+              "at": "pointed",
+              "vol": 0.5,
+              "len": 3
+            }
+          ]
+        },
+        {
+          "text": "I didn't turn around. I just watched the snow fall on his empty driveway, and counted my breaths until the light went out.",
+          "image": "empty snowy driveway under a streetlight at night, heavy snow falling, no people",
+          "stock": "snow falling night street",
+          "mood": "suspense",
+          "ambience": "wind",
+          "sfx": [
+            {
+              "name": "heartbeat",
+              "at": "counted my breaths",
+              "vol": 0.6,
+              "len": 5
+            }
+          ]
+        },
+        {
+          "text": "At breakfast, Mom reminded me. Mr. Hale's house burned down in twenty nineteen. And every night since, someone in our house has been waving back, at two A.M.",
+          "image": "burned ruins of a small house covered in snow in grey morning light, a single charred porch light still hanging",
+          "mood": "somber",
+          "sfx": [
+            {
+              "name": "impact",
+              "at": "burned down",
+              "vol": 0.7
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,8 +1,12 @@
-name: Stock video demo
+name: Demo Short
 
 # Builds demo/stock-demo (a Short made from free Pixabay footage) and publishes it as the "stock-demo" release.
 on:
   workflow_dispatch:
+    inputs:
+      story:
+        description: "demo folder, e.g. demo/trial-short"
+        default: "demo/stock-demo"
 
 permissions:
   contents: write
@@ -22,13 +26,16 @@ jobs:
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          HF_API_KEY_ID: ${{ secrets.HF_API_KEY_ID }}
+          HF_API_KEY_SECRET: ${{ secrets.HF_API_KEY_SECRET }}
         run: |
           [ -n "$PIXABAY_API_KEY" ] || { echo "::error::PIXABAY_API_KEY secret is missing"; exit 1; }
-          python build.py demo/stock-demo --only short_1
-          ls -la demo/stock-demo/out demo/stock-demo/out/work_short_1
+          python build.py "${{ inputs.story }}" --only short_1
+          ls -la "${{ inputs.story }}"/out "${{ inputs.story }}"/out/work_short_1
       - name: Publish
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release delete stock-demo -y --cleanup-tag 2>/dev/null || true
-          gh release create stock-demo demo/stock-demo/out/short_1.mp4 --title "Stock video demo" --notes "Short built from free Pixabay stock footage"
+          tag="demo-$(basename "${{ inputs.story }}")"
+          gh release delete "$tag" -y --cleanup-tag 2>/dev/null || true
+          gh release create "$tag" "${{ inputs.story }}"/out/short_1.mp4 --title "Demo: ${{ inputs.story }}" --notes "Demo Short (not uploaded to YouTube)"
