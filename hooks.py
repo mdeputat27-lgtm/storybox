@@ -20,6 +20,8 @@ CONFIG = json.loads((Path(__file__).parent / "config.json").read_text())
 
 def creds():
     k, s = os.environ.get("HF_API_KEY_ID", "").strip(), os.environ.get("HF_API_KEY_SECRET", "").strip()
+    if k and not s and ":" in k:      # the whole "id:secret" pasted into one secret
+        k, s = k.split(":", 1)
     return f"{k}:{s}" if k and s else None
 
 

@@ -18,7 +18,7 @@ jobs:
           HF_API_KEY_ID: ${{ secrets.HF_API_KEY_ID }}
           HF_API_KEY_SECRET: ${{ secrets.HF_API_KEY_SECRET }}
         run: |
-          [ -n "$HF_API_KEY_ID" ] && [ -n "$HF_API_KEY_SECRET" ] || { echo "::error::HF_API_KEY_ID / HF_API_KEY_SECRET secrets are missing"; exit 1; }
+          python3 -c "import hooks,sys; sys.exit(0 if hooks.creds() else 1)" || { echo "::error::Higgsfield key incomplete: need HF_API_KEY_ID + HF_API_KEY_SECRET (or id:secret in HF_API_KEY_ID)"; exit 1; }
           python3 hooks.py test assets/test/hook_test.jpg hook_test | tee hook_test.log
           ls -la hook_test
       - name: Publish clips
