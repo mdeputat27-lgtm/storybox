@@ -32,7 +32,7 @@ TIKTOK = json.loads((Path(__file__).parent / "config.json").read_text()).get("ti
 
 KYIV = ZoneInfo("Europe/Kyiv")
 LONG_HOUR = 3                      # 03:00 Kyiv = 20:00 New York
-SHORT_HOURS = [20, 23, 2, 5, 8]    # spread the Shorts across the US day
+SHORT_HOURS = [20, 1, 4]           # 3 Shorts/day: 13:00, 18:00, 21:00 New York
 
 
 def upcoming_slots(hours, count, lead_minutes=30):

@@ -210,7 +210,10 @@ def ass_time(t):
     return f"{int(h)}:{int(m):02d}:{s:05.2f}"
 
 
-def build_ass(fmt, cfg, timeline, title, path):
+HOOK_DUR = 1.7   # Shorts: big hook text for the first seconds (also gives a meaningful auto cover frame)
+
+
+def build_ass(fmt, cfg, timeline, title, path, hook=None):
     w, h = cfg["w"], cfg["h"]
     if fmt == "long":
         cap = "Style: Cap,Inter ExtraBold,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,2,2,160,160,70,1"
@@ -233,6 +236,12 @@ def build_ass(fmt, cfg, timeline, title, path):
             text += "\\N{\\fs44\\c&H00C8FF&\\fsp6}" + kicker.strip().upper()
         lines.append(f"Dialogue: 1,{ass_time(0.3)},{ass_time(6.0)},Title,,0,0,0,,"
                      f"{{\\fad(800,800)\\an5\\pos({w // 2},{h // 2})}}{text}")
+    if fmt == "short" and hook:
+        words_ = hook.upper().split()
+        mid = (len(words_) + 1) // 2
+        text = " ".join(words_[:mid]) + ("\\N{\\c&H0000D7FF&}" + " ".join(words_[mid:]) if words_[mid:] else "")
+        lines.append(f"Dialogue: 3,{ass_time(0)},{ass_time(HOOK_DUR)},Cap,,0,0,0,,"
+                     f"{{\\an5\\pos({w // 2},{int(h * 0.40)})\\fs118\\bord9\\fad(0,180)}}{text}")
     n = cfg["words_per_caption"]
     for offset, words, scene_end, cy in timeline:
         # chunk by size, but never carry a sentence end into the middle of a caption
@@ -247,6 +256,8 @@ def build_ass(fmt, cfg, timeline, title, path):
             chunks.append(cur)
         for i, ch in enumerate(chunks):
             start = offset + ch[0][0]
+            if fmt == "short" and hook and start < HOOK_DUR - 0.1:
+                continue
             end = offset + (chunks[i + 1][0][0] if i + 1 < len(chunks) else min(ch[-1][1] + 0.4, scene_end))
             text = " ".join(x[2] for x in ch)
             if fmt == "short":
@@ -561,11 +572,12 @@ def build(story_dir, name):
          "-c", "copy", str(joined)])
 
     ass = work / "captions.ass"
-    build_ass(fmt, cfg, timeline, story.get("title") if fmt == "long" else None, ass)
+    build_ass(fmt, cfg, timeline, story.get("title") if fmt == "long" else None, ass,
+              hook=spec.get("hook_text") or spec.get("tiktok_cover_text") if fmt == "short" else None)
 
     total = duration(joined)
     # Shorts: a ~2 s silent end card AFTER the twist, so the twist stays the last thing heard
-    card = 2.2 if fmt == "short" else 0.0
+    card = 0.0   # end card removed 2026-11-30: identical outro on every Short looked templated; Shorts now loop
     if card:
         w, h = cfg["w"], cfg["h"]
         with open(ass, "a", encoding="utf-8") as f:
@@ -592,7 +604,8 @@ def build(story_dir, name):
            f"[0:v]tpad=stop_mode=clone:stop_duration={card:.2f},"
            f"drawbox=enable='gte(t,{total:.2f})':color=black@0.45:t=fill,"
            f"ass=captions.ass:fontsdir={FONT_DIR.resolve()},"
-           f"fade=t=out:st={max(total + card - (0.4 if card else 1.5), 0):.2f}:d={0.4 if card else 1.5}[vv]",
+           f"fade=t=out:st={max(total + card - (0.4 if card or fmt == 'short' else 1.5), 0):.2f}"
+           f":d={0.4 if card or fmt == 'short' else 1.5}[vv]",
            "-map", "[vv]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "19",
            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
            "-movflags", "+faststart", str(out.resolve())]

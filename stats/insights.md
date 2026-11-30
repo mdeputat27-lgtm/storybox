@@ -315,3 +315,9 @@ Applied today:
    strobes, sad/kind). 5 worlds: home, school, nursery, sea/travel, mountain road. Pets: 2.
 3. Kept fresh descriptions and rotated emoji (😰, none, 👀, 🌊, none).
 - 2026-11-29: owner approved long videos only Mon/Wed/Fri (see STYLE.md "Long video schedule"). Other days = 5 Shorts only.
+
+## 2026-11-30 — swipe data (owner screenshots)
+- New Short "If Your Cat Keeps Knocking...": 54.2% chose to view / 45.8% swiped away, 24 views vs channel typical ~80. No restrictions or claims.
+- Shorts covers were random single caption words (DRIVERS, FOG., ME...). Traffic: suggested 56%, channel pages 19%, search 6%.
+- Owner approved everything: Shorts format v2 (3/day, 35-45 s, hook_text card, loop ending, no end card), TikTok link removed
+  from YouTube descriptions, Higgsfield animated hooks once the API key is added. Goal: chose-to-view 70%+.

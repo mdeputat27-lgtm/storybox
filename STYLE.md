@@ -10,10 +10,10 @@ Channel: English horror / mystery / folk-legend stories. Titles: "THE <NOUN PHRA
 - `thumbnail_text`: 2-4 words, a question or a threat ("WHAT WILL YOU PAY?", "DON'T LOOK BACK").
 
 ## Shorts
-- 5 Shorts per day, stored as the `shorts` list in story.json (YouTube API quota allows 6 uploads/day: 1 long + 5 Shorts).
-- Each Short is its own self-contained micro story of 180-210 words (65-75 s) with a twist in the last line.
+- 3 Shorts per day (from 2026-12-01), stored as the `shorts` list in story.json. See "Shorts format v2" below.
+- Each Short is its own self-contained micro story of 95-120 words (35-45 s) with a twist in the last line.
   They must run OVER 60 seconds so the same file also qualifies for TikTok Creator Rewards.
-  Use exactly 5 scenes per Short (about 40 words each) - images cost money, fewer longer scenes are fine.
+  Use 4 scenes per Short (about 25-30 words each).
   All 5 must differ from each other and from the long story: different setting, era, threat and kind of twist.
 - One word per caption, placed automatically away from faces.
 
@@ -29,7 +29,7 @@ Channel: English horror / mystery / folk-legend stories. Titles: "THE <NOUN PHRA
 
 ## Publishing (overrides older instructions)
 - Uploads are now SCHEDULED automatically, not left private: long video at the next 03:00 Kyiv,
-  Shorts at the next of 20:00, 23:00, 02:00, 05:00, 08:00 Kyiv. Each Short's description links to the long video.
+  Shorts at the next of 20:00, 01:00, 04:00 Kyiv. Each Short's description links to the long video.
 - In the daily summary tell the user the videos are already scheduled (they can still review or cancel
   in YouTube Studio -> Content) instead of asking them to schedule manually.
 - If a build fails, read `ci/last_run.txt` on origin/main for the error and quote it.
@@ -46,7 +46,7 @@ Channel: English horror / mystery / folk-legend stories. Titles: "THE <NOUN PHRA
 ## Cost control (overrides older instructions, including the daily task prompt)
 - Scene images use FLUX.2 klein (cheap); only the thumbnail uses FLUX.2 dev.
 - Shorts mix: see "Variety" below (it overrides the older 2026-11-22 mix).
-- Long video: 16-20 scenes (about 90-110 words each). Shorts: 5 scenes each. About 45 images per day in total.
+- Long video: 16-20 scenes (about 90-110 words each). Shorts: 4 scenes each.
 - Generated images are cached in CI, so re-running a build does not pay for images again.
 
 ## Learning loop (do this BEFORE writing every new story - overrides older instructions)
@@ -146,3 +146,19 @@ Why: views fell after a week of near-identical Shorts, and YouTube can refuse or
   Validation on these days: build.targets(story) == ["short_1", ..., "short_5"]. Shorts descriptions then link to the newest long video automatically.
 - A long video's closing tease promises the NEXT long video (2-3 days later), not "tomorrow night".
 - The Saturday compilation is gone (dropped 2026-11-27).
+
+## Shorts format v2 (from 2026-12-01 - overrides every older Shorts rule, including the Variety section's counts)
+Data: only 54% of people shown a new Short chose to view it (45.8% swiped away), so YouTube stopped pushing them.
+Everything below is about the FIRST SECOND and about finishing/looping.
+- EXACTLY 3 Shorts per day, each a different title format, setting, twist and narrator voice (max 1 "If ... DON'T", max 1 pet story).
+- 95-120 words, 4 scenes, 35-45 seconds.
+- "hook_text" (required): 3-5 words shown huge for the first 1.7 s and used as the cover frame. The most shocking concrete fact of the
+  story, not the title: "SHE'S BEEN DEAD 3 YEARS", "THE CAR FLASHED BACK", "25 DOORS. NOT 24.". No question marks, no "you won't believe".
+- Line 1 = the scariest moment in one short sentence (start in the middle of the action, never with background).
+- Scene 1 image = the most striking image of the story (a face, a figure, the impossible object), close and readable on a phone.
+- Last line = the twist, written so it flows straight back into line 1 when the Short loops
+  (e.g. ends "...and that's when I heard it knock." while line 1 is "Three knocks. From inside the closet.").
+- No subscribe end card (removed from the build). Keep the comment question in the description only.
+- Validation: build.targets(story) == ["long", "short_1", "short_2", "short_3"] on long days, ["short_1", "short_2", "short_3"] otherwise;
+  every Short has hook_text and voice; 95-120 words.
+- TikTok: Shorts are now under 60 s (TikTok's creator fund needs 60 s+); the owner accepted this trade-off for YouTube reach.
