@@ -24,5 +24,14 @@ for i, name in enumerate(n for n in targets(story) if n != "long"):
               f"🎬 Video: https://github.com/{repo}/releases/download/{tag}/{name}.mp4",
               *([f"🖼 Cover text: **{sp['tiktok_cover_text']}**"] if sp.get("tiktok_cover_text") else []),
               "", "Caption:", "```", cap, "```", ""]
+parts_json = sd / "out" / "tiktok_parts.json"
+if parts_json.exists():
+    parts = json.loads(parts_json.read_text())
+    lines += ["---", "", f"# Full story in {len(parts)} parts (over 1 minute each, eligible for TikTok Creator Rewards)",
+              "Post them in order, ~1-2 hours apart, the next evening; pin Part 1 on the profile.", ""]
+    for p in parts:
+        lines += [f"## Part {p['part']}/{p['of']} ({p['seconds'] // 60}:{p['seconds'] % 60:02d})",
+                  f"🎬 Video: https://github.com/{repo}/releases/download/{tag}/{p['file']}",
+                  f"🖼 Cover text: **{p['cover']}**", "", "Caption:", "```", p["caption"], "```", ""]
 (sd / "out" / "TIKTOK.md").write_text("\n".join(lines))
 print("\n".join(lines))

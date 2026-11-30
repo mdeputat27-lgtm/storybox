@@ -177,3 +177,8 @@ Everything below is about the FIRST SECOND and about finishing/looping.
   "dark corridor flashlight", "storm lightning sky". Always include a darkness word (night/dark/storm/fog).
 - Shorts: at most 1 stock scene out of 4, never scene 1 (scene 1 is the animated hook).
 - Long videos: 4-6 stock scenes out of 16-20 (establishing shots, transitions, chapter openings). Never two stock scenes in a row.
+
+## TikTok parts (from 2026-12-01)
+- On long-video days the build also cuts the long video into vertical "PART 1/N" clips (1.5-3 min, split at scene ends) for TikTok,
+  published in the same story-NNN release with captions in TIKTOK.md. Shorts are under 60 s now; the parts are the TikTok videos
+  that qualify for Creator Rewards (over 1 minute). End every long-video chapter on a small cliffhanger so each part ends strong.

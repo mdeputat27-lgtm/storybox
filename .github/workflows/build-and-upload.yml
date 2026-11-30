@@ -155,9 +155,10 @@ jobs:
             case "$s" in sleep/*) continue;; esac   # Moonlit Tales has no TikTok release (and its numbers would clash)
             tag="story-$(basename "$s" | cut -d- -f1)"
             ls "$s"/out/short*.mp4 >/dev/null 2>&1 || continue
+            [ -f "$s/out/long.mp4" ] && { python tiktok_parts.py "$s" || echo "TikTok parts failed (non-fatal)"; }
             python make_release_notes.py "$s" "${{ github.repository }}" "$tag" > /dev/null
             gh release delete "$tag" -y --cleanup-tag 2>/dev/null || true
-            gh release create "$tag" "$s"/out/short*.mp4 --title "TikTok: $(basename "$s")" --notes-file "$s/out/TIKTOK.md"
+            gh release create "$tag" "$s"/out/short*.mp4 $(ls "$s"/out/tiktok_part_*.mp4 2>/dev/null) --title "TikTok: $(basename "$s")" --notes-file "$s/out/TIKTOK.md"
             cp "$s/out/TIKTOK.md" "$s/TIKTOK.md"
             git add -f "$s/TIKTOK.md"
           done
