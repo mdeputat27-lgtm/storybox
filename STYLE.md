@@ -164,7 +164,7 @@ Everything below is about the FIRST SECOND and about finishing/looping.
 - TikTok: Shorts are now under 60 s (TikTok's creator fund needs 60 s+); the owner accepted this trade-off for YouTube reach.
 
 ## Animated hooks (Higgsfield, from 2026-12)
-- Every Short's scene 1 gets "hook_motion": ONE clear, physically simple movement that starts immediately and fits the image
+- Every Short's scene 1 AND the long video's scene 1 get "hook_motion": ONE clear, physically simple movement that starts immediately and fits the image
   ("the old woman slowly raises her eyes to the camera", "the closet door creaks open two inches", "headlights flash three times").
   No camera tricks, no new characters, no text. When config.json "animated_hooks" is true, build.py turns scene 1 into ~5 s of
   real AI video (hooks.py, model config "hook_model"), then the free code motion continues from its last frame.

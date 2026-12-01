@@ -373,7 +373,7 @@ def scene_clip(img, audio, dur, cfg, idx, out, sc=None, words=()):
             # the very first frame of a Short must be fully visible (no fade from black)
             fade_in = not (short and idx == 0)
             anim = out.with_name(f"anim_{idx:02d}.mp4")
-            if short and idx == 0 and _animate_hook(img, sc or {}, anim):
+            if idx == 0 and (short or CONFIG.get("animated_hook_long")) and _animate_hook(img, sc or {}, anim):
                 _with_animated_hook(img, anim, audio, dur, cfg, idx, out, sc, hits, motion)
             else:
                 motion.render(img, audio, dur, cfg, idx, out, sc, hits, fps=FPS, fade_in=fade_in)

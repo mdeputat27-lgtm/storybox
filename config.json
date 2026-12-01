@@ -18,5 +18,6 @@
   "avatar": {
     "short": false,
     "long": false
-  }
+  },
+  "animated_hook_long": true
 }
