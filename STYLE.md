@@ -182,3 +182,10 @@ Everything below is about the FIRST SECOND and about finishing/looping.
 - On long-video days the build also cuts the long video into vertical "PART 1/N" clips (1.5-3 min, split at scene ends) for TikTok,
   published in the same story-NNN release with captions in TIKTOK.md. Shorts are under 60 s now; the parts are the TikTok videos
   that qualify for Creator Rewards (over 1 minute). End every long-video chapter on a small cliffhanger so each part ends strong.
+
+## Narrator avatar (owner's 3D character, white shirt)
+- avatar.py composites the owner's avatar at the bottom of the frame (Shorts bottom-left, long videos bottom-right):
+  mouth follows the narration, pose per sentence (question -> raised finger, scary words -> shock, "you" -> pointing,
+  secret/quiet -> leaning in, else calm). Enabled by config.json "avatar": {"short": true, "long": true}.
+- With the avatar on, the narration is the owner telling the story: write in first person as a storyteller when it fits
+  ("Let me tell you what happened to my neighbor..."), but keep line 1 the scariest moment.

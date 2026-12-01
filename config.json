@@ -14,5 +14,9 @@
     "kling-video/v3.0-turbo/image-to-video",
     "lightricks/ltx-2.5/image-to-video/fast"
   ],
-  "hook_seconds": 6
+  "hook_seconds": 6,
+  "avatar": {
+    "short": false,
+    "long": false
+  }
 }

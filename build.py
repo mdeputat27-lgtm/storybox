@@ -616,7 +616,10 @@ def build(story_dir, name):
             stock_scene_clip(stock_clip, mp3, dur, cfg, clip)
         else:
             scene_clip(img, mp3, dur, cfg, i, clip, sc, words)
-        timeline.append((t, words, t + dur, caption_y(img, cfg, fmt)))
+        cy = caption_y(img, cfg, fmt)
+        if CONFIG.get("avatar", {}).get(fmt) and fmt == "short":
+            cy = min(cy, int(cfg["h"] * 0.58))   # keep captions above the avatar
+        timeline.append((t, words, t + dur, cy))
         scenes_t.append((t, t + dur, words))
         clips.append(clip)
         t += dur
@@ -636,6 +639,18 @@ def build(story_dir, name):
     joined = work / "joined.mp4"
     run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst),
          "-c", "copy", str(joined)])
+
+    # the channel owner's talking avatar at the bottom of the frame (assets/avatar, avatar.py)
+    if CONFIG.get("avatar", {}).get(fmt):
+        try:
+            import avatar
+            if avatar.Avatar.available():
+                gwords = [[t0 + a, t0 + b, x] for t0, ws, _, _ in timeline for a, b, x in ws]
+                with_av = work / "joined_avatar.mp4"
+                avatar.overlay(joined, with_av, gwords, cfg, fps=FPS, corner="left" if fmt == "short" else "right")
+                joined = with_av
+        except Exception as e:  # noqa: BLE001 - the avatar must never cost the video
+            log(f"{name}: avatar overlay failed, continuing without it: {e}")
 
     ass = work / "captions.ass"
     build_ass(fmt, cfg, timeline, story.get("title") if fmt == "long" else None, ass,
