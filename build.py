@@ -195,15 +195,19 @@ def restore_punctuation(text, words):
 def tts(text, cfg, mp3, words_json):
     if mp3.exists() and words_json.exists():
         return json.loads(words_json.read_text())
-    for attempt in range(4):
+    for attempt in range(7):
         try:
             words = asyncio.run(_tts(text, cfg["voice"], cfg["rate"], cfg["pitch"], mp3))
             words_json.write_text(json.dumps(words))
             return words
         except Exception as e:  # noqa: BLE001
-            log(f"tts attempt {attempt + 1} failed: {e}")
-            time.sleep(5)
-    raise RuntimeError("tts failed")
+            log(f"tts attempt {attempt + 1} ({cfg['voice']}) failed: {e}")
+            time.sleep(5 + attempt * 5)
+    raise VoiceFailed(cfg["voice"])
+
+
+class VoiceFailed(RuntimeError):
+    """The chosen narrator voice keeps failing; build() retries the whole video with the default voice."""
 
 
 # ---------------------------------------------------------------- captions
@@ -563,13 +567,30 @@ def make_thumbnail(img, text, out, accent=(230, 20, 30)):
     im.convert("RGB").save(out, quality=93)
 
 
-def build(story_dir, name):
+def build(story_dir, name, _voice_override=None):
+    try:
+        return _build(story_dir, name, _voice_override)
+    except VoiceFailed as e:
+        default = FORMATS[kind(name)]["voice"]
+        if _voice_override or str(e) == default:
+            raise
+        log(f"{name}: voice {e} keeps failing, rebuilding the whole video with {default}")
+        work = story_dir / "out" / f"work_{name}"
+        for pat in ("voice_*", "words_*", "clip_*", "joined*", "music.wav", "sfx.wav"):
+            for f in work.glob(pat):
+                f.unlink()
+        return _build(story_dir, name, default)
+
+
+def _build(story_dir, name, voice_override=None):
     story = json.loads((story_dir / "story.json").read_text())
     fmt = kind(name)
     spec = spec_for(story, name)
     cfg = dict(FORMATS[fmt])
     if spec.get("voice") in VOICES:     # variety: narrator voice chosen per story / per Short
         cfg["voice"] = spec["voice"]
+    if voice_override:
+        cfg["voice"] = voice_override
     work = story_dir / "out" / f"work_{name}"
     work.mkdir(parents=True, exist_ok=True)
     seed_base = random.Random(story["title"] + ("" if name in ("long", "short") else name)).randint(1, 10_000)
