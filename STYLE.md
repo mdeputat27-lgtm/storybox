@@ -139,12 +139,12 @@ Why: views fell after a week of near-identical Shorts, and YouTube can refuse or
 - Before committing, check the 5 new titles against the last 7 days of titles; rewrite any that share their first 3 words or their skeleton.
 
 ## Long video schedule (from 2026-11-30 - overrides the daily task prompt and older rules)
-- Long videos ONLY on Monday, Wednesday and Friday (Kyiv date of writing). Owner approved on 2026-11-29: long videos get
-  almost no views, so they are reduced to 3 per week to save cost.
-- Tuesday, Thursday, Saturday, Sunday: Shorts-only day. Write stories/NNN-slug/story.json with "title" (internal set name,
+- Long videos ONLY on Wednesday and Saturday (Kyiv date of writing) - owner decision 2026-12-01 (was Mon/Wed/Fri):
+  fewer, bigger long videos so each one is an event. Make them the strongest stories of the week.
+- Monday, Tuesday, Thursday, Friday, Sunday: Shorts-only day. Write stories/NNN-slug/story.json with "title" (internal set name,
   e.g. "Shorts set: highway rest stop, hospital laundry..."), "long": false, NO "scenes"/thumbnail fields, and "shorts" (5, as usual).
   Validation on these days: build.targets(story) == ["short_1", ..., "short_5"]. Shorts descriptions then link to the newest long video automatically.
-- A long video's closing tease promises the NEXT long video (2-3 days later), not "tomorrow night".
+- A long video's closing tease promises the NEXT long video ("this Saturday" / "on Wednesday"), not "tomorrow night".
 - The Saturday compilation is gone (dropped 2026-11-27).
 
 ## Shorts format v2 (from 2026-12-01 - overrides every older Shorts rule, including the Variety section's counts)

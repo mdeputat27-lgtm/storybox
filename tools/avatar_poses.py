@@ -67,7 +67,7 @@ HANDS = {
     "finger": ["his raised index finger moved a little to the right, closer to his face",
                "his raised finger slightly lower, hand turned toward the viewer"],
     "shock": ["both hands raised a little higher, fingers spread wider",
-              "his hands slightly closer to his cheeks, palms toward the viewer"],
+],  # (hands-on-cheeks variant removed: it covers the mouth)
 }
 for i, (pose, variants) in enumerate(HANDS.items()):
     for k, hand in enumerate(variants, 1):
