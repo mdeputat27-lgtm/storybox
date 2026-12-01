@@ -321,3 +321,11 @@ Applied today:
 - Shorts covers were random single caption words (DRIVERS, FOG., ME...). Traffic: suggested 56%, channel pages 19%, search 6%.
 - Owner approved everything: Shorts format v2 (3/day, 35-45 s, hook_text card, loop ending, no end card), TikTok link removed
   from YouTube descriptions, Higgsfield animated hooks once the API key is added. Goal: chose-to-view 70%+.
+
+## 2026-12-02 — story 021 (written by the owner's session; the daily task had been disabled since 11-29, re-enabled)
+- No uploads on 11-30 and 12-01 (daily trigger was off). Watchdog should have emailed; check the GitHub notification settings.
+- Long (Wednesday): "THE LIGHTHOUSE LOGBOOK THAT WROTE TOMORROW" (020's promise), 20 scenes, 1602 words, 5 Pixabay stock scenes
+  (sea, fog beam, rocks, rain window, dawn sea), voice Andrew; protective-future-self twist. Tease: Saturday, a night dispatcher
+  who takes an emergency call from her own address.
+- Shorts v2 (3): If + dog guarding the corner (Guy, blue TV glow); quote (bus driver "Not tonight, Ellen", Sonia, fluorescent bus);
+  day-number (cabin firewood wall, Brian, snowy pines, 1 stock scene). Each has hook_text + hook_motion (Kling 6 s) and a loop ending.

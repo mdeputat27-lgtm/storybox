@@ -1,0 +1,496 @@
+{
+  "title": "THE LIGHTHOUSE LOGBOOK THAT WROTE TOMORROW | A Winter Sea Horror Story",
+  "description": "In the winter of 1974, a relief keeper on a lonely rock off the coast of Maine finds tomorrow's entries already written in the lighthouse logbook, in his own handwriting. The last keeper left one warning: don't go down to the rocks at three ten, no matter who is calling.\n\nWould you have opened the trapdoor? Tell me in the comments.\n\nA new long story every Wednesday and Saturday on StoryBox. This story is fiction.",
+  "tags": [
+    "horror story",
+    "scary stories",
+    "lighthouse",
+    "lighthouse keeper",
+    "sea horror",
+    "winter horror",
+    "creepy",
+    "StoryBox",
+    "ghost story",
+    "night horror"
+  ],
+  "thumbnail_text": "DON'T GO DOWN",
+  "thumbnail_image": "horror movie poster, on the RIGHT side a pale figure in a long dark coat standing on wet black rocks at the foot of a lighthouse in fog, glowing pale eyes looking up, a lighthouse beam cutting the mist above, an old logbook with blue handwriting held toward the viewer, pitch black misty sea on the left, dramatic red rim light, highly detailed, no text",
+  "style": "dark cinematic horror film still, 1970s lighthouse on a lonely rock off the Maine coast in winter, fog, storm, oil lamps and the great lens, cold blue night and warm lamp light, 35mm film photography, highly detailed, no text",
+  "voice": "en-US-AndrewNeural",
+  "scenes": [
+    {
+      "text": "The logbook said the storm would hit at nine forty. It hit at nine forty. The logbook said the generator would cough twice and die at eleven. At eleven it coughed twice and died. And when I turned the page to write it all down, I found tomorrow's entry already waiting for me, in my own handwriting. I was the only person on that rock. I had not written it yet.",
+      "image": "an old leather lighthouse logbook open on a wooden desk under an oil lamp, handwritten entries, a man's trembling hand holding a pen above the page",
+      "mood": "eerie",
+      "chapter": "Part 1: The Logbook",
+      "ambience": "wind",
+      "sfx": [
+        {
+          "name": "thunder",
+          "at": "nine forty",
+          "vol": 0.5
+        }
+      ]
+    },
+    {
+      "text": "In the winter of 1974 I took a relief post at Gull Ledge Light, eleven miles off the coast of Maine. A tower, a cottage, a boat landing, and a lot of black water in every direction. The keeper before me had left in a hurry. The supply captain told me that much and nothing more. He dropped me on the landing with three weeks of food, a crate of lamp oil and a radio that worked when it felt like it, and said he would be back when the weather let him. He didn't even tie up the boat. He just wanted to be gone before dark.",
+      "image": "storm sea at night with huge dark waves",
+      "mood": "mystery",
+      "stock": "stormy sea night waves",
+      "ambience": "wind",
+      "sfx": [
+        {
+          "name": "car",
+          "at": "supply captain",
+          "vol": 0.15,
+          "len": 3
+        }
+      ]
+    },
+    {
+      "text": "The first night was ordinary. I lit the lamp, wound the clockwork that turned the lens, and wrote my entry in the logbook. Wind north northeast. Visibility poor. Light lit at four fifty. Ordinary words. The book was half full of the other keeper's entries, neat and slanted, and the last one was strange. It said only this. Don't go down to the rocks at three ten. No matter who is calling.",
+      "image": "a young lighthouse keeper in a wool sweater writing by lamplight in a small stone room, the great lens glowing above through the ceiling hatch",
+      "mood": "mystery",
+      "sfx": [
+        {
+          "name": "clock",
+          "at": "wound the clockwork",
+          "vol": 0.4,
+          "len": 5
+        }
+      ]
+    },
+    {
+      "text": "I thought it was a joke, or a man who had spent too long alone. If you're enjoying this story, subscribe to StoryBox, because the next part is where it stopped being a joke for me. On my third morning I opened the book to write the weather, and there was an entry under the next day's date. Wind southwest. Gull hits the east window at noon. Generator fails at eleven.",
+      "image": "close-up of an old logbook page with an entry dated tomorrow in faded blue ink, morning grey light, a coffee cup beside it",
+      "mood": "suspense",
+      "sfx": [
+        {
+          "name": "heartbeat",
+          "at": "under the next day's date",
+          "vol": 0.5,
+          "len": 4
+        }
+      ]
+    },
+    {
+      "text": "It was my handwriting. Not like mine. Mine. The same lazy hook on the letter g that my teacher used to mark me down for. I told myself I had written it in my sleep. I told myself a lot of things that day, mostly out loud, because the silence on that rock had started to feel like someone listening. At noon a gull hit the east window so hard the glass cracked. At eleven that night the generator coughed twice and died, and I sat in the dark and listened to my own heartbeat.",
+      "image": "a seagull hitting a lighthouse cottage window with a crack spreading across the glass, grey storm light",
+      "mood": "suspense",
+      "sfx": [
+        {
+          "name": "glass",
+          "at": "so hard the glass cracked",
+          "vol": 0.8
+        },
+        {
+          "name": "heartbeat",
+          "at": "my own heartbeat",
+          "vol": 0.5,
+          "len": 4
+        }
+      ]
+    },
+    {
+      "text": "I lit the oil lamps and climbed the tower to keep the light going by hand. Up there, with the beam sweeping the fog, you can hear the whole ocean breathing. You can also hear things that are not the ocean. That night, for the first time, I heard a voice down on the rocks. A man's voice, calling for help, very far away and very calm.",
+      "image": "a lighthouse beam sweeping through thick fog at night over the sea",
+      "mood": "eerie",
+      "stock": "lighthouse night fog",
+      "ambience": "wind",
+      "sfx": [
+        {
+          "name": "whisper",
+          "at": "calling for help",
+          "vol": 0.4,
+          "len": 4
+        }
+      ]
+    },
+    {
+      "text": "I checked my watch. It was ten past three. I went to the gallery rail with the big flashlight and pointed it down at the landing. Nothing. Black rock, white water, and that calm voice, saying my name now. Tom. Tom, give me a hand. I didn't go down. I stood there shaking until the voice faded into the surf. I can't tell you whether that was courage or cowardice. I just remember the other keeper's last line, and holding the rail until my fingers hurt.",
+      "image": "a man on a lighthouse gallery at night pointing a flashlight down at wet black rocks and white surf, fog all around",
+      "mood": "suspense",
+      "chapter": "Part 2: Tomorrow's Handwriting",
+      "sfx": [
+        {
+          "name": "wind",
+          "at": "gallery rail",
+          "vol": 0.35,
+          "len": 6
+        }
+      ]
+    },
+    {
+      "text": "In the morning there was a new entry, as if it had been waiting for me to survive the night. Supply boat will not come. Radio dead by evening. At three ten he will use her voice. I didn't know whose voice it meant. I found out at dinner, when the radio crackled, hissed, and went silent exactly as the book had promised, and I was truly alone on the rock.",
+      "image": "an old ship-to-shore radio on a table in a dark cottage, a hand on the dial, static on the speaker, oil lamp light",
+      "mood": "suspense",
+      "sfx": [
+        {
+          "name": "phone",
+          "at": "the radio crackled",
+          "vol": 0.35,
+          "len": 3
+        }
+      ]
+    },
+    {
+      "text": "Her voice. My mother died when I was fourteen. Nobody on that rock knew that. Nobody on that rock knew anything about me at all. I hadn't even told the supply captain my first name. Only the logbook had it, on the inside cover, in my own handwriting. That night at three ten, the voice on the rocks was soft and tired and exactly hers. Tommy, I'm cold. Tommy, I slipped. And every part of me that was still fourteen years old wanted to run down those stairs.",
+      "image": "a lonely figure in a long dark coat standing on wet rocks at the bottom of a lighthouse in fog, seen from far above, faint and blurred",
+      "mood": "eerie",
+      "ambience": "wind",
+      "sfx": [
+        {
+          "name": "whisper",
+          "at": "Tommy, I'm cold",
+          "vol": 0.5,
+          "len": 4
+        },
+        {
+          "name": "heartbeat",
+          "at": "every part of me",
+          "vol": 0.55,
+          "len": 5
+        }
+      ]
+    },
+    {
+      "text": "I stayed at the rail. I cried, and I'm not ashamed of that. The waves kept coming in long and slow, and the voice kept calling until the sky started going grey. Then it simply stopped, the way a radio stops when someone turns the knob. When the light came up, there were wet footprints on the landing, going down into the water. Just going down. None coming back. They were small and narrow, a woman's bare feet, and by the time I found my boots and ran down the stairs, the tide had already licked them away.",
+      "image": "waves crashing on black rocks at night under a dark sky",
+      "mood": "somber",
+      "stock": "waves rocks night",
+      "ambience": "wind"
+    },
+    {
+      "text": "After that I read the book every morning before I did anything else. The entries kept coming. Short, plain, always true. Ice on the stairs, mind the fourth step. Lamp wick will burn low at two. Don't answer the knocking. Once I almost missed one, and the fourth step nearly took my leg. I stopped being afraid of the book and started being afraid of the days it stayed blank. I began to think of the hand that wrote them as a friend. A friend who could see one night ahead.",
+      "image": "a lighthouse keeper carefully stepping down an icy iron spiral staircase holding a lantern, frost on the railings",
+      "mood": "mystery",
+      "sfx": [
+        {
+          "name": "footsteps",
+          "at": "mind the fourth step",
+          "vol": 0.5,
+          "len": 3
+        }
+      ]
+    },
+    {
+      "text": "One night I tried something. Under the day's weather I wrote a question in my own black ink. Who are you? I left the book open on the desk and went up to tend the light. When I came back down at dawn, the answer was there, in blue, in my handwriting, under my question. Someone who stayed in the lamp room. Then, smaller, almost scratched into the paper. Keep the light lit, Tom. It hates the light.",
+      "image": "an old logbook with a question in black ink and an answer in blue ink below it, written in the same handwriting, lamp light",
+      "mood": "mystery",
+      "sfx": [
+        {
+          "name": "clock",
+          "at": "I left the book open",
+          "vol": 0.35,
+          "len": 4
+        }
+      ]
+    },
+    {
+      "text": "Then I noticed the ink. The entries were written in blue. I only owned a black pen. I searched that cottage top to bottom, every drawer, every coat pocket, under the floorboards by the stove. No blue pen anywhere on the rock. But in the bottom drawer of the desk, I found the other keeper's things. His spectacles. His pipe. And a blue fountain pen, still wet at the tip.",
+      "image": "an open wooden desk drawer with old spectacles, a pipe and a blue fountain pen with a wet tip, lamp light, dust",
+      "mood": "suspense",
+      "sfx": [
+        {
+          "name": "door_creak",
+          "at": "bottom drawer",
+          "vol": 0.5
+        }
+      ]
+    },
+    {
+      "text": "I put the pen in my pocket and kept it there day and night. That evening I didn't write in the logbook at all. I wanted to see what the book would do without me. In the morning there was one new line, and it was the first one that frightened me more than the voice on the rocks. It said, Tonight he stops pretending. Three ten. You will go down.",
+      "image": "a single line of blue handwriting in an old logbook, the rest of the page blank, cold dawn light on the paper",
+      "mood": "suspense",
+      "chapter": "Part 3: Three Ten",
+      "sfx": [
+        {
+          "name": "impact",
+          "at": "You will go down",
+          "vol": 0.6
+        }
+      ]
+    },
+    {
+      "text": "All day the weather built. Rain drove sideways against the cottage windows. I nailed the cottage door shut and sat at the top of the tower with my back to the lens and my watch in my hand. The beam went round and round over my head like a slow clock. I promised myself out loud that I would not go down. Not for anybody. Not for anything that knew my name.",
+      "image": "rain streaming down a dark window at night",
+      "mood": "suspense",
+      "stock": "rain window night",
+      "ambience": "rain",
+      "sfx": [
+        {
+          "name": "thunder",
+          "at": "All day the weather built",
+          "vol": 0.45
+        }
+      ]
+    },
+    {
+      "text": "At two the lamp wick burned low, exactly as the book had warned weeks before, and I trimmed it with shaking hands. At three I heard the cottage door, the one I had nailed shut, open below me. Nails don't pull out quietly. These did. Then footsteps on the iron stairs. Slow, wet, heavy footsteps, the way a man walks when his clothes are full of seawater, climbing toward the lamp room one step at a time.",
+      "image": "a dark iron spiral staircase inside a lighthouse seen from above, wet footprints glistening on the steps, faint lantern light",
+      "mood": "suspense",
+      "sfx": [
+        {
+          "name": "door_creak",
+          "at": "open below me",
+          "vol": 0.6
+        },
+        {
+          "name": "footsteps",
+          "at": "footsteps on the iron stairs",
+          "vol": 0.6,
+          "len": 6
+        }
+      ]
+    },
+    {
+      "text": "At three ten there was no voice. There was a knock. Three slow knocks on the trapdoor under my feet, the only way up into the lamp room. Then the voice, right under the boards, my own voice. Tom, it's me. Open up, you have to see the book. It wrote something new. And I knew, the way you know things in nightmares, that if I opened that trapdoor I would be the one going down to the rocks.",
+      "image": "a wooden trapdoor in a lighthouse lamp room floor seen from above at night, faint light leaking through the cracks, a man's boots beside it",
+      "mood": "eerie",
+      "sfx": [
+        {
+          "name": "knock",
+          "at": "Three slow knocks",
+          "vol": 0.9
+        },
+        {
+          "name": "whisper",
+          "at": "Tom, it's me",
+          "vol": 0.5,
+          "len": 3
+        }
+      ]
+    },
+    {
+      "text": "I took the blue pen out of my pocket. I don't know why. I tore a page out of my notebook and wrote on my knee, in my own lazy handwriting. Keeper Avery stays in the lamp room until dawn. The light stays lit. Then I slid the page through the crack of the trapdoor. The knocking stopped. Something below breathed out, long and slow, and went down the stairs, step by step, all the way to the sea.",
+      "image": "a man kneeling on a lamp room floor writing on a torn page with a blue fountain pen by the light of a huge lighthouse lens, rain on the glass",
+      "mood": "suspense",
+      "sfx": [
+        {
+          "name": "footsteps",
+          "at": "step by step",
+          "vol": 0.45,
+          "len": 5
+        }
+      ]
+    },
+    {
+      "text": "The supply boat came two days later. I left the book on the desk for the next man, the same way it was left for me. I never went back to Gull Ledge. But some nights I wake up at three ten with ink on my fingers, blue ink, and a pen I swear I threw into the sea. And I understand now who was writing those entries one night ahead. It was never a ghost. It was a keeper who got out, writing back to the next one.",
+      "image": "calm grey sea at dawn after a storm with mist",
+      "mood": "somber",
+      "stock": "sea fog dawn",
+      "ambience": "wind",
+      "sfx": [
+        {
+          "name": "bell",
+          "at": "two days later",
+          "vol": 0.35,
+          "len": 6
+        }
+      ]
+    },
+    {
+      "text": "So if you ever find a logbook with tomorrow already written in it, believe every word, and don't go down to the rocks at three ten, no matter who is calling. Would you have opened the trapdoor? Tell me in the comments. If this one got to you, a like helps more people find it. This Saturday: a night dispatcher who takes an emergency call from her own address.",
+      "image": "a lighthouse on a lonely rock in heavy fog at night, its beam cutting through the mist, a tiny lit window at its base",
+      "mood": "eerie",
+      "ambience": "wind",
+      "sfx": [
+        {
+          "name": "bell",
+          "at": "no matter who is calling",
+          "vol": 0.4,
+          "len": 6
+        }
+      ]
+    }
+  ],
+  "long": true,
+  "shorts": [
+    {
+      "title": "If Your Dog Sits Facing The Corner At 3 AM... DON'T Turn Him Around 😨 #shorts #horror #dogs",
+      "description": "He isn't being punished. He's keeping watch. Would you have turned him around? 👇",
+      "tags": [
+        "shorts",
+        "horror",
+        "scary stories",
+        "dog",
+        "creepy",
+        "StoryBox"
+      ],
+      "style": "vertical composition, dark living room at 3 AM lit only by a blue TV standby glow, an empty corner, deep shadows, film grain, highly detailed, no text",
+      "voice": "en-US-GuyNeural",
+      "hook_text": "HE GUARDS THE CORNER",
+      "tiktok_cover_text": "DON'T TURN HIM",
+      "tiktok_caption": "Every night at 3 AM my dog sits facing the corner. I finally found out why.\nWould you turn him around?\n#horrortok #dogsoftiktok #scarystories #creepy #fyp",
+      "scenes": [
+        {
+          "text": "Every night at three A.M., my dog walks into the living room and sits facing the empty corner.",
+          "image": "a golden retriever sitting perfectly still facing an empty dark corner of a living room at night, seen from behind, blue TV glow",
+          "hook_motion": "the dog slowly turns its head halfway toward the camera, then back to the corner, the TV glow flickers",
+          "mood": "eerie",
+          "ambience": "clock"
+        },
+        {
+          "text": "He doesn't bark. He doesn't move. He just stares at it until the sun comes up. Last night I got tired of it, and I turned him around to face me.",
+          "image": "a man in pajamas kneeling and gently turning a golden retriever around by the collar in a dark living room",
+          "mood": "suspense",
+          "sfx": [
+            {
+              "name": "footsteps",
+              "at": "turned him around",
+              "vol": 0.4,
+              "len": 2
+            }
+          ]
+        },
+        {
+          "text": "For the first time in his life, my dog looked terrified. Of me. Or of something just behind me.",
+          "image": "close-up of a golden retriever's frightened eyes reflecting a tall dark shape, dim blue light",
+          "mood": "suspense",
+          "sfx": [
+            {
+              "name": "heartbeat",
+              "at": "looked terrified",
+              "vol": 0.6,
+              "len": 4
+            }
+          ]
+        },
+        {
+          "text": "I let him go. He ran straight back to his corner and sat down. Because he was never staring at the corner. He was guarding it, every night at three A.M.",
+          "image": "an empty dark corner of a living room with a faint tall shadow on the wallpaper, a dog's silhouette in front of it",
+          "mood": "eerie",
+          "sfx": [
+            {
+              "name": "whisper",
+              "at": "guarding it",
+              "vol": 0.45,
+              "len": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "'Not Tonight, Ellen,' The Bus Driver Said To The Empty Seat Behind Me #shorts #creepypasta",
+      "description": "The last bus home always stops at one empty stop. I asked the driver why. Would you get off there? 👇",
+      "tags": [
+        "shorts",
+        "horror",
+        "scary stories",
+        "bus",
+        "creepy",
+        "StoryBox"
+      ],
+      "style": "vertical composition, empty night city bus interior lit by green-white fluorescent light, rain on the windows, sodium-orange streetlights outside, film grain, highly detailed, no text",
+      "voice": "en-GB-SoniaNeural",
+      "hook_text": "THE SEAT BEHIND ME",
+      "tiktok_cover_text": "NOT TONIGHT",
+      "tiktok_caption": "The last bus stops at the same empty stop every night. Tonight I heard who the driver was talking to.\nWould you get off there?\n#horrortok #scarystories #creepypasta #storytime #fyp",
+      "scenes": [
+        {
+          "text": "The last bus home stops at Willow Street every night, even when nobody is waiting there.",
+          "image": "a city bus stopped at an empty rainy bus stop at night, doors open, nobody waiting, streetlight glow",
+          "hook_motion": "the bus doors slowly fold open with a hiss, rain falls in the headlights, nobody steps in",
+          "mood": "eerie",
+          "ambience": "rain"
+        },
+        {
+          "text": "The driver opens the doors, waits ten seconds, and closes them. Tonight I was the only passenger, so I finally asked him who he was waiting for.",
+          "image": "a young woman in a raincoat sitting alone near the front of a night bus, looking at the driver's reflection in the mirror",
+          "mood": "mystery",
+          "sfx": [
+            {
+              "name": "door_creak",
+              "at": "opens the doors",
+              "vol": 0.4
+            }
+          ]
+        },
+        {
+          "text": "He didn't answer me. He looked in his mirror, at the empty seat right behind mine, the seat nobody ever sits in, and said quietly, not tonight, Ellen. Not tonight.",
+          "image": "a bus driver's eyes in a rear-view mirror looking at an empty seat behind a passenger, green fluorescent light",
+          "mood": "suspense",
+          "sfx": [
+            {
+              "name": "whisper",
+              "at": "not tonight, Ellen",
+              "vol": 0.5,
+              "len": 3
+            }
+          ]
+        },
+        {
+          "text": "My name is Ellen. I had never told him that. And the seat behind me was still warm when I got off the last bus home, at Willow Street.",
+          "image": "an empty bus seat with a damp handprint on the backrest, rain-streaked window behind it, night",
+          "mood": "eerie",
+          "sfx": [
+            {
+              "name": "impact",
+              "at": "My name is Ellen",
+              "vol": 0.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Day 6 Alone At The Cabin: Someone Keeps Stacking My Firewood Higher ❄️ #shorts #scary #paranormal",
+      "description": "Every morning the woodpile is taller, and there's still only one set of footprints. Would you stay a seventh night? 👇",
+      "tags": [
+        "shorts",
+        "horror",
+        "scary stories",
+        "cabin",
+        "winter",
+        "StoryBox"
+      ],
+      "style": "vertical composition, snowy mountain cabin in deep pine woods, grey blue winter dusk, a warm window light, falling snow, film grain, highly detailed, no text",
+      "voice": "en-US-BrianNeural",
+      "hook_text": "1 SET OF FOOTPRINTS",
+      "tiktok_cover_text": "WHO STACKS IT?",
+      "tiktok_caption": "Day 6 alone at the cabin. Someone keeps stacking my firewood higher, and the snow only shows my footprints.\nWould you stay?\n#horrortok #scarystories #cabin #winter #fyp",
+      "scenes": [
+        {
+          "text": "Day six alone at my uncle's cabin. The woodpile is taller again this morning, and the snow around it only shows my footprints.",
+          "image": "a tall neatly stacked woodpile against a snowy log cabin wall at dawn, a single trail of boot prints in fresh snow",
+          "hook_motion": "snow drifts gently down, one log at the top of the pile shifts by itself, a door in the background creaks open an inch",
+          "mood": "eerie",
+          "ambience": "wind"
+        },
+        {
+          "text": "I haven't chopped a single log since Tuesday. Somebody is splitting wood at night, and stacking it neatly, right under my bedroom window.",
+          "image": "snowy pine forest at night with falling snow",
+          "mood": "mystery",
+          "stock": "snowy forest night",
+          "sfx": [
+            {
+              "name": "impact",
+              "at": "splitting wood",
+              "vol": 0.4
+            }
+          ]
+        },
+        {
+          "text": "Tonight I stayed up and watched. At midnight the axe lifted itself off the stump, and the woodpile began to grow, one log at a time.",
+          "image": "an axe floating above a chopping stump in the snow at midnight, lit by a cabin window, logs stacking themselves",
+          "mood": "suspense",
+          "sfx": [
+            {
+              "name": "heartbeat",
+              "at": "the axe lifted itself",
+              "vol": 0.6,
+              "len": 5
+            }
+          ]
+        },
+        {
+          "text": "Then I understood. It isn't stacking firewood for me. It's building a wall around the cabin. And on day six alone, I still had my footprints.",
+          "image": "a dark log cabin almost enclosed by a towering wall of stacked firewood, only the top window visible, blizzard at night",
+          "mood": "eerie",
+          "ambience": "wind"
+        }
+      ]
+    }
+  ]
+}
