@@ -187,5 +187,7 @@ Everything below is about the FIRST SECOND and about finishing/looping.
 - avatar.py composites the owner's avatar at the bottom of the frame (Shorts bottom-left, long videos bottom-right):
   mouth follows the narration, pose per sentence (question -> raised finger, scary words -> shock, "you" -> pointing,
   secret/quiet -> leaning in, else calm). Enabled by config.json "avatar": {"short": true, "long": true}.
+- The avatar is the male owner, so it appears ONLY when the narrator voice is male (build.py MALE_VOICES): stories told by a man,
+  or about a guy or animals. Stories told by a woman/girl must use a female voice and get no avatar. "avatar": false hides it.
 - With the avatar on, the narration is the owner telling the story: write in first person as a storyteller when it fits
   ("Let me tell you what happened to my neighbor..."), but keep line 1 the scariest moment.

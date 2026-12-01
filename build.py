@@ -41,6 +41,10 @@ VOICES = {"en-US-ChristopherNeural", "en-US-AndrewNeural", "en-US-BrianNeural", 
           "en-US-AvaNeural", "en-US-EmmaNeural", "en-US-JennyNeural", "en-GB-RyanNeural", "en-GB-SoniaNeural"}
 
 
+# the avatar is the (male) channel owner: only on stories told by a man; spec "avatar": true/false overrides
+MALE_VOICES = {"en-US-ChristopherNeural", "en-US-AndrewNeural", "en-US-BrianNeural", "en-US-GuyNeural", "en-GB-RyanNeural"}
+
+
 def targets(story):
     """Videos a story produces: 'long' plus one entry per Short ('short' or 'short_1'..'short_N')."""
     # Shorts-only days (no long video): the story has no "scenes" or sets "long": false
@@ -617,7 +621,7 @@ def build(story_dir, name):
         else:
             scene_clip(img, mp3, dur, cfg, i, clip, sc, words)
         cy = caption_y(img, cfg, fmt)
-        if CONFIG.get("avatar", {}).get(fmt) and fmt == "short":
+        if CONFIG.get("avatar", {}).get(fmt) and fmt == "short" and spec.get("avatar", cfg["voice"] in MALE_VOICES):
             cy = min(cy, int(cfg["h"] * 0.58))   # keep captions above the avatar
         timeline.append((t, words, t + dur, cy))
         scenes_t.append((t, t + dur, words))
@@ -641,7 +645,7 @@ def build(story_dir, name):
          "-c", "copy", str(joined)])
 
     # the channel owner's talking avatar at the bottom of the frame (assets/avatar, avatar.py)
-    if CONFIG.get("avatar", {}).get(fmt):
+    if CONFIG.get("avatar", {}).get(fmt) and spec.get("avatar", cfg["voice"] in MALE_VOICES):
         try:
             import avatar
             if avatar.Avatar.available():

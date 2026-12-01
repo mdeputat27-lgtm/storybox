@@ -14,7 +14,8 @@ import cv2
 import numpy as np
 
 D = Path(__file__).parent / "assets" / "avatar"
-POSES = ["idle", "point", "finger", "shock", "lean"]
+POSES = ["idle", "point", "finger", "shock"]   # "lean" dropped: its hand covers the mouth
+SHAPES = ["slight", "ah", "oo"]   # "ee"/"fv" dropped: they read as a happy grin, wrong for horror
 SCARY = re.compile(r"\b(dead|died|death|blood|scream\w*|behind|gone|burn\w*|grave|ghost|knock\w*|nobody|empty|"
                    r"wasn't|never|again|inside|run|alone|whisper\w*|eyes|face)\b", re.I)
 
@@ -51,16 +52,17 @@ class Avatar:
         self.frames = {}
         for p in POSES:
             c, a = _cutout(D / f"{p}_closed.png")
-            o, _ = _cutout(D / f"{p}_open.png")
-            o = _mouth_patch(c, o, a)
-            s = height / c.shape[0]
-            size = (int(c.shape[1] * s), height)
-            self.frames[p] = {k: cv2.resize(v, size, interpolation=cv2.INTER_AREA)
-                              for k, v in (("closed", c), ("open", o), ("alpha", a))}
+            imgs = {"closed": c, "alpha": a}
+            for sh in SHAPES:
+                o, _ = _cutout(D / f"{p}_{sh}.png")
+                imgs[sh] = _mouth_patch(c, o, a)
+            sc = height / c.shape[0]
+            size = (int(c.shape[1] * sc), height)
+            self.frames[p] = {k: cv2.resize(v, size, interpolation=cv2.INTER_AREA) for k, v in imgs.items()}
 
     @staticmethod
     def available():
-        return all((D / f"{p}_{m}.png").exists() for p in POSES for m in ("closed", "open"))
+        return all((D / f"{p}_{m}.png").exists() for p in POSES for m in ("closed", *SHAPES))
 
 
 def pose_for(sentence):
@@ -71,8 +73,6 @@ def pose_for(sentence):
         return "shock"
     if re.search(r"\byou\b|\byour\b", s, re.I):
         return "point"
-    if re.search(r"\b(quiet|secret|listen|slowly|soft\w*)\b", s, re.I):
-        return "lean"
     return "idle"
 
 
@@ -110,6 +110,7 @@ def mouth_track(video, fps, total):
     thr_on, thr_off = np.percentile(rms[rms > 0], 55) if (rms > 0).any() else 1, None
     thr_off = thr_on * 0.6
     open_, state, hold = np.zeros(n, bool), False, 0
+    level = rms / max(thr_on, 1e-6)
     for i, v in enumerate(rms):
         if hold > 0:
             hold -= 1
@@ -118,7 +119,26 @@ def mouth_track(video, fps, total):
         elif state and v < thr_off:
             state, hold = False, 1
         open_[i] = state
-    return open_
+    return open_, level
+
+
+VOWELS = re.compile(r"[aeiouy]+")
+
+
+def viseme(word, frac, level):
+    """Mouth shape for the current point inside a spoken word."""
+    w = re.sub(r"[^a-z]", "", word.lower())
+    if not w:
+        return "slight"
+    groups = VOWELS.findall(w) or ["a"]
+    g = groups[min(int(frac * len(groups)), len(groups) - 1)]
+    if level < 1.35:
+        return "slight"
+    if g.startswith(("oo", "o", "u")) or (w.startswith("w") and frac < 0.25):
+        return "oo" if ("oo" in g or g in ("o", "u", "ou")) and frac > 0.1 else "ah"
+    if g[0] in "eiy":
+        return "slight" if level < 2.2 else "ah"
+    return "ah"
 
 
 def overlay(src, dst, words, cfg, fps=30, corner="left"):
@@ -128,7 +148,9 @@ def overlay(src, dst, words, cfg, fps=30, corner="left"):
                                   str(src)], capture_output=True, text=True).stdout.strip())
     short = h > w
     av = Avatar(int(h * (0.36 if short else 0.42)))
-    poses, mouth = schedule(words, total, fps), mouth_track(src, fps, total)
+    poses = schedule(words, total, fps)
+    mouth, level = mouth_track(src, fps, total)
+    wi = 0
     dec = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-i", str(src), "-f", "rawvideo", "-pix_fmt", "bgr24", "-"],
                            stdout=subprocess.PIPE)
     enc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{w}x{h}",
@@ -144,7 +166,17 @@ def overlay(src, dst, words, cfg, fps=30, corner="left"):
         frame = np.frombuffer(buf, np.uint8).reshape(h, w, 3).astype(np.float32)
         k = min(i, len(poses) - 1)
         f = av.frames[poses[k]]
-        img = f["open"] if mouth[min(i, len(mouth) - 1)] else f["closed"]
+        t = i / fps
+        while wi < len(words) - 1 and words[wi][1] < t:
+            wi += 1
+        mi = min(i, len(mouth) - 1)
+        if not mouth[mi]:
+            shape = "closed"
+        else:
+            ws, we, wt = words[wi] if words else (0, 1, "a")
+            frac = min(max((t - ws) / max(we - ws, 1e-3), 0), 1) if ws <= t <= we + 0.05 else 0.5
+            shape = viseme(wt, frac, level[mi])
+        img = f[shape]
         a = f["alpha"]
         ah, aw = a.shape
         bob = int(round(np.sin(i / fps * 2 * np.pi * 0.35) * h * 0.004))
