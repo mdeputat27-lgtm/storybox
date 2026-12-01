@@ -55,3 +55,23 @@ for i, (pose, desc) in enumerate(POSES.items()):
         if not dest.exists():   # edit the closed version, so only the mouth should change
             gen(f"Change only his mouth: {desc_m}. Keep his eyes, eyebrows, head, hands, shirt and everything else exactly "
                 f"the same. " + KEEP, closed, dest, 200 + i * 10 + j)
+
+
+# extra hand positions per pose (mouth closed); the animation blends between them so the hands move
+HANDS = {
+    "idle": ["his right hand opens toward the viewer, palm up, left hand relaxed at his chest",
+             "both palms turned up and spread a little wider apart, as if explaining",
+             "his hands come together in front of his chest, fingertips touching"],
+    "point": ["the same pointing hand moved a little higher and to the left",
+              "his pointing hand pulled slightly back toward his chest, still pointing at the viewer"],
+    "finger": ["his raised index finger moved a little to the right, closer to his face",
+               "his raised finger slightly lower, hand turned toward the viewer"],
+    "shock": ["both hands raised a little higher, fingers spread wider",
+              "his hands slightly closer to his cheeks, palms toward the viewer"],
+}
+for i, (pose, variants) in enumerate(HANDS.items()):
+    for k, hand in enumerate(variants, 1):
+        dest = D / f"{pose}_v{k}.png"
+        if not dest.exists():
+            gen(f"Change only his hands and arms: {hand}. Keep his head, face, mouth, expression, shirt and position "
+                f"exactly the same. " + KEEP + MOUTH["closed"], D / f"{pose}_closed.png", dest, 400 + i * 10 + k)
