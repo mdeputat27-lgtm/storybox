@@ -1,4 +1,10 @@
-run: 49  status: success  commit: e94791e251ff80473b56673d93620bde781eb8fc
+run: 50  status: success  commit: e8a1b783460a4ec2423660dfd7f694d5ebff2839
+[storybox] sleep: scene 15/32
+[storybox] sleep: scene 16/32
+[storybox] sleep: scene 17/32
+[storybox] sleep: scene 18/32
+[storybox] sleep: scene 19/32
+[storybox] sleep: scene 20/32
 [storybox] sleep: scene 21/32
 [storybox] sleep: scene 22/32
 [storybox] sleep: scene 23/32
@@ -12,70 +18,64 @@ run: 49  status: success  commit: e94791e251ff80473b56673d93620bde781eb8fc
 [storybox] sleep: scene 31/32
 [storybox] sleep: scene 32/32
 [storybox] sleep: mixing audio
-[storybox] sleep: done -> sleep/017-snowy-night-at-hollow-farm/out/long.mp4 (119.9 min, story 29.4 min)
+[storybox] sleep: done -> sleep/018-winter-beach-cottage/out/long.mp4 (120.2 min, story 29.7 min)
 channel: moonlit
-  long.mp4: 1%
-  long.mp4: 3%
-  long.mp4: 5%
-  long.mp4: 7%
+  long.mp4: 2%
+  long.mp4: 4%
+  long.mp4: 6%
   long.mp4: 9%
   long.mp4: 11%
   long.mp4: 13%
   long.mp4: 15%
-  long.mp4: 17%
-  long.mp4: 19%
-  long.mp4: 21%
-  long.mp4: 23%
-  long.mp4: 25%
+  long.mp4: 18%
+  long.mp4: 20%
+  long.mp4: 22%
+  long.mp4: 24%
   long.mp4: 27%
   long.mp4: 29%
   long.mp4: 31%
   long.mp4: 33%
-  long.mp4: 35%
-  long.mp4: 37%
-  long.mp4: 39%
-  long.mp4: 41%
-  long.mp4: 43%
+  long.mp4: 36%
+  long.mp4: 38%
+  long.mp4: 40%
+  long.mp4: 42%
   long.mp4: 45%
   long.mp4: 47%
   long.mp4: 49%
   long.mp4: 51%
-  long.mp4: 53%
-  long.mp4: 55%
-  long.mp4: 57%
-  long.mp4: 59%
-  long.mp4: 61%
+  long.mp4: 54%
+  long.mp4: 56%
+  long.mp4: 58%
+  long.mp4: 60%
   long.mp4: 63%
   long.mp4: 65%
   long.mp4: 67%
   long.mp4: 69%
-  long.mp4: 71%
-  long.mp4: 73%
-  long.mp4: 75%
-  long.mp4: 77%
-  long.mp4: 79%
+  long.mp4: 72%
+  long.mp4: 74%
+  long.mp4: 76%
+  long.mp4: 78%
   long.mp4: 81%
   long.mp4: 83%
   long.mp4: 85%
   long.mp4: 87%
-  long.mp4: 89%
-  long.mp4: 91%
-  long.mp4: 93%
-  long.mp4: 95%
-  long.mp4: 97%
+  long.mp4: 90%
+  long.mp4: 92%
+  long.mp4: 94%
+  long.mp4: 96%
   long.mp4: 99%
-  uploaded long.mp4 -> https://youtu.be/AB7z00LG8hA (scheduled for 2026-11-30T23:00:00Z UTC)
-  short_1.mp4: 83%
-  uploaded short_1.mp4 -> https://youtu.be/zOu1QhpDbCY (scheduled for 2026-12-01T00:00:00Z UTC)
-  short_2.mp4: 85%
-  uploaded short_2.mp4 -> https://youtu.be/wTIP33_G408 (scheduled for 2026-12-01T02:00:00Z UTC)
-  short_3.mp4: 89%
-  uploaded short_3.mp4 -> https://youtu.be/YYstD_iIfBk (scheduled for 2026-12-01T04:00:00Z UTC)
-{"long": "AB7z00LG8hA", "short_1": "zOu1QhpDbCY", "short_2": "wTIP33_G408", "short_3": "YYstD_iIfBk"}
+  uploaded long.mp4 -> https://youtu.be/hkq_c8OnGYU (scheduled for 2026-12-01T23:00:00Z UTC)
+  short_1.mp4: 94%
+  uploaded short_1.mp4 -> https://youtu.be/Eyekz6UxlZM (scheduled for 2026-12-02T00:00:00Z UTC)
+  short_2.mp4: 87%
+  uploaded short_2.mp4 -> https://youtu.be/hiTSqa9VS9M (scheduled for 2026-12-02T02:00:00Z UTC)
+  short_3.mp4: 96%
+  uploaded short_3.mp4 -> https://youtu.be/cr28Pv2343o (scheduled for 2026-12-02T04:00:00Z UTC)
+{"long": "hkq_c8OnGYU", "short_1": "Eyekz6UxlZM", "short_2": "hiTSqa9VS9M", "short_3": "cr28Pv2343o"}
 playlists: nothing new
-  + long          Snowy Night at Hollow Farm | Cozy Winter Sleep Story with Fireplace So
-  + fire          Snowy Night at Hollow Farm | Cozy Winter Sleep Story with Fireplace So
-  + shorts        Can't sleep? Visit a warm barn on a snowy night for one minute 🐄 #shor
-  + shorts        One minute with a very old donkey and his evening apple 🍎 #shorts #sle
-  + shorts        Warm gingerbread by the range on the first snowy night ❄️ #shorts #sle
+  + long          The Winter Beach Cottage | Cozy Seaside Sleep Story with Soft Wind Sou
+  + wind          The Winter Beach Cottage | Cozy Seaside Sleep Story with Soft Wind Sou
+  + shorts        Can't sleep? Walk a winter beach for one minute 🌊 #shorts #sleepstory
+  + shorts        Have you ever heard seals sing? 🦭 #shorts #sleepstory
+  + shorts        Falling asleep to the sea and a lighthouse in the window 🌙 #shorts #sl
 moonlit playlists: added 5, 0 left
