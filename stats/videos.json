@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-11-30T14:47Z",
+ "collected_at": "2026-12-01T15:43Z",
  "videos": [
   {
    "video_id": "UCqzKmVzX24",
@@ -17,15 +17,15 @@
    ],
    "words": 186,
    "views": 1388,
-   "likes": 46,
+   "likes": 45,
    "comments": 2,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-19T18:00:16Z",
    "duration": "PT1M19S",
-   "estimatedMinutesWatched": 853,
-   "averageViewDuration": 53,
-   "averageViewPercentage": 67.28,
+   "estimatedMinutesWatched": 856,
+   "averageViewDuration": 52,
+   "averageViewPercentage": 67.09,
    "subscribersGained": 16,
    "shares": 1
   },
@@ -43,7 +43,7 @@
     "suspense"
    ],
    "words": 198,
-   "views": 1268,
+   "views": 1270,
    "likes": 33,
    "comments": 2,
    "privacy": "public",
@@ -159,9 +159,9 @@
    "publish_at": null,
    "published": "2026-11-17T21:00:05Z",
    "duration": "PT1M21S",
-   "estimatedMinutesWatched": 454,
+   "estimatedMinutesWatched": 455,
    "averageViewDuration": 45,
-   "averageViewPercentage": 56.35,
+   "averageViewPercentage": 56.330000000000005,
    "subscribersGained": 5,
    "shares": 0
   },
@@ -180,15 +180,15 @@
    ],
    "words": 183,
    "views": 1008,
-   "likes": 20,
+   "likes": 19,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-19T03:00:33Z",
    "duration": "PT1M15S",
-   "estimatedMinutesWatched": 357,
+   "estimatedMinutesWatched": 358,
    "averageViewDuration": 36,
-   "averageViewPercentage": 49.05,
+   "averageViewPercentage": 48.98,
    "subscribersGained": 6,
    "shares": 1
   },
@@ -314,16 +314,16 @@
     "suspense"
    ],
    "words": 192,
-   "views": 929,
+   "views": 928,
    "likes": 22,
    "comments": 4,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-24T21:00:13Z",
    "duration": "PT1M15S",
-   "estimatedMinutesWatched": 279,
+   "estimatedMinutesWatched": 282,
    "averageViewDuration": 29,
-   "averageViewPercentage": 39.41,
+   "averageViewPercentage": 39.64,
    "subscribersGained": 6,
    "shares": 0
   },
@@ -431,7 +431,7 @@
    "duration": "PT1M19S",
    "estimatedMinutesWatched": 250,
    "averageViewDuration": 38,
-   "averageViewPercentage": 49.1,
+   "averageViewPercentage": 48.98,
    "subscribersGained": 4,
    "shares": 0
   },
@@ -503,7 +503,7 @@
     "suspense"
    ],
    "words": 180,
-   "views": 629,
+   "views": 630,
    "likes": 22,
    "comments": 0,
    "privacy": "public",
@@ -537,9 +537,9 @@
    "publish_at": null,
    "published": "2026-11-12T00:00:34Z",
    "duration": "PT1M27S",
-   "estimatedMinutesWatched": 251,
+   "estimatedMinutesWatched": 252,
    "averageViewDuration": 55,
-   "averageViewPercentage": 64.11,
+   "averageViewPercentage": 63.95000000000001,
    "subscribersGained": 5,
    "shares": 0
   },
@@ -591,9 +591,9 @@
    "publish_at": null,
    "published": "2026-11-17T00:00:04Z",
    "duration": "PT1M36S",
-   "estimatedMinutesWatched": 197,
+   "estimatedMinutesWatched": 198,
    "averageViewDuration": 62,
-   "averageViewPercentage": 65.33,
+   "averageViewPercentage": 64.71,
    "subscribersGained": 2,
    "shares": 0
   },
@@ -618,9 +618,9 @@
    "publish_at": null,
    "published": "2026-11-17T06:00:04Z",
    "duration": "PT1M40S",
-   "estimatedMinutesWatched": 143,
+   "estimatedMinutesWatched": 144,
    "averageViewDuration": 43,
-   "averageViewPercentage": 43.38,
+   "averageViewPercentage": 43.37,
    "subscribersGained": 1,
    "shares": 0
   },
@@ -720,7 +720,7 @@
     "suspense"
    ],
    "words": 184,
-   "views": 300,
+   "views": 301,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
@@ -783,7 +783,7 @@
    "duration": "PT1M28S",
    "estimatedMinutesWatched": 86,
    "averageViewDuration": 38,
-   "averageViewPercentage": 44.14,
+   "averageViewPercentage": 43.89,
    "subscribersGained": 1,
    "shares": 0
   },
@@ -802,7 +802,7 @@
     "suspense"
    ],
    "words": 232,
-   "views": 253,
+   "views": 254,
    "likes": 3,
    "comments": 0,
    "privacy": "public",
@@ -810,8 +810,8 @@
    "published": "2026-11-17T03:00:30Z",
    "duration": "PT1M40S",
    "estimatedMinutesWatched": 80,
-   "averageViewDuration": 44,
-   "averageViewPercentage": 44.26,
+   "averageViewDuration": 43,
+   "averageViewPercentage": 43.85,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -838,7 +838,7 @@
    "duration": "PT1M17S",
    "estimatedMinutesWatched": 69,
    "averageViewDuration": 33,
-   "averageViewPercentage": 43.46,
+   "averageViewPercentage": 43.37,
    "subscribersGained": 3,
    "shares": 0
   },
@@ -856,7 +856,7 @@
     "suspense"
    ],
    "words": 208,
-   "views": 185,
+   "views": 188,
    "likes": 6,
    "comments": 3,
    "privacy": "public",
@@ -865,7 +865,7 @@
    "duration": "PT1M14S",
    "estimatedMinutesWatched": 76,
    "averageViewDuration": 49,
-   "averageViewPercentage": 66.94,
+   "averageViewPercentage": 66.66,
    "subscribersGained": 3,
    "shares": 0
   },
@@ -945,8 +945,8 @@
    "published": "2026-11-21T00:00:24Z",
    "duration": "PT1M15S",
    "estimatedMinutesWatched": 51,
-   "averageViewDuration": 40,
-   "averageViewPercentage": 53.68999999999999,
+   "averageViewDuration": 39,
+   "averageViewPercentage": 53.09,
    "subscribersGained": 1,
    "shares": 0
   },
@@ -1108,8 +1108,8 @@
    "published": "2026-11-24T18:00:03Z",
    "duration": "PT1M24S",
    "estimatedMinutesWatched": 47,
-   "averageViewDuration": 46,
-   "averageViewPercentage": 55.65,
+   "averageViewDuration": 45,
+   "averageViewPercentage": 54.730000000000004,
    "subscribersGained": 2,
    "shares": 0
   },
@@ -1162,9 +1162,9 @@
    "published": "2026-11-20T18:00:07Z",
    "duration": "PT1M17S",
    "estimatedMinutesWatched": 25,
-   "averageViewDuration": 35,
-   "averageViewPercentage": 45.97,
-   "subscribersGained": 1,
+   "averageViewDuration": 34,
+   "averageViewPercentage": 44.3,
+   "subscribersGained": 2,
    "shares": 0
   },
   {
@@ -1295,9 +1295,9 @@
    "publish_at": null,
    "published": "2026-11-27T18:00:00Z",
    "duration": "PT1M30S",
-   "estimatedMinutesWatched": 11,
-   "averageViewDuration": 28,
-   "averageViewPercentage": 32.1,
+   "estimatedMinutesWatched": 15,
+   "averageViewDuration": 32,
+   "averageViewPercentage": 35.67,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -1322,10 +1322,10 @@
    "publish_at": null,
    "published": "2026-11-28T00:00:04Z",
    "duration": "PT1M22S",
-   "estimatedMinutesWatched": 6,
-   "averageViewDuration": 13,
-   "averageViewPercentage": 16.96,
-   "subscribersGained": 1,
+   "estimatedMinutesWatched": 10,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 19.96,
+   "subscribersGained": 2,
    "shares": 0
   },
   {
@@ -1487,8 +1487,8 @@
    "published": "2026-11-10T21:00:38Z",
    "duration": "PT1M21S",
    "estimatedMinutesWatched": 30,
-   "averageViewDuration": 86,
-   "averageViewPercentage": 106.83,
+   "averageViewDuration": 83,
+   "averageViewPercentage": 102.75000000000001,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -1515,7 +1515,7 @@
    "duration": "PT1M22S",
    "estimatedMinutesWatched": 23,
    "averageViewDuration": 38,
-   "averageViewPercentage": 47.45,
+   "averageViewPercentage": 46.39,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -1540,9 +1540,9 @@
    "publish_at": null,
    "published": "2026-11-19T21:00:13Z",
    "duration": "PT1M17S",
-   "estimatedMinutesWatched": 15,
-   "averageViewDuration": 45,
-   "averageViewPercentage": 58.59000000000001,
+   "estimatedMinutesWatched": 16,
+   "averageViewDuration": 43,
+   "averageViewPercentage": 56.3,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -1567,11 +1567,33 @@
    "publish_at": null,
    "published": "2026-11-23T18:00:23Z",
    "duration": "PT1M28S",
-   "estimatedMinutesWatched": 17,
-   "averageViewDuration": 50,
-   "averageViewPercentage": 57.18,
+   "estimatedMinutesWatched": 18,
+   "averageViewDuration": 46,
+   "averageViewPercentage": 53.03,
    "subscribersGained": 0,
    "shares": 0
+  },
+  {
+   "video_id": "xDI12-lkdnA",
+   "story": "020-kitchen-after-dark",
+   "kind": "short",
+   "slot": "short_1",
+   "title": "If Your Cat Keeps Knocking The Same Photo Off The Shelf... DON'T Put It Back 😰 #shorts #paranormal #creepy",
+   "thumbnail_text": null,
+   "hook": "If your cat keeps knocking the same framed photo off the shelf, every night, always that one, don't keep putting it back up. Leave it face down. She isn't being naughty. She's covering its eyes.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 193,
+   "views": 38,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-29T18:00:39Z",
+   "duration": "PT1M15S"
   },
   {
    "video_id": "uDgkL92Txrg",
@@ -1649,8 +1671,35 @@
    "published": "2026-11-08T16:10:15Z",
    "duration": "PT1M2S",
    "estimatedMinutesWatched": 19,
-   "averageViewDuration": 75,
-   "averageViewPercentage": 122.07999999999998,
+   "averageViewDuration": 71,
+   "averageViewPercentage": 114.79000000000002,
+   "subscribersGained": 0,
+   "shares": 0
+  },
+  {
+   "video_id": "WlUV2AcVLTI",
+   "story": "016-dont-let-her-in",
+   "kind": "short",
+   "slot": "short_4",
+   "title": "My Daughter's Dollhouse Copies Our House Every Night. Last Night It Had One Extra DOLL 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "My daughter's dollhouse rearranges itself every night. Nobody touches it. But every morning the little dolls are standing exactly where each of us was in our real house at three in the morning. Every single time.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 199,
+   "views": 32,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-24T03:00:39Z",
+   "duration": "PT1M25S",
+   "estimatedMinutesWatched": 15,
+   "averageViewDuration": 39,
+   "averageViewPercentage": 46.85,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -1709,31 +1758,27 @@
    "shares": 0
   },
   {
-   "video_id": "WlUV2AcVLTI",
-   "story": "016-dont-let-her-in",
+   "video_id": "IlvFX_DEos8",
+   "story": "020-kitchen-after-dark",
    "kind": "short",
-   "slot": "short_4",
-   "title": "My Daughter's Dollhouse Copies Our House Every Night. Last Night It Had One Extra DOLL 😨 #shorts #horror #scarystories",
+   "slot": "short_3",
+   "title": "At 4:12 Every Morning, Someone Sings To Our Baby Through The Monitor 👀 #shorts #creepypasta #paranormal",
    "thumbnail_text": null,
-   "hook": "My daughter's dollhouse rearranges itself every night. Nobody touches it. But every morning the little dolls are standing exactly where each of us was in our real house at three in the morning. Every single time.",
+   "hook": "At four twelve every morning, the baby monitor crackles, and someone starts singing to our daughter. A slow, sweet lullaby. My wife and I are both in bed when it happens. We've checked. We're always both in bed.",
    "moods": [
     "eerie",
     "mystery",
+    "somber",
     "suspense"
    ],
-   "words": 199,
+   "words": 187,
    "views": 30,
-   "likes": 0,
+   "likes": 2,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
-   "published": "2026-11-24T03:00:39Z",
-   "duration": "PT1M25S",
-   "estimatedMinutesWatched": 15,
-   "averageViewDuration": 39,
-   "averageViewPercentage": 46.85,
-   "subscribersGained": 0,
-   "shares": 0
+   "published": "2026-11-30T00:00:20Z",
+   "duration": "PT1M4S"
   },
   {
    "video_id": "ZSMDYian53U",
@@ -1839,32 +1884,37 @@
    "published": "2026-11-28T03:00:00Z",
    "duration": "PT1M22S",
    "estimatedMinutesWatched": 5,
-   "averageViewDuration": 29,
-   "averageViewPercentage": 36.51,
+   "averageViewDuration": 26,
+   "averageViewPercentage": 32.58,
    "subscribersGained": 0,
    "shares": 0
   },
   {
-   "video_id": "xDI12-lkdnA",
-   "story": "020-kitchen-after-dark",
+   "video_id": "DDE2J3MDjHA",
+   "story": "019-chimney-meow",
    "kind": "short",
-   "slot": "short_1",
-   "title": "If Your Cat Keeps Knocking The Same Photo Off The Shelf... DON'T Put It Back 😰 #shorts #paranormal #creepy",
+   "slot": "short_4",
+   "title": "'Don't Wave Back At The Swimmer,' Grandpa Said About The Frozen Lake #shorts #horror #storytime",
    "thumbnail_text": null,
-   "hook": "If your cat keeps knocking the same framed photo off the shelf, every night, always that one, don't keep putting it back up. Leave it face down. She isn't being naughty. She's covering its eyes.",
+   "hook": "Every winter, Grandpa's cabin on Lake Vermilion froze in, and every winter, at dusk, there was a swimmer out past the ice-fishing huts. A woman in a white cap, swimming slowly where the ice was a foot thick. Don't wave b",
    "moods": [
     "eerie",
     "mystery",
-    "suspense"
+    "somber"
    ],
-   "words": 193,
+   "words": 206,
    "views": 24,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
-   "published": "2026-11-29T18:00:39Z",
-   "duration": "PT1M15S"
+   "published": "2026-11-29T03:00:02Z",
+   "duration": "PT1M5S",
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 48,
+   "averageViewPercentage": 74.27,
+   "subscribersGained": 0,
+   "shares": 0
   },
   {
    "video_id": "zFZVe6GgKJg",
@@ -1892,28 +1942,6 @@
    "averageViewPercentage": 40.92,
    "subscribersGained": 0,
    "shares": 0
-  },
-  {
-   "video_id": "DDE2J3MDjHA",
-   "story": "019-chimney-meow",
-   "kind": "short",
-   "slot": "short_4",
-   "title": "'Don't Wave Back At The Swimmer,' Grandpa Said About The Frozen Lake #shorts #horror #storytime",
-   "thumbnail_text": null,
-   "hook": "Every winter, Grandpa's cabin on Lake Vermilion froze in, and every winter, at dusk, there was a swimmer out past the ice-fishing huts. A woman in a white cap, swimming slowly where the ice was a foot thick. Don't wave b",
-   "moods": [
-    "eerie",
-    "mystery",
-    "somber"
-   ],
-   "words": 206,
-   "views": 23,
-   "likes": 0,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-29T03:00:02Z",
-   "duration": "PT1M5S"
   },
   {
    "video_id": "hrN01B5inQU",
@@ -1969,29 +1997,6 @@
    "averageViewPercentage": 56.46,
    "subscribersGained": 0,
    "shares": 0
-  },
-  {
-   "video_id": "IlvFX_DEos8",
-   "story": "020-kitchen-after-dark",
-   "kind": "short",
-   "slot": "short_3",
-   "title": "At 4:12 Every Morning, Someone Sings To Our Baby Through The Monitor 👀 #shorts #creepypasta #paranormal",
-   "thumbnail_text": null,
-   "hook": "At four twelve every morning, the baby monitor crackles, and someone starts singing to our daughter. A slow, sweet lullaby. My wife and I are both in bed when it happens. We've checked. We're always both in bed.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "somber",
-    "suspense"
-   ],
-   "words": 187,
-   "views": 16,
-   "likes": 1,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-30T00:00:20Z",
-   "duration": "PT1M4S"
   },
   {
    "video_id": "WRv6rcIY1R0",
@@ -2061,7 +2066,7 @@
     "suspense"
    ],
    "words": 209,
-   "views": 14,
+   "views": 15,
    "likes": 1,
    "comments": 2,
    "privacy": "public",
@@ -2069,8 +2074,8 @@
    "published": "2026-11-23T00:00:11Z",
    "duration": "PT1M22S",
    "estimatedMinutesWatched": 4,
-   "averageViewDuration": 25,
-   "averageViewPercentage": 30.67,
+   "averageViewDuration": 23,
+   "averageViewPercentage": 28.77,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -2095,9 +2100,9 @@
    "publish_at": null,
    "published": "2026-11-23T06:00:05Z",
    "duration": "PT1M24S",
-   "estimatedMinutesWatched": 5,
-   "averageViewDuration": 41,
-   "averageViewPercentage": 49.73,
+   "estimatedMinutesWatched": 6,
+   "averageViewDuration": 34,
+   "averageViewPercentage": 41.17,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -2202,7 +2207,12 @@
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-28T18:00:36Z",
-   "duration": "PT1M22S"
+   "duration": "PT1M22S",
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 33,
+   "averageViewPercentage": 41.4,
+   "subscribersGained": 0,
+   "shares": 0
   },
   {
    "video_id": "m0pgwSQxu2A",
@@ -2224,7 +2234,12 @@
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-29T06:00:39Z",
-   "duration": "PT1M1S"
+   "duration": "PT1M1S",
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 60,
+   "averageViewPercentage": 98.69,
+   "subscribersGained": 0,
+   "shares": 0
   },
   {
    "video_id": "5K-BDQ2xMVA",
@@ -2279,6 +2294,28 @@
    "shares": 0
   },
   {
+   "video_id": "QPljSc3QqQE",
+   "story": "020-kitchen-after-dark",
+   "kind": "short",
+   "slot": "short_2",
+   "title": "Every Kid In My First-Grade Class Drew The Same Tall Man Behind Their Family #shorts #horrorstory #scarystories",
+   "thumbnail_text": null,
+   "hook": "I teach first grade in a little school outside Portland. On Monday I asked the kids to draw their families. Twenty-two drawings. Twenty-two families. And behind every single one, the same tall grey man.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 189,
+   "views": 9,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-29T21:00:22Z",
+   "duration": "PT1M13S"
+  },
+  {
    "video_id": "8oKBuv2gH9Y",
    "story": "003-drowned-bell",
    "kind": "short",
@@ -2326,9 +2363,9 @@
    "publish_at": null,
    "published": "2026-11-27T21:00:24Z",
    "duration": "PT1M29S",
-   "estimatedMinutesWatched": 1,
-   "averageViewDuration": 72,
-   "averageViewPercentage": 81.14,
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 50,
+   "averageViewPercentage": 56.52,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -2379,7 +2416,12 @@
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-29T00:00:30Z",
-   "duration": "PT1M6S"
+   "duration": "PT1M6S",
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "shares": 0
   },
   {
    "video_id": "f7U8POPdZgM",
@@ -2431,8 +2473,8 @@
    "published": "2026-11-21T01:00:05Z",
    "duration": "PT11M53S",
    "estimatedMinutesWatched": 0,
-   "averageViewDuration": 33,
-   "averageViewPercentage": 4.63,
+   "averageViewDuration": 22,
+   "averageViewPercentage": 3.09,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -2456,29 +2498,12 @@
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-28T21:00:05Z",
-   "duration": "PT1M17S"
-  },
-  {
-   "video_id": "QPljSc3QqQE",
-   "story": "020-kitchen-after-dark",
-   "kind": "short",
-   "slot": "short_2",
-   "title": "Every Kid In My First-Grade Class Drew The Same Tall Man Behind Their Family #shorts #horrorstory #scarystories",
-   "thumbnail_text": null,
-   "hook": "I teach first grade in a little school outside Portland. On Monday I asked the kids to draw their families. Twenty-two drawings. Twenty-two families. And behind every single one, the same tall grey man.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 189,
-   "views": 4,
-   "likes": 0,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-29T21:00:22Z",
-   "duration": "PT1M13S"
+   "duration": "PT1M17S",
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 9,
+   "averageViewPercentage": 12.86,
+   "subscribersGained": 0,
+   "shares": 0
   },
   {
    "video_id": "Xo4bYvE3heI",
@@ -2749,7 +2774,34 @@
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-28T01:00:18Z",
-   "duration": "PT11M21S"
+   "duration": "PT11M21S",
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 2.29,
+   "subscribersGained": 0,
+   "shares": 0
+  },
+  {
+   "video_id": "GydvGqlo0t8",
+   "story": "020-kitchen-after-dark",
+   "kind": "short",
+   "slot": "short_5",
+   "title": "I Plowed A Mountain Pass For Twelve Winters. One Car Always Flashed Its Lights Three Times #shorts #horror #creepy",
+   "thumbnail_text": null,
+   "hook": "I drove a snowplow over Hollis Pass for twelve winters, always the night shift. And in every bad storm, somewhere near the top, a little blue car came down the other way and flashed its headlights at me. Three times.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "somber"
+   ],
+   "words": 193,
+   "views": 2,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-30T06:00:15Z",
+   "duration": "PT1M4S"
   },
   {
    "video_id": "15OAFaPM26E",
@@ -2906,7 +2958,12 @@
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-28T06:00:23Z",
-   "duration": "PT1M23S"
+   "duration": "PT1M23S",
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0,
+   "shares": 0
   },
   {
    "video_id": "djF4Bup0DNs",
@@ -3045,28 +3102,6 @@
    "publish_at": null,
    "published": "2026-11-25T01:00:24Z",
    "duration": "PT11M5S"
-  },
-  {
-   "video_id": "GydvGqlo0t8",
-   "story": "020-kitchen-after-dark",
-   "kind": "short",
-   "slot": "short_5",
-   "title": "I Plowed A Mountain Pass For Twelve Winters. One Car Always Flashed Its Lights Three Times #shorts #horror #creepy",
-   "thumbnail_text": null,
-   "hook": "I drove a snowplow over Hollis Pass for twelve winters, always the night shift. And in every bad storm, somewhere near the top, a little blue car came down the other way and flashed its headlights at me. Three times.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "somber"
-   ],
-   "words": 193,
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-30T06:00:15Z",
-   "duration": "PT1M4S"
   }
  ]
 }
