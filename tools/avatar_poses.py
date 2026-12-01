@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Generate the narrator avatar's poses from assets/avatar/base.png (Cloudflare FLUX.2 dev with a reference image).
-Each pose gets a mouth-closed and a mouth-open version. Writes assets/avatar/<pose>_closed.png / <pose>_open.png."""
+Each pose gets a closed mouth plus 5 talking mouth shapes. Writes assets/avatar/<pose>_<shape>.png."""
 import base64, json, os, urllib.request, urllib.error, uuid
 from pathlib import Path
 
 acc = json.loads(Path("config.json").read_text())["cloudflare_account_id"]
 tok = os.environ["CF_API_TOKEN"].strip()
 D = Path("assets/avatar")
-KEEP = ("Same man, same 3D animated movie style, same face, same white button-up shirt, same framing from the waist up, "
+KEEP = ("Same man, same 3D animated movie style, same face, same black button-up shirt, same framing from the waist up, "
         "same size and position in the frame, plain flat pure green background (#00FF00), no text. ")
 POSES = {
     "idle": "Hands relaxed in front of his chest in a calm storytelling gesture.",
@@ -16,7 +16,15 @@ POSES = {
     "shock": "Both hands raised near his face, palms open, eyes wide, shocked and scared expression.",
     "lean": "He leans slightly toward the viewer with a mysterious half smile, one hand near his mouth as if telling a secret.",
 }
-MOUTH = {"closed": "His mouth is closed.", "open": "His mouth is open mid-word as if speaking, teeth slightly visible."}
+MOUTH = {"closed": "His mouth is closed, lips relaxed."}
+# talking mouth shapes (visemes), each made by editing the closed version of the same pose
+SHAPES = {
+    "slight": "his lips are slightly parted as in the middle of a soft word, teeth barely visible",
+    "ah": "his mouth is open in a natural 'ah' sound while talking, jaw dropped a little, upper teeth visible",
+    "ee": "his mouth is wide and slightly open saying 'ee', both rows of teeth visible, like a talking smile",
+    "oo": "his lips are rounded and pushed forward saying 'oo', small round opening",
+    "fv": "his upper teeth rest lightly on his lower lip saying 'f'",
+}
 
 
 def gen(prompt, ref, dest, seed):
@@ -42,6 +50,8 @@ for i, (pose, desc) in enumerate(POSES.items()):
     closed = D / f"{pose}_closed.png"
     if not closed.exists():
         gen(KEEP + desc + " " + MOUTH["closed"], D / "base.png", closed, 100 + i)
-    opened = D / f"{pose}_open.png"
-    if not opened.exists():   # edit the closed version, so only the mouth should change
-        gen("Change only his mouth: " + MOUTH["open"] + " Keep everything else exactly the same. " + KEEP, closed, opened, 200 + i)
+    for j, (shape, desc_m) in enumerate(SHAPES.items()):
+        dest = D / f"{pose}_{shape}.png"
+        if not dest.exists():   # edit the closed version, so only the mouth should change
+            gen(f"Change only his mouth: {desc_m}. Keep his eyes, eyebrows, head, hands, shirt and everything else exactly "
+                f"the same. " + KEEP, closed, dest, 200 + i * 10 + j)

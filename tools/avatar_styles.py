@@ -35,7 +35,12 @@ base = ("Turn the man from the reference photo into {style} Keep his exact face:
         "with receding hairline, same green eyes, same light stubble, same calm slight smile. He wears {outfit}. "
         "Upper body from the waist up, both hands visible in front of his chest in a relaxed storytelling gesture, facing the viewer. "
         "Plain flat pure green background (#00FF00) for chroma key, no shadows on the background, no text.").replace("{outfit}", OUTFIT)
-gen(base.format(style="a detailed 16-bit pixel art character, cozy retro video game style, crisp pixels."), "1_pixel.png")
-gen(base.format(style="a semi-realistic digital painting, graphic novel style, moody cinematic lighting."), "2_painted.png")
-gen(base.format(style="a stylized 3D animated movie character, soft studio lighting."), "3_3d.png")
-gen(base.format(style="a dark comic book illustration with bold ink lines, horror comic style."), "4_comic.png")
+ONLY = os.environ.get("AVATAR_ONLY", "")
+if not ONLY or "1" in ONLY:
+    gen(base.format(style="a detailed 16-bit pixel art character, cozy retro video game style, crisp pixels."), "1_pixel.png")
+if not ONLY or "2" in ONLY:
+    gen(base.format(style="a semi-realistic digital painting, graphic novel style, moody cinematic lighting."), "2_painted.png")
+if not ONLY or "3" in ONLY:
+    gen(base.format(style="a stylized 3D animated movie character, soft studio lighting."), "3_3d.png")
+if not ONLY or "4" in ONLY:
+    gen(base.format(style="a dark comic book illustration with bold ink lines, horror comic style."), "4_comic.png")

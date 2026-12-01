@@ -6,6 +6,9 @@ on:
       photo_b64:
         description: "small reference photo, base64 JPEG (not stored in the repo)"
         required: true
+      only:
+        description: "style numbers to generate, e.g. 3 (empty = all)"
+        default: ""
       outfit:
         description: "clothes, e.g. a white shirt"
         default: ""
@@ -23,6 +26,7 @@ jobs:
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           AVATAR_PHOTO_B64: ${{ inputs.photo_b64 }}
           AVATAR_OUTFIT: ${{ inputs.outfit }}
+          AVATAR_ONLY: ${{ inputs.only }}
         run: python3 tools/avatar_styles.py
       - name: Publish
         env:
