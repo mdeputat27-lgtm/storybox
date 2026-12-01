@@ -30,10 +30,11 @@ def gen(prompt, name, seed=7, w=768, h=1024, model="@cf/black-forest-labs/flux-2
         print("error", name, e, e.read()[:400])
 
 
+OUTFIT = os.environ.get("AVATAR_OUTFIT") or "a dark charcoal hoodie"
 base = ("Turn the man from the reference photo into {style} Keep his exact face: same face shape, same short brown hair "
-        "with receding hairline, same green eyes, same light stubble, same calm slight smile. He wears a dark charcoal hoodie. "
+        "with receding hairline, same green eyes, same light stubble, same calm slight smile. He wears {outfit}. "
         "Upper body from the waist up, both hands visible in front of his chest in a relaxed storytelling gesture, facing the viewer. "
-        "Plain flat pure green background (#00FF00) for chroma key, no shadows on the background, no text.")
+        "Plain flat pure green background (#00FF00) for chroma key, no shadows on the background, no text.").replace("{outfit}", OUTFIT)
 gen(base.format(style="a detailed 16-bit pixel art character, cozy retro video game style, crisp pixels."), "1_pixel.png")
 gen(base.format(style="a semi-realistic digital painting, graphic novel style, moody cinematic lighting."), "2_painted.png")
 gen(base.format(style="a stylized 3D animated movie character, soft studio lighting."), "3_3d.png")

@@ -6,6 +6,9 @@ on:
       photo_b64:
         description: "small reference photo, base64 JPEG (not stored in the repo)"
         required: true
+      outfit:
+        description: "clothes, e.g. a white shirt"
+        default: ""
 
 permissions:
   contents: write
@@ -19,6 +22,7 @@ jobs:
         env:
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           AVATAR_PHOTO_B64: ${{ inputs.photo_b64 }}
+          AVATAR_OUTFIT: ${{ inputs.outfit }}
         run: python3 tools/avatar_styles.py
       - name: Publish
         env:
