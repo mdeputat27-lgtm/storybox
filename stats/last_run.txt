@@ -1,6 +1,6 @@
-impressions/CTR not available: <HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-01-01&endDate=2026-12-01&metrics=videoThumbnailImpressions%2CvideoThumbnailImpres
+impressions/CTR not available: <HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-01-01&endDate=2026-12-02&metrics=videoThumbnailImpressions%2CvideoThumbnailImpres
 analytics: deep metrics included
-  1388  short  If Your Dog Starts Sleeping In Front Of Your Bedroom Door... DON'T Mak
+  1389  short  If Your Dog Starts Sleeping In Front Of Your Bedroom Door... DON'T Mak
   1270  short  Mom Left Me 4 RULES For Babysitting My Brother Tonight 😨 #shorts #horr
   1179  short  If Your Dog Is Already Waiting Inside When You Get Home... DON'T Go In
   1130  short  If Your Dog Won't Come Inside At Night... DON'T Open The Door 😨 #short
@@ -10,21 +10,10 @@ analytics: deep metrics included
   1000  short  My New Apartment Came With 3 RULES Inside The Fridge 😨 #shorts #horror
    979  short  Grandma Called Me At 2 AM. She Was Asleep In The Next ROOM 😨 #shorts #
    961  short  Something Knocks On My Window Every Night. I Live On The 9th FLOOR 😨 #
---- top long
-  300648/day  33m  MrBallen              Lighthouse keeper went insane after this encounter
-  176744/day  29m  MrBallen              Always open your fan mail
-  117645/day  36m  MrBallen              They saw a tall dark figure, and someone died
-  101948/day  21m  Mr. Nightmare         3 Disturbing TRUE Thanksgiving Horror Stories
-   76960/day  24m  Mr. Nightmare         3 Disturbing TRUE Sleepover Horror Stories
-   68050/day  26m  Mr. Nightmare         5 Disturbing TRUE Road Trip Horror Stories
-   27611/day  21m  Whispered Diaries     3 True Fall Horror Stories for a Cold November Night
-   24028/day  55m  The Darr Diaries      Delhi Shastri Nagar House: Night I Will Never Forget | Real Horror | @
---- top short
-  581556/day   2m  Kip Stories           "In This Town, Never Let the Monsters Know You Can See Them #roblox #r
-  213027/day   1m  AuraRoblox            Mom HATED His LEGOS On The Floor… Until The Monster STEPPED On One 😱
-  209130/day   2m  Kip Stories           In This Town, You Have to Be Dead Silent #robloxhorror
-   73473/day   0m  LACSUS                MASHA AND BEAR REAL LIFE #mashaandbear #scarystories #shorts
-   72224/day   1m  AuraRoblox            His Sister SAVED Him From The HAUNTED Swing
-   49417/day   0m  DAS_anomaly           Everything they know about the Jupiter 2011 Incident #creepy #jupiter 
-   48003/day   0m  CO2                   Don't Look Away | Scary Short Horror Film #horror #scary #wendigo #gho
-   37511/day   0m  ParaBlack             John Pork #shorts #memes #creepy
+Traceback (most recent call last):
+  File "/home/runner/work/storybox/storybox/competitors.py", line 79, in <module>
+    main()
+  File "/home/runner/work/storybox/storybox/competitors.py", line 63, in main
+    "comments": int(st.get("commentCount", 0)), "duration_s": iso_dur(v["contentDetails"]["duration"]),
+                                                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'duration'
