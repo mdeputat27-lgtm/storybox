@@ -1,81 +1,81 @@
-run: 52  status: success  commit: 45f8d044628347548fad5c561ce8aa914357c9ad
-/home/runner/work/storybox/storybox/build.py:153: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] tts attempt 1 (en-US-AndrewNeural) failed: No audio was received. Please verify that your parameters are correct.
-[storybox] tts attempt 2 (en-US-AndrewNeural) failed: No audio was received. Please verify that your parameters are correct.
-[storybox] tts attempt 3 (en-US-AndrewNeural) failed: No audio was received. Please verify that your parameters are correct.
-[storybox] tts attempt 4 (en-US-AndrewNeural) failed: No audio was received. Please verify that your parameters are correct.
-[storybox] tts attempt 5 (en-US-AndrewNeural) failed: No audio was received. Please verify that your parameters are correct.
-[storybox] long: scene 15/20
-[storybox] tts attempt 1 (en-US-AndrewNeural) failed: No audio was received. Please verify that your parameters are correct.
-[storybox] tts attempt 2 (en-US-AndrewNeural) failed: No audio was received. Please verify that your parameters are correct.
-[storybox] tts attempt 3 (en-US-AndrewNeural) failed: No audio was received. Please verify that your parameters are correct.
-[storybox] tts attempt 4 (en-US-AndrewNeural) failed: No audio was received. Please verify that your parameters are correct.
-[storybox] long: scene 16/20
-/home/runner/work/storybox/storybox/build.py:153: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] tts attempt 1 (en-US-AndrewNeural) failed: No audio was received. Please verify that your parameters are correct.
-[storybox] long: scene 17/20
-/home/runner/work/storybox/storybox/build.py:153: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] tts attempt 1 (en-US-AndrewNeural) failed: No audio was received. Please verify that your parameters are correct.
-[storybox] long: scene 18/20
-/home/runner/work/storybox/storybox/build.py:153: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] tts attempt 1 (en-US-AndrewNeural) failed: No audio was received. Please verify that your parameters are correct.
-[storybox] long: scene 19/20
-[storybox] tts attempt 1 (en-US-AndrewNeural) failed: No audio was received. Please verify that your parameters are correct.
-[storybox] tts attempt 2 (en-US-AndrewNeural) failed: No audio was received. Please verify that your parameters are correct.
-[storybox] tts attempt 3 (en-US-AndrewNeural) failed: No audio was received. Please verify that your parameters are correct.
-[storybox] long: scene 20/20
-/home/runner/work/storybox/storybox/build.py:153: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] tts attempt 1 (en-US-AndrewNeural) failed: No audio was received. Please verify that your parameters are correct.
-[storybox] long: done -> stories/021-lighthouse-logbook/out/long.mp4 (8.6 min)
-channel: storybox
-  long.mp4: 3%
+run: 53  status: success  commit: 919780adb9f246ef0b4eb6ee0bc55c416c57d252
+[storybox] sleep: scene 15/32
+[storybox] sleep: scene 16/32
+[storybox] sleep: scene 17/32
+[storybox] sleep: scene 18/32
+[storybox] sleep: scene 19/32
+[storybox] sleep: scene 20/32
+[storybox] sleep: scene 21/32
+[storybox] sleep: scene 22/32
+[storybox] sleep: scene 23/32
+[storybox] sleep: scene 24/32
+[storybox] sleep: scene 25/32
+[storybox] sleep: scene 26/32
+[storybox] sleep: scene 27/32
+[storybox] sleep: scene 28/32
+[storybox] sleep: scene 29/32
+[storybox] sleep: scene 30/32
+[storybox] sleep: scene 31/32
+[storybox] sleep: scene 32/32
+[storybox] sleep: mixing audio
+[storybox] sleep: done -> sleep/019-hot-spring-in-the-snow/out/long.mp4 (120.0 min, story 29.5 min)
+channel: moonlit
+  long.mp4: 2%
+  long.mp4: 4%
   long.mp4: 6%
-  long.mp4: 9%
+  long.mp4: 8%
+  long.mp4: 11%
   long.mp4: 13%
-  long.mp4: 16%
-  long.mp4: 19%
+  long.mp4: 15%
+  long.mp4: 17%
+  long.mp4: 20%
   long.mp4: 22%
+  long.mp4: 24%
   long.mp4: 26%
-  long.mp4: 29%
-  long.mp4: 32%
+  long.mp4: 28%
+  long.mp4: 31%
+  long.mp4: 33%
   long.mp4: 35%
-  long.mp4: 39%
+  long.mp4: 37%
+  long.mp4: 40%
   long.mp4: 42%
-  long.mp4: 45%
+  long.mp4: 44%
+  long.mp4: 46%
   long.mp4: 48%
-  long.mp4: 52%
+  long.mp4: 51%
+  long.mp4: 53%
   long.mp4: 55%
-  long.mp4: 58%
-  long.mp4: 61%
-  long.mp4: 65%
+  long.mp4: 57%
+  long.mp4: 60%
+  long.mp4: 62%
+  long.mp4: 64%
+  long.mp4: 66%
   long.mp4: 68%
   long.mp4: 71%
-  long.mp4: 74%
-  long.mp4: 78%
-  long.mp4: 81%
+  long.mp4: 73%
+  long.mp4: 75%
+  long.mp4: 77%
+  long.mp4: 80%
+  long.mp4: 82%
   long.mp4: 84%
-  long.mp4: 87%
+  long.mp4: 86%
+  long.mp4: 89%
   long.mp4: 91%
-  long.mp4: 94%
+  long.mp4: 93%
+  long.mp4: 95%
   long.mp4: 97%
-  uploaded long.mp4 -> https://youtu.be/Qr8LXS-KLLQ (scheduled for 2026-12-02T01:00:00Z UTC)
-  short_1.mp4: 55%
-  uploaded short_1.mp4 -> https://youtu.be/yKX4k5T8McU (scheduled for 2026-12-02T02:00:00Z UTC)
-  short_2.mp4: 31%
-  short_2.mp4: 63%
-  short_2.mp4: 95%
-  uploaded short_2.mp4 -> https://youtu.be/GvtPKIcKP6Y (scheduled for 2026-12-02T18:00:00Z UTC)
-  short_3.mp4: 42%
-  short_3.mp4: 84%
-  uploaded short_3.mp4 -> https://youtu.be/a19JGvph4gU (scheduled for 2026-12-02T23:00:00Z UTC)
-{"long": "Qr8LXS-KLLQ", "short_1": "yKX4k5T8McU", "short_2": "GvtPKIcKP6Y", "short_3": "a19JGvph4gU"}
-  + long       THE LIGHTHOUSE LOGBOOK THAT WROTE TOMORROW | A Winter Sea Horror Story
-  + pets       If Your Dog Sits Facing The Corner At 3 AM... DON'T Turn Him Around 😨 
-  + impossible 'Not Tonight, Ellen,' The Bus Driver Said To The Empty Seat Behind Me 
-  + impossible Day 6 Alone At The Cabin: Someone Keeps Stacking My Firewood Higher ❄️
-playlists: added 4, 0 left
+  uploaded long.mp4 -> https://youtu.be/RcnGq4d59PU (scheduled for 2026-12-02T23:00:00Z UTC)
+  short_1.mp4: 84%
+  uploaded short_1.mp4 -> https://youtu.be/fpjC9bNacmE (scheduled for 2026-12-03T00:00:00Z UTC)
+  short_2.mp4: 84%
+  uploaded short_2.mp4 -> https://youtu.be/D2xh12ulnLU (scheduled for 2026-12-03T02:00:00Z UTC)
+  short_3.mp4: 99%
+  uploaded short_3.mp4 -> https://youtu.be/C7v1f8LTanE (scheduled for 2026-12-03T04:00:00Z UTC)
+{"long": "RcnGq4d59PU", "short_1": "fpjC9bNacmE", "short_2": "D2xh12ulnLU", "short_3": "C7v1f8LTanE"}
+playlists: nothing new
+  + long          The Hot Spring in the Snow | Cozy Winter Sleep Story with Gentle Water
+  + river         The Hot Spring in the Snow | Cozy Winter Sleep Story with Gentle Water
+  + shorts        Can't sleep? Sit by a steaming hot spring in the snow for one minute ♨
+  + shorts        One minute of reindeer in the snow at dusk 🦌 #shorts #sleepstory
+  + shorts        A warm pool under the stars on a freezing night ✨ #shorts #sleepstory
+moonlit playlists: added 5, 0 left
