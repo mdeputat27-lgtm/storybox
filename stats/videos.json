@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-02T15:45Z",
+ "collected_at": "2026-12-03T16:00Z",
  "videos": [
   {
    "video_id": "UCqzKmVzX24",
@@ -50,9 +50,9 @@
    "publish_at": null,
    "published": "2026-11-12T06:00:15Z",
    "duration": "PT1M24S",
-   "estimatedMinutesWatched": 562,
+   "estimatedMinutesWatched": 563,
    "averageViewDuration": 53,
-   "averageViewPercentage": 63.66,
+   "averageViewPercentage": 63.63999999999999,
    "subscribersGained": 11,
    "shares": 1
   },
@@ -70,7 +70,7 @@
     "suspense"
    ],
    "words": 191,
-   "views": 1179,
+   "views": 1180,
    "likes": 46,
    "comments": 0,
    "privacy": "public",
@@ -530,7 +530,7 @@
     "suspense"
    ],
    "words": 209,
-   "views": 522,
+   "views": 523,
    "likes": 25,
    "comments": 0,
    "privacy": "public",
@@ -1568,9 +1568,9 @@
    "publish_at": null,
    "published": "2026-11-30T00:00:20Z",
    "duration": "PT1M4S",
-   "estimatedMinutesWatched": 7,
-   "averageViewDuration": 37,
-   "averageViewPercentage": 58.51,
+   "estimatedMinutesWatched": 8,
+   "averageViewDuration": 28,
+   "averageViewPercentage": 44.26,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -1588,7 +1588,7 @@
     "suspense"
    ],
    "words": 209,
-   "views": 40,
+   "views": 41,
    "likes": 3,
    "comments": 0,
    "privacy": "public",
@@ -1622,9 +1622,9 @@
    "publish_at": null,
    "published": "2026-11-29T18:00:39Z",
    "duration": "PT1M15S",
-   "estimatedMinutesWatched": 6,
-   "averageViewDuration": 46,
-   "averageViewPercentage": 61.52000000000001,
+   "estimatedMinutesWatched": 10,
+   "averageViewDuration": 35,
+   "averageViewPercentage": 46.99,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -1873,6 +1873,33 @@
    "shares": 0
   },
   {
+   "video_id": "DDE2J3MDjHA",
+   "story": "019-chimney-meow",
+   "kind": "short",
+   "slot": "short_4",
+   "title": "'Don't Wave Back At The Swimmer,' Grandpa Said About The Frozen Lake #shorts #horror #storytime",
+   "thumbnail_text": null,
+   "hook": "Every winter, Grandpa's cabin on Lake Vermilion froze in, and every winter, at dusk, there was a swimmer out past the ice-fishing huts. A woman in a white cap, swimming slowly where the ice was a foot thick. Don't wave b",
+   "moods": [
+    "eerie",
+    "mystery",
+    "somber"
+   ],
+   "words": 206,
+   "views": 25,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-29T03:00:02Z",
+   "duration": "PT1M5S",
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 25,
+   "averageViewPercentage": 38.71,
+   "subscribersGained": 0,
+   "shares": 0
+  },
+  {
    "video_id": "Pzl8mM4oqSY",
    "story": "006-sixth-rule",
    "kind": "short",
@@ -1896,33 +1923,6 @@
    "estimatedMinutesWatched": 9,
    "averageViewDuration": 44,
    "averageViewPercentage": 56.68,
-   "subscribersGained": 0,
-   "shares": 0
-  },
-  {
-   "video_id": "DDE2J3MDjHA",
-   "story": "019-chimney-meow",
-   "kind": "short",
-   "slot": "short_4",
-   "title": "'Don't Wave Back At The Swimmer,' Grandpa Said About The Frozen Lake #shorts #horror #storytime",
-   "thumbnail_text": null,
-   "hook": "Every winter, Grandpa's cabin on Lake Vermilion froze in, and every winter, at dusk, there was a swimmer out past the ice-fishing huts. A woman in a white cap, swimming slowly where the ice was a foot thick. Don't wave b",
-   "moods": [
-    "eerie",
-    "mystery",
-    "somber"
-   ],
-   "words": 206,
-   "views": 24,
-   "likes": 0,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-29T03:00:02Z",
-   "duration": "PT1M5S",
-   "estimatedMinutesWatched": 3,
-   "averageViewDuration": 25,
-   "averageViewPercentage": 38.71,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -2225,6 +2225,33 @@
    "shares": 0
   },
   {
+   "video_id": "hzaupS5rzZE",
+   "story": "018-already-inside",
+   "kind": "short",
+   "slot": "short_2",
+   "title": "If Your Dog Brings You Your Shoes In The Middle Of The Night... DON'T Ignore Him 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If your dog wakes you up in the middle of the night by dropping your shoes on your bed, don't push him away and go back to sleep. Put them on. Grab your keys. He isn't playing. He's trying to get you out.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 205,
+   "views": 10,
+   "likes": 1,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-27T21:00:24Z",
+   "duration": "PT1M29S",
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 50,
+   "averageViewPercentage": 56.52,
+   "subscribersGained": 0,
+   "shares": 0
+  },
+  {
    "video_id": "m0pgwSQxu2A",
    "story": "019-chimney-meow",
    "kind": "short",
@@ -2324,7 +2351,7 @@
    "publish_at": null,
    "published": "2026-11-29T21:00:22Z",
    "duration": "PT1M13S",
-   "estimatedMinutesWatched": 1,
+   "estimatedMinutesWatched": 2,
    "averageViewDuration": 58,
    "averageViewPercentage": 80.2,
    "subscribersGained": 0,
@@ -2354,33 +2381,6 @@
    "estimatedMinutesWatched": 1,
    "averageViewDuration": 23,
    "averageViewPercentage": 31.69,
-   "subscribersGained": 0,
-   "shares": 0
-  },
-  {
-   "video_id": "hzaupS5rzZE",
-   "story": "018-already-inside",
-   "kind": "short",
-   "slot": "short_2",
-   "title": "If Your Dog Brings You Your Shoes In The Middle Of The Night... DON'T Ignore Him 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "If your dog wakes you up in the middle of the night by dropping your shoes on your bed, don't push him away and go back to sleep. Put them on. Grab your keys. He isn't playing. He's trying to get you out.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 205,
-   "views": 8,
-   "likes": 1,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-27T21:00:24Z",
-   "duration": "PT1M29S",
-   "estimatedMinutesWatched": 3,
-   "averageViewDuration": 50,
-   "averageViewPercentage": 56.52,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -2439,28 +2439,6 @@
    "shares": 0
   },
   {
-   "video_id": "GydvGqlo0t8",
-   "story": "020-kitchen-after-dark",
-   "kind": "short",
-   "slot": "short_5",
-   "title": "I Plowed A Mountain Pass For Twelve Winters. One Car Always Flashed Its Lights Three Times #shorts #horror #creepy",
-   "thumbnail_text": null,
-   "hook": "I drove a snowplow over Hollis Pass for twelve winters, always the night shift. And in every bad storm, somewhere near the top, a little blue car came down the other way and flashed its headlights at me. Three times.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "somber"
-   ],
-   "words": 193,
-   "views": 6,
-   "likes": 0,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-30T06:00:15Z",
-   "duration": "PT1M4S"
-  },
-  {
    "video_id": "H-4JAQWWxkw",
    "story": "020-kitchen-after-dark",
    "kind": "short",
@@ -2487,6 +2465,54 @@
    "averageViewPercentage": 98.67,
    "subscribersGained": 0,
    "shares": 0
+  },
+  {
+   "video_id": "GydvGqlo0t8",
+   "story": "020-kitchen-after-dark",
+   "kind": "short",
+   "slot": "short_5",
+   "title": "I Plowed A Mountain Pass For Twelve Winters. One Car Always Flashed Its Lights Three Times #shorts #horror #creepy",
+   "thumbnail_text": null,
+   "hook": "I drove a snowplow over Hollis Pass for twelve winters, always the night shift. And in every bad storm, somewhere near the top, a little blue car came down the other way and flashed its headlights at me. Three times.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "somber"
+   ],
+   "words": 193,
+   "views": 5,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-30T06:00:15Z",
+   "duration": "PT1M4S",
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 4,
+   "averageViewPercentage": 6.3,
+   "subscribersGained": 0,
+   "shares": 0
+  },
+  {
+   "video_id": "yKX4k5T8McU",
+   "story": "021-lighthouse-logbook",
+   "kind": "short",
+   "slot": "short_1",
+   "title": "If Your Dog Sits Facing The Corner At 3 AM... DON'T Turn Him Around 😨 #shorts #horror #dogs",
+   "thumbnail_text": null,
+   "hook": "Every night at three A.M., my dog walks into the living room and sits facing the empty corner.",
+   "moods": [
+    "eerie",
+    "suspense"
+   ],
+   "words": 99,
+   "views": 5,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-12-02T02:00:37Z",
+   "duration": "PT37S"
   },
   {
    "video_id": "f7U8POPdZgM",
@@ -2571,25 +2597,49 @@
    "shares": 0
   },
   {
-   "video_id": "yKX4k5T8McU",
+   "video_id": "Qr8LXS-KLLQ",
    "story": "021-lighthouse-logbook",
-   "kind": "short",
-   "slot": "short_1",
-   "title": "If Your Dog Sits Facing The Corner At 3 AM... DON'T Turn Him Around 😨 #shorts #horror #dogs",
-   "thumbnail_text": null,
-   "hook": "Every night at three A.M., my dog walks into the living room and sits facing the empty corner.",
+   "kind": "long",
+   "slot": "long",
+   "title": "THE LIGHTHOUSE LOGBOOK THAT WROTE TOMORROW | A Winter Sea Horror Story",
+   "thumbnail_text": "DON'T GO DOWN",
+   "hook": "The logbook said the storm would hit at nine forty. It hit at nine forty. The logbook said the generator would cough twice and die at eleven. At eleven it coughed twice and died. And when I turned the page to write it al",
    "moods": [
     "eerie",
+    "mystery",
+    "somber",
     "suspense"
    ],
-   "words": 99,
+   "words": 1602,
    "views": 4,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
-   "published": "2026-12-02T02:00:37Z",
-   "duration": "PT37S"
+   "published": "2026-12-02T01:00:13Z",
+   "duration": "PT8M36S"
+  },
+  {
+   "video_id": "GvtPKIcKP6Y",
+   "story": "021-lighthouse-logbook",
+   "kind": "short",
+   "slot": "short_2",
+   "title": "'Not Tonight, Ellen,' The Bus Driver Said To The Empty Seat Behind Me #shorts #creepypasta",
+   "thumbnail_text": null,
+   "hook": "The last bus home stops at Willow Street every night, even when nobody is waiting there.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 102,
+   "views": 4,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-12-02T18:00:03Z",
+   "duration": "PT36S"
   },
   {
    "video_id": "Xo4bYvE3heI",
@@ -2672,29 +2722,6 @@
    "averageViewPercentage": 2.55,
    "subscribersGained": 0,
    "shares": 0
-  },
-  {
-   "video_id": "Qr8LXS-KLLQ",
-   "story": "021-lighthouse-logbook",
-   "kind": "long",
-   "slot": "long",
-   "title": "THE LIGHTHOUSE LOGBOOK THAT WROTE TOMORROW | A Winter Sea Horror Story",
-   "thumbnail_text": "DON'T GO DOWN",
-   "hook": "The logbook said the storm would hit at nine forty. It hit at nine forty. The logbook said the generator would cough twice and die at eleven. At eleven it coughed twice and died. And when I turned the page to write it al",
-   "moods": [
-    "eerie",
-    "mystery",
-    "somber",
-    "suspense"
-   ],
-   "words": 1602,
-   "views": 3,
-   "likes": 0,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-12-02T01:00:13Z",
-   "duration": "PT8M36S"
   },
   {
    "video_id": "UgC-4FyZcLQ",
@@ -2836,6 +2863,34 @@
    "shares": 0
   },
   {
+   "video_id": "iU6FKzs04dY",
+   "story": "016-dont-let-her-in",
+   "kind": "long",
+   "slot": "long",
+   "title": "IF YOUR CAT MEOWS AT YOUR FRONT DOOR AT 3 AM... DON'T LET HER IN | A Winter Night Horror Story",
+   "thumbnail_text": "DON'T LET HER IN",
+   "hook": "If you wake up at three in the morning and hear your cat meowing outside your front door, begging to be let in, don't open it. Not until you've checked where your cat really is. I learned that two winters too late. Becau",
+   "moods": [
+    "eerie",
+    "mystery",
+    "somber",
+    "suspense"
+   ],
+   "words": 1613,
+   "views": 2,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-24T01:00:33Z",
+   "duration": "PT11M",
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 17,
+   "averageViewPercentage": 2.61,
+   "subscribersGained": 0,
+   "shares": 0
+  },
+  {
    "video_id": "eGtEqVFWMUY",
    "story": "017-own-car-outside",
    "kind": "short",
@@ -2889,6 +2944,28 @@
    "averageViewPercentage": 8.66,
    "subscribersGained": 0,
    "shares": 0
+  },
+  {
+   "video_id": "a19JGvph4gU",
+   "story": "021-lighthouse-logbook",
+   "kind": "short",
+   "slot": "short_3",
+   "title": "Day 6 Alone At The Cabin: Someone Keeps Stacking My Firewood Higher ❄️ #shorts #scary #paranormal",
+   "thumbnail_text": null,
+   "hook": "Day six alone at my uncle's cabin. The woodpile is taller again this morning, and the snow around it only shows my footprints.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 98,
+   "views": 2,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-12-02T23:00:30Z",
+   "duration": "PT31S"
   },
   {
    "video_id": "15OAFaPM26E",
@@ -3003,34 +3080,6 @@
    "shares": 0
   },
   {
-   "video_id": "iU6FKzs04dY",
-   "story": "016-dont-let-her-in",
-   "kind": "long",
-   "slot": "long",
-   "title": "IF YOUR CAT MEOWS AT YOUR FRONT DOOR AT 3 AM... DON'T LET HER IN | A Winter Night Horror Story",
-   "thumbnail_text": "DON'T LET HER IN",
-   "hook": "If you wake up at three in the morning and hear your cat meowing outside your front door, begging to be let in, don't open it. Not until you've checked where your cat really is. I learned that two winters too late. Becau",
-   "moods": [
-    "eerie",
-    "mystery",
-    "somber",
-    "suspense"
-   ],
-   "words": 1613,
-   "views": 1,
-   "likes": 0,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-24T01:00:33Z",
-   "duration": "PT11M",
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 17,
-   "averageViewPercentage": 2.61,
-   "subscribersGained": 0,
-   "shares": 0
-  },
-  {
    "video_id": "n6tFlfHOfEE",
    "story": "018-already-inside",
    "kind": "short",
@@ -3112,50 +3161,6 @@
    "averageViewPercentage": 0,
    "subscribersGained": 0,
    "shares": 0
-  },
-  {
-   "video_id": "GvtPKIcKP6Y",
-   "story": "021-lighthouse-logbook",
-   "kind": "short",
-   "slot": "short_2",
-   "title": "'Not Tonight, Ellen,' The Bus Driver Said To The Empty Seat Behind Me #shorts #creepypasta",
-   "thumbnail_text": null,
-   "hook": "The last bus home stops at Willow Street every night, even when nobody is waiting there.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 102,
-   "views": 1,
-   "likes": 0,
-   "comments": 0,
-   "privacy": "private",
-   "publish_at": "2026-12-02T18:00:00Z",
-   "published": "2026-12-01T23:23:52Z",
-   "duration": "PT36S"
-  },
-  {
-   "video_id": "a19JGvph4gU",
-   "story": "021-lighthouse-logbook",
-   "kind": "short",
-   "slot": "short_3",
-   "title": "Day 6 Alone At The Cabin: Someone Keeps Stacking My Firewood Higher ❄️ #shorts #scary #paranormal",
-   "thumbnail_text": null,
-   "hook": "Day six alone at my uncle's cabin. The woodpile is taller again this morning, and the snow around it only shows my footprints.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 98,
-   "views": 1,
-   "likes": 0,
-   "comments": 0,
-   "privacy": "private",
-   "publish_at": "2026-12-02T23:00:00Z",
-   "published": "2026-12-01T23:23:53Z",
-   "duration": "PT31S"
   },
   {
    "video_id": "uQ199J2dWoY",
