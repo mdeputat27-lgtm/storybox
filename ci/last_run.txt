@@ -1,53 +1,81 @@
-run: 55  status: success  commit: 7bb50c2ee67fcf828738a8fc90782658d7e48227
-[storybox] short_1: scene 1/4
-[storybox] tts attempt 1 (en-US-AndrewNeural) failed: No audio was received. Please verify that your parameters are correct.
-[storybox] tts attempt 2 (en-US-AndrewNeural) failed: No audio was received. Please verify that your parameters are correct.
-[storybox] tts attempt 3 (en-US-AndrewNeural) failed: No audio was received. Please verify that your parameters are correct.
-[storybox] short_1: scene 2/4
-/home/runner/work/storybox/storybox/build.py:153: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] tts attempt 1 (en-US-AndrewNeural) failed: No audio was received. Please verify that your parameters are correct.
-[storybox] short_1: scene 3/4
-/home/runner/work/storybox/storybox/build.py:153: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] short_1: scene 4/4
-/home/runner/work/storybox/storybox/build.py:153: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] tts attempt 1 (en-US-AndrewNeural) failed: No audio was received. Please verify that your parameters are correct.
-[storybox] tts attempt 2 (en-US-AndrewNeural) failed: No audio was received. Please verify that your parameters are correct.
-[storybox] short_1: done -> stories/022-floor-thirteen/out/short_1.mp4 (0.6 min)
-[storybox] short_2: scene 1/4
-[storybox] short_2: scene 2/4
-/home/runner/work/storybox/storybox/build.py:153: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] short_2: scene 3/4
-/home/runner/work/storybox/storybox/build.py:153: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] short_2: scene 4/4
-/home/runner/work/storybox/storybox/build.py:153: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] short_2: done -> stories/022-floor-thirteen/out/short_2.mp4 (0.7 min)
-[storybox] short_3: scene 1/4
-[storybox] short_3: scene 2/4
-[storybox] short_3: scene 3/4
-/home/runner/work/storybox/storybox/build.py:153: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] short_3: scene 4/4
-/home/runner/work/storybox/storybox/build.py:153: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] short_3: done -> stories/022-floor-thirteen/out/short_3.mp4 (0.5 min)
-channel: storybox
-  short_1.mp4: 54%
-  uploaded short_1.mp4 -> https://youtu.be/jCqZ83xj0x8 (scheduled for 2026-12-04T18:00:00Z UTC)
-  short_2.mp4: 29%
-  short_2.mp4: 58%
-  short_2.mp4: 88%
-  uploaded short_2.mp4 -> https://youtu.be/aqLNFPACtG4 (scheduled for 2026-12-04T23:00:00Z UTC)
-  short_3.mp4: 49%
-  short_3.mp4: 99%
-  uploaded short_3.mp4 -> https://youtu.be/9f0NWBXyDfg (scheduled for 2026-12-05T02:00:00Z UTC)
-{"short_1": "jCqZ83xj0x8", "short_2": "aqLNFPACtG4", "short_3": "9f0NWBXyDfg"}
-  + impossible Why Does My Elevator Stop At A Floor My Building Doesn't Have? #shorts
-  + pets       Our Parrot Says My Daughter's Name At 3 AM, In A Voice We Don't Know 🦜
-  + impossible I Worked The Overnight Toll Booth. One Driver Paid For The Car Behind 
-playlists: added 3, 0 left
+run: 56  status: success  commit: 7f0eec16ec622ada5c8bdedc198b63f2e4376883
+[storybox] sleep: scene 19/33
+[storybox] sleep: scene 20/33
+[storybox] sleep: scene 21/33
+[storybox] sleep: scene 22/33
+[storybox] sleep: scene 23/33
+[storybox] sleep: scene 24/33
+[storybox] sleep: scene 25/33
+[storybox] sleep: scene 26/33
+[storybox] sleep: scene 27/33
+[storybox] sleep: scene 28/33
+[storybox] sleep: scene 29/33
+[storybox] sleep: scene 30/33
+[storybox] sleep: scene 31/33
+[storybox] sleep: scene 32/33
+[storybox] sleep: scene 33/33
+[storybox] sleep: mixing audio
+[storybox] sleep: done -> sleep/021-clock-tower-keeper/out/long.mp4 (121.7 min, story 31.2 min)
+channel: moonlit
+  long.mp4: 2%
+  long.mp4: 4%
+  long.mp4: 6%
+  long.mp4: 8%
+  long.mp4: 10%
+  long.mp4: 12%
+  long.mp4: 14%
+  long.mp4: 16%
+  long.mp4: 18%
+  long.mp4: 21%
+  long.mp4: 23%
+  long.mp4: 25%
+  long.mp4: 27%
+  long.mp4: 29%
+  long.mp4: 31%
+  long.mp4: 33%
+  long.mp4: 35%
+  long.mp4: 37%
+  long.mp4: 40%
+  long.mp4: 42%
+  long.mp4: 44%
+  long.mp4: 46%
+  long.mp4: 48%
+  long.mp4: 50%
+  long.mp4: 52%
+  long.mp4: 54%
+  long.mp4: 56%
+  long.mp4: 59%
+  long.mp4: 61%
+  long.mp4: 63%
+  long.mp4: 65%
+  long.mp4: 67%
+  long.mp4: 69%
+  long.mp4: 71%
+  long.mp4: 73%
+  long.mp4: 75%
+  long.mp4: 78%
+  long.mp4: 80%
+  long.mp4: 82%
+  long.mp4: 84%
+  long.mp4: 86%
+  long.mp4: 88%
+  long.mp4: 90%
+  long.mp4: 92%
+  long.mp4: 94%
+  long.mp4: 96%
+  long.mp4: 99%
+  uploaded long.mp4 -> https://youtu.be/npBxFwUM5tI (scheduled for 2026-12-04T23:00:00Z UTC)
+  short_1.mp4: 84%
+  uploaded short_1.mp4 -> https://youtu.be/SWty2C28Wpo (scheduled for 2026-12-05T00:00:00Z UTC)
+  short_2.mp4: 85%
+  uploaded short_2.mp4 -> https://youtu.be/pzah8J2yRPw (scheduled for 2026-12-05T02:00:00Z UTC)
+  short_3.mp4: 92%
+  uploaded short_3.mp4 -> https://youtu.be/PPJ06w0EHU8 (scheduled for 2026-12-05T04:00:00Z UTC)
+{"long": "npBxFwUM5tI", "short_1": "SWty2C28Wpo", "short_2": "pzah8J2yRPw", "short_3": "PPJ06w0EHU8"}
+playlists: nothing new
+  + long          The Clock Tower Keeper | Cozy Rainy Night Sleep Story with Rain Sounds
+  + rain          The Clock Tower Keeper | Cozy Rainy Night Sleep Story with Rain Sounds
+  + shorts        Can't sleep? Listen to an old clock tower in the rain for one minute 🕰
+  + shorts        One minute at the top of a clock tower above a rainy town 🌧️ #shorts #
+  + shorts        Falling asleep under a ticking clock and the rain ⏳ #shorts #sleepstor
+moonlit playlists: added 5, 0 left
