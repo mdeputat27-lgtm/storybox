@@ -1,0 +1,180 @@
+{
+  "title": "Shorts set: elevator floor 13, parrot's 3 AM warning, toll booth driver",
+  "long": false,
+  "shorts": [
+    {
+      "title": "Why Does My Elevator Stop At A Floor My Building Doesn't Have? #shorts #creepypasta #horrorstory",
+      "description": "Twelve floors. The button said 13. Would you have stepped out? 👇",
+      "tags": [
+        "shorts",
+        "horror",
+        "scary stories",
+        "creepy",
+        "StoryBox",
+        "elevator",
+        "apartment",
+        "time loop"
+      ],
+      "style": "vertical composition, old city apartment building elevator at night, flickering yellow ceiling light, brass buttons, worn green carpet hallway, grainy film look, highly detailed, no text",
+      "voice": "en-US-AndrewNeural",
+      "hook_text": "FLOOR 13. WE HAVE 12.",
+      "tiktok_caption": "My building has 12 floors. Last night the elevator stopped at 13.\nWould you have stepped out?\n#horrortok #creepypasta #scarystories #elevator #fyp",
+      "tiktok_cover_text": "FLOOR 13",
+      "scenes": [
+        {
+          "text": "The elevator doors opened on a floor my building doesn't have.",
+          "image": "close-up of old brass elevator buttons at night, a glowing button marked 13 above the 12, a man's finger hovering, flickering yellow light",
+          "mood": "eerie",
+          "hook_motion": "the button marked 13 lights up by itself and the elevator light flickers once"
+        },
+        {
+          "text": "Twelve floors. I've lived in this building for six years. But the little light said thirteen, and the hallway outside looked exactly like mine. Same green carpet. Same flickering bulb.",
+          "image": "an elevator door open onto a dim apartment hallway with worn green carpet and one flickering ceiling bulb, seen from inside the elevator",
+          "mood": "mystery",
+          "sfx": [
+            {
+              "name": "bell",
+              "at": "the little light said thirteen",
+              "vol": 0.4,
+              "len": 2.0
+            }
+          ]
+        },
+        {
+          "text": "Every door had my name on it. Every single one of them. And behind the nearest door, I heard my own voice, tired, counting floors.",
+          "image": "a row of identical apartment doors in a dim hallway, each with the same small brass name plate, yellow light",
+          "mood": "suspense",
+          "sfx": [
+            {
+              "name": "whisper",
+              "at": "counting floors",
+              "vol": 0.4,
+              "len": 3.0
+            }
+          ]
+        },
+        {
+          "text": "The door opened. I walked out of my apartment, half asleep, pressed the call button, stepped inside, and then the elevator doors opened on a floor my building doesn't have.",
+          "image": "a sleepy man in a coat stepping into an old elevator from a dim green-carpeted hallway, doors closing, flickering light",
+          "mood": "eerie"
+        }
+      ]
+    },
+    {
+      "title": "Our Parrot Says My Daughter's Name At 3 AM, In A Voice We Don't Know 🦜 #shorts #paranormal",
+      "description": "It only talks at 3 A.M. now. Would you have listened? 👇",
+      "tags": [
+        "shorts",
+        "horror",
+        "scary stories",
+        "creepy",
+        "StoryBox",
+        "parrot",
+        "pets",
+        "warning"
+      ],
+      "style": "vertical composition, cosy family kitchen at night lit by a single warm under-cabinet light, a birdcage by the window, rain on the glass, soft amber and deep shadow, highly detailed, no text",
+      "voice": "en-US-JennyNeural",
+      "hook_text": "THE PARROT KNEW HER NAME",
+      "tiktok_caption": "Our parrot started saying my daughter's name at 3 AM. In her voice. Just older.\nWould you have locked the door?\n#horrortok #parrotsoftiktok #scarystories #creepy #fyp",
+      "tiktok_cover_text": "LOCK THE DOOR",
+      "scenes": [
+        {
+          "text": "At three A.M. our parrot said my daughter's name, in a voice none of us have.",
+          "image": "close-up of a grey parrot in a cage by a dark rainy kitchen window, staring straight at the camera, warm under-cabinet light",
+          "mood": "eerie",
+          "hook_motion": "the parrot slowly tilts its head and opens its beak as rain runs down the window",
+          "ambience": "rain"
+        },
+        {
+          "text": "Not my voice. Not my husband's. A woman's voice, soft and grown up, calling, Lily. Lily. Every night at the same time, and only from the dark kitchen.",
+          "image": "a mother in a robe standing in a dark hallway looking toward a faintly lit kitchen doorway, rain sounds, night",
+          "mood": "mystery"
+        },
+        {
+          "text": "Last night it said more. It said, Mom, lock the back door. Lily is six. She was asleep upstairs. But I knew that voice. It was her voice, just older.",
+          "image": "a woman's hand turning the lock on a back door at night, rain streaking the glass panel, warm dim light",
+          "mood": "suspense",
+          "sfx": [
+            {
+              "name": "knock",
+              "at": "lock the back door",
+              "vol": 0.4,
+              "len": 2.0
+            }
+          ]
+        },
+        {
+          "text": "In the morning there were muddy footprints on the back step and deep scratches around the handle. And that night, from the dark kitchen, the parrot said her name.",
+          "image": "muddy bare footprints on a wet back porch step at grey dawn, deep scratches around a door handle",
+          "mood": "eerie"
+        }
+      ]
+    },
+    {
+      "title": "I Worked The Overnight Toll Booth. One Driver Paid For The Car Behind Him #shorts #horror",
+      "description": "There was never a car behind him. Until there was. Who do you think he was paying for? 👇",
+      "tags": [
+        "shorts",
+        "horror",
+        "scary stories",
+        "creepy",
+        "StoryBox",
+        "toll booth",
+        "night shift",
+        "highway"
+      ],
+      "style": "vertical composition, lonely highway toll booth at night under harsh sodium-orange lights, wet asphalt, fog, 1990s photo grain, orange and black, highly detailed, no text",
+      "voice": "en-US-BrianNeural",
+      "hook_text": "HE PAID FOR NO ONE",
+      "tiktok_caption": "Every night one driver paid for the car behind him. There was never a car behind him.\nWho was he paying for?\n#horrortok #nightshift #scarystories #storytime #fyp",
+      "tiktok_cover_text": "WHO'S BEHIND HIM",
+      "scenes": [
+        {
+          "text": "He paid for the car behind him. There was no car behind him.",
+          "image": "a man's hand holding cash out of an old sedan window at a toll booth at night, empty lane behind, sodium-orange light",
+          "mood": "eerie",
+          "hook_motion": "the driver's hand slowly holds out two folded bills through the window as fog drifts under the orange lights",
+          "ambience": "wind"
+        },
+        {
+          "text": "Every night at two, same old blue sedan, same quiet man. Two tolls, please. One for me, and one for the fella behind me. The lane behind him was always empty.",
+          "image": "an empty foggy highway lane at night behind a toll booth, orange lights fading into the dark",
+          "mood": "mystery",
+          "stock": "empty highway night fog",
+          "sfx": [
+            {
+              "name": "car",
+              "at": "same old blue sedan",
+              "vol": 0.4,
+              "len": 3.0
+            }
+          ]
+        },
+        {
+          "text": "I asked him once who he was paying for. He looked at me with real pity and said, You'll know him when you see him, son. Drive safe tonight.",
+          "image": "close-up of a tired old man's face in a car window at night, kind sad eyes, orange light",
+          "mood": "somber"
+        },
+        {
+          "text": "I crashed on the drive home. I remember the rain, the glass, and then my car pulling up behind his blue sedan, and then he paid for the car behind him.",
+          "image": "rain-streaked windshield view of an old blue sedan's tail lights ahead at a foggy toll booth at night",
+          "mood": "eerie",
+          "ambience": "rain",
+          "sfx": [
+            {
+              "name": "glass",
+              "at": "the glass",
+              "vol": 0.4,
+              "len": 1.0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "publish": {
+    "privacy": "scheduled",
+    "attempt": 1
+  }
+}

@@ -329,3 +329,10 @@ Applied today:
   who takes an emergency call from her own address.
 - Shorts v2 (3): If + dog guarding the corner (Guy, blue TV glow); quote (bus driver "Not tonight, Ellen", Sonia, fluorescent bus);
   day-number (cabin firewood wall, Brian, snowy pines, 1 stock scene). Each has hook_text + hook_motion (Kling 6 s) and a loop ending.
+
+## 2026-12-04 — story 022 (Shorts-only Friday; 12-03 was missed: this worker session was restarting all day)
+- No StoryBox upload on 12-03. Today follows Shorts v2 (3 Shorts, 95-120 words, hook_text + hook_motion, loop ending).
+- Shorts: question (elevator stops at floor 13 of a 12-floor building, Andrew, time loop); reveal + pet (parrot speaks the
+  daughter's name in her own older voice, Jenny, helpful-warning twist); confession (overnight toll booth driver pays for the car
+  behind him, Brian, narrator-is-dead sad twist, 1 stock scene). No "If ... DON'T" today. Tomorrow (Sat) = long video: the night
+  dispatcher who takes an emergency call from her own address (021's promise).
