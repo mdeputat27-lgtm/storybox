@@ -57,6 +57,34 @@ http.createServer(async (req, res) => {
   } catch (e) { res.writeHead(500); res.end(String(e.message)); }
 }).listen(PORT);
 
+// Settings from GitHub (config.json next to this file in the repo): only these keys, only sane values.
+const CONFIG_URL = env.CONFIG_URL || "https://raw.githubusercontent.com/mdeputat27-lgtm/storybox/claude/kind-gates-2av3uo/mexc-server/config.json";
+const LIMITS = { ENTRY_PCT: [-20, 0], MAX_ORDERS: [1, 10], USD_MIN: [5, 2000], USD_MAX: [5, 2000] };
+async function pullConfig() {
+  try {
+    const r = await fetch(`${CONFIG_URL}?t=${Date.now()}`);
+    if (!r.ok) return;
+    const c = await r.json();
+    const changed = [];
+    for (const [k, [lo, hi]] of Object.entries(LIMITS)) {
+      const v = Number(c[k]);
+      if (c[k] === undefined || !Number.isFinite(v) || v < lo || v > hi || String(v) === env[k]) continue;
+      changed.push(`${k}: ${env[k] ?? "—"} → ${v}`);
+      env[k] = String(v);
+    }
+    if (Number(env.USD_MIN) > Number(env.USD_MAX)) env.USD_MAX = env.USD_MIN;
+    if (changed.length && env.BOT_TOKEN && env.OWNER_CHAT) {
+      await fetch(`https://api.telegram.org/bot${env.BOT_TOKEN}/sendMessage`, {
+        method: "POST", headers: { "content-type": "application/json" },
+        body: JSON.stringify({ chat_id: env.OWNER_CHAT, text: "⚙️ Налаштування копіювальника змінено:\n" + changed.join("\n") }),
+      });
+    }
+    if (changed.length) console.log("config:", changed.join(", "));
+  } catch (e) { console.error("config pull failed:", e.message); }
+}
+await pullConfig();
+setInterval(pullConfig, 3 * 60_000);
+
 console.log(`MEXC copier started, LIVE=${env.LIVE || "0"}, http :${PORT}`);
 while (true) {
   const t0 = Date.now();
