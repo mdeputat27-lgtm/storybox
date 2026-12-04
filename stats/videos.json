@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-03T16:00Z",
+ "collected_at": "2026-12-04T14:46Z",
  "videos": [
   {
    "video_id": "UCqzKmVzX24",
@@ -16,16 +16,16 @@
     "suspense"
    ],
    "words": 186,
-   "views": 1389,
+   "views": 1391,
    "likes": 45,
    "comments": 2,
    "privacy": "public",
    "publish_at": null,
    "published": "2026-11-19T18:00:16Z",
    "duration": "PT1M19S",
-   "estimatedMinutesWatched": 856,
+   "estimatedMinutesWatched": 857,
    "averageViewDuration": 52,
-   "averageViewPercentage": 67.01,
+   "averageViewPercentage": 66.94,
    "subscribersGained": 16,
    "shares": 1
   },
@@ -125,7 +125,7 @@
     "suspense"
    ],
    "words": 195,
-   "views": 1125,
+   "views": 1126,
    "likes": 35,
    "comments": 7,
    "privacy": "public",
@@ -179,7 +179,7 @@
     "suspense"
    ],
    "words": 183,
-   "views": 1008,
+   "views": 1009,
    "likes": 19,
    "comments": 0,
    "privacy": "public",
@@ -377,7 +377,7 @@
    "duration": "PT1M26S",
    "estimatedMinutesWatched": 397,
    "averageViewDuration": 41,
-   "averageViewPercentage": 47.98,
+   "averageViewPercentage": 47.9,
    "subscribersGained": 7,
    "shares": 0
   },
@@ -510,9 +510,9 @@
    "publish_at": null,
    "published": "2026-11-20T21:00:39Z",
    "duration": "PT1M13S",
-   "estimatedMinutesWatched": 226,
+   "estimatedMinutesWatched": 227,
    "averageViewDuration": 41,
-   "averageViewPercentage": 56.61000000000001,
+   "averageViewPercentage": 56.67,
    "subscribersGained": 5,
    "shares": 1
   },
@@ -557,7 +557,7 @@
     "suspense"
    ],
    "words": 189,
-   "views": 476,
+   "views": 477,
    "likes": 13,
    "comments": 0,
    "privacy": "public",
@@ -865,7 +865,7 @@
    "duration": "PT1M14S",
    "estimatedMinutesWatched": 78,
    "averageViewDuration": 49,
-   "averageViewPercentage": 67.05,
+   "averageViewPercentage": 66.48,
    "subscribersGained": 3,
    "shares": 0
   },
@@ -883,7 +883,7 @@
     "suspense"
    ],
    "words": 196,
-   "views": 179,
+   "views": 180,
    "likes": 8,
    "comments": 0,
    "privacy": "public",
@@ -1154,7 +1154,7 @@
     "suspense"
    ],
    "words": 193,
-   "views": 89,
+   "views": 91,
    "likes": 4,
    "comments": 2,
    "privacy": "public",
@@ -1568,9 +1568,9 @@
    "publish_at": null,
    "published": "2026-11-30T00:00:20Z",
    "duration": "PT1M4S",
-   "estimatedMinutesWatched": 8,
-   "averageViewDuration": 28,
-   "averageViewPercentage": 44.26,
+   "estimatedMinutesWatched": 11,
+   "averageViewDuration": 27,
+   "averageViewPercentage": 42.21,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -1623,8 +1623,8 @@
    "published": "2026-11-29T18:00:39Z",
    "duration": "PT1M15S",
    "estimatedMinutesWatched": 10,
-   "averageViewDuration": 35,
-   "averageViewPercentage": 46.99,
+   "averageViewDuration": 32,
+   "averageViewPercentage": 43.78,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -1730,9 +1730,9 @@
    "publish_at": null,
    "published": "2026-11-24T03:00:39Z",
    "duration": "PT1M25S",
-   "estimatedMinutesWatched": 15,
-   "averageViewDuration": 39,
-   "averageViewPercentage": 46.85,
+   "estimatedMinutesWatched": 16,
+   "averageViewDuration": 38,
+   "averageViewPercentage": 45.86,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -2022,7 +2022,7 @@
     "suspense"
    ],
    "words": 208,
-   "views": 16,
+   "views": 17,
    "likes": 1,
    "comments": 0,
    "privacy": "public",
@@ -2032,6 +2032,33 @@
    "estimatedMinutesWatched": 6,
    "averageViewDuration": 34,
    "averageViewPercentage": 41.17,
+   "subscribersGained": 0,
+   "shares": 0
+  },
+  {
+   "video_id": "WMp8kfjZmvs",
+   "story": "015-second-staircase",
+   "kind": "short",
+   "slot": "short_3",
+   "title": "If You Hear Your Shower Running When You Get Home And You Live Alone... DON'T Open The Curtain 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If you come home and hear your shower running, and you live alone, don't open the curtain. Don't call out. Don't even go in. Walk back out the front door and call someone from your car. I didn't do any of that.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 209,
+   "views": 16,
+   "likes": 1,
+   "comments": 2,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-23T00:00:11Z",
+   "duration": "PT1M22S",
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 22,
+   "averageViewPercentage": 27.169999999999998,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -2090,29 +2117,29 @@
    "shares": 0
   },
   {
-   "video_id": "WMp8kfjZmvs",
-   "story": "015-second-staircase",
+   "video_id": "LWADDsKhy4Q",
+   "story": "019-chimney-meow",
    "kind": "short",
-   "slot": "short_3",
-   "title": "If You Hear Your Shower Running When You Get Home And You Live Alone... DON'T Open The Curtain 😨 #shorts #horror #scarystories",
+   "slot": "short_1",
+   "title": "If A Highway Rest Stop Is Completely Empty At 3 AM... DON'T Use The Restroom 👀 #shorts #creepy #storytime",
    "thumbnail_text": null,
-   "hook": "If you come home and hear your shower running, and you live alone, don't open the curtain. Don't call out. Don't even go in. Walk back out the front door and call someone from your car. I didn't do any of that.",
+   "hook": "If you pull into a highway rest stop at three in the morning and yours is the only car in the lot, don't go into the restroom. Even if the lights are on. Even if you really have to go. Get back on the road.",
    "moods": [
     "eerie",
     "mystery",
     "suspense"
    ],
    "words": 209,
-   "views": 15,
-   "likes": 1,
-   "comments": 2,
+   "views": 14,
+   "likes": 3,
+   "comments": 0,
    "privacy": "public",
    "publish_at": null,
-   "published": "2026-11-23T00:00:11Z",
+   "published": "2026-11-28T18:00:36Z",
    "duration": "PT1M22S",
    "estimatedMinutesWatched": 4,
-   "averageViewDuration": 22,
-   "averageViewPercentage": 27.169999999999998,
+   "averageViewDuration": 29,
+   "averageViewPercentage": 35.8,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -2167,33 +2194,6 @@
    "estimatedMinutesWatched": 4,
    "averageViewDuration": 51,
    "averageViewPercentage": 61.3,
-   "subscribersGained": 0,
-   "shares": 0
-  },
-  {
-   "video_id": "LWADDsKhy4Q",
-   "story": "019-chimney-meow",
-   "kind": "short",
-   "slot": "short_1",
-   "title": "If A Highway Rest Stop Is Completely Empty At 3 AM... DON'T Use The Restroom 👀 #shorts #creepy #storytime",
-   "thumbnail_text": null,
-   "hook": "If you pull into a highway rest stop at three in the morning and yours is the only car in the lot, don't go into the restroom. Even if the lights are on. Even if you really have to go. Get back on the road.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 209,
-   "views": 13,
-   "likes": 3,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-28T18:00:36Z",
-   "duration": "PT1M22S",
-   "estimatedMinutesWatched": 4,
-   "averageViewDuration": 29,
-   "averageViewPercentage": 35.8,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -2439,6 +2439,33 @@
    "shares": 0
   },
   {
+   "video_id": "GvtPKIcKP6Y",
+   "story": "021-lighthouse-logbook",
+   "kind": "short",
+   "slot": "short_2",
+   "title": "'Not Tonight, Ellen,' The Bus Driver Said To The Empty Seat Behind Me #shorts #creepypasta",
+   "thumbnail_text": null,
+   "hook": "The last bus home stops at Willow Street every night, even when nobody is waiting there.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 102,
+   "views": 6,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-12-02T18:00:03Z",
+   "duration": "PT36S",
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 8,
+   "averageViewPercentage": 24.11,
+   "subscribersGained": 0,
+   "shares": 0
+  },
+  {
    "video_id": "H-4JAQWWxkw",
    "story": "020-kitchen-after-dark",
    "kind": "short",
@@ -2460,9 +2487,9 @@
    "publish_at": null,
    "published": "2026-11-30T03:00:17Z",
    "duration": "PT1M16S",
-   "estimatedMinutesWatched": 1,
-   "averageViewDuration": 74,
-   "averageViewPercentage": 98.67,
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 51,
+   "averageViewPercentage": 67.85,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -2488,8 +2515,8 @@
    "published": "2026-11-30T06:00:15Z",
    "duration": "PT1M4S",
    "estimatedMinutesWatched": 0,
-   "averageViewDuration": 4,
-   "averageViewPercentage": 6.3,
+   "averageViewDuration": 5,
+   "averageViewPercentage": 9.13,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -2512,7 +2539,12 @@
    "privacy": "public",
    "publish_at": null,
    "published": "2026-12-02T02:00:37Z",
-   "duration": "PT37S"
+   "duration": "PT37S",
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 22,
+   "averageViewPercentage": 61.96,
+   "subscribersGained": 0,
+   "shares": 0
   },
   {
    "video_id": "f7U8POPdZgM",
@@ -2617,29 +2649,39 @@
    "privacy": "public",
    "publish_at": null,
    "published": "2026-12-02T01:00:13Z",
-   "duration": "PT8M36S"
+   "duration": "PT8M36S",
+   "estimatedMinutesWatched": 9,
+   "averageViewDuration": 185,
+   "averageViewPercentage": 35.88,
+   "subscribersGained": 0,
+   "shares": 0
   },
   {
-   "video_id": "GvtPKIcKP6Y",
+   "video_id": "a19JGvph4gU",
    "story": "021-lighthouse-logbook",
    "kind": "short",
-   "slot": "short_2",
-   "title": "'Not Tonight, Ellen,' The Bus Driver Said To The Empty Seat Behind Me #shorts #creepypasta",
+   "slot": "short_3",
+   "title": "Day 6 Alone At The Cabin: Someone Keeps Stacking My Firewood Higher ❄️ #shorts #scary #paranormal",
    "thumbnail_text": null,
-   "hook": "The last bus home stops at Willow Street every night, even when nobody is waiting there.",
+   "hook": "Day six alone at my uncle's cabin. The woodpile is taller again this morning, and the snow around it only shows my footprints.",
    "moods": [
     "eerie",
     "mystery",
     "suspense"
    ],
-   "words": 102,
+   "words": 98,
    "views": 4,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
-   "published": "2026-12-02T18:00:03Z",
-   "duration": "PT36S"
+   "published": "2026-12-02T23:00:30Z",
+   "duration": "PT31S",
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 17,
+   "averageViewPercentage": 57.52,
+   "subscribersGained": 0,
+   "shares": 0
   },
   {
    "video_id": "Xo4bYvE3heI",
@@ -2946,28 +2988,6 @@
    "shares": 0
   },
   {
-   "video_id": "a19JGvph4gU",
-   "story": "021-lighthouse-logbook",
-   "kind": "short",
-   "slot": "short_3",
-   "title": "Day 6 Alone At The Cabin: Someone Keeps Stacking My Firewood Higher ❄️ #shorts #scary #paranormal",
-   "thumbnail_text": null,
-   "hook": "Day six alone at my uncle's cabin. The woodpile is taller again this morning, and the snow around it only shows my footprints.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 98,
-   "views": 2,
-   "likes": 0,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-12-02T23:00:30Z",
-   "duration": "PT31S"
-  },
-  {
    "video_id": "15OAFaPM26E",
    "story": "004-maple-court-machine",
    "kind": "long",
@@ -3230,6 +3250,72 @@
    "publish_at": null,
    "published": "2026-11-25T01:00:24Z",
    "duration": "PT11M5S"
+  },
+  {
+   "video_id": "jCqZ83xj0x8",
+   "story": "022-floor-thirteen",
+   "kind": "short",
+   "slot": "short_1",
+   "title": "Why Does My Elevator Stop At A Floor My Building Doesn't Have? #shorts #creepypasta #horrorstory",
+   "thumbnail_text": null,
+   "hook": "The elevator doors opened on a floor my building doesn't have.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 96,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "private",
+   "publish_at": "2026-12-04T18:00:00Z",
+   "published": "2026-12-04T08:47:46Z",
+   "duration": "PT34S"
+  },
+  {
+   "video_id": "aqLNFPACtG4",
+   "story": "022-floor-thirteen",
+   "kind": "short",
+   "slot": "short_2",
+   "title": "Our Parrot Says My Daughter's Name At 3 AM, In A Voice We Don't Know 🦜 #shorts #paranormal",
+   "thumbnail_text": null,
+   "hook": "At three A.M. our parrot said my daughter's name, in a voice none of us have.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 103,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "private",
+   "publish_at": "2026-12-04T23:00:00Z",
+   "published": "2026-12-04T08:47:49Z",
+   "duration": "PT43S"
+  },
+  {
+   "video_id": "9f0NWBXyDfg",
+   "story": "022-floor-thirteen",
+   "kind": "short",
+   "slot": "short_3",
+   "title": "I Worked The Overnight Toll Booth. One Driver Paid For The Car Behind Him #shorts #horror",
+   "thumbnail_text": null,
+   "hook": "He paid for the car behind him. There was no car behind him.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "somber"
+   ],
+   "words": 104,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "private",
+   "publish_at": "2026-12-05T02:00:00Z",
+   "published": "2026-12-04T08:47:52Z",
+   "duration": "PT31S"
   }
  ]
 }

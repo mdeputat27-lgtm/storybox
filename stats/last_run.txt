@@ -1,30 +1,30 @@
-impressions/CTR not available: <HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-01-01&endDate=2026-12-03&metrics=videoThumbnailImpressions%2CvideoThumbnailImpres
+impressions/CTR not available: <HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-01-01&endDate=2026-12-04&metrics=videoThumbnailImpressions%2CvideoThumbnailImpres
 analytics: deep metrics included
-  1389  short  If Your Dog Starts Sleeping In Front Of Your Bedroom Door... DON'T Mak
+  1391  short  If Your Dog Starts Sleeping In Front Of Your Bedroom Door... DON'T Mak
   1270  short  Mom Left Me 4 RULES For Babysitting My Brother Tonight 😨 #shorts #horr
   1180  short  If Your Dog Is Already Waiting Inside When You Get Home... DON'T Go In
   1130  short  If Your Dog Won't Come Inside At Night... DON'T Open The Door 😨 #short
-  1125  short  If You Wake Up And Your Bedroom Door Is Open... DON'T Close It 😨 #shor
+  1126  short  If You Wake Up And Your Bedroom Door Is Open... DON'T Close It 😨 #shor
   1031  short  If You Hear Your Name Whispered From Under Your Bed... DON'T Answer 😨 
-  1008  short  Our Snowman Was Facing The Street Last Night. This Morning It Faces Ou
+  1009  short  Our Snowman Was Facing The Street Last Night. This Morning It Faces Ou
   1000  short  My New Apartment Came With 3 RULES Inside The Fridge 😨 #shorts #horror
    979  short  Grandma Called Me At 2 AM. She Was Asleep In The Next ROOM 😨 #shorts #
    961  short  Something Knocks On My Window Every Night. I Live On The 9th FLOOR 😨 #
 --- top long
-   84535/day  21m  Mr. Nightmare         3 Disturbing TRUE Thanksgiving Horror Stories
-   67817/day  24m  Mr. Nightmare         3 Disturbing TRUE Sleepover Horror Stories
-   45725/day  72m  Horror Shorts Party   12 CREEPY True Horror Stories ANIMATED
-   21017/day  55m  The Darr Diaries      Delhi Shastri Nagar House: Night I Will Never Forget | Real Horror | @
-   18571/day  21m  Whispered Diaries     3 True Fall Horror Stories for a Cold November Night
-   17112/day 147m  Snook                 Unsettling True Reddit Stories
-   15361/day  39m  MJV Animations        3 TRUE Bone Chilling Close Calls Horror Stories Animated
-   13608/day  30m  MJV Animations        3 True Terrifying Everyday Horror Stories Animated
+  206620/day  33m  MrBallen              Lighthouse keeper went insane after this encounter
+   78182/day  21m  Mr. Nightmare         3 Disturbing TRUE Thanksgiving Horror Stories
+   74091/day  52m  MrBallen              TOP 5 Bingeable SCARY STORIES • No Escape Edition
+   64229/day  24m  Mr. Nightmare         3 Disturbing TRUE Sleepover Horror Stories
+   37084/day  72m  Horror Shorts Party   12 CREEPY True Horror Stories ANIMATED
+   34916/day 206m  MJV Animations        18 True Scary Horror Stories Animated to Fall Asleep To | Compilation 
+   19791/day  55m  The Darr Diaries      Delhi Shastri Nagar House: Night I Will Never Forget | Real Horror | @
+   16781/day  21m  Whispered Diaries     3 True Fall Horror Stories for a Cold November Night
 --- top short
-  465578/day   2m  Kip Stories           "In This Town, Never Let the Monsters Know You Can See Them #roblox #r
-  175882/day   2m  Kip Stories           In This Town, You Have to Be Dead Silent #robloxhorror
-  159496/day   1m  AuraRoblox            Mom HATED His LEGOS On The Floor… Until The Monster STEPPED On One 😱
-   48342/day   0m  CO2                   Don't Look Away | Scary Short Horror Film #horror #scary #wendigo #gho
-   46508/day   0m  DAS_anomaly           Everything they know about the Jupiter 2011 Incident #creepy #jupiter 
-   42000/day   0m  Nightmare Sound Effe  Ghost Crying   Sound Effect #soundeffect #sound #subscribe #ghost #hor
-   34908/day   0m  ParaBlack             John Pork #shorts #memes #creepy
-   18132/day   1m  AuraRoblox            Never Talk Into The Playground TUBE After DARK 😱
+  435274/day   2m  Kip Stories           In This Town, When It Waves, You Have to Wave Back #roblox #robloxstor
+  428300/day   2m  Kip Stories           "In This Town, Never Let the Monsters Know You Can See Them #roblox #r
+  163781/day   2m  Kip Stories           In This Town, You Have to Be Dead Silent #robloxhorror
+  142350/day   1m  AuraRoblox            Mom HATED His LEGOS On The Floor… Until The Monster STEPPED On One 😱
+   59814/day   2m  Kip Stories           In This World, My Babysitter Is a Monster and No One Believes Me #robl
+   59149/day   2m  Kip Stories           In This Town, If You Look Up, You Disappear #roblox #robloxstory #robl
+   49210/day   0m  CO2                   Don't Look Away | Scary Short Horror Film #horror #scary #wendigo #gho
+   45024/day   0m  DAS_anomaly           Everything they know about the Jupiter 2011 Incident #creepy #jupiter 
