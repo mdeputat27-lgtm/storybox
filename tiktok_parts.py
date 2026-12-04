@@ -11,7 +11,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from build import FONT_DIR, duration  # noqa: E402
+from build import FONT_DIR, display_title, duration  # noqa: E402
 
 MIN_PART, TARGET = 75.0, 150.0
 
@@ -50,7 +50,7 @@ def main(sd):
         print("no long video, no TikTok parts")
         return
     story = json.loads((sd / "story.json").read_text())
-    title = story["title"].split("|")[0].strip()
+    title = display_title(story["title"])
     starts, total = boundaries(work)
     total = min(total, duration(long_mp4))
     parts = plan(starts or [0.0], total)
@@ -71,7 +71,7 @@ def main(sd):
                         "-filter_complex", vf, "-map", "[v]", "-map", "0:a", "-c:v", "libx264", "-preset", "veryfast",
                         "-crf", "21", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(dst)], check=True)
         meta.append({"file": dst.name, "part": i, "of": n, "seconds": round(b - a),
-                     "caption": f"{title.title()} — Part {i}/{n} 👀 "
+                     "caption": f"{title} — Part {i}/{n} 👀 "
                                 + ("Part %d is on my profile. " % (i + 1) if i < n else "Did you see the ending coming? ")
                                 + "#horrortok #scarystories #storytime #creepy #fyp",
                      "cover": f"PART {i}"})

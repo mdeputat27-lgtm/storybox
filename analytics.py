@@ -69,22 +69,21 @@ def main():
         end = dt.date.today().isoformat()
         metrics = ("views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,"
                    "subscribersGained,likes,shares")
-        res = ya.reports().query(ids="channel==MINE", startDate="2026-01-01", endDate=end, metrics=metrics,
-                                 dimensions="video", filters="video==" + ",".join(ids[:200]),
-                                 sort="-views", maxResults=200).execute()
-        cols = [h["name"] for h in res.get("columnHeaders", [])]
-        for row in res.get("rows", []):
-            d = dict(zip(cols, row))
+        def report(metrics, **kw):
+            """Rows for every video; the filter takes at most 200 IDs per call (newest videos come last)."""
+            for i in range(0, len(ids), 200):
+                res = ya.reports().query(ids="channel==MINE", startDate="2026-01-01", endDate=end, metrics=metrics,
+                                         dimensions="video", filters="video==" + ",".join(ids[i:i + 200]),
+                                         maxResults=200, **kw).execute()
+                cols = [h["name"] for h in res.get("columnHeaders", [])]
+                for row in res.get("rows", []):
+                    yield cols, dict(zip(cols, row))
+
+        for cols, d in report(metrics, sort="-views"):
             if d["video"] in by_id:
                 by_id[d["video"]].update({k: d[k] for k in cols if k not in ("video", "views", "likes")})
         try:
-            res = ya.reports().query(ids="channel==MINE", startDate="2026-01-01", endDate=end,
-                                     metrics="videoThumbnailImpressions,videoThumbnailImpressionsClickRate",
-                                     dimensions="video", filters="video==" + ",".join(ids[:200]),
-                                     maxResults=200).execute()
-            cols = [h["name"] for h in res.get("columnHeaders", [])]
-            for row in res.get("rows", []):
-                d = dict(zip(cols, row))
+            for cols, d in report("videoThumbnailImpressions,videoThumbnailImpressionsClickRate"):
                 if d["video"] in by_id:
                     by_id[d["video"]].update({k: d[k] for k in cols if k != "video"})
         except Exception as e:  # noqa: BLE001

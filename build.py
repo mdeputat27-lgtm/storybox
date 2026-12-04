@@ -13,6 +13,7 @@ import asyncio
 import json
 import os
 import random
+import re
 import subprocess
 import sys
 import time
@@ -62,6 +63,11 @@ def spec_for(story, name):
     if name == "short":
         return story["short"]
     return story["shorts"][int(name.split("_")[1]) - 1]
+
+
+def display_title(title):
+    """'THE DOOR THAT WASN'T THERE | kicker' -> 'The Door That Wasn't There' (str.title() would give "Wasn'T")."""
+    return re.sub(r"[A-Za-z]+(?:'[A-Za-z]+)?", lambda m: m[0].capitalize(), title.split("|")[0].strip())
 
 
 def kind(name):
@@ -176,7 +182,6 @@ async def _tts(text, voice, rate, pitch, mp3):
 
 def restore_punctuation(text, words):
     """Edge TTS word boundaries drop punctuation; map them back onto the script's tokens."""
-    import re
     tokens = text.split()
     norm = lambda x: re.sub(r"[^\w']", "", x.lower())
     j, out = 0, []
@@ -426,7 +431,6 @@ def _anchor_time(at, words, scene_dur):
     """`at` is seconds into the scene, or a word/phrase the narrator says."""
     if isinstance(at, (int, float)):
         return float(at)
-    import re
     norm = lambda x: re.sub(r"[^\w']", "", x.lower())
     target = [norm(x) for x in str(at).split()]
     toks = [norm(w[2]) for w in words]

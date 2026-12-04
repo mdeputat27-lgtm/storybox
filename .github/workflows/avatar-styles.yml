@@ -1,11 +1,10 @@
 name: Avatar styles
 
+# The reference photo comes from the AVATAR_PHOTO_B64 secret (base64 JPEG), never from an input:
+# this repo is public and step inputs/env values show up in the public run logs. Delete the secret when done.
 on:
   workflow_dispatch:
     inputs:
-      photo_b64:
-        description: "small reference photo, base64 JPEG (not stored in the repo)"
-        required: true
       only:
         description: "style numbers to generate, e.g. 3 (empty = all)"
         default: ""
@@ -24,7 +23,7 @@ jobs:
       - name: Generate styles
         env:
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
-          AVATAR_PHOTO_B64: ${{ inputs.photo_b64 }}
+          AVATAR_PHOTO_B64: ${{ secrets.AVATAR_PHOTO_B64 }}
           AVATAR_OUTFIT: ${{ inputs.outfit }}
           AVATAR_ONLY: ${{ inputs.only }}
         run: python3 tools/avatar_styles.py

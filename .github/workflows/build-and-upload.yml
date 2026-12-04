@@ -26,17 +26,37 @@ jobs:
     timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
+
+      - name: Install ffmpeg and fonts
+        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+
+      - uses: actions/setup-python@v5
         with:
-          fetch-depth: 2
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
 
       - name: Find stories to build
         id: find
+        # every story with a video missing from out/uploaded.json, not just the last commit's: a waiting run
+        # cancelled by the concurrency queue, a multi-commit push or a quota stop are then picked up next time
         run: |
           if [ -n "${{ github.event.inputs.story }}" ]; then
             echo "stories=${{ github.event.inputs.story }}" >> "$GITHUB_OUTPUT"
           else
-            s=$(git diff --name-only HEAD~1 HEAD -- 'stories/*/story.json' 'sleep/*/story.json' | xargs -r -n1 dirname | sort -u | tr '\n' ' ')
-            echo "stories=$s" >> "$GITHUB_OUTPUT"
+            s=$(python - <<'EOF'
+          import glob, json
+          from pathlib import Path
+          from build import targets
+          for f in sorted(glob.glob("stories/*/story.json") + glob.glob("sleep/*/story.json")):
+              up = Path(f).parent / "out" / "uploaded.json"
+              done = json.loads(up.read_text()) if up.exists() else {}
+              if set(targets(json.loads(Path(f).read_text()))) - set(done):
+                  print(Path(f).parent)
+          EOF
+            )
+            echo "stories=$(echo $s)" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Check secrets
@@ -67,16 +87,6 @@ jobs:
           for s in ${{ steps.find.outputs.stories }}; do
             if grep -q '"channel": *"moonlit"' "$s/story.json" && [ "${ch#ERROR}" != "$ch" ]; then echo "::error::Moonlit Tales channel not reachable: $ch"; exit 1; fi
           done
-
-      - name: Install ffmpeg and fonts
-        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
-
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-          cache: pip
-
-      - run: pip install -r requirements.txt
 
       - name: Cache generated images (re-runs must not pay for images again)
         uses: actions/cache@v4

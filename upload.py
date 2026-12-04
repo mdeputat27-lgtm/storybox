@@ -24,7 +24,7 @@ from googleapiclient.discovery import build
 from googleapiclient.http import MediaFileUpload
 
 sys.path.insert(0, str(Path(__file__).parent))
-from build import spec_for, targets  # noqa: E402
+from build import display_title, spec_for, targets  # noqa: E402
 
 SCOPES = ["https://www.googleapis.com/auth/youtube"]  # must match the scope granted in OAuth Playground
 
@@ -110,12 +110,12 @@ def upload(yt, video, meta, privacy, thumb=None, publish_at=None):
 def latest_long(sd, story, done):
     """(title, id) of this story's long video, or on Shorts-only days the newest long video of the channel."""
     if done.get("long"):
-        return story["title"].split("|")[0].strip().title(), done["long"]
+        return display_title(story["title"]), done["long"]
     for other in sorted(sd.parent.glob("*/out/uploaded.json"), reverse=True):
         st = json.loads((other.parent.parent / "story.json").read_text())
         vid = json.loads(other.read_text()).get("long")
         if vid and st.get("channel", "storybox") == story.get("channel", "storybox"):
-            return st["title"].split("|")[0].strip().title(), vid
+            return display_title(st["title"]), vid
     return None
 
 
