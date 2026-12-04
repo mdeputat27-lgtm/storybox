@@ -148,7 +148,10 @@ async function checkExits(env, s) {
     catch (e) { if (e.code === -2013) d = { status: "CANCELED", executedQty: "0" }; else { keep.push(x); continue; } }
     const exec = Number(d.executedQty) || 0;
     if (d.status === "FILLED") {
-      await notify(env, `✅ ${esc(s.base)}: закриття виконано — продано ${fmt(x.q)} по ${fmt(Number(d.price) || x.p)}`);
+      const quote = (x.got || 0) + (Number(d.cummulativeQuoteQty) || exec * (Number(d.price) || x.p));
+      const avg = quote / (x.q0 || x.q);
+      await notify(env, `✅ ${esc(s.base)}: закриття виконано — продано ${fmt(x.q0 || x.q)} по ${fmt(avg)}`);
+      if (x.parts?.length) await reportLots(env, s.base, x.parts, avg);
       continue;
     }
     if (d.status === "CANCELED" || d.status === "PARTIALLY_CANCELED") {
@@ -156,20 +159,46 @@ async function checkExits(env, s) {
       continue;
     }
     if (Date.now() - x.ts < EXIT_REPRICE_MS && d.status !== "CANCELED") { keep.push(x); continue; }
-    let rest = x.q - exec;
+    let rest = x.q - exec, got = Number(d.cummulativeQuoteQty) || exec * x.p;
     if (d.status !== "CANCELED") {
-      try { const c = await spot(env, "DELETE", "/api/v3/order", { symbol: s.sym, orderId: x.id }); rest = x.q - (Number(c.executedQty) || exec); }
-      catch (e) { keep.push(x); continue; }
+      try {
+        const c = await spot(env, "DELETE", "/api/v3/order", { symbol: s.sym, orderId: x.id });
+        const ex = Number(c.executedQty) || exec;
+        rest = x.q - ex; got = Number(c.cummulativeQuoteQty) || (ex === exec ? got : ex * x.p);
+      } catch (e) { keep.push(x); continue; }
     }
     rest = floorTo(Math.min(rest, await freeBalance(env, s.base)), info?.qtyDp ?? 6);
     try {
       const n = rest > 0 ? await placeExit(env, s, rest, info) : null;
-      if (n) keep.push(n);
+      if (n) keep.push({ ...n, q0: x.q0 || x.q, got: (x.got || 0) + got, parts: x.parts });
     } catch (e) { keep.push({ ...x, ts: Date.now() }); await errOnce(env, s, `❌ ${esc(s.base)}: не вдалось переставити лімітку закриття: ${esc(e.message)}`); }
   }
   const changed = keep.length !== s.exits.length || keep.some((x, i) => x.id !== s.exits[i].id);
   s.exits = keep;
   return changed;
+}
+// ---------- P&L ----------
+const KV_PNL = "mexc:pnl";
+const money = (v) => `${v >= 0 ? "+" : "−"}${Math.abs(v).toFixed(2)} $`;
+async function addPnl(env, v) {
+  const t = Number(await env.PHOTOS.get(KV_PNL)) || 0;
+  await env.PHOTOS.put(KV_PNL, String(t + v));
+  return t + v;
+}
+// part = { n, q (sold now), entry, qty (bought), rev0 (already sold by take-profits, $) }
+async function reportLots(env, base, parts, price) {
+  const lines = [];
+  let sum = 0;
+  for (const p of parts) {
+    const cost = p.entry * p.qty;
+    const pnl = (p.rev0 || 0) + p.q * price - cost;
+    const avg = ((p.rev0 || 0) + p.q * price) / p.qty;
+    sum += pnl;
+    lines.push(`🏁 <b>${esc(base)} вхід №${p.n} закрито</b>: куплено ${fmt(p.qty)} по ${fmt(p.entry)} → продано в середньому по ${fmt(avg)} · <b>${money(pnl)}</b> (${pnl >= 0 ? "+" : ""}${((avg / p.entry - 1) * 100).toFixed(2)} %)`);
+  }
+  if (!lines.length) return;
+  const total = await addPnl(env, sum);
+  await notify(env, `${testTag(env)}${lines.join("\n")}\n💼 Всього заробіток копіювальника: <b>${money(total)}</b> (без комісій)`);
 }
 async function freeBalance(env, asset) {
   const a = await spot(env, "GET", "/api/v3/account");
@@ -248,7 +277,7 @@ async function openLot(env, k, s, C, st) {
 
 async function placeTps(env, k, s, lot, entry, qty) {
   const info = await spotInfo(s.sym);
-  Object.assign(lot, { st: "open", entry, qty, tps: [] });
+  Object.assign(lot, { st: "open", entry, qty, tps: [], rev: 0 });
   let left = qty;
   for (const lv of TP) {
     const q = lv.part >= 1 ? left : floorTo(left * lv.part, info.qtyDp);
@@ -305,15 +334,21 @@ async function checkLots(env, k, s) {
         if (!t.id || openIds.has(String(t.id))) continue;
         const d = await status(t.id);
         t.done = true; t.how = d.status === "FILLED" ? "filled" : "manual"; changed = true;
+        if (t.how === "filled") lot.rev = (lot.rev || 0) + t.q * t.p;
         await notify(env, t.how === "filled"
-          ? `💰 <b>Фіксація +${t.pct} %</b> ${esc(s.base)} (вхід №${lot.n}): продано ${fmt(t.q)} по ${fmt(t.p)}`
+          ? `💰 <b>Фіксація +${t.pct} %</b> ${esc(s.base)} (вхід №${lot.n}): куплено по ${fmt(lot.entry)} → продано ${fmt(t.q)} по ${fmt(t.p)} · <b>${money(t.q * (t.p - lot.entry))}</b>`
           : `⚪️ ${esc(s.base)} (вхід №${lot.n}): лімітку +${t.pct} % скасовано вручну`);
       } else if (px >= t.p) {
         t.done = true; t.how = "filled"; changed = true;
-        await notify(env, `${testTag(env)}💰 <b>Фіксація +${t.pct} %</b> ${esc(s.base)} (вхід №${lot.n}): продано ${fmt(t.q)} по ${fmt(t.p)}`);
+        lot.rev = (lot.rev || 0) + t.q * t.p;
+        await notify(env, `${testTag(env)}💰 <b>Фіксація +${t.pct} %</b> ${esc(s.base)} (вхід №${lot.n}): куплено по ${fmt(lot.entry)} → продано ${fmt(t.q)} по ${fmt(t.p)} · <b>${money(t.q * (t.p - lot.entry))}</b>`);
       }
     }
-    if (lot.tps.every((t) => t.done)) { lot.st = "closed"; changed = true; }
+    if (lot.tps.every((t) => t.done)) {
+      lot.st = "closed"; changed = true;
+      const soldQ = lot.tps.filter((t) => t.how === "filled").reduce((a, t) => a + t.q, 0);
+      if (soldQ > 0) await reportLots(env, s.base, [{ n: lot.n, q: 0, entry: lot.entry, qty: soldQ, rev0: lot.rev }], 0);
+    }
   }
   return changed;
 }
@@ -323,18 +358,27 @@ async function closeLots(env, k, s, lots, why) {
   const live = isLive(env);
   const info = await spotInfo(s.sym);
   let sellQ = 0, cancelled = 0;
+  const parts = [];
   for (const lot of lots) {
     if (lot.st === "closed") continue;
     if (lot.st === "pending") {
       if (live && lot.id) {
-        try { const d = await spot(env, "DELETE", "/api/v3/order", { symbol: s.sym, orderId: lot.id }); sellQ += Number(d.executedQty) || 0; } catch {}
+        try {
+          const d = await spot(env, "DELETE", "/api/v3/order", { symbol: s.sym, orderId: lot.id });
+          const ex = Number(d.executedQty) || 0;
+          if (ex > 0) { sellQ += ex; parts.push({ n: lot.n, q: ex, entry: (Number(d.cummulativeQuoteQty) || ex * lot.px) / ex, qty: ex, rev0: 0 }); }
+        } catch {}
       }
       cancelled++;
     } else {
+      let q = 0;
       for (const t of lot.tps.filter((t) => !t.done)) {
         if (live && t.id) { try { await spot(env, "DELETE", "/api/v3/order", { symbol: s.sym, orderId: t.id }); } catch {} }
-        sellQ += t.q; t.done = true; t.how = "closed";
+        q += t.q; t.done = true; t.how = "closed";
       }
+      sellQ += q;
+      const soldTp = lot.tps.filter((t) => t.how === "filled").reduce((a, t) => a + t.q, 0);
+      if (q > 0 || soldTp > 0) parts.push({ n: lot.n, q, entry: lot.entry, qty: q + soldTp, rev0: lot.rev || 0 });
     }
     lot.st = "closed";
   }
@@ -347,12 +391,18 @@ async function closeLots(env, k, s, lots, why) {
       const q = floorTo(Math.min(sellQ, await freeBalance(env, s.base)), info?.qtyDp ?? 6);
       if (q > 0) {
         const x = await placeExit(env, s, q, info);
-        if (x) { (s.exits ||= []).push(x); sold = q; exitPx = x.p; }
+        if (x) {
+          // scale parts if the free balance was a bit smaller than planned
+          const k = q / sellQ;
+          (s.exits ||= []).push({ ...x, q0: q, got: 0, parts: parts.map((p) => ({ ...p, q: p.q * k })) });
+          sold = q; exitPx = x.p;
+        }
       }
     } else sold = sellQ;
   }
   const what = [sold ? `лімітка на продаж ${fmt(sold)} по ${fmt(exitPx)} (≈ ${(sold * exitPx).toFixed(0)} $)` : "", cancelled ? `скасовано ліміток на купівлю: ${cancelled}` : ""].filter(Boolean).join(", ");
   await notify(env, `${testTag(env)}${why} ${esc(s.base)}: ${what || "продавати нічого"}`);
+  if (!live && parts.length) await reportLots(env, s.base, parts, px);
 }
 
 // Force stop: average entry of the coin's open lots −20 % → close ALL lots of this coin.
@@ -463,6 +513,7 @@ async function statusText(env) {
     } catch (e) { lines.push(`2-й акаунт: ${e.message}`); }
   }
   lines.push(`Активних ордерів: ${activeLots(st).length}/${C.max}`);
+  lines.push(`Всього заробіток: ${money(Number(await env.PHOTOS.get(KV_PNL)) || 0)} (без комісій)`);
   for (const k of new Set([...Object.keys(main), ...Object.keys(st.pos)])) {
     const s = st.pos[k];
     const parts = (s?.lots || []).filter((l) => l.st !== "closed").map((l) =>
