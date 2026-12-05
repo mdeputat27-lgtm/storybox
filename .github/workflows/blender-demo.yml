@@ -1,0 +1,34 @@
+name: Blender demo
+
+on:
+  workflow_dispatch:
+    inputs:
+      frames:
+        default: "144"
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Blender + ffmpeg
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6
+          curl -sSL https://download.blender.org/release/Blender4.2/blender-4.2.3-linux-x64.tar.xz | tar -xJ
+          mv blender-4.2.3-linux-x64 blender
+      - name: Render
+        run: ./blender/blender -b -P tools/blender_alley.py -- frames "${{ inputs.frames }}" 2>&1 | grep -E "Fra:|Error|Traceback|Saved" | tail -40
+      - name: Encode + grade
+        run: |
+          ffmpeg -y -loglevel error -framerate 24 -i frames/f_%04d.png -stream_loop -1 -i assets/sfx/$(ls assets/sfx | grep '^rain' | head -1) \
+            -vf "scale=1080:1920:flags=lanczos,noise=alls=7:allf=t,vignette=PI/5,format=yuv420p" -shortest -c:v libx264 -crf 18 -c:a aac blender_alley.mp4
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete blender-demo -y --cleanup-tag 2>/dev/null || true
+          gh release create blender-demo blender_alley.mp4 frames/f_0072.png --title "Blender demo: rainy alley" --notes "Procedural Blender scene"
