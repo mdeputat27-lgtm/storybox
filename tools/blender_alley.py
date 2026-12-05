@@ -96,7 +96,7 @@ bpy.ops.mesh.primitive_plane_add(size=1, location=(0, 10, 9)); em = bpy.context.
 ps = em.modifiers.new("rain", "PARTICLE_SYSTEM").particle_system.settings
 ps.count = 9000; ps.frame_start = -60; ps.frame_end = FRAMES; ps.lifetime = 60
 ps.normal_factor = 0; ps.object_align_factor[2] = -9; ps.render_type = "OBJECT"; ps.instance_object = drop
-ps.particle_size = 1; em.hide_render = False; ps.use_render_emitter = False
+ps.particle_size = 1; em.show_instancer_for_render = False
 
 # camera push-in down the alley, vertical frame
 bpy.ops.object.camera_add(location=(0.2, -1.0, 1.55), rotation=(math.radians(88), 0, 0)); cam = bpy.context.object

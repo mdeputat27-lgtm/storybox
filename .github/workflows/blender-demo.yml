@@ -21,7 +21,7 @@ jobs:
           curl -sSL https://download.blender.org/release/Blender4.2/blender-4.2.3-linux-x64.tar.xz | tar -xJ
           mv blender-4.2.3-linux-x64 blender
       - name: Render
-        run: ./blender/blender -b -P tools/blender_alley.py -- frames "${{ inputs.frames }}" 2>&1 | grep -E "Fra:|Error|Traceback|Saved" | tail -40
+        run: set -o pipefail; ./blender/blender -b -P tools/blender_alley.py -- frames "${{ inputs.frames }}" 2>&1 | grep -E "Fra:|Error|Traceback|Saved" | tail -40
       - name: Encode + grade
         run: |
           ffmpeg -y -loglevel error -framerate 24 -i frames/f_%04d.png -stream_loop -1 -i assets/sfx/$(ls assets/sfx | grep '^rain' | head -1) \
