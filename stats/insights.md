@@ -336,3 +336,12 @@ Applied today:
   daughter's name in her own older voice, Jenny, helpful-warning twist); confession (overnight toll booth driver pays for the car
   behind him, Brian, narrator-is-dead sad twist, 1 stock scene). No "If ... DON'T" today. Tomorrow (Sat) = long video: the night
   dispatcher who takes an emergency call from her own address (021's promise).
+
+## 2026-12-05 — story 023 (Saturday long day)
+- 022 day 1 (weak signal): toll booth 9, elevator 4, parrot 4. 021 long: 4 views, 36% avg viewed (best long retention so far).
+- Long: "THE 911 CALL CAME FROM MY OWN HOUSE" (021's promise): 18 scenes, 1603 words, voice Ava, 5 stock scenes, hook_motion on
+  scene 1, 3 chapters each ending on a cliffhanger (for TikTok parts). Narrated by the grown daughter; generational time-loop twist.
+  Tease: Wednesday, a ski lift that keeps running after closing and one chair that comes back down occupied.
+- Shorts v2: If + dog (husky digs to a warm wooden door under the snow, Guy, blue moonlight, loop on the knocking); quote
+  (diner regular pays with coins dated next year, Sonia, red/teal neon); day-number (night train's ninth car, ticket dated 1959,
+  Christopher, amber sleeper car). 1 pet; 3 voices + Ava on the long.

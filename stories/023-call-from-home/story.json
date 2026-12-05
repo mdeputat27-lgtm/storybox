@@ -1,0 +1,391 @@
+{
+  "title": "THE 911 CALL CAME FROM MY OWN HOUSE | A Night Dispatcher Horror Story",
+  "description": "At 2:47 AM a night dispatcher takes an emergency call from her own address, on a phone line that was cut years ago, in her own voice. Twenty years later, her daughter finds the tapes.\n\nWould you have sent someone to that house? Tell me in the comments, and if you've ever gotten a call you couldn't explain, share it below.\n\nNew StoryBox stories every Wednesday and Saturday. This story is fiction.",
+  "tags": [
+    "horror story",
+    "scary stories",
+    "911 call",
+    "dispatcher",
+    "winter horror",
+    "creepy",
+    "StoryBox",
+    "night shift horror",
+    "phone call horror"
+  ],
+  "thumbnail_text": "IT'S YOUR ADDRESS",
+  "thumbnail_image": "horror movie poster, on the RIGHT side a very tall dark faceless figure in a wet coat with glowing pale eyes standing at the top of a farmhouse staircase, holding an old beige phone receiver with a cut cord out toward the viewer, pitch black misty background on the left, dramatic red rim light, highly detailed, no text",
+  "style": "dark cinematic horror film still, lonely Wyoming farmhouse and a county dispatch room in winter, snow, cold moonlight against green console screens and single desk lamps, moody low-key lighting, 35mm film photography, highly detailed, no text",
+  "voice": "en-US-AvaNeural",
+  "scenes": [
+    {
+      "chapter": "Part 1: The Call",
+      "text": "At two forty-seven in the morning, my mother took an emergency call from our own address. The line it came from had been dead for years. And the woman on the other end, whispering that there was someone in the house, had my mother's voice. I was nine. I slept through all of it. I only learned the whole story twenty years later, from a box of old tapes, on the night the same call came in to me.",
+      "image": "an old beige wall phone in a dark farmhouse kitchen at night, its cord cut and dangling, the receiver trembling on its hook, cold moonlight through a frosted window",
+      "mood": "eerie",
+      "hook_motion": "the old wall phone's receiver trembles on its hook as if it is ringing, the cut cord swaying",
+      "shot": "close-up",
+      "ambience": "wind"
+    },
+    {
+      "text": "My mother, Carla Benning, worked nights at the Harlow County dispatch center in Wyoming for twelve years. We lived out on Larch Road, the last house before the prairie, with my grandmother, who stayed with me while Mom worked. The house came cheap, a hundred-year-old farmhouse with a wind that never stopped. Nobody told us why it was cheap. Before I tell you what was waiting at the end of that hallway, if you're listening in the dark right now, subscribe. There's a new story every Wednesday and Saturday.",
+      "image": "a lonely farmhouse at the end of a snowy gravel road on the open prairie at night, one porch light, falling snow",
+      "mood": "mystery",
+      "stock": "snowy road night",
+      "shot": "wide",
+      "ambience": "wind"
+    },
+    {
+      "text": "The first call came on a Thursday in December. Line two lit up at two forty-seven. The screen showed the caller's address, and my mother stared at it for a long time, because it was ours. Nobody else in the county had that address. 1180 Larch Road. A woman was breathing very close to the phone. Then she whispered, There's someone in the house. He's in the hallway. Please hurry. Then the line went dead. And my mother knew that whisper the way you know your own face in a mirror.",
+      "image": "a dispatcher's glowing console in a dark county dispatch room at night, a blinking phone line, an address on a green screen, a woman's headset on the desk",
+      "mood": "suspense",
+      "shot": "close-up",
+      "sfx": [
+        {
+          "name": "phone",
+          "at": "Line two lit up",
+          "vol": 0.5,
+          "len": 3.0
+        }
+      ]
+    },
+    {
+      "text": "She called home on her cell, her hands shaking. My grandmother answered on the fourth ring, half asleep, annoyed. Everything was fine. Doors locked. I was asleep. Nobody in the hallway but the cat. My mother sent a deputy anyway, a big quiet man named Ray Tolliver. He walked every room with his flashlight while my grandmother stood in her robe, and he found nothing. Not a footprint in the snow. Not a scratch on a lock. He told my mother it was probably a crossed line, and she wanted very badly to believe him.",
+      "image": "a deputy's flashlight beam sweeping an empty farmhouse hallway at night, family photos on the wall, a closed child's bedroom door at the end",
+      "mood": "mystery",
+      "stock": "dark hallway flashlight night",
+      "shot": "pov",
+      "sfx": [
+        {
+          "name": "footsteps",
+          "at": "walked every room",
+          "vol": 0.4,
+          "len": 3.0
+        }
+      ]
+    },
+    {
+      "text": "In the morning she asked the phone company about the call. The man on the line typed for a long time. Then he said, Ma'am, that landline was disconnected three years before you bought the house. There's no service at that address at all. My mother went home and looked at the old beige phone on the kitchen wall. We never used it. Its cord had been cut clean through, and the cut end was furred with years of grey dust. Nobody could have called from it. Nobody could have called from it in a very long time.",
+      "image": "a woman's hand holding the dusty cut end of an old phone cord against a kitchen wall in grey morning light",
+      "mood": "somber",
+      "shot": "close-up"
+    },
+    {
+      "text": "The second night, at two forty-seven, line two lit up again. Same address. Same whisper. But closer now, breathing between the words. He's on the stairs. He's wearing your coat. My mother called home again. Again my grandmother answered. Again, nothing. But when Deputy Tolliver walked up our porch that night, he radioed back something he never put in his report. There were wet footprints on the inside of our front door. Coming in. None going out.",
+      "image": "wet boot prints on the wooden floor just inside a farmhouse front door at night, snow melting, a deputy's flashlight on them",
+      "mood": "suspense",
+      "shot": "top-down",
+      "sfx": [
+        {
+          "name": "knock",
+          "at": "He's on the stairs",
+          "vol": 0.4,
+          "len": 2.0
+        }
+      ]
+    },
+    {
+      "chapter": "Part 2: The Tape",
+      "text": "Dispatch centers keep every call on tape. My mother knew that. She also knew that our county had kept its tapes since the seventies, in a basement room nobody ever went into. On her break, at four in the morning, she took a flashlight down there and started looking for our address. She was looking for one thing, and she was afraid she would find it. Had anyone ever called from 1180 Larch Road before? She found the answer in a box marked December, 1991.",
+      "image": "a dark basement archive with metal shelves of old cassette tape boxes, a flashlight beam cutting through dust",
+      "mood": "mystery",
+      "stock": "dark corridor flashlight",
+      "shot": "wide"
+    },
+    {
+      "text": "One cassette. One call. December the fifth, 1991, two forty-seven in the morning, 1180 Larch Road. She put it in the old player under the desk and pressed play. Static. Breathing. And then a woman whispered, There's someone in the house. He's in the hallway. Please hurry. Word for word. Breath for breath. And it was my mother's voice. Thirty-three years old, the age she was that winter. On a tape recorded when she was a little girl in another state. She played it four times. It never changed.",
+      "image": "an old cassette player on a dispatch desk under a single lamp, a cassette labeled in faded marker, a woman's hand pressing play",
+      "mood": "eerie",
+      "shot": "close-up",
+      "sfx": [
+        {
+          "name": "whisper",
+          "at": "a woman whispered",
+          "vol": 0.5,
+          "len": 3.0
+        }
+      ]
+    },
+    {
+      "text": "The file stapled to the box told the rest. The house had belonged to a woman named Joan Pruett and her nine-year-old daughter. On the night of that call, deputies reached Larch Road eleven minutes later. The doors were locked. The phone was off the hook. Joan Pruett was gone and was never found. Her daughter was found alive, hiding in the closet of her own bedroom, at the end of the hallway. She never spoke about what she saw. Not to the deputies, not to anyone, for the rest of her life.",
+      "image": "a yellowed police file and a faded photograph of a farmhouse on a desk under a green lamp, snowy darkness in the window behind",
+      "mood": "somber",
+      "stock": "old papers desk lamp dark",
+      "shot": "top-down"
+    },
+    {
+      "text": "My mother sat in that basement until the sun came up. A woman, a daughter of nine, the last house on Larch Road, a call at two forty-seven, and the whisper. Every piece of it was us. She understood then that the calls weren't a warning from someone else. They were the beginning of something that had already happened in that house once, and was getting ready to happen again. The third call would come on Saturday night. And Saturday was her night off, which meant that this time, she would be home.",
+      "image": "a woman sitting alone among archive shelves at dawn, grey light through a high basement window, an open box of tapes at her feet",
+      "mood": "suspense",
+      "shot": "medium"
+    },
+    {
+      "chapter": "Part 3: Larch Road",
+      "text": "She didn't tell my grandmother. She didn't tell me. She told Ray Tolliver, and he didn't laugh. He said he'd park at the end of Larch Road with his lights off from two o'clock on. My mother made dinner like it was any Saturday. She let me stay up late watching cartoons. She tucked me in and checked my window latch twice. Then she turned off every light in the house except my nightlight, and sat down on the hallway floor outside my bedroom door with a flashlight across her knees, and waited.",
+      "image": "a woman sitting on a dark hallway floor against a child's bedroom door, a flashlight across her knees, a nightlight glowing under the door",
+      "mood": "suspense",
+      "shot": "low-angle"
+    },
+    {
+      "text": "At two forty the wind dropped, and the house went completely silent. My mother said that was the worst part. No furnace. No clock. No wind. At two forty-five she heard the front door open downstairs. Not forced. Opened, slowly, with a key. Then the stairs. One step at a time, heavy and wet. And from the kitchen, from the old beige phone with no cord, came a sound she had not heard in that house before. It was ringing.",
+      "image": "the bottom of a dark wooden staircase at night, a tall shadow beginning to climb, faint snowy moonlight from a window",
+      "mood": "eerie",
+      "shot": "low-angle",
+      "sfx": [
+        {
+          "name": "door_creak",
+          "at": "the front door open",
+          "vol": 0.5,
+          "len": 2.0
+        },
+        {
+          "name": "footsteps",
+          "at": "One step at a time",
+          "vol": 0.6,
+          "len": 4.0
+        },
+        {
+          "name": "phone",
+          "at": "It was ringing",
+          "vol": 0.5,
+          "len": 4.0
+        }
+      ]
+    },
+    {
+      "text": "She did the only thing she could think of. She went into my room, lifted me out of bed still asleep, and put me in the closet, behind the winter coats. She pressed her finger to my lips, even though my eyes were closed. Stay here, she whispered. Whatever you hear, stay here. Then she went back out into the hallway. I remember the smell of wool and mothballs. I remember the closet door clicking shut. That is all I remember. I have spent my whole life wishing I remembered more, and being glad that I don't.",
+      "image": "a dark child's closet full of winter coats, a thin line of hallway light under the door, a small hand gripping a coat sleeve",
+      "mood": "somber",
+      "shot": "pov"
+    },
+    {
+      "text": "Ray Tolliver saw the house lights flicker at two forty-seven and was through our door ninety seconds later. The hallway was empty. The kitchen was empty. My grandmother was asleep in her bed and never heard a thing. The old beige phone hung from the wall with its receiver off the hook, swinging on a cord that wasn't there, and from it came a dispatcher's voice saying, Ma'am? Ma'am, are you still there? It was the night dispatcher on duty. Ray played her that tape later. She had taken the call.",
+      "image": "an empty farmhouse kitchen at night lit by a deputy's flashlight, an old phone receiver dangling and swinging from the wall with no cord",
+      "mood": "eerie",
+      "shot": "medium",
+      "sfx": [
+        {
+          "name": "heartbeat",
+          "at": "Ma'am, are you still there",
+          "vol": 0.5,
+          "len": 4.0
+        }
+      ]
+    },
+    {
+      "text": "My mother was never found. Ray found me at dawn, asleep behind the coats, exactly where she put me. On the hallway floor outside my door lay her flashlight, still switched on. And on the inside of the front door, at the height of a tall man's shoulder, there was one wet handprint, the fingers far too long, slowly running down the wood. Like whoever had made it had been out in the snow for a very long time.",
+      "image": "a long wet handprint with impossibly long fingers sliding down the inside of a wooden front door at grey dawn, snow light",
+      "mood": "eerie",
+      "shot": "close-up"
+    },
+    {
+      "text": "My grandmother raised me in town after that. We never went back to Larch Road. I grew up, I moved away, and I tried very hard not to think about the closet, or the coats, or my mother's finger on my lips. And then, maybe because some things you don't choose, I took a job. Night shift. Harlow County dispatch. The same room. The same console. I have a daughter of my own now. She's nine. We live in town, in an apartment with no hallway and no landline.",
+      "image": "a quiet snowy small town street at dawn, bare trees, a single light in a dispatch building window",
+      "mood": "somber",
+      "stock": "snow falling night",
+      "shot": "wide"
+    },
+    {
+      "text": "Last week I finally went down to the basement and found my mother's tapes. Hers and Joan Pruett's. I listened to them both, again and again, the same whisper thirty-three years apart. And I noticed something my mother never did. Under the static, on both tapes, far behind the whisper, there is a second voice. A child, very quietly, saying the same thing over and over from somewhere close and dark. Mom. Mom. Stay here.",
+      "image": "a woman with headphones listening to an old cassette in a dark dispatch room at night, her reflection in a black window behind her",
+      "mood": "eerie",
+      "shot": "medium",
+      "sfx": [
+        {
+          "name": "whisper",
+          "at": "Mom. Mom. Stay here.",
+          "vol": 0.4,
+          "len": 3.0
+        }
+      ]
+    },
+    {
+      "text": "Last night at two forty-seven, line two lit up. 1180 Larch Road. A house that was torn down in 2009. I put on my headset. A woman was breathing very close to the phone, and then she whispered, There's someone in the house. And it was my voice. So if a call ever comes from your own address, don't answer it, and don't go home. Would you have sent someone to that house? Tell me in the comments. If this one got to you, a like helps more people find it. On Wednesday: a ski lift that keeps running after closing, and the one chair that comes back down occupied.",
+      "image": "a dispatcher's console at night with line two blinking red, an address on the green screen, a woman's hand hovering over the button",
+      "mood": "eerie",
+      "shot": "close-up",
+      "sfx": [
+        {
+          "name": "phone",
+          "at": "line two lit up",
+          "vol": 0.5,
+          "len": 3.0
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "If Your Dog Keeps Digging At The Same Spot In The Snow... DON'T Dig There 😰 #shorts #horror #dogs",
+      "description": "Every morning, same spot, same frantic paws. Would you have opened it? 👇",
+      "tags": [
+        "shorts",
+        "horror",
+        "scary stories",
+        "creepy",
+        "StoryBox",
+        "dog",
+        "snow",
+        "backyard"
+      ],
+      "style": "vertical composition, snowy backyard at night under cold blue moonlight, deep drifts, bare trees, frosted fence, breath visible, highly detailed, no text",
+      "voice": "en-US-GuyNeural",
+      "hook_text": "SOMETHING KNOCKS BACK",
+      "tiktok_caption": "My husky keeps digging at one spot in the snow. Last night I found a door. It knocked.\nWould you have opened it?\n#horrortok #dogsoftiktok #scarystories #creepy #fyp",
+      "tiktok_cover_text": "IT KNOCKED BACK",
+      "scenes": [
+        {
+          "text": "Something under the snow in our backyard is knocking.",
+          "image": "a husky digging frantically in deep snow in a moonlit backyard at night, snow flying, a dark wooden board showing in the hole",
+          "mood": "eerie",
+          "hook_motion": "the dog digs faster and freezes as the snow in the hole shudders from below",
+          "ambience": "wind"
+        },
+        {
+          "text": "My husky Juno has dug at the same spot by the fence all week. Last night I finally took the shovel out to see what she wanted so badly.",
+          "image": "a man's gloved hands gripping a snow shovel beside a dug hole by a wooden fence at night, flashlight on the snow",
+          "mood": "mystery",
+          "sfx": [
+            {
+              "name": "footsteps",
+              "at": "took the shovel out",
+              "vol": 0.4,
+              "len": 2.0
+            }
+          ]
+        },
+        {
+          "text": "Two feet down there was a small wooden door, flat in the frozen ground, with a brass handle. No house was ever on this land. Juno whined and backed away from it.",
+          "image": "a small old wooden door with a brass handle lying flat in frozen dirt at the bottom of a snowy hole, flashlight beam",
+          "mood": "suspense"
+        },
+        {
+          "text": "I knelt and put my hand on it. It was warm. Then three slow knocks came from underneath, right under my palm. I ran inside and locked everything, and that's when the knocking started again, under the snow.",
+          "image": "a dark snowy backyard seen through a frosted kitchen window at night, a faint glowing hole in the snow by the fence",
+          "mood": "eerie",
+          "sfx": [
+            {
+              "name": "knock",
+              "at": "three slow knocks",
+              "vol": 0.6,
+              "len": 3.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "'Don't Let Her Pay In Coins,' My Manager Said On My First Night #shorts #creepypasta",
+      "description": "She comes in at eleven, orders the same pie, and pays with coins that shouldn't exist yet. Would you take her money? 👇",
+      "tags": [
+        "shorts",
+        "horror",
+        "scary stories",
+        "creepy",
+        "StoryBox",
+        "diner",
+        "night shift",
+        "coins"
+      ],
+      "style": "vertical composition, empty roadside diner at night, red and teal neon light through rain-streaked windows, chrome counter, vinyl booths, film grain, highly detailed, no text",
+      "voice": "en-GB-SoniaNeural",
+      "hook_text": "COINS FROM NEXT YEAR",
+      "tiktok_caption": "My manager said never take her coins. I did. Every one is dated next year.\nWould you take her money?\n#horrortok #nightshift #creepypasta #storytime #fyp",
+      "tiktok_cover_text": "DON'T TAKE HER COINS",
+      "scenes": [
+        {
+          "text": "She paid for her pie with coins from next year.",
+          "image": "an old woman's wrinkled hand placing shiny coins on a chrome diner counter under red neon light, rain on the window behind",
+          "mood": "eerie",
+          "hook_motion": "the old woman's fingers slowly slide one shiny coin across the counter toward the camera",
+          "ambience": "rain"
+        },
+        {
+          "text": "Don't let her pay in coins, my manager told me on my first night. Take a note, or let it go. Just never take her coins. At eleven she came in and ordered cherry pie.",
+          "image": "a tired diner manager wiping a chrome counter at night, leaning close to say something, teal neon glow",
+          "mood": "mystery"
+        },
+        {
+          "text": "I forgot. I took them. Four quarters, warm and bright. I looked closer under the till light. Every single one was dated next year. She smiled at me and said, Keep the change, love. You'll need it.",
+          "image": "close-up of four bright new coins in a waitress's palm under a till light, the dates just visible, red neon",
+          "mood": "suspense",
+          "sfx": [
+            {
+              "name": "bell",
+              "at": "Keep the change",
+              "vol": 0.4,
+              "len": 2.0
+            }
+          ]
+        },
+        {
+          "text": "My manager went white. He said the last girl who took them never came back. I've kept them in my pocket for a week. And tonight, at eleven, she counted out coins from next year.",
+          "image": "an empty diner booth at night in red and teal neon, a slice of cherry pie and a small stack of coins left on the table",
+          "mood": "eerie"
+        }
+      ]
+    },
+    {
+      "title": "Day 2 On The Night Train: There's A Car That Isn't On The Ticket #shorts #paranormal",
+      "description": "Car 9 doesn't exist. I walked into it anyway. Would you have gone through the door? 👇",
+      "tags": [
+        "shorts",
+        "horror",
+        "scary stories",
+        "creepy",
+        "StoryBox",
+        "train",
+        "travel",
+        "night train"
+      ],
+      "style": "vertical composition, vintage overnight sleeper train at night, brass fittings and green velvet, dim amber corridor lamps, snowy darkness racing past the windows, highly detailed, no text",
+      "voice": "en-US-ChristopherNeural",
+      "hook_text": "CAR 9 ISN'T REAL",
+      "tiktok_caption": "My night train has a 9th car that isn't on the ticket. Tonight I walked in.\nWould you have gone through the door?\n#horrortok #paranormal #traintok #scarystories #fyp",
+      "tiktok_cover_text": "CAR 9",
+      "scenes": [
+        {
+          "text": "The train has a car that isn't on the ticket.",
+          "image": "a dim vintage train corridor at night ending in a connecting door with a small brass sign reading 9, amber lamps, snow streaking past windows",
+          "mood": "eerie",
+          "hook_motion": "the brass number on the connecting door slowly swings and the door opens an inch"
+        },
+        {
+          "text": "Day two on the overnight train across the mountains. My ticket says eight cars. The map in the corridor says eight cars. But every night after midnight, a ninth car is hitched behind ours, and its lights are always on.",
+          "image": "snowy mountains at night passing a train window, darkness and falling snow",
+          "mood": "mystery",
+          "stock": "snowy train night"
+        },
+        {
+          "text": "Tonight I opened the door. Everyone inside wore 1950s winter coats, sitting perfectly still. Every one of them turned and smiled at me. A conductor held out his hand. Ticket, please.",
+          "image": "passengers in 1950s winter coats and hats sitting in a vintage train car, all turned toward the camera smiling, amber light",
+          "mood": "suspense",
+          "sfx": [
+            {
+              "name": "footsteps",
+              "at": "I opened the door",
+              "vol": 0.4,
+              "len": 2.0
+            }
+          ]
+        },
+        {
+          "text": "I handed him mine without thinking. He punched it and gave it back. The date on it was February 1959. And the conductor smiled, and said, Welcome aboard, and the train has a car that isn't on the ticket.",
+          "image": "close-up of an old punched paper train ticket in a trembling hand, a faded date, amber lamplight",
+          "mood": "eerie",
+          "sfx": [
+            {
+              "name": "bell",
+              "at": "Welcome aboard",
+              "vol": 0.3,
+              "len": 2.0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "publish": {
+    "privacy": "scheduled",
+    "attempt": 1
+  }
+}
