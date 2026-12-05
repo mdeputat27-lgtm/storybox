@@ -106,9 +106,9 @@ bpy.data.worlds.new("w"); sc.world = bpy.data.worlds["w"]; sc.world.use_nodes = 
 sc.world.node_tree.nodes["Background"].inputs[0].default_value = (0.01, 0.012, 0.02, 1)
 
 # render: Cycles CPU, denoise; 8 post: glare (glow) in compositor
-sc.render.engine = "CYCLES"; sc.cycles.device = "CPU"; sc.cycles.samples = 24; sc.cycles.use_denoising = True
+sc.render.engine = "CYCLES"; sc.cycles.device = "CPU"; sc.cycles.samples = 16; sc.cycles.use_denoising = True
 sc.cycles.volume_step_rate = 4; sc.cycles.max_bounces = 4
-sc.render.resolution_x, sc.render.resolution_y = 720, 1280; sc.render.fps = 24
+sc.render.resolution_x, sc.render.resolution_y = 540, 960; sc.render.fps = 24
 sc.frame_start, sc.frame_end = 1, FRAMES
 sc.view_settings.look = "AgX - Medium High Contrast" if "AgX - Medium High Contrast" in [i.identifier for i in sc.view_settings.bl_rna.properties["look"].enum_items] else sc.view_settings.look
 sc.use_nodes = True; ct = sc.node_tree

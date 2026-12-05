@@ -31,4 +31,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release delete blender-demo -y --cleanup-tag 2>/dev/null || true
-          gh release create blender-demo blender_alley.mp4 frames/f_0072.png --title "Blender demo: rainy alley" --notes "Procedural Blender scene"
+          mid=$(ls frames/*.png | sed -n "$(( $(ls frames/*.png | wc -l) / 2 + 1 ))p"); cp "$mid" blender_frame.png
+          gh release create blender-demo blender_alley.mp4 blender_frame.png --title "Blender demo: rainy alley" --notes "Procedural Blender scene"
