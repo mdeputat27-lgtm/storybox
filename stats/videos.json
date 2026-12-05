@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-04T14:46Z",
+ "collected_at": "2026-12-05T14:26Z",
  "videos": [
   {
    "video_id": "UCqzKmVzX24",
@@ -314,7 +314,7 @@
     "suspense"
    ],
    "words": 192,
-   "views": 928,
+   "views": 930,
    "likes": 22,
    "comments": 4,
    "privacy": "public",
@@ -341,7 +341,7 @@
     "suspense"
    ],
    "words": 208,
-   "views": 898,
+   "views": 899,
    "likes": 16,
    "comments": 0,
    "privacy": "public",
@@ -557,7 +557,7 @@
     "suspense"
    ],
    "words": 189,
-   "views": 477,
+   "views": 479,
    "likes": 13,
    "comments": 0,
    "privacy": "public",
@@ -611,7 +611,7 @@
     "suspense"
    ],
    "words": 218,
-   "views": 420,
+   "views": 421,
    "likes": 9,
    "comments": 2,
    "privacy": "public",
@@ -883,7 +883,7 @@
     "suspense"
    ],
    "words": 196,
-   "views": 180,
+   "views": 179,
    "likes": 8,
    "comments": 0,
    "privacy": "public",
@@ -1315,7 +1315,7 @@
     "suspense"
    ],
    "words": 190,
-   "views": 64,
+   "views": 65,
    "likes": 3,
    "comments": 0,
    "privacy": "public",
@@ -1439,6 +1439,33 @@
    "shares": 0
   },
   {
+   "video_id": "dlWtCBDGeGM",
+   "story": "014-midnight-knocks",
+   "kind": "short",
+   "slot": "short_2",
+   "title": "If Your Dog Keeps Digging In The Same Spot In The Yard... DON'T Dig It Up 😨 #shorts #horror #scarystories",
+   "thumbnail_text": null,
+   "hook": "If your dog keeps digging in the same spot in your yard, night after night, and you keep filling it in, and he keeps digging it back up, don't finish the hole. Whatever he smells down there, leave it alone.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 192,
+   "views": 50,
+   "likes": 2,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-11-21T21:00:28Z",
+   "duration": "PT1M22S",
+   "estimatedMinutesWatched": 23,
+   "averageViewDuration": 38,
+   "averageViewPercentage": 46.39,
+   "subscribersGained": 0,
+   "shares": 0
+  },
+  {
    "video_id": "pJn0vFCLJHg",
    "story": "015-second-staircase",
    "kind": "short",
@@ -1489,33 +1516,6 @@
    "estimatedMinutesWatched": 30,
    "averageViewDuration": 83,
    "averageViewPercentage": 102.75000000000001,
-   "subscribersGained": 0,
-   "shares": 0
-  },
-  {
-   "video_id": "dlWtCBDGeGM",
-   "story": "014-midnight-knocks",
-   "kind": "short",
-   "slot": "short_2",
-   "title": "If Your Dog Keeps Digging In The Same Spot In The Yard... DON'T Dig It Up 😨 #shorts #horror #scarystories",
-   "thumbnail_text": null,
-   "hook": "If your dog keeps digging in the same spot in your yard, night after night, and you keep filling it in, and he keeps digging it back up, don't finish the hole. Whatever he smells down there, leave it alone.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 192,
-   "views": 49,
-   "likes": 2,
-   "comments": 0,
-   "privacy": "public",
-   "publish_at": null,
-   "published": "2026-11-21T21:00:28Z",
-   "duration": "PT1M22S",
-   "estimatedMinutesWatched": 23,
-   "averageViewDuration": 38,
-   "averageViewPercentage": 46.39,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -1596,8 +1596,8 @@
    "published": "2026-11-23T18:00:23Z",
    "duration": "PT1M28S",
    "estimatedMinutesWatched": 18,
-   "averageViewDuration": 46,
-   "averageViewPercentage": 53.03,
+   "averageViewDuration": 44,
+   "averageViewPercentage": 51.03,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -1730,9 +1730,9 @@
    "publish_at": null,
    "published": "2026-11-24T03:00:39Z",
    "duration": "PT1M25S",
-   "estimatedMinutesWatched": 16,
-   "averageViewDuration": 38,
-   "averageViewPercentage": 45.86,
+   "estimatedMinutesWatched": 17,
+   "averageViewDuration": 39,
+   "averageViewPercentage": 46.85,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -2022,7 +2022,7 @@
     "suspense"
    ],
    "words": 208,
-   "views": 17,
+   "views": 18,
    "likes": 1,
    "comments": 0,
    "privacy": "public",
@@ -2030,8 +2030,8 @@
    "published": "2026-11-23T06:00:05Z",
    "duration": "PT1M24S",
    "estimatedMinutesWatched": 6,
-   "averageViewDuration": 34,
-   "averageViewPercentage": 41.17,
+   "averageViewDuration": 31,
+   "averageViewPercentage": 36.91,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -2245,9 +2245,9 @@
    "publish_at": null,
    "published": "2026-11-27T21:00:24Z",
    "duration": "PT1M29S",
-   "estimatedMinutesWatched": 3,
-   "averageViewDuration": 50,
-   "averageViewPercentage": 56.52,
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 38,
+   "averageViewPercentage": 43.42,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -2358,6 +2358,28 @@
    "shares": 0
   },
   {
+   "video_id": "9f0NWBXyDfg",
+   "story": "022-floor-thirteen",
+   "kind": "short",
+   "slot": "short_3",
+   "title": "I Worked The Overnight Toll Booth. One Driver Paid For The Car Behind Him #shorts #horror",
+   "thumbnail_text": null,
+   "hook": "He paid for the car behind him. There was no car behind him.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "somber"
+   ],
+   "words": 104,
+   "views": 9,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-12-05T02:00:37Z",
+   "duration": "PT31S"
+  },
+  {
    "video_id": "8oKBuv2gH9Y",
    "story": "003-drowned-bell",
    "kind": "short",
@@ -2459,9 +2481,9 @@
    "publish_at": null,
    "published": "2026-12-02T18:00:03Z",
    "duration": "PT36S",
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 8,
-   "averageViewPercentage": 24.11,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 35,
+   "averageViewPercentage": 99.28,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -2543,6 +2565,33 @@
    "estimatedMinutesWatched": 0,
    "averageViewDuration": 22,
    "averageViewPercentage": 61.96,
+   "subscribersGained": 0,
+   "shares": 0
+  },
+  {
+   "video_id": "a19JGvph4gU",
+   "story": "021-lighthouse-logbook",
+   "kind": "short",
+   "slot": "short_3",
+   "title": "Day 6 Alone At The Cabin: Someone Keeps Stacking My Firewood Higher ❄️ #shorts #scary #paranormal",
+   "thumbnail_text": null,
+   "hook": "Day six alone at my uncle's cabin. The woodpile is taller again this morning, and the snow around it only shows my footprints.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 98,
+   "views": 5,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-12-02T23:00:30Z",
+   "duration": "PT31S",
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 17,
+   "averageViewPercentage": 57.52,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -2657,31 +2706,48 @@
    "shares": 0
   },
   {
-   "video_id": "a19JGvph4gU",
-   "story": "021-lighthouse-logbook",
+   "video_id": "jCqZ83xj0x8",
+   "story": "022-floor-thirteen",
    "kind": "short",
-   "slot": "short_3",
-   "title": "Day 6 Alone At The Cabin: Someone Keeps Stacking My Firewood Higher ❄️ #shorts #scary #paranormal",
+   "slot": "short_1",
+   "title": "Why Does My Elevator Stop At A Floor My Building Doesn't Have? #shorts #creepypasta #horrorstory",
    "thumbnail_text": null,
-   "hook": "Day six alone at my uncle's cabin. The woodpile is taller again this morning, and the snow around it only shows my footprints.",
+   "hook": "The elevator doors opened on a floor my building doesn't have.",
    "moods": [
     "eerie",
     "mystery",
     "suspense"
    ],
-   "words": 98,
+   "words": 96,
    "views": 4,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "publish_at": null,
-   "published": "2026-12-02T23:00:30Z",
-   "duration": "PT31S",
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 17,
-   "averageViewPercentage": 57.52,
-   "subscribersGained": 0,
-   "shares": 0
+   "published": "2026-12-04T18:00:05Z",
+   "duration": "PT34S"
+  },
+  {
+   "video_id": "aqLNFPACtG4",
+   "story": "022-floor-thirteen",
+   "kind": "short",
+   "slot": "short_2",
+   "title": "Our Parrot Says My Daughter's Name At 3 AM, In A Voice We Don't Know 🦜 #shorts #paranormal",
+   "thumbnail_text": null,
+   "hook": "At three A.M. our parrot said my daughter's name, in a voice none of us have.",
+   "moods": [
+    "eerie",
+    "mystery",
+    "suspense"
+   ],
+   "words": 103,
+   "views": 4,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "publish_at": null,
+   "published": "2026-12-04T23:00:03Z",
+   "duration": "PT43S"
   },
   {
    "video_id": "Xo4bYvE3heI",
@@ -2927,8 +2993,8 @@
    "published": "2026-11-24T01:00:33Z",
    "duration": "PT11M",
    "estimatedMinutesWatched": 0,
-   "averageViewDuration": 17,
-   "averageViewPercentage": 2.61,
+   "averageViewDuration": 9,
+   "averageViewPercentage": 1.45,
    "subscribersGained": 0,
    "shares": 0
   },
@@ -3250,72 +3316,6 @@
    "publish_at": null,
    "published": "2026-11-25T01:00:24Z",
    "duration": "PT11M5S"
-  },
-  {
-   "video_id": "jCqZ83xj0x8",
-   "story": "022-floor-thirteen",
-   "kind": "short",
-   "slot": "short_1",
-   "title": "Why Does My Elevator Stop At A Floor My Building Doesn't Have? #shorts #creepypasta #horrorstory",
-   "thumbnail_text": null,
-   "hook": "The elevator doors opened on a floor my building doesn't have.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 96,
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "privacy": "private",
-   "publish_at": "2026-12-04T18:00:00Z",
-   "published": "2026-12-04T08:47:46Z",
-   "duration": "PT34S"
-  },
-  {
-   "video_id": "aqLNFPACtG4",
-   "story": "022-floor-thirteen",
-   "kind": "short",
-   "slot": "short_2",
-   "title": "Our Parrot Says My Daughter's Name At 3 AM, In A Voice We Don't Know 🦜 #shorts #paranormal",
-   "thumbnail_text": null,
-   "hook": "At three A.M. our parrot said my daughter's name, in a voice none of us have.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "suspense"
-   ],
-   "words": 103,
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "privacy": "private",
-   "publish_at": "2026-12-04T23:00:00Z",
-   "published": "2026-12-04T08:47:49Z",
-   "duration": "PT43S"
-  },
-  {
-   "video_id": "9f0NWBXyDfg",
-   "story": "022-floor-thirteen",
-   "kind": "short",
-   "slot": "short_3",
-   "title": "I Worked The Overnight Toll Booth. One Driver Paid For The Car Behind Him #shorts #horror",
-   "thumbnail_text": null,
-   "hook": "He paid for the car behind him. There was no car behind him.",
-   "moods": [
-    "eerie",
-    "mystery",
-    "somber"
-   ],
-   "words": 104,
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "privacy": "private",
-   "publish_at": "2026-12-05T02:00:00Z",
-   "published": "2026-12-04T08:47:52Z",
-   "duration": "PT31S"
   }
  ]
 }
