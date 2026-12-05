@@ -1,11 +1,4 @@
-run: 56  status: success  commit: 7f0eec16ec622ada5c8bdedc198b63f2e4376883
-[storybox] sleep: scene 19/33
-[storybox] sleep: scene 20/33
-[storybox] sleep: scene 21/33
-[storybox] sleep: scene 22/33
-[storybox] sleep: scene 23/33
-[storybox] sleep: scene 24/33
-[storybox] sleep: scene 25/33
+run: 57  status: success  commit: 40033514e5f353cf303a2cf84205221c5d334221
 [storybox] sleep: scene 26/33
 [storybox] sleep: scene 27/33
 [storybox] sleep: scene 28/33
@@ -15,18 +8,20 @@ run: 56  status: success  commit: 7f0eec16ec622ada5c8bdedc198b63f2e4376883
 [storybox] sleep: scene 32/33
 [storybox] sleep: scene 33/33
 [storybox] sleep: mixing audio
-[storybox] sleep: done -> sleep/021-clock-tower-keeper/out/long.mp4 (121.7 min, story 31.2 min)
+[storybox] sleep: done -> sleep/022-the-longest-night/out/long.mp4 (121.1 min, story 30.6 min)
 channel: moonlit
-  long.mp4: 2%
-  long.mp4: 4%
-  long.mp4: 6%
-  long.mp4: 8%
-  long.mp4: 10%
+  long.mp4: 1%
+  long.mp4: 3%
+  long.mp4: 5%
+  long.mp4: 7%
+  long.mp4: 9%
+  long.mp4: 11%
   long.mp4: 12%
   long.mp4: 14%
   long.mp4: 16%
   long.mp4: 18%
-  long.mp4: 21%
+  long.mp4: 20%
+  long.mp4: 22%
   long.mp4: 23%
   long.mp4: 25%
   long.mp4: 27%
@@ -34,27 +29,31 @@ channel: moonlit
   long.mp4: 31%
   long.mp4: 33%
   long.mp4: 35%
-  long.mp4: 37%
+  long.mp4: 36%
+  long.mp4: 38%
   long.mp4: 40%
   long.mp4: 42%
   long.mp4: 44%
   long.mp4: 46%
-  long.mp4: 48%
-  long.mp4: 50%
-  long.mp4: 52%
-  long.mp4: 54%
-  long.mp4: 56%
-  long.mp4: 59%
-  long.mp4: 61%
-  long.mp4: 63%
-  long.mp4: 65%
-  long.mp4: 67%
-  long.mp4: 69%
+  long.mp4: 47%
+  long.mp4: 49%
+  long.mp4: 51%
+  long.mp4: 53%
+  long.mp4: 55%
+  long.mp4: 57%
+  long.mp4: 58%
+  long.mp4: 60%
+  long.mp4: 62%
+  long.mp4: 64%
+  long.mp4: 66%
+  long.mp4: 68%
+  long.mp4: 70%
   long.mp4: 71%
   long.mp4: 73%
   long.mp4: 75%
-  long.mp4: 78%
-  long.mp4: 80%
+  long.mp4: 77%
+  long.mp4: 79%
+  long.mp4: 81%
   long.mp4: 82%
   long.mp4: 84%
   long.mp4: 86%
@@ -62,20 +61,21 @@ channel: moonlit
   long.mp4: 90%
   long.mp4: 92%
   long.mp4: 94%
-  long.mp4: 96%
+  long.mp4: 95%
+  long.mp4: 97%
   long.mp4: 99%
-  uploaded long.mp4 -> https://youtu.be/npBxFwUM5tI (scheduled for 2026-12-04T23:00:00Z UTC)
-  short_1.mp4: 84%
-  uploaded short_1.mp4 -> https://youtu.be/SWty2C28Wpo (scheduled for 2026-12-05T00:00:00Z UTC)
-  short_2.mp4: 85%
-  uploaded short_2.mp4 -> https://youtu.be/pzah8J2yRPw (scheduled for 2026-12-05T02:00:00Z UTC)
-  short_3.mp4: 92%
-  uploaded short_3.mp4 -> https://youtu.be/PPJ06w0EHU8 (scheduled for 2026-12-05T04:00:00Z UTC)
-{"long": "npBxFwUM5tI", "short_1": "SWty2C28Wpo", "short_2": "pzah8J2yRPw", "short_3": "PPJ06w0EHU8"}
+  uploaded long.mp4 -> https://youtu.be/LSwzsJTewT8 (scheduled for 2026-12-05T23:00:00Z UTC)
+  short_1.mp4: 89%
+  uploaded short_1.mp4 -> https://youtu.be/sxl9WcoN9_0 (scheduled for 2026-12-06T00:00:00Z UTC)
+  short_2.mp4: 88%
+  uploaded short_2.mp4 -> https://youtu.be/qNNj0PVAgwE (scheduled for 2026-12-06T02:00:00Z UTC)
+  short_3.mp4: 82%
+  uploaded short_3.mp4 -> https://youtu.be/Zg7qAXvSFQI (scheduled for 2026-12-06T04:00:00Z UTC)
+{"long": "LSwzsJTewT8", "short_1": "sxl9WcoN9_0", "short_2": "qNNj0PVAgwE", "short_3": "Zg7qAXvSFQI"}
 playlists: nothing new
-  + long          The Clock Tower Keeper | Cozy Rainy Night Sleep Story with Rain Sounds
-  + rain          The Clock Tower Keeper | Cozy Rainy Night Sleep Story with Rain Sounds
-  + shorts        Can't sleep? Listen to an old clock tower in the rain for one minute 🕰
-  + shorts        One minute at the top of a clock tower above a rainy town 🌧️ #shorts #
-  + shorts        Falling asleep under a ticking clock and the rain ⏳ #shorts #sleepstor
+  + long          The Longest Night | Cozy Winter Solstice Sleep Story with Fireplace So
+  + fire          The Longest Night | Cozy Winter Solstice Sleep Story with Fireplace So
+  + shorts        Can't sleep? Keep a candle burning through the longest night 🕯️ #short
+  + shorts        One minute of saffron cat buns and a crackling fire ❄️ #shorts #sleeps
+  + shorts        The candle kept watch, and the sun came back 🌅 #shorts #sleepstory
 moonlit playlists: added 5, 0 left
