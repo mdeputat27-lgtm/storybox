@@ -1,81 +1,81 @@
-run: 58  status: success  commit: a5e799f5a32b407ffd01becfb9f4ddda9d8a71b1
-  px = list(im.getdata())
-[storybox] long: scene 11/18
-/home/runner/work/storybox/storybox/build.py:153: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] long: scene 12/18
-/home/runner/work/storybox/storybox/build.py:153: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] long: scene 13/18
-/home/runner/work/storybox/storybox/build.py:153: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] long: scene 14/18
-/home/runner/work/storybox/storybox/build.py:153: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] long: scene 15/18
-/home/runner/work/storybox/storybox/build.py:153: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] long: scene 16/18
-[storybox] long: scene 17/18
-/home/runner/work/storybox/storybox/build.py:153: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] long: scene 18/18
-/home/runner/work/storybox/storybox/build.py:153: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] long: done -> stories/023-call-from-home/out/long.mp4 (10.1 min)
-channel: storybox
-  long.mp4: 2%
+run: 59  status: success  commit: 42a6fbd337f3d7b80d4db0f46b597709471a8aad
+[storybox] sleep: scene 30/33
+[storybox] sleep: scene 31/33
+[storybox] sleep: scene 32/33
+[storybox] sleep: scene 33/33
+[storybox] sleep: mixing audio
+[storybox] sleep: done -> sleep/023-the-old-mill-by-the-river/out/long.mp4 (121.0 min, story 30.5 min)
+channel: moonlit
+  long.mp4: 1%
+  long.mp4: 3%
   long.mp4: 5%
-  long.mp4: 7%
+  long.mp4: 6%
+  long.mp4: 8%
   long.mp4: 10%
-  long.mp4: 12%
+  long.mp4: 11%
+  long.mp4: 13%
   long.mp4: 15%
+  long.mp4: 17%
   long.mp4: 18%
   long.mp4: 20%
+  long.mp4: 22%
   long.mp4: 23%
   long.mp4: 25%
-  long.mp4: 28%
+  long.mp4: 27%
+  long.mp4: 29%
   long.mp4: 30%
-  long.mp4: 33%
-  long.mp4: 36%
-  long.mp4: 38%
+  long.mp4: 32%
+  long.mp4: 34%
+  long.mp4: 35%
+  long.mp4: 37%
+  long.mp4: 39%
   long.mp4: 41%
-  long.mp4: 43%
+  long.mp4: 42%
+  long.mp4: 44%
   long.mp4: 46%
-  long.mp4: 48%
+  long.mp4: 47%
+  long.mp4: 49%
   long.mp4: 51%
+  long.mp4: 53%
   long.mp4: 54%
   long.mp4: 56%
+  long.mp4: 58%
   long.mp4: 59%
   long.mp4: 61%
-  long.mp4: 64%
+  long.mp4: 63%
+  long.mp4: 65%
   long.mp4: 66%
-  long.mp4: 69%
-  long.mp4: 72%
-  long.mp4: 74%
+  long.mp4: 68%
+  long.mp4: 70%
+  long.mp4: 71%
+  long.mp4: 73%
+  long.mp4: 75%
   long.mp4: 77%
-  long.mp4: 79%
+  long.mp4: 78%
+  long.mp4: 80%
   long.mp4: 82%
-  long.mp4: 84%
+  long.mp4: 83%
+  long.mp4: 85%
   long.mp4: 87%
+  long.mp4: 89%
   long.mp4: 90%
   long.mp4: 92%
+  long.mp4: 94%
   long.mp4: 95%
   long.mp4: 97%
-  uploaded long.mp4 -> https://youtu.be/SZFkgadoIz8 (scheduled for 2026-12-06T01:00:00Z UTC)
-  short_1.mp4: 35%
-  short_1.mp4: 71%
-  uploaded short_1.mp4 -> https://youtu.be/epi80Op0L18 (scheduled for 2026-12-05T18:00:00Z UTC)
-  short_2.mp4: 45%
-  short_2.mp4: 90%
-  uploaded short_2.mp4 -> https://youtu.be/cG7qAm2dZ_s (scheduled for 2026-12-05T23:00:00Z UTC)
-  short_3.mp4: 28%
-  short_3.mp4: 57%
-  short_3.mp4: 86%
-  uploaded short_3.mp4 -> https://youtu.be/UcDOgixNhtQ (scheduled for 2026-12-06T02:00:00Z UTC)
-{"long": "SZFkgadoIz8", "short_1": "epi80Op0L18", "short_2": "cG7qAm2dZ_s", "short_3": "UcDOgixNhtQ"}
-  + long       THE 911 CALL CAME FROM MY OWN HOUSE | A Night Dispatcher Horror Story
-  + pets       If Your Dog Keeps Digging At The Same Spot In The Snow... DON'T Dig Th
-  + impossible 'Don't Let Her Pay In Coins,' My Manager Said On My First Night #short
-  + impossible Day 2 On The Night Train: There's A Car That Isn't On The Ticket #shor
-playlists: added 4, 0 left
+  long.mp4: 99%
+  uploaded long.mp4 -> https://youtu.be/aRLtpiAy81Q (scheduled for 2026-12-06T23:00:00Z UTC)
+  short_1.mp4: 85%
+  uploaded short_1.mp4 -> https://youtu.be/5uf--0YQLj8 (scheduled for 2026-12-07T00:00:00Z UTC)
+  short_2.mp4: 89%
+  uploaded short_2.mp4 -> https://youtu.be/apczZTYz3aE (scheduled for 2026-12-07T02:00:00Z UTC)
+  short_3.mp4: 83%
+  uploaded short_3.mp4 -> https://youtu.be/pgqoFx7p2lQ (scheduled for 2026-12-07T04:00:00Z UTC)
+{"long": "aRLtpiAy81Q", "short_1": "5uf--0YQLj8", "short_2": "apczZTYz3aE", "short_3": "pgqoFx7p2lQ"}
+playlists: nothing new
+  + long          The Old Mill by the River | Cozy Spring Sleep Story with Gentle River 
+  + river         The Old Mill by the River | Cozy Spring Sleep Story with Gentle River 
+  + shorts        Can't sleep? Let an old watermill turn all night for you 🌙 #shorts #sl
+  + shorts        Two otters in a moonlit river pool 🦦 One minute of calm #shorts #sleep
+  + shorts        Fall asleep to a watermill, a flute and the dawn chorus 🌅 #shorts #sle
+moonlit playlists: added 5, 0 left
