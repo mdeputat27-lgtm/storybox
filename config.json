@@ -19,5 +19,6 @@
     "short": false,
     "long": false
   },
-  "animated_hook_long": false
+  "animated_hook_long": false,
+  "moonlit_animated_hooks": true
 }

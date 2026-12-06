@@ -351,6 +351,22 @@ def short_ass(words, lead, total, cover, path, comment=""):
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
+def calm_hook(img, spec, story, anim):
+    """First seconds of a Short as real AI video (Kling via Higgsfield, prepaid credits).
+    Any failure (no key, credits used up) returns False and the Short keeps the plain slow pan."""
+    try:
+        import hooks
+        move = spec.get("hook_motion") or ("very slow gentle movement: soft light flickers, steam, snow or leaves "
+                                           "drift, a slow calm camera push in")
+        prompt = (f"{move}. {spec['image']}. Calm, cozy, peaceful bedtime atmosphere, soft light, slow and gentle, "
+                  f"consistent with the first frame, nothing scary, no fast motion, no text, no captions, no cuts. "
+                  f"{story.get('style', '')}")[:2000]
+        return hooks.animate(img, prompt, anim, seconds=int(CONFIG.get("hook_seconds", 5)), force=True)
+    except Exception as e:  # noqa: BLE001 - an animation failure must never cost the video
+        log(f"sleep: animated hook skipped: {e}")
+        return False
+
+
 def build_short(story_dir, idx):
     story = json.loads((story_dir / "story.json").read_text())
     spec = story["shorts"][idx]
@@ -373,6 +389,20 @@ def build_short(story_dir, idx):
         dy = sh - SH
         encode(g, f"crop={SW}:{SH}:x='{(sw - SW) // 2}':y='{dy}-{dy}*t/{total:.3f}',"
                   f"fade=t=in:st=0:d=0.8,fade=t=out:st={total - 0.8:.3f}:d=0.8", total, clip, fps=SFPS)
+    anim = work / "anim.mp4"
+    if CONFIG.get("moonlit_animated_hooks") and calm_hook(img, spec, story, anim):
+        hooked = work / "clip_hook.mp4"
+        if not hooked.exists():
+            a = min(duration(anim), total - END_CARD)
+            x = 0.8   # the AI clip dissolves into the slow pan, so the end frames don't have to match
+            run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(clip), "-i", str(anim), "-filter_complex",
+                 f"[1:v]scale={SW}:{SH}:force_original_aspect_ratio=increase,crop={SW}:{SH},fps={SFPS},"
+                 f"setpts=PTS-STARTPTS,trim=0:{a:.3f},{GRADE},format=yuva420p,"
+                 f"fade=t=out:st={a - x:.3f}:d={x}:alpha=1[h];"
+                 "[0:v][h]overlay=eof_action=pass,format=yuv420p[v]",
+                 "-map", "[v]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-an",
+                 "-t", f"{total:.3f}", str(hooked)])
+        clip = hooked
     ass = work / "captions.ass"
     short_ass(words, lead, total, spec.get("cover_text", ""), ass, spec.get("comment_prompt", ""))
 

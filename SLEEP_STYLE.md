@@ -78,3 +78,9 @@ Long videos:
   (people are asleep by then).
 - `description`: after the first paragraph, a cozy question ("What's the most peaceful place you've ever slept? Tell me in the
   comments 👇") and "A like helps other tired people find these stories."
+
+## Animated hooks (2026-12-06, while the prepaid Higgsfield credits last, ~$15 ≈ 30 clips)
+- The first ~6 s of every Short is real AI video (Kling) made from the Short's `image`, then it dissolves into the slow pan.
+- Optional `hook_motion` per Short: one calm sentence of movement that fits the image ("steam rises slowly from the teacup,
+  the candle flame sways, snow drifts past the window"). Nothing scary, no fast motion, people small or still.
+- When the credits run out the build just skips the animation (no error); config.json "moonlit_animated_hooks" turns it off.
