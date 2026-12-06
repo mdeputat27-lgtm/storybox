@@ -345,3 +345,10 @@ Applied today:
 - Shorts v2: If + dog (husky digs to a warm wooden door under the snow, Guy, blue moonlight, loop on the knocking); quote
   (diner regular pays with coins dated next year, Sonia, red/teal neon); day-number (night train's ninth car, ticket dated 1959,
   Christopher, amber sleeper car). 1 pet; 3 voices + Ava on the long.
+
+## 2026-12-06 — weekly: reach collapsed
+- Week 29.11–5.12: +345 channel views (prev week +5,544), +3 subs. New Shorts v2 get 4–9 views despite 80–99% avg viewed
+  (bus driver 99%, cat-sitting 87%, tall man 80%) -> retention is fine, YouTube is barely showing them (impressions problem).
+- Old 1,000+ hits stopped growing (+6..+8/week). Every hit was pet + "If Your... DON'T"; 022 had none of that format.
+- Missed days 12-01 and 12-03. Proposed to owner: no gaps, 1 pet "If" Short daily at 20:00 Kyiv, then ask for Studio
+  swipe/traffic data; if the Shorts feed isn't showing them, drop to 1–2 Shorts/day and pause Kling.
