@@ -7,7 +7,7 @@
   "thumbnail_model": "@cf/black-forest-labs/flux-2-dev",
   "tiktok_handle": "st0ry_b0x",
   "motion": "shorts",
-  "animated_hooks": true,
+  "animated_hooks": false,
   "hook_model": "kling-video/v3.0-turbo/image-to-video",
   "hook_test_models": [
     "minimax/h3/image-to-video",
@@ -19,5 +19,5 @@
     "short": false,
     "long": false
   },
-  "animated_hook_long": true
+  "animated_hook_long": false
 }

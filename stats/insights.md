@@ -352,3 +352,8 @@ Applied today:
 - Old 1,000+ hits stopped growing (+6..+8/week). Every hit was pet + "If Your... DON'T"; 022 had none of that format.
 - Missed days 12-01 and 12-03. Proposed to owner: no gaps, 1 pet "If" Short daily at 20:00 Kyiv, then ask for Studio
   swipe/traffic data; if the Shorts feed isn't showing them, drop to 1–2 Shorts/day and pause Kling.
+
+## 2026-12-06 — StoryBox PAUSED (owner decision)
+- No growth (+345 views/week) and no income: the owner paused StoryBox to spend on other projects. Daily story, TikTok
+  hand-off and weekly report tasks disabled; analytics + watchdog workflows disabled; Kling hooks off. Moonlit Tales continues.
+- To resume: re-enable those tasks/workflows and set animated_hooks back to true.
