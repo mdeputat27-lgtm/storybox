@@ -499,6 +499,67 @@ async function run(env) {
   }
 }
 
+
+// ---------- spot report of the 2nd account (/report?days=30&coins=EVAA,WLFI) ----------
+async function spotReport(env, days, extra) {
+  const since = Date.now() - days * 86400_000;
+  const syms = new Set(extra.map((c) => c.toUpperCase().replace(/_?USDT$/, "") + "USDT"));
+  // coins the main account traded in this period
+  for (let page = 1; page <= 5; page++) {
+    const d = await futures(env, "/api/v1/private/position/list/history_positions", { page_num: page, page_size: 100 });
+    const list = Array.isArray(d) ? d : d?.resultList || [];
+    for (const p of list) if (Number(p.updateTime) >= since) syms.add(String(p.symbol).replace("_", ""));
+    if (list.length < 100 || Number(list[list.length - 1].updateTime) < since) break;
+  }
+  const st = await loadState(env);
+  for (const k of Object.keys(st.pos || {})) syms.add(k.replace("_", ""));
+  const acc = await spot(env, "GET", "/api/v3/account");
+  for (const b of acc.balances || []) if (b.asset !== "USDT" && Number(b.free) + Number(b.locked) > 0) syms.add(b.asset + "USDT");
+
+  const rows = [];
+  let tot = { pnl: 0, fee: 0, plus: 0, minus: 0, buy: 0, sell: 0, open: 0 };
+  for (const sym of syms) {
+    let trades;
+    try { trades = await spot(env, "GET", "/api/v3/myTrades", { symbol: sym, startTime: String(since), limit: "1000" }); }
+    catch { continue; }
+    if (!Array.isArray(trades) || !trades.length) continue;
+    trades.sort((a, b) => a.time - b.time);
+    let q = 0, cost = 0, pnl = 0, fee = 0, plus = 0, minus = 0, bought = 0, sold = 0;
+    const sells = new Map(); // orderId → pnl
+    for (const t of trades) {
+      const qty = Number(t.qty), px = Number(t.price), quote = Number(t.quoteQty) || qty * px;
+      const c = Number(t.commission) || 0;
+      fee += t.commissionAsset === "USDT" ? c : t.commissionAsset === sym.replace("USDT", "") ? c * px : 0;
+      if (t.isBuyer) { q += qty; cost += quote; bought += quote; }
+      else {
+        const avg = q > 0 ? cost / q : px;
+        const sq = Math.min(qty, q);
+        const r = sq * (px - avg);
+        pnl += r; q -= sq; cost -= sq * avg; sold += quote;
+        sells.set(t.orderId, (sells.get(t.orderId) || 0) + r);
+      }
+    }
+    for (const r of sells.values()) r >= 0 ? plus++ : minus++;
+    const now = q > 1e-12 ? await spotPrice(sym) : 0;
+    const openVal = q * now, unreal = q > 1e-12 ? openVal - cost : 0;
+    rows.push({ sym, pnl, fee, plus, minus, bought, sold, q, unreal });
+    tot.pnl += pnl; tot.fee += fee; tot.plus += plus; tot.minus += minus; tot.buy += bought; tot.sell += sold; tot.open += unreal;
+  }
+  rows.sort((a, b) => a.pnl - b.pnl);
+  const m = (v) => `${v >= 0 ? "+" : "−"}${Math.abs(v).toFixed(2)}$`;
+  const out = [
+    `ЗВІТ СПОТ (2-й акаунт) за ${days} дн.`,
+    `Продажів у плюс: ${tot.plus}, у мінус: ${tot.minus}`,
+    `Зафіксовано: ${m(tot.pnl)} · комісії: −${tot.fee.toFixed(2)}$ · разом: ${m(tot.pnl - tot.fee)}`,
+    `Відкрите зараз (не продано): ${m(tot.open)}`,
+    `Куплено на ${tot.buy.toFixed(0)}$, продано на ${tot.sell.toFixed(0)}$`,
+    ``,
+    `По монетах (монета: результат | плюс/мінус | куплено→продано | ще тримаю):`,
+    ...rows.map((r) => `${r.sym.replace("USDT", "")}: ${m(r.pnl)} | ${r.plus}/${r.minus} | ${r.bought.toFixed(0)}$→${r.sold.toFixed(0)}$${r.q > 1e-12 ? ` | ${fmt(r.q)} шт (${m(r.unreal)})` : ""}`),
+  ];
+  return out.join("\n");
+}
+
 // ---------- HTTP: /status /pause /resume /reset /history ----------
 async function statusText(env) {
   const st = await loadState(env);
@@ -555,7 +616,8 @@ export default {
           return new Response(JSON.stringify(out), { headers: { "content-type": "application/json" } });
         }
         case "/reset": await env.PHOTOS.delete(KV_STATE); return new Response("state cleared");
-        default: return new Response("/status /pause /resume /reset /history");
+        case "/report": return new Response(await spotReport(env, Math.min(90, Number(url.searchParams.get("days")) || 30), (url.searchParams.get("coins") || "").split(",").filter(Boolean)), { headers: { "content-type": "text/plain; charset=utf-8" } });
+        default: return new Response("/status /pause /resume /reset /history /report");
       }
     } catch (e) {
       return new Response("error: " + e.message, { status: 500 });
