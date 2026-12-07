@@ -1,81 +1,81 @@
-run: 59  status: success  commit: 42a6fbd337f3d7b80d4db0f46b597709471a8aad
+run: 60  status: success  commit: 3de803359601ba5ed2360f7a877b8b78bca2d242
+[storybox] sleep: scene 25/33
+[storybox] sleep: scene 26/33
+[storybox] sleep: scene 27/33
+[storybox] sleep: scene 28/33
+[storybox] sleep: scene 29/33
 [storybox] sleep: scene 30/33
 [storybox] sleep: scene 31/33
 [storybox] sleep: scene 32/33
 [storybox] sleep: scene 33/33
 [storybox] sleep: mixing audio
-[storybox] sleep: done -> sleep/023-the-old-mill-by-the-river/out/long.mp4 (121.0 min, story 30.5 min)
+[storybox] sleep: done -> sleep/024-the-night-garden/out/long.mp4 (120.9 min, story 30.4 min)
 channel: moonlit
   long.mp4: 1%
   long.mp4: 3%
   long.mp4: 5%
-  long.mp4: 6%
-  long.mp4: 8%
-  long.mp4: 10%
+  long.mp4: 7%
+  long.mp4: 9%
   long.mp4: 11%
-  long.mp4: 13%
-  long.mp4: 15%
-  long.mp4: 17%
+  long.mp4: 12%
+  long.mp4: 14%
+  long.mp4: 16%
   long.mp4: 18%
   long.mp4: 20%
   long.mp4: 22%
-  long.mp4: 23%
+  long.mp4: 24%
   long.mp4: 25%
   long.mp4: 27%
   long.mp4: 29%
-  long.mp4: 30%
-  long.mp4: 32%
-  long.mp4: 34%
+  long.mp4: 31%
+  long.mp4: 33%
   long.mp4: 35%
   long.mp4: 37%
-  long.mp4: 39%
-  long.mp4: 41%
+  long.mp4: 38%
+  long.mp4: 40%
   long.mp4: 42%
   long.mp4: 44%
   long.mp4: 46%
-  long.mp4: 47%
-  long.mp4: 49%
+  long.mp4: 48%
+  long.mp4: 50%
   long.mp4: 51%
   long.mp4: 53%
-  long.mp4: 54%
-  long.mp4: 56%
-  long.mp4: 58%
+  long.mp4: 55%
+  long.mp4: 57%
   long.mp4: 59%
   long.mp4: 61%
-  long.mp4: 63%
-  long.mp4: 65%
+  long.mp4: 62%
+  long.mp4: 64%
   long.mp4: 66%
   long.mp4: 68%
   long.mp4: 70%
-  long.mp4: 71%
-  long.mp4: 73%
+  long.mp4: 72%
+  long.mp4: 74%
   long.mp4: 75%
   long.mp4: 77%
-  long.mp4: 78%
-  long.mp4: 80%
-  long.mp4: 82%
+  long.mp4: 79%
+  long.mp4: 81%
   long.mp4: 83%
   long.mp4: 85%
   long.mp4: 87%
-  long.mp4: 89%
+  long.mp4: 88%
   long.mp4: 90%
   long.mp4: 92%
   long.mp4: 94%
-  long.mp4: 95%
-  long.mp4: 97%
-  long.mp4: 99%
-  uploaded long.mp4 -> https://youtu.be/aRLtpiAy81Q (scheduled for 2026-12-06T23:00:00Z UTC)
-  short_1.mp4: 85%
-  uploaded short_1.mp4 -> https://youtu.be/5uf--0YQLj8 (scheduled for 2026-12-07T00:00:00Z UTC)
-  short_2.mp4: 89%
-  uploaded short_2.mp4 -> https://youtu.be/apczZTYz3aE (scheduled for 2026-12-07T02:00:00Z UTC)
-  short_3.mp4: 83%
-  uploaded short_3.mp4 -> https://youtu.be/pgqoFx7p2lQ (scheduled for 2026-12-07T04:00:00Z UTC)
-{"long": "aRLtpiAy81Q", "short_1": "5uf--0YQLj8", "short_2": "apczZTYz3aE", "short_3": "pgqoFx7p2lQ"}
+  long.mp4: 96%
+  long.mp4: 98%
+  uploaded long.mp4 -> https://youtu.be/kpUxdMqWhxM (scheduled for 2026-12-07T23:00:00Z UTC)
+  short_1.mp4: 70%
+  uploaded short_1.mp4 -> https://youtu.be/ADqHYWoUR9o (scheduled for 2026-12-08T00:00:00Z UTC)
+  short_2.mp4: 67%
+  uploaded short_2.mp4 -> https://youtu.be/eGHubnqqimk (scheduled for 2026-12-08T02:00:00Z UTC)
+  short_3.mp4: 67%
+  uploaded short_3.mp4 -> https://youtu.be/LRihGqlCHB8 (scheduled for 2026-12-08T04:00:00Z UTC)
+{"long": "kpUxdMqWhxM", "short_1": "ADqHYWoUR9o", "short_2": "eGHubnqqimk", "short_3": "LRihGqlCHB8"}
 playlists: nothing new
-  + long          The Old Mill by the River | Cozy Spring Sleep Story with Gentle River 
-  + river         The Old Mill by the River | Cozy Spring Sleep Story with Gentle River 
-  + shorts        Can't sleep? Let an old watermill turn all night for you 🌙 #shorts #sl
-  + shorts        Two otters in a moonlit river pool 🦦 One minute of calm #shorts #sleep
-  + shorts        Fall asleep to a watermill, a flute and the dawn chorus 🌅 #shorts #sle
+  + long          The Night Garden | Cozy Summer Sleep Story with Crickets and Night Sou
+  + forest_night  The Night Garden | Cozy Summer Sleep Story with Crickets and Night Sou
+  + shorts        Can't sleep? Wait up for a flower that blooms one night a year 🌙 #shor
+  + shorts        A tiny hedgehog family visits the night garden 🦔 One minute of calm #s
+  + shorts        A sleepy bee falls asleep inside a moonlit flower 🐝 #shorts #sleepstor
 moonlit playlists: added 5, 0 left
