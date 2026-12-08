@@ -1,7 +1,4 @@
-run: 60  status: success  commit: 3de803359601ba5ed2360f7a877b8b78bca2d242
-[storybox] sleep: scene 25/33
-[storybox] sleep: scene 26/33
-[storybox] sleep: scene 27/33
+run: 61  status: success  commit: 737f485c17b7041eb84c8492ee705ec2ceb191d7
 [storybox] sleep: scene 28/33
 [storybox] sleep: scene 29/33
 [storybox] sleep: scene 30/33
@@ -9,24 +6,25 @@ run: 60  status: success  commit: 3de803359601ba5ed2360f7a877b8b78bca2d242
 [storybox] sleep: scene 32/33
 [storybox] sleep: scene 33/33
 [storybox] sleep: mixing audio
-[storybox] sleep: done -> sleep/024-the-night-garden/out/long.mp4 (120.9 min, story 30.4 min)
+[storybox] sleep: done -> sleep/025-the-apple-loft/out/long.mp4 (119.9 min, story 29.4 min)
 channel: moonlit
   long.mp4: 1%
   long.mp4: 3%
   long.mp4: 5%
   long.mp4: 7%
-  long.mp4: 9%
-  long.mp4: 11%
+  long.mp4: 8%
+  long.mp4: 10%
   long.mp4: 12%
   long.mp4: 14%
-  long.mp4: 16%
-  long.mp4: 18%
-  long.mp4: 20%
+  long.mp4: 15%
+  long.mp4: 17%
+  long.mp4: 19%
+  long.mp4: 21%
   long.mp4: 22%
   long.mp4: 24%
-  long.mp4: 25%
-  long.mp4: 27%
-  long.mp4: 29%
+  long.mp4: 26%
+  long.mp4: 28%
+  long.mp4: 30%
   long.mp4: 31%
   long.mp4: 33%
   long.mp4: 35%
@@ -35,18 +33,19 @@ channel: moonlit
   long.mp4: 40%
   long.mp4: 42%
   long.mp4: 44%
-  long.mp4: 46%
-  long.mp4: 48%
-  long.mp4: 50%
+  long.mp4: 45%
+  long.mp4: 47%
+  long.mp4: 49%
   long.mp4: 51%
-  long.mp4: 53%
-  long.mp4: 55%
-  long.mp4: 57%
-  long.mp4: 59%
+  long.mp4: 52%
+  long.mp4: 54%
+  long.mp4: 56%
+  long.mp4: 58%
+  long.mp4: 60%
   long.mp4: 61%
-  long.mp4: 62%
-  long.mp4: 64%
-  long.mp4: 66%
+  long.mp4: 63%
+  long.mp4: 65%
+  long.mp4: 67%
   long.mp4: 68%
   long.mp4: 70%
   long.mp4: 72%
@@ -55,27 +54,28 @@ channel: moonlit
   long.mp4: 77%
   long.mp4: 79%
   long.mp4: 81%
-  long.mp4: 83%
-  long.mp4: 85%
-  long.mp4: 87%
+  long.mp4: 82%
+  long.mp4: 84%
+  long.mp4: 86%
   long.mp4: 88%
   long.mp4: 90%
-  long.mp4: 92%
-  long.mp4: 94%
-  long.mp4: 96%
+  long.mp4: 91%
+  long.mp4: 93%
+  long.mp4: 95%
+  long.mp4: 97%
   long.mp4: 98%
-  uploaded long.mp4 -> https://youtu.be/kpUxdMqWhxM (scheduled for 2026-12-07T23:00:00Z UTC)
-  short_1.mp4: 70%
-  uploaded short_1.mp4 -> https://youtu.be/ADqHYWoUR9o (scheduled for 2026-12-08T00:00:00Z UTC)
-  short_2.mp4: 67%
-  uploaded short_2.mp4 -> https://youtu.be/eGHubnqqimk (scheduled for 2026-12-08T02:00:00Z UTC)
-  short_3.mp4: 67%
-  uploaded short_3.mp4 -> https://youtu.be/LRihGqlCHB8 (scheduled for 2026-12-08T04:00:00Z UTC)
-{"long": "kpUxdMqWhxM", "short_1": "ADqHYWoUR9o", "short_2": "eGHubnqqimk", "short_3": "LRihGqlCHB8"}
+  uploaded long.mp4 -> https://youtu.be/m48hlnDobUA (scheduled for 2026-12-08T23:00:00Z UTC)
+  short_1.mp4: 67%
+  uploaded short_1.mp4 -> https://youtu.be/H3H8qCiopfc (scheduled for 2026-12-09T00:00:00Z UTC)
+  short_2.mp4: 72%
+  uploaded short_2.mp4 -> https://youtu.be/ICGAKA2EGCM (scheduled for 2026-12-09T02:00:00Z UTC)
+  short_3.mp4: 69%
+  uploaded short_3.mp4 -> https://youtu.be/wGN8Kk7oYwQ (scheduled for 2026-12-09T04:00:00Z UTC)
+{"long": "m48hlnDobUA", "short_1": "H3H8qCiopfc", "short_2": "ICGAKA2EGCM", "short_3": "wGN8Kk7oYwQ"}
 playlists: nothing new
-  + long          The Night Garden | Cozy Summer Sleep Story with Crickets and Night Sou
-  + forest_night  The Night Garden | Cozy Summer Sleep Story with Crickets and Night Sou
-  + shorts        Can't sleep? Wait up for a flower that blooms one night a year 🌙 #shor
-  + shorts        A tiny hedgehog family visits the night garden 🦔 One minute of calm #s
-  + shorts        A sleepy bee falls asleep inside a moonlit flower 🐝 #shorts #sleepstor
+  + long          The Apple Loft | Cozy Autumn Sleep Story with Soft Wind Sounds
+  + wind          The Apple Loft | Cozy Autumn Sleep Story with Soft Wind Sounds
+  + shorts        Can't sleep? Listen to the autumn wind from a cozy apple loft 🍎 #short
+  + shorts        Warm apple cake on a stormy autumn night 🍂 One minute of calm #shorts 
+  + shorts        Two old sisters say goodnight to the apples 🌙 #shorts #sleepstory
 moonlit playlists: added 5, 0 left
