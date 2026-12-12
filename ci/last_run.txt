@@ -1,81 +1,81 @@
-run: 63  status: success  commit: 1ea61b301756885f937bb9f51319f45517e3d71e
+run: 64  status: success  commit: 143f30ff6042b9ea05e44005b5d9ec0b94fc1ccd
+[storybox] sleep: scene 25/33
+[storybox] sleep: scene 26/33
+[storybox] sleep: scene 27/33
+[storybox] sleep: scene 28/33
+[storybox] sleep: scene 29/33
 [storybox] sleep: scene 30/33
 [storybox] sleep: scene 31/33
 [storybox] sleep: scene 32/33
 [storybox] sleep: scene 33/33
 [storybox] sleep: mixing audio
-[storybox] sleep: done -> sleep/027-the-lookout-tower/out/long.mp4 (121.3 min, story 30.8 min)
+[storybox] sleep: done -> sleep/028-the-winter-post/out/long.mp4 (121.1 min, story 30.6 min)
 channel: moonlit
   long.mp4: 1%
   long.mp4: 3%
   long.mp4: 5%
-  long.mp4: 6%
-  long.mp4: 8%
-  long.mp4: 10%
-  long.mp4: 12%
+  long.mp4: 7%
+  long.mp4: 9%
+  long.mp4: 11%
   long.mp4: 13%
   long.mp4: 15%
-  long.mp4: 17%
+  long.mp4: 16%
   long.mp4: 18%
   long.mp4: 20%
   long.mp4: 22%
   long.mp4: 24%
-  long.mp4: 25%
-  long.mp4: 27%
-  long.mp4: 29%
-  long.mp4: 31%
+  long.mp4: 26%
+  long.mp4: 28%
+  long.mp4: 30%
   long.mp4: 32%
-  long.mp4: 34%
-  long.mp4: 36%
+  long.mp4: 33%
+  long.mp4: 35%
   long.mp4: 37%
   long.mp4: 39%
   long.mp4: 41%
   long.mp4: 43%
-  long.mp4: 44%
-  long.mp4: 46%
+  long.mp4: 45%
+  long.mp4: 47%
   long.mp4: 48%
-  long.mp4: 49%
-  long.mp4: 51%
-  long.mp4: 53%
-  long.mp4: 55%
+  long.mp4: 50%
+  long.mp4: 52%
+  long.mp4: 54%
   long.mp4: 56%
   long.mp4: 58%
   long.mp4: 60%
   long.mp4: 62%
-  long.mp4: 63%
+  long.mp4: 64%
   long.mp4: 65%
   long.mp4: 67%
-  long.mp4: 68%
-  long.mp4: 70%
-  long.mp4: 72%
-  long.mp4: 74%
+  long.mp4: 69%
+  long.mp4: 71%
+  long.mp4: 73%
   long.mp4: 75%
   long.mp4: 77%
   long.mp4: 79%
-  long.mp4: 80%
+  long.mp4: 81%
   long.mp4: 82%
   long.mp4: 84%
   long.mp4: 86%
-  long.mp4: 87%
-  long.mp4: 89%
-  long.mp4: 91%
-  long.mp4: 93%
+  long.mp4: 88%
+  long.mp4: 90%
+  long.mp4: 92%
   long.mp4: 94%
   long.mp4: 96%
-  long.mp4: 98%
+  long.mp4: 97%
   long.mp4: 99%
-  uploaded long.mp4 -> https://youtu.be/ru-nGVKOF_w (scheduled for 2026-12-11T23:00:00Z UTC)
-  short_1.mp4: 74%
-  uploaded short_1.mp4 -> https://youtu.be/ukgFVpDMKjM (scheduled for 2026-12-12T00:00:00Z UTC)
-  short_2.mp4: 76%
-  uploaded short_2.mp4 -> https://youtu.be/c_GX_fPRBw8 (scheduled for 2026-12-12T02:00:00Z UTC)
-  short_3.mp4: 79%
-  uploaded short_3.mp4 -> https://youtu.be/a7h-IZ7SE2U (scheduled for 2026-12-12T04:00:00Z UTC)
-{"long": "ru-nGVKOF_w", "short_1": "ukgFVpDMKjM", "short_2": "c_GX_fPRBw8", "short_3": "a7h-IZ7SE2U"}
+  uploaded long.mp4 -> https://youtu.be/Mj__5v1o970 (scheduled for 2026-12-12T23:00:00Z UTC)
+  short_1.mp4: 70%
+  uploaded short_1.mp4 -> https://youtu.be/bC3z6TI7gnA (scheduled for 2026-12-13T00:00:00Z UTC)
+  short_2.mp4: 67%
+  uploaded short_2.mp4 -> https://youtu.be/1xeuqS0Rj90 (scheduled for 2026-12-13T02:00:00Z UTC)
+  short_3.mp4: 69%
+  uploaded short_3.mp4 -> https://youtu.be/X0_r9hwY6T4 (scheduled for 2026-12-13T04:00:00Z UTC)
+{"long": "Mj__5v1o970", "short_1": "bC3z6TI7gnA", "short_2": "1xeuqS0Rj90", "short_3": "X0_r9hwY6T4"}
 playlists: nothing new
-  + long          The Lookout Tower | Starry Summer Night Sleep Story with Crickets and 
-  + forest_night  The Lookout Tower | Starry Summer Night Sleep Story with Crickets and 
-  + shorts        Can't sleep? Count shooting stars from a mountain tower 🌠 #shorts #sle
-  + shorts        A deer and her fawns visit a lookout tower at night 🦌 One minute of ca
-  + shorts        Two lookouts, two towers, one starry night 📻 #shorts #sleepstory
+  + long          The Winter Post | Cozy Northern Lights Sleep Story with Crackling Fire
+  + fire          The Winter Post | Cozy Northern Lights Sleep Story with Crackling Fire
+  + shorts        Can't sleep? A log cabin, a warm stove and the northern lights 🌌 #shor
+  + shorts        Eight huskies sing softly under the northern lights 🐺 One minute of ca
+  + shorts        Lighting the stove in a snowy log cabin 🔥 #shorts #sleepstory
 moonlit playlists: added 5, 0 left
