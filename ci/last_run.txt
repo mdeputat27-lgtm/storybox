@@ -1,81 +1,81 @@
-run: 65  status: success  commit: 131386a53f3a45c795e4cb3671291cec3f983d21
-[storybox] sleep: scene 24/33
-[storybox] sleep: scene 25/33
-[storybox] sleep: scene 26/33
-[storybox] sleep: scene 27/33
-[storybox] sleep: scene 28/33
-[storybox] sleep: scene 29/33
-[storybox] sleep: scene 30/33
-[storybox] sleep: scene 31/33
+run: 66  status: success  commit: f3d80469b167d5b24dd80b81a56ac7e42d1579ee
 [storybox] sleep: scene 32/33
 [storybox] sleep: scene 33/33
 [storybox] sleep: mixing audio
-[storybox] sleep: done -> sleep/029-the-house-on-the-bridge/out/long.mp4 (120.3 min, story 29.8 min)
+[storybox] sleep: done -> sleep/030-the-desert-inn/out/long.mp4 (124.7 min, story 34.2 min)
 channel: moonlit
   long.mp4: 1%
   long.mp4: 3%
-  long.mp4: 5%
-  long.mp4: 7%
+  long.mp4: 4%
+  long.mp4: 6%
+  long.mp4: 8%
   long.mp4: 9%
   long.mp4: 11%
   long.mp4: 13%
-  long.mp4: 15%
+  long.mp4: 14%
   long.mp4: 16%
   long.mp4: 18%
-  long.mp4: 20%
-  long.mp4: 22%
+  long.mp4: 19%
+  long.mp4: 21%
+  long.mp4: 23%
   long.mp4: 24%
   long.mp4: 26%
   long.mp4: 28%
-  long.mp4: 30%
-  long.mp4: 32%
+  long.mp4: 29%
+  long.mp4: 31%
   long.mp4: 33%
-  long.mp4: 35%
-  long.mp4: 37%
+  long.mp4: 34%
+  long.mp4: 36%
+  long.mp4: 38%
   long.mp4: 39%
   long.mp4: 41%
   long.mp4: 43%
-  long.mp4: 45%
-  long.mp4: 47%
+  long.mp4: 44%
+  long.mp4: 46%
+  long.mp4: 48%
   long.mp4: 49%
-  long.mp4: 50%
-  long.mp4: 52%
+  long.mp4: 51%
+  long.mp4: 53%
   long.mp4: 54%
   long.mp4: 56%
   long.mp4: 58%
-  long.mp4: 60%
-  long.mp4: 62%
+  long.mp4: 59%
+  long.mp4: 61%
+  long.mp4: 63%
   long.mp4: 64%
   long.mp4: 66%
-  long.mp4: 67%
+  long.mp4: 68%
   long.mp4: 69%
   long.mp4: 71%
   long.mp4: 73%
-  long.mp4: 75%
-  long.mp4: 77%
+  long.mp4: 74%
+  long.mp4: 76%
+  long.mp4: 78%
   long.mp4: 79%
   long.mp4: 81%
   long.mp4: 83%
   long.mp4: 84%
   long.mp4: 86%
   long.mp4: 88%
-  long.mp4: 90%
-  long.mp4: 92%
+  long.mp4: 89%
+  long.mp4: 91%
+  long.mp4: 93%
   long.mp4: 94%
   long.mp4: 96%
   long.mp4: 98%
-  uploaded long.mp4 -> https://youtu.be/ycZJ4ngxTTk (scheduled for 2026-12-13T23:00:00Z UTC)
-  short_1.mp4: 73%
-  uploaded short_1.mp4 -> https://youtu.be/0GWz4E0To0c (scheduled for 2026-12-14T00:00:00Z UTC)
-  short_2.mp4: 69%
-  uploaded short_2.mp4 -> https://youtu.be/FflEXwtxlkA (scheduled for 2026-12-14T02:00:00Z UTC)
-  short_3.mp4: 78%
-  uploaded short_3.mp4 -> https://youtu.be/uO3jSSbTbdg (scheduled for 2026-12-14T04:00:00Z UTC)
-{"long": "ycZJ4ngxTTk", "short_1": "0GWz4E0To0c", "short_2": "FflEXwtxlkA", "short_3": "uO3jSSbTbdg"}
+  long.mp4: 99%
+  uploaded long.mp4 -> https://youtu.be/lPEYjkTFqJc (scheduled for 2026-12-14T23:00:00Z UTC)
+  short_1.mp4: 74%
+  uploaded short_1.mp4 -> https://youtu.be/pLKVLzY9qzc (scheduled for 2026-12-15T00:00:00Z UTC)
+  short_2.mp4: 71%
+  uploaded short_2.mp4 -> https://youtu.be/Xp2GtkugP5E (scheduled for 2026-12-15T02:00:00Z UTC)
+  short_3.mp4: 75%
+  uploaded short_3.mp4 -> https://youtu.be/49X4m1tZluI (scheduled for 2026-12-15T04:00:00Z UTC)
+{"long": "lPEYjkTFqJc", "short_1": "pLKVLzY9qzc", "short_2": "Xp2GtkugP5E", "short_3": "49X4m1tZluI"}
 playlists: nothing new
-  + long          The House on the Bridge | Cozy Spring Sleep Story with Gentle River So
-  + river         The House on the Bridge | Cozy Spring Sleep Story with Gentle River So
-  + shorts        Can't sleep? Fall asleep in a tiny house on an old bridge 🌙 #shorts #s
-  + shorts        The first nightingale of spring sings over the river 🐦 One minute of c
-  + shorts        Tea on a painted barge under an old stone bridge ☕ #shorts #sleepstory
+  + long          The Desert Inn | Starry Night Sleep Story with Soft Desert Wind Sounds
+  + wind          The Desert Inn | Starry Night Sleep Story with Soft Desert Wind Sounds
+  + shorts        Can't sleep? Rest at an old desert inn under a sky full of stars ✨ #sh
+  + shorts        Mint tea poured from high above, in a lantern lit desert courtyard 🍵 #
+  + shorts        The desert sings a lullaby: the rare sound of singing sands 🌙 #shorts 
 moonlit playlists: added 5, 0 left
