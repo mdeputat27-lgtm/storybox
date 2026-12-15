@@ -1,81 +1,81 @@
-run: 66  status: success  commit: f3d80469b167d5b24dd80b81a56ac7e42d1579ee
-[storybox] sleep: scene 32/33
-[storybox] sleep: scene 33/33
+run: 67  status: success  commit: 6cc1d1d99f2fe7f1f2f0d8f1ca5681105439e48f
+[storybox] sleep: scene 28/34
+[storybox] sleep: scene 29/34
+[storybox] sleep: scene 30/34
+[storybox] sleep: scene 31/34
+[storybox] sleep: scene 32/34
+[storybox] sleep: scene 33/34
+[storybox] sleep: scene 34/34
 [storybox] sleep: mixing audio
-[storybox] sleep: done -> sleep/030-the-desert-inn/out/long.mp4 (124.7 min, story 34.2 min)
+[storybox] sleep: done -> sleep/031-the-harbour-at-night/out/long.mp4 (124.9 min, story 34.4 min)
 channel: moonlit
   long.mp4: 1%
   long.mp4: 3%
-  long.mp4: 4%
-  long.mp4: 6%
-  long.mp4: 8%
+  long.mp4: 5%
+  long.mp4: 7%
   long.mp4: 9%
-  long.mp4: 11%
-  long.mp4: 13%
+  long.mp4: 10%
+  long.mp4: 12%
   long.mp4: 14%
   long.mp4: 16%
   long.mp4: 18%
   long.mp4: 19%
   long.mp4: 21%
   long.mp4: 23%
-  long.mp4: 24%
-  long.mp4: 26%
-  long.mp4: 28%
+  long.mp4: 25%
+  long.mp4: 27%
   long.mp4: 29%
-  long.mp4: 31%
-  long.mp4: 33%
+  long.mp4: 30%
+  long.mp4: 32%
   long.mp4: 34%
   long.mp4: 36%
   long.mp4: 38%
   long.mp4: 39%
   long.mp4: 41%
   long.mp4: 43%
-  long.mp4: 44%
-  long.mp4: 46%
-  long.mp4: 48%
+  long.mp4: 45%
+  long.mp4: 47%
   long.mp4: 49%
-  long.mp4: 51%
-  long.mp4: 53%
+  long.mp4: 50%
+  long.mp4: 52%
   long.mp4: 54%
   long.mp4: 56%
   long.mp4: 58%
   long.mp4: 59%
   long.mp4: 61%
   long.mp4: 63%
-  long.mp4: 64%
-  long.mp4: 66%
-  long.mp4: 68%
+  long.mp4: 65%
+  long.mp4: 67%
   long.mp4: 69%
-  long.mp4: 71%
-  long.mp4: 73%
+  long.mp4: 70%
+  long.mp4: 72%
   long.mp4: 74%
   long.mp4: 76%
   long.mp4: 78%
   long.mp4: 79%
   long.mp4: 81%
   long.mp4: 83%
-  long.mp4: 84%
-  long.mp4: 86%
-  long.mp4: 88%
+  long.mp4: 85%
+  long.mp4: 87%
   long.mp4: 89%
-  long.mp4: 91%
-  long.mp4: 93%
+  long.mp4: 90%
+  long.mp4: 92%
   long.mp4: 94%
   long.mp4: 96%
   long.mp4: 98%
   long.mp4: 99%
-  uploaded long.mp4 -> https://youtu.be/lPEYjkTFqJc (scheduled for 2026-12-14T23:00:00Z UTC)
-  short_1.mp4: 74%
-  uploaded short_1.mp4 -> https://youtu.be/pLKVLzY9qzc (scheduled for 2026-12-15T00:00:00Z UTC)
-  short_2.mp4: 71%
-  uploaded short_2.mp4 -> https://youtu.be/Xp2GtkugP5E (scheduled for 2026-12-15T02:00:00Z UTC)
-  short_3.mp4: 75%
-  uploaded short_3.mp4 -> https://youtu.be/49X4m1tZluI (scheduled for 2026-12-15T04:00:00Z UTC)
-{"long": "lPEYjkTFqJc", "short_1": "pLKVLzY9qzc", "short_2": "Xp2GtkugP5E", "short_3": "49X4m1tZluI"}
+  uploaded long.mp4 -> https://youtu.be/nPKoUCQ2o84 (scheduled for 2026-12-15T23:00:00Z UTC)
+  short_1.mp4: 71%
+  uploaded short_1.mp4 -> https://youtu.be/00gm3-F-86E (scheduled for 2026-12-16T00:00:00Z UTC)
+  short_2.mp4: 70%
+  uploaded short_2.mp4 -> https://youtu.be/UBUtA-Sfpe0 (scheduled for 2026-12-16T02:00:00Z UTC)
+  short_3.mp4: 69%
+  uploaded short_3.mp4 -> https://youtu.be/hP4SGwdcNiE (scheduled for 2026-12-16T04:00:00Z UTC)
+{"long": "nPKoUCQ2o84", "short_1": "00gm3-F-86E", "short_2": "UBUtA-Sfpe0", "short_3": "hP4SGwdcNiE"}
 playlists: nothing new
-  + long          The Desert Inn | Starry Night Sleep Story with Soft Desert Wind Sounds
-  + wind          The Desert Inn | Starry Night Sleep Story with Soft Desert Wind Sounds
-  + shorts        Can't sleep? Rest at an old desert inn under a sky full of stars ✨ #sh
-  + shorts        Mint tea poured from high above, in a lantern lit desert courtyard 🍵 #
-  + shorts        The desert sings a lullaby: the rare sound of singing sands 🌙 #shorts 
+  + long          The Harbour at Night | Cozy Seaside Sleep Story with Soft Rain Sounds
+  + rain          The Harbour at Night | Cozy Seaside Sleep Story with Soft Rain Sounds
+  + shorts        Can't sleep? Rain on the roof above a little fishing harbour 🌧️ #short
+  + shorts        An old grey seal floats on her back in the rainy harbour 🦭 One minute 
+  + shorts        Seven little boats, all safely home before the rain ⚓ #shorts #sleepst
 moonlit playlists: added 5, 0 left
