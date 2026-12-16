@@ -3,5 +3,8 @@
   "MAX_ORDERS": 11,
   "USD_MIN": 100,
   "USD_MAX": 100,
-  "RESERVE_USD": 100
+  "RESERVE_USD": 100,
+  "MAX_PER_COIN": 3,
+  "STOP_PCT": -10,
+  "SKIP_COINS": "GUA,BTW"
 }
