@@ -31,6 +31,7 @@ const TP = [
 const STOP_PCT = -20; // форс-стоп: ціна −20 % від середнього входу → скасувати лімітки, продати все
 const EXIT_REPRICE_MS = 20_000; // лімітка закриття не виконалась за 20 с → переставити по новій ціні
 
+const num = (v, d) => (v !== undefined && v !== "" && Number.isFinite(Number(v)) ? Number(v) : d);
 const cfg = (env) => ({
   usdMin: Number(env.USD_MIN) || 120,
   usdMax: Number(env.USD_MAX) || 170,
@@ -41,6 +42,10 @@ const cfg = (env) => ({
   perCoin: Number(env.MAX_PER_COIN) || 0, // 0 = no per-coin limit
   stopPct: Number(env.STOP_PCT) || STOP_PCT,
   skip: String(env.SKIP_COINS || "").toUpperCase().split(/[\s,]+/).filter(Boolean), // coins never copied
+  banAfter: num(env.BAN_AFTER, 2), // N closes in a row at a loss → coin paused for BAN_DAYS (0 = off)
+  banDays: num(env.BAN_DAYS, 7),
+  dayLoss: num(env.DAY_LOSS_USD, 30), // realised loss today (Kyiv time) ≥ this → no new entries until tomorrow (0 = off)
+  breakeven: num(env.BREAKEVEN, 1) === 1, // after the first take-profit the rest of the lot is sold if price comes back to the entry
 });
 
 // ---------- helpers ----------
@@ -203,6 +208,35 @@ async function reportLots(env, base, parts, price) {
   if (!lines.length) return;
   const total = await addPnl(env, sum);
   await notify(env, `${testTag(env)}${lines.join("\n")}\n💼 Всього заробіток копіювальника: <b>${money(total)}</b> (без комісій)`);
+  await trackResult(env, base, sum);
+}
+
+// ---------- loss guards: auto-pause a coin after N losing closes in a row, daily loss limit ----------
+const KV_GUARD = "mexc:guard";
+const kyivDay = (t = Date.now()) => new Date(t).toLocaleDateString("en-CA", { timeZone: "Europe/Kyiv" });
+async function loadGuard(env) {
+  const g = (await env.PHOTOS.get(KV_GUARD, "json")) || {};
+  g.ban ||= {}; g.streak ||= {};
+  if (g.day !== kyivDay()) Object.assign(g, { day: kyivDay(), dayPnl: 0, dayWarned: false });
+  return g;
+}
+async function trackResult(env, base, pnl) {
+  const C = cfg(env), g = await loadGuard(env), msgs = [];
+  g.dayPnl = (g.dayPnl || 0) + pnl;
+  if (pnl < 0) {
+    g.streak[base] = (g.streak[base] || 0) + 1;
+    if (C.banAfter > 0 && C.banDays > 0 && g.streak[base] >= C.banAfter) {
+      g.ban[base] = Date.now() + C.banDays * 86400_000;
+      g.streak[base] = 0;
+      msgs.push(`⛔️ <b>${esc(base)}</b>: ${C.banAfter} закриття поспіль у мінус → не копіюю ${C.banDays} дн. (до ${kyivDay(g.ban[base])})`);
+    }
+  } else g.streak[base] = 0;
+  if (C.dayLoss > 0 && g.dayPnl <= -C.dayLoss && !g.dayWarned) {
+    g.dayWarned = true;
+    msgs.push(`🧯 <b>Денний ліміт мінуса</b>: за сьогодні ${money(g.dayPnl)} (ліміт −${C.dayLoss} $) → нових входів до завтра не роблю. Відкриті угоди працюють як і раніше.`);
+  }
+  await env.PHOTOS.put(KV_GUARD, JSON.stringify(g));
+  if (msgs.length) await notify(env, msgs.join("\n"));
 }
 async function freeBalance(env, asset) {
   const a = await spot(env, "GET", "/api/v3/account");
@@ -266,6 +300,9 @@ async function openLot(env, k, s, C, st) {
   const act = activeLots(st).length;
   if (act >= C.max) { await notify(env, `⚠️ ${esc(coin(k))}: новий вхід основного не копіюю — вже ${act} ордерів (ліміт ${C.max})`); return; }
   if (C.skip.includes(String(info.base).toUpperCase())) { await notify(env, `🚫 ${esc(info.base)}: монета в чорному списку — не копіюю`); return; }
+  const g = await loadGuard(env);
+  if ((g.ban[info.base] || 0) > Date.now()) { await notify(env, `⛔️ ${esc(info.base)}: монета на паузі після мінусів до ${kyivDay(g.ban[info.base])} — не копіюю`); return; }
+  if (C.dayLoss > 0 && g.dayPnl <= -C.dayLoss) { await notify(env, `🧯 ${esc(info.base)}: денний ліміт мінуса (${money(g.dayPnl)}) — новий вхід не відкриваю до завтра`); return; }
   const mine = s.lots.filter((l) => l.st !== "closed").length;
   if (C.perCoin > 0 && mine >= C.perCoin) { await notify(env, `⚠️ ${esc(info.base)}: новий вхід не копіюю — на цій монеті вже ${mine} ордерів (ліміт ${C.perCoin} на монету)`); return; }
   s.sym = info.sym; s.base = info.base;
@@ -425,10 +462,19 @@ async function checkStop(env, k, s) {
   if (!open.length) return false;
   const q = open.reduce((a, l) => a + lotLeft(l), 0);
   if (!(q > 0)) return false;
-  const avg = open.reduce((a, l) => a + l.entry * lotLeft(l), 0) / q;
+  const C = cfg(env);
   const px = await spotPrice(s.sym);
-  const stop = cfg(env).stopPct;
-  if (!(px > 0) || px > avg * (1 + stop / 100)) return false;
+  if (!(px > 0)) return false;
+  if (C.breakeven) {
+    const hit = open.filter((l) => l.tps?.[0]?.how === "filled" && lotLeft(l) > 0 && px <= l.entry);
+    if (hit.length) {
+      await closeLots(env, k, s, hit, `🟰 <b>Беззбиток</b>: після фіксації +${TP[0].pct} % ціна повернулась до входу (${fmt(px)}) → закрито вхід №${hit.map((l) => l.n).join(", №")},`);
+      return true;
+    }
+  }
+  const avg = open.reduce((a, l) => a + l.entry * lotLeft(l), 0) / q;
+  const stop = C.stopPct;
+  if (px > avg * (1 + stop / 100)) return false;
   await closeLots(env, k, s, s.lots, `🛑 <b>Форс-стоп ${stop} %</b> (ціна ${fmt(px)}, середній вхід ${fmt(avg)}) →`);
   return true;
 }
@@ -498,7 +544,10 @@ async function syncOnce(env, st) {
 const rulesLine = (env) => {
   const C = cfg(env);
   return `Правила: кожен вхід LONG основного → лімітка на купівлю на споті ${C.entryPct} % від ціни, ${C.usdMin}–${C.usdMax} $ (кругла кількість монет), до ${C.max} ордерів${C.perCoin ? ` (на одну монету до ${C.perCoin})` : ""}, вільних USDT після купівлі ≥ ${C.reserve} $; SHORT — нічого${C.skip.length ? `; не копіюю: ${C.skip.join(", ")}` : ""}\n` +
-    `Продаж: +${TP.map((t) => t.pct).join(" / +")} % по 25 % · основний закрив частину → закриваю один вхід, закрив усе → усі · форс-стоп ${C.stopPct} % від середнього входу → усі входи монети`;
+    `Продаж: +${TP.map((t) => t.pct).join(" / +")} % по 25 % · основний закрив частину → закриваю один вхід, закрив усе → усі · форс-стоп ${C.stopPct} % від середнього входу → усі входи монети` +
+    `${C.breakeven ? ` · після +${TP[0].pct} % стоп на ціну входу` : ""}` +
+    `${C.banAfter > 0 && C.banDays > 0 ? ` · ${C.banAfter} мінуси поспіль → монета на паузі ${C.banDays} дн.` : ""}` +
+    `${C.dayLoss > 0 ? ` · за день −${C.dayLoss} $ → нових входів до завтра немає` : ""}`;
 };
 
 // ---------- one cron run ----------
@@ -590,6 +639,9 @@ async function statusText(env) {
   }
   lines.push(`Активних ордерів: ${activeLots(st).length}/${C.max}`);
   lines.push(`Всього заробіток: ${money(Number(await env.PHOTOS.get(KV_PNL)) || 0)} (без комісій)`);
+  const g = await loadGuard(env);
+  const bans = Object.entries(g.ban).filter(([, t]) => t > Date.now()).map(([b, t]) => `${b} до ${kyivDay(t)}`);
+  lines.push(`Сьогодні: ${money(g.dayPnl || 0)}${C.dayLoss > 0 && g.dayPnl <= -C.dayLoss ? " — денний ліміт, нових входів немає" : ""}${bans.length ? ` · на паузі: ${bans.join(", ")}` : ""}`);
   for (const k of new Set([...Object.keys(main), ...Object.keys(st.pos)])) {
     const s = st.pos[k];
     const parts = (s?.lots || []).filter((l) => l.st !== "closed").map((l) =>

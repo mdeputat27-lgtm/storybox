@@ -6,5 +6,9 @@
   "RESERVE_USD": 100,
   "MAX_PER_COIN": 3,
   "STOP_PCT": -10,
-  "SKIP_COINS": "GUA,BTW"
+  "SKIP_COINS": "GUA,BTW",
+  "BAN_AFTER": 2,
+  "BAN_DAYS": 7,
+  "DAY_LOSS_USD": 30,
+  "BREAKEVEN": 1
 }

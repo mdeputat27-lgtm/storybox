@@ -59,7 +59,7 @@ http.createServer(async (req, res) => {
 
 // Settings from GitHub (config.json next to this file in the repo): only these keys, only sane values.
 const CONFIG_URL = env.CONFIG_URL || "https://raw.githubusercontent.com/mdeputat27-lgtm/storybox/claude/kind-gates-2av3uo/mexc-server/config.json";
-const LIMITS = { ENTRY_PCT: [-20, 0], MAX_ORDERS: [1, 30], USD_MIN: [5, 2000], USD_MAX: [5, 2000], RESERVE_USD: [0, 100000], MAX_PER_COIN: [0, 30], STOP_PCT: [-50, -1] };
+const LIMITS = { ENTRY_PCT: [-20, 0], MAX_ORDERS: [1, 30], USD_MIN: [5, 2000], USD_MAX: [5, 2000], RESERVE_USD: [0, 100000], MAX_PER_COIN: [0, 30], STOP_PCT: [-50, -1], BAN_AFTER: [0, 20], BAN_DAYS: [0, 60], DAY_LOSS_USD: [0, 100000], BREAKEVEN: [0, 1] };
 async function pullConfig() {
   try {
     const r = await fetch(`${CONFIG_URL}?t=${Date.now()}`);
