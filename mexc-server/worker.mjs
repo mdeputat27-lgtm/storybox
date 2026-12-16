@@ -37,6 +37,10 @@ const cfg = (env) => ({
   max: Number(env.MAX_ORDERS) || 3,
   entryPct: env.ENTRY_PCT !== undefined && env.ENTRY_PCT !== "" ? Number(env.ENTRY_PCT) : -1.7, // лімітка на купівлю нижче ціни
   delayMs: (env.DELAY_SEC !== undefined && env.DELAY_SEC !== "" ? Number(env.DELAY_SEC) : 0) * 1000,
+  reserve: env.RESERVE_USD !== undefined && env.RESERVE_USD !== "" ? Number(env.RESERVE_USD) : 100, // after a buy at least this much USDT stays free
+  perCoin: Number(env.MAX_PER_COIN) || 0, // 0 = no per-coin limit
+  stopPct: Number(env.STOP_PCT) || STOP_PCT,
+  skip: String(env.SKIP_COINS || "").toUpperCase().split(/[\s,]+/).filter(Boolean), // coins never copied
 });
 
 // ---------- helpers ----------
@@ -261,10 +265,20 @@ async function openLot(env, k, s, C, st) {
   }
   const act = activeLots(st).length;
   if (act >= C.max) { await notify(env, `⚠️ ${esc(coin(k))}: новий вхід основного не копіюю — вже ${act} ордерів (ліміт ${C.max})`); return; }
+  if (C.skip.includes(String(info.base).toUpperCase())) { await notify(env, `🚫 ${esc(info.base)}: монета в чорному списку — не копіюю`); return; }
+  const mine = s.lots.filter((l) => l.st !== "closed").length;
+  if (C.perCoin > 0 && mine >= C.perCoin) { await notify(env, `⚠️ ${esc(info.base)}: новий вхід не копіюю — на цій монеті вже ${mine} ордерів (ліміт ${C.perCoin} на монету)`); return; }
   s.sym = info.sym; s.base = info.base;
   const now = await spotPrice(info.sym);
   const px = roundTo(now * (1 + C.entryPct / 100), info.pxDp);
   const q = niceQty(px, C, info.qtyDp);
+  if (isLive(env)) {
+    const free = await freeBalance(env, "USDT");
+    if (free - q * px < C.reserve) {
+      await notify(env, `💰 ${esc(info.base)}: новий вхід не відкриваю — вільно ${free.toFixed(0)} $, а після ордера на ${(q * px).toFixed(0)} $ має лишатися щонайменше ${C.reserve} $`);
+      return;
+    }
+  }
   const lot = { n: (s.lots.reduce((a, l) => Math.max(a, l.n), 0) || 0) + 1, st: "pending", id: null, px, q, at: Date.now() };
   if (isLive(env)) {
     const o = await spot(env, "POST", "/api/v3/order", { symbol: info.sym, side: "BUY", type: "LIMIT", quantity: String(q), price: String(px) });
@@ -413,8 +427,9 @@ async function checkStop(env, k, s) {
   if (!(q > 0)) return false;
   const avg = open.reduce((a, l) => a + l.entry * lotLeft(l), 0) / q;
   const px = await spotPrice(s.sym);
-  if (!(px > 0) || px > avg * (1 + STOP_PCT / 100)) return false;
-  await closeLots(env, k, s, s.lots, `🛑 <b>Форс-стоп ${STOP_PCT} %</b> (ціна ${fmt(px)}, середній вхід ${fmt(avg)}) →`);
+  const stop = cfg(env).stopPct;
+  if (!(px > 0) || px > avg * (1 + stop / 100)) return false;
+  await closeLots(env, k, s, s.lots, `🛑 <b>Форс-стоп ${stop} %</b> (ціна ${fmt(px)}, середній вхід ${fmt(avg)}) →`);
   return true;
 }
 
@@ -482,8 +497,8 @@ async function syncOnce(env, st) {
 
 const rulesLine = (env) => {
   const C = cfg(env);
-  return `Правила: кожен вхід LONG основного → лімітка на купівлю на споті ${C.entryPct} % від ціни, ${C.usdMin}–${C.usdMax} $ (кругла кількість монет), до ${C.max} ордерів; SHORT — нічого\n` +
-    `Продаж: +${TP.map((t) => t.pct).join(" / +")} % по 25 % · основний закрив частину → закриваю один вхід, закрив усе → усі · форс-стоп ${STOP_PCT} % від середнього входу → усі входи монети`;
+  return `Правила: кожен вхід LONG основного → лімітка на купівлю на споті ${C.entryPct} % від ціни, ${C.usdMin}–${C.usdMax} $ (кругла кількість монет), до ${C.max} ордерів${C.perCoin ? ` (на одну монету до ${C.perCoin})` : ""}, вільних USDT після купівлі ≥ ${C.reserve} $; SHORT — нічого${C.skip.length ? `; не копіюю: ${C.skip.join(", ")}` : ""}\n` +
+    `Продаж: +${TP.map((t) => t.pct).join(" / +")} % по 25 % · основний закрив частину → закриваю один вхід, закрив усе → усі · форс-стоп ${C.stopPct} % від середнього входу → усі входи монети`;
 };
 
 // ---------- one cron run ----------

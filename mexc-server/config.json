@@ -1,6 +1,7 @@
 {
   "ENTRY_PCT": 0,
-  "MAX_ORDERS": 7,
-  "USD_MIN": 120,
-  "USD_MAX": 160
+  "MAX_ORDERS": 11,
+  "USD_MIN": 100,
+  "USD_MAX": 100,
+  "RESERVE_USD": 100
 }

@@ -59,7 +59,7 @@ http.createServer(async (req, res) => {
 
 // Settings from GitHub (config.json next to this file in the repo): only these keys, only sane values.
 const CONFIG_URL = env.CONFIG_URL || "https://raw.githubusercontent.com/mdeputat27-lgtm/storybox/claude/kind-gates-2av3uo/mexc-server/config.json";
-const LIMITS = { ENTRY_PCT: [-20, 0], MAX_ORDERS: [1, 10], USD_MIN: [5, 2000], USD_MAX: [5, 2000] };
+const LIMITS = { ENTRY_PCT: [-20, 0], MAX_ORDERS: [1, 30], USD_MIN: [5, 2000], USD_MAX: [5, 2000], RESERVE_USD: [0, 100000], MAX_PER_COIN: [0, 30], STOP_PCT: [-50, -1] };
 async function pullConfig() {
   try {
     const r = await fetch(`${CONFIG_URL}?t=${Date.now()}`);
@@ -71,6 +71,10 @@ async function pullConfig() {
       if (c[k] === undefined || !Number.isFinite(v) || v < lo || v > hi || String(v) === env[k]) continue;
       changed.push(`${k}: ${env[k] ?? "—"} → ${v}`);
       env[k] = String(v);
+    }
+    if (typeof c.SKIP_COINS === "string" && c.SKIP_COINS !== (env.SKIP_COINS || "")) {
+      changed.push(`SKIP_COINS: ${env.SKIP_COINS || "—"} → ${c.SKIP_COINS || "—"}`);
+      env.SKIP_COINS = c.SKIP_COINS;
     }
     if (Number(env.USD_MIN) > Number(env.USD_MAX)) env.USD_MAX = env.USD_MIN;
     if (changed.length && env.BOT_TOKEN && env.OWNER_CHAT) {
