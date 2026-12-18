@@ -85,6 +85,57 @@ async function futures(env, path, params = {}) {
   return j.data;
 }
 
+// Raw futures call with any key pair. Never throws on API errors; keeps the raw text (order ids exceed JS number precision).
+async function futRaw(key, secret, method, path, params = {}) {
+  const t = String(Date.now());
+  let url = BASE + path, body, signStr;
+  if (method === "GET") {
+    const qs = Object.keys(params).sort().map((k) => `${k}=${encodeURIComponent(params[k])}`).join("&");
+    signStr = key + t + qs;
+    if (qs) url += "?" + qs;
+  } else {
+    body = typeof params === "string" ? params : JSON.stringify(params);
+    signStr = key + t + body;
+  }
+  const r = await fetch(url, { method, body, headers: { ApiKey: key, "Request-Time": t, Signature: await hmacHex(secret, signStr), "Content-Type": "application/json", "Recv-Window": "30" } });
+  const txt = await r.text();
+  try { return { ...JSON.parse(txt), _raw: txt }; } catch { return { success: false, code: `HTTP ${r.status}`, message: txt.slice(0, 200), _raw: txt }; }
+}
+
+// /futtest: can the 2nd account trade futures through the API? Places 1 BTC contract as a post-only limit
+// 50 % below the price (cannot fill) and cancels it right away.
+async function futTest(env) {
+  const K = env.COPY_KEY, S = env.COPY_SECRET, out = ["ТЕСТ Ф'ЮЧЕРСІВ (2-й акаунт)"];
+  const line = (name, j) => out.push(`${j.success ? "✅" : "❌"} ${name}: ${j.success ? "OK" : `код ${j.code} — ${j.message || j.msg || ""}`}`);
+  const a = await futRaw(K, S, "GET", "/api/v1/private/account/assets");
+  line("доступ до ф'ючерсного рахунку", a);
+  if (a.success) {
+    const u = (a.data || []).find((x) => x.currency === "USDT");
+    out.push(`   USDT на ф'ючерсному рахунку: ${u ? Number(u.availableBalance).toFixed(2) : "0"}`);
+  }
+  const sym = "BTC_USDT";
+  const tk = await (await fetch(`${BASE}/api/v1/contract/ticker?symbol=${sym}`)).json().catch(() => ({}));
+  const last = Number(tk?.data?.lastPrice) || 0;
+  if (!last) { out.push("❌ не вдалось узяти ціну BTC — спробуйте ще раз"); return out.join("\n"); }
+  const price = Math.round(last * 0.5 * 10) / 10;
+  const o = await futRaw(K, S, "POST", "/api/v1/private/order/submit", { symbol: sym, price, vol: 1, leverage: 1, side: 1, type: 2, openType: 1 });
+  line(`тестова лімітка LONG 1 контракт BTC (≈${(price * 0.0001).toFixed(2)} $) по ${price}, на 50 % нижче ціни — виконатись не може`, o);
+  if (o.success) {
+    const id = (o._raw.match(/"data"\s*:\s*(?:\{[^}]*"orderId"\s*:\s*)?"?(\d+)/) || [])[1];
+    const c = id ? await futRaw(K, S, "POST", "/api/v1/private/order/cancel", `[${id}]`) : { success: false, code: "-", message: "немає id ордера" };
+    line("скасування тестової лімітки", c);
+    if (!c.success) line("скасування всіх ліміток BTC (запасний варіант)", await futRaw(K, S, "POST", "/api/v1/private/order/cancel_all", { symbol: sym }));
+  }
+  const msg = `${o.code} ${o.message || o.msg || ""}`;
+  out.push("", o.success
+    ? "ВИСНОВОК: ✅ API ф'ючерсів для 2-го акаунта ВІДКРИТИЙ — копіювання ф'ючерсів зробити можна."
+    : /balance|insufficient|2005/i.test(msg)
+      ? "ВИСНОВОК: 🟡 API відкритий, але на ф'ючерсному рахунку немає грошей. Перекиньте 10 USDT зі споту на ф'ючерси і запустіть тест ще раз."
+      : "ВИСНОВОК: ❌ біржа не прийняла ордер — надішліть цей текст, розберу код помилки.");
+  await notify(env, esc(out.join("\n")));
+  return out.join("\n");
+}
+
 // Main account: open LONG futures positions only → { "ETH_USDT": vol }
 async function mainLongs(env) {
   const list = (await futures(env, "/api/v1/private/position/open_positions")) || [];
@@ -663,6 +714,7 @@ export default {
     try {
       switch (url.pathname) {
         case "/status": return new Response(await statusText(env));
+        case "/futtest": return new Response(await futTest(env), { headers: { "content-type": "text/plain; charset=utf-8" } });
         case "/pause": st.paused = true; await saveState(env, st); await notify(env, "⏸ Копіювання MEXC на паузі"); return new Response("paused");
         case "/resume": {
           const main = await mainLongs(env);
@@ -684,7 +736,7 @@ export default {
         }
         case "/reset": await env.PHOTOS.delete(KV_STATE); return new Response("state cleared");
         case "/report": return new Response(await spotReport(env, Math.min(90, Number(url.searchParams.get("days")) || 30), (url.searchParams.get("coins") || "").split(",").filter(Boolean)), { headers: { "content-type": "text/plain; charset=utf-8" } });
-        default: return new Response("/status /pause /resume /reset /history /report");
+        default: return new Response("/status /pause /resume /reset /history /report /futtest");
       }
     } catch (e) {
       return new Response("error: " + e.message, { status: 500 });
