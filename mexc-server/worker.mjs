@@ -688,8 +688,60 @@ async function futClosed(env, k, s) {
   const pnl = Number(p.realised) || 0;
   const total = (Number(await env.PHOTOS.get(KV_FPNL)) || 0) + pnl;
   await env.PHOTOS.put(KV_FPNL, String(total));
+  await futLog(env, { t: Date.now(), k, pnl });
   await notify(env, `🏁 <b>${fname(k)} закрито</b>: вхід ${fmt(Number(p.openAvgPrice) || s.avg)} → вихід ${fmt(Number(p.closeAvgPrice))} · <b>${money(pnl)}</b>\n💼 Всього на ф'ючерсах: <b>${money(total)}</b>`);
   await trackResult(env, coin(sym), pnl);
+}
+
+// ---------- futures statistics: every closed trade is logged; daily report to Telegram at 09:00 Kyiv ----------
+const KV_FLOG = "mexc:futlog";
+async function futLog(env, rec) {
+  const l = (await env.PHOTOS.get(KV_FLOG, "json")) || [];
+  l.push(rec);
+  await env.PHOTOS.put(KV_FLOG, JSON.stringify(l.slice(-2000)));
+}
+function futStats(list) {
+  const r = { n: list.length, plus: 0, minus: 0, pnl: 0, L: { n: 0, pnl: 0 }, S: { n: 0, pnl: 0 } };
+  for (const x of list) {
+    r.pnl += x.pnl; x.pnl >= 0 ? r.plus++ : r.minus++;
+    const side = x.k.endsWith(":L") ? r.L : r.S;
+    side.n++; side.pnl += x.pnl;
+  }
+  return r;
+}
+const trades = (n) => `${n} ${n % 10 === 1 && n % 100 !== 11 ? "угода" : [2, 3, 4].includes(n % 10) && ![12, 13, 14].includes(n % 100) ? "угоди" : "угод"}`;
+const statLine = (r) => `${trades(r.n)} (плюс ${r.plus} / мінус ${r.minus}) · <b>${money(r.pnl)}</b>\n   LONG: ${trades(r.L.n)}, ${money(r.L.pnl)} · SHORT: ${trades(r.S.n)}, ${money(r.S.pnl)}`;
+async function futDailyText(env, paused) {
+  const C = cfg(env);
+  const log = (await env.PHOTOS.get(KV_FLOG, "json")) || [];
+  const fs = (await env.PHOTOS.get(KV_FUT, "json")) || { pos: {} };
+  const y = kyivDay(Date.now() - 86400_000);
+  const day = log.filter((x) => kyivDay(x.t) === y);
+  const best = [...day].sort((a, b) => b.pnl - a.pnl);
+  const lines = [`📊 <b>Ф'ючерси — звіт за ${y}</b>${paused ? " · ⏸ копіювання на паузі" : ""}`];
+  lines.push(day.length ? `Вчора: ${statLine(futStats(day))}` : "Вчора закритих угод не було.");
+  if (day.length > 1) lines.push(`Найкраща: ${esc(fname(best[0].k))} ${money(best[0].pnl)} · найгірша: ${esc(fname(best.at(-1).k))} ${money(best.at(-1).pnl)}`);
+  if (log.length) lines.push(`З початку (${kyivDay(fs.init || log[0].t)}): ${statLine(futStats(log))}`);
+  try {
+    const j = await futRaw(env.COPY_KEY, env.COPY_SECRET, "GET", "/api/v1/private/account/assets");
+    const u = (j.data || []).find((x) => x.currency === "USDT");
+    if (u) lines.push(`💰 Рахунок ф'ючерсів: ${(Number(u.equity) || Number(u.cashBalance) || Number(u.availableBalance) || 0).toFixed(2)} USDT (вільно ${Number(u.availableBalance).toFixed(2)})`);
+  } catch {}
+  const open = Object.entries(fs.pos).filter(([, s]) => !s.skip && s.vol > 0).map(([k, s]) => `${esc(fname(k))} (${s.n} вх.)`);
+  lines.push(open.length ? `Відкрито зараз: ${open.join(", ")}` : "Відкритих позицій зараз немає.");
+  const g = await loadGuard(env);
+  const bans = Object.entries(g.ban).filter(([, t]) => t > Date.now()).map(([b]) => esc(b));
+  if (bans.length) lines.push(`На паузі після мінусів: ${bans.join(", ")}`);
+  lines.push(`⚙️ ${C.futUsd} $ на вхід, плече ${C.futLev}, до ${C.max} входів, стоп ${C.stopPct} %, денний ліміт −${C.dayLoss} $`);
+  return lines.join("\n");
+}
+async function futDaily(env, paused) {
+  if (!cfg(env).futOn) return;
+  const hour = Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Kyiv", hour: "2-digit", hourCycle: "h23" }).format(new Date()));
+  const today = kyivDay();
+  if (hour < 9 || (await env.PHOTOS.get("mexc:futdaily")) === today) return;
+  await env.PHOTOS.put("mexc:futdaily", today);
+  await notify(env, await futDailyText(env, paused));
 }
 
 async function futSync(env) {
@@ -781,6 +833,7 @@ async function futSync(env) {
 async function run(env) {
   if (!env.MAIN_KEY || !env.COPY_KEY) return;
   const st = await loadState(env);
+  await futDaily(env, st.paused).catch(() => {});
   if (st.paused) return;
   const start = Date.now();
   while (true) {
@@ -871,6 +924,8 @@ async function statusText(env) {
     let free = "?";
     try { free = (await futAvail(env)).toFixed(2); } catch {}
     lines.push(`Ф'ючерси: ▶️ увімкнено · ${C.futUsd} $ на вхід, плече ${C.futLev} · вільно ${free} USDT · заробіток ${money(Number(await env.PHOTOS.get(KV_FPNL)) || 0)}`);
+    const flog = (await env.PHOTOS.get(KV_FLOG, "json")) || [];
+    if (flog.length) lines.push("  Закриті угоди: " + statLine(futStats(flog)).replace(/<[^>]+>/g, ""));
     for (const [k, s] of Object.entries(fs.pos)) lines.push(`  ${fname(k)}: ${s.skip ? "не копіюю (був відкритий до старту)" : `входів ${s.n}, у нас ${s.vol || 0} конт. (ціль ${s.tgt})${s.stopped ? " · спрацював стоп" : ""}`}`);
   } else lines.push("Ф'ючерси: вимкнено");
   lines.push(`Всього заробіток: ${money(Number(await env.PHOTOS.get(KV_PNL)) || 0)} (без комісій)`);
@@ -898,6 +953,7 @@ export default {
     try {
       switch (url.pathname) {
         case "/status": return new Response(await statusText(env));
+        case "/daily": { const t = await futDailyText(env, (await loadState(env)).paused); await notify(env, t); return new Response(t.replace(/<[^>]+>/g, ""), { headers: { "content-type": "text/plain; charset=utf-8" } }); }
         case "/futtest": return new Response(await futTest(env), { headers: { "content-type": "text/plain; charset=utf-8" } });
         case "/pause": st.paused = true; await saveState(env, st); await notify(env, "⏸ Копіювання MEXC на паузі"); return new Response("paused");
         case "/resume": {
@@ -920,7 +976,7 @@ export default {
         }
         case "/reset": await env.PHOTOS.delete(KV_STATE); return new Response("state cleared");
         case "/report": return new Response(await spotReport(env, Math.min(90, Number(url.searchParams.get("days")) || 30), (url.searchParams.get("coins") || "").split(",").filter(Boolean)), { headers: { "content-type": "text/plain; charset=utf-8" } });
-        default: return new Response("/status /pause /resume /reset /history /report /futtest");
+        default: return new Response("/status /pause /resume /reset /history /report /futtest /daily");
       }
     } catch (e) {
       return new Response("error: " + e.message, { status: 500 });
