@@ -10,5 +10,8 @@
   "BAN_AFTER": 2,
   "BAN_DAYS": 7,
   "DAY_LOSS_USD": 30,
-  "BREAKEVEN": 1
+  "BREAKEVEN": 1,
+  "FUT_ON": 0,
+  "FUT_USD": 200,
+  "FUT_LEV": 3
 }

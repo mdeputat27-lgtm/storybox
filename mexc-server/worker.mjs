@@ -46,6 +46,9 @@ const cfg = (env) => ({
   banDays: num(env.BAN_DAYS, 7),
   dayLoss: num(env.DAY_LOSS_USD, 30), // realised loss today (Kyiv time) ≥ this → no new entries until tomorrow (0 = off)
   breakeven: num(env.BREAKEVEN, 1) === 1, // after the first take-profit the rest of the lot is sold if price comes back to the entry
+  futOn: num(env.FUT_ON, 0) === 1, // futures copier (LONG + SHORT); while it is on, spot buying is off
+  futUsd: num(env.FUT_USD, 200), // position size per entry of the main (notional, $)
+  futLev: num(env.FUT_LEV, 3),
 });
 
 // ---------- helpers ----------
@@ -342,6 +345,7 @@ function niceQty(price, C, qtyDp) {
 const activeLots = (st) => Object.values(st.pos).flatMap((s) => s.lots || []).filter((l) => l.st !== "closed");
 
 async function openLot(env, k, s, C, st) {
+  if (C.futOn) return; // spot buying is off while the futures copier runs
   const info = await spotInfo(k.replace("_", ""));
   if (!info) {
     s.nospot = true;
@@ -601,6 +605,178 @@ const rulesLine = (env) => {
     `${C.dayLoss > 0 ? ` · за день −${C.dayLoss} $ → нових входів до завтра немає` : ""}`;
 };
 
+// ---------- FUTURES copier: the 2nd account copies the main's LONG and SHORT positions ----------
+// Each new entry of the main (open or add) → +FUT_USD notional on the same side, leverage FUT_LEV, isolated margin.
+// Main reduces → we reduce in the same proportion; main closes → we close. Orders are IOC limits at the best price
+// (a limit at the market price, nothing rests in the book): open no more than 1 % worse than the main's average price,
+// close within 1 % of the best bid/ask. Guards as on spot: MAX_ORDERS, MAX_PER_COIN, STOP_PCT, SKIP_COINS,
+// pause after losses in a row, daily loss limit, RESERVE_USD of free margin.
+const KV_FUT = "mexc:fut1";
+const KV_FPNL = "mexc:futpnl";
+const FUT_CHASE = 0.01, FUT_SLIP = 0.002, FUT_CLOSE_SLIP = 0.01;
+const fkey = (sym, type) => `${sym}:${type === 1 ? "L" : "S"}`;
+const fdir = (k) => (k.endsWith(":L") ? 1 : -1);
+const fname = (k) => `${k.endsWith(":L") ? "LONG" : "SHORT"} ${coin(k.split(":")[0])}`;
+
+async function futPositions(key, secret) {
+  const j = await futRaw(key, secret, "GET", "/api/v1/private/position/open_positions");
+  if (!j.success) throw new Error(`позиції ф'ючерсів: ${j.code} ${j.message || ""}`);
+  const map = {};
+  for (const p of j.data || []) {
+    const vol = Number(p.holdVol) || 0;
+    if (!(vol > 0)) continue;
+    const m = (map[fkey(p.symbol, Number(p.positionType))] ||= { vol: 0, cost: 0, lev: Number(p.leverage) || 0 });
+    m.cost += vol * Number(p.holdAvgPrice || p.openAvgPrice || 0);
+    m.vol += vol;
+  }
+  for (const m of Object.values(map)) m.avg = m.cost / m.vol;
+  return map;
+}
+const fdetails = new Map();
+async function futDetail(sym) {
+  if (fdetails.has(sym)) return fdetails.get(sym);
+  const j = await (await fetch(`${BASE}/api/v1/contract/detail?symbol=${sym}`)).json().catch(() => ({}));
+  const d = j?.data && !Array.isArray(j.data) ? j.data : null;
+  if (!d) throw new Error("немає даних контракту");
+  const ps = Number(d.priceScale) || 0;
+  const info = { cs: Number(d.contractSize), minVol: Number(d.minVol) || 1, vu: Number(d.volUnit) || 1, vs: Number(d.volScale) || 0,
+    ps, pu: Number(d.priceUnit) || 10 ** -ps, maxLev: Number(d.maxLeverage) || 20, ok: Number(d.state) === 0 };
+  fdetails.set(sym, info);
+  return info;
+}
+async function futTicker(sym) {
+  const j = await (await fetch(`${BASE}/api/v1/contract/ticker?symbol=${sym}`)).json().catch(() => ({}));
+  const d = j?.data || {};
+  return { bid: Number(d.bid1) || 0, ask: Number(d.ask1) || 0, last: Number(d.lastPrice) || 0 };
+}
+const fvol = (v, D) => floorTo(Math.floor(v / D.vu + 1e-9) * D.vu, D.vs);
+const fpx = (p, D, up) => Number(((up ? Math.ceil : Math.floor)(p / D.pu - (up ? 1e-9 : -1e-9)) * D.pu).toFixed(D.ps));
+async function futOrder(env, sym, side, vol, price, D, lev) {
+  const j = await futRaw(env.COPY_KEY, env.COPY_SECRET, "POST", "/api/v1/private/order/submit",
+    { symbol: sym, price: fpx(price, D, side === 1 || side === 2), vol, leverage: lev, side, type: 3, openType: 1 });
+  if (!j.success) throw new Error(`ордер не прийнято: ${j.code} ${j.message || ""}`);
+}
+async function futAvail(env) {
+  const j = await futRaw(env.COPY_KEY, env.COPY_SECRET, "GET", "/api/v1/private/account/assets");
+  return Number((j.data || []).find((x) => x.currency === "USDT")?.availableBalance) || 0;
+}
+// Why a new entry must not be copied ("" = copy it).
+async function futBlock(env, C, st, sym, lev) {
+  const base = coin(sym), g = await loadGuard(env);
+  if (C.skip.includes(base.toUpperCase())) return "монета в чорному списку";
+  if ((g.ban[base] || 0) > Date.now()) return `монета на паузі після мінусів до ${kyivDay(g.ban[base])}`;
+  if (C.dayLoss > 0 && g.dayPnl <= -C.dayLoss) return `денний ліміт мінуса (${money(g.dayPnl)})`;
+  const all = Object.values(st.pos).reduce((a, s) => a + (s.n || 0), 0);
+  if (all >= C.max) return `уже ${all} входів (ліміт ${C.max})`;
+  const mine = Object.entries(st.pos).filter(([k]) => k.startsWith(sym + ":")).reduce((a, [, s]) => a + (s.n || 0), 0);
+  if (C.perCoin > 0 && mine >= C.perCoin) return `на цій монеті вже ${mine} входів (ліміт ${C.perCoin})`;
+  const free = await futAvail(env), need = C.futUsd / lev;
+  if (free - need < C.reserve) return `вільно ${free.toFixed(0)} $ на ф'ючерсах, а після застави ${need.toFixed(0)} $ має лишатися щонайменше ${C.reserve} $`;
+  return "";
+}
+async function futClosed(env, k, s) {
+  const sym = k.split(":")[0], type = fdir(k) > 0 ? 1 : 2;
+  let p = null;
+  for (let i = 0; i < 3 && !p; i++) {
+    if (i) await sleep(2000);
+    const j = await futRaw(env.COPY_KEY, env.COPY_SECRET, "GET", "/api/v1/private/position/list/history_positions", { symbol: sym, page_num: 1, page_size: 10 });
+    const list = (j.success && (Array.isArray(j.data) ? j.data : j.data?.resultList)) || [];
+    p = list.filter((x) => Number(x.positionType) === type && Number(x.updateTime) >= (s.at || 0) - 60_000)
+      .sort((a, b) => Number(b.updateTime) - Number(a.updateTime))[0] || null;
+  }
+  if (!p) { await notify(env, `🏁 <b>${fname(k)} закрито</b> (результат подивіться в історії позицій MEXC)`); return; }
+  const pnl = Number(p.realised) || 0;
+  const total = (Number(await env.PHOTOS.get(KV_FPNL)) || 0) + pnl;
+  await env.PHOTOS.put(KV_FPNL, String(total));
+  await notify(env, `🏁 <b>${fname(k)} закрито</b>: вхід ${fmt(Number(p.openAvgPrice) || s.avg)} → вихід ${fmt(Number(p.closeAvgPrice))} · <b>${money(pnl)}</b>\n💼 Всього на ф'ючерсах: <b>${money(total)}</b>`);
+  await trackResult(env, coin(sym), pnl);
+}
+
+async function futSync(env) {
+  const C = cfg(env);
+  if (!C.futOn) return;
+  const st = (await env.PHOTOS.get(KV_FUT, "json")) || { init: 0, pos: {} };
+  const first = !st.init;
+  if (first) {
+    const m = await futRaw(env.COPY_KEY, env.COPY_SECRET, "GET", "/api/v1/private/position/position_mode");
+    if (m.success && Number(m.data) === 2) {
+      await errOnce(env, looseErr._mode ||= {}, "❌ Ф'ючерси 2-го акаунта в режимі «одностороння позиція». Увімкніть у MEXC режим хеджування (Hedge mode) — тоді копіювання запрацює.");
+      return;
+    }
+  }
+  const main = await futPositions(env.MAIN_KEY, env.MAIN_SECRET);
+  const mine = await futPositions(env.COPY_KEY, env.COPY_SECRET);
+  let dirty = first;
+  for (const k of new Set([...Object.keys(main), ...Object.keys(st.pos)])) {
+    const m = main[k], my = mine[k], mv = m?.vol || 0, cur = my?.vol || 0;
+    let s = st.pos[k];
+    try {
+      if (!s) {
+        if (!mv) continue;
+        s = st.pos[k] = first ? { skip: true, mv } : { mv: 0, n: 0, tgt: 0, vol: 0 };
+        dirty = true;
+      }
+      if (s.skip) { if (!mv) { delete st.pos[k]; dirty = true; } continue; }
+      const sym = k.split(":")[0], dir = fdir(k), long = dir > 0;
+      const D = await futDetail(sym);
+      const lev = Math.min(C.futLev, D.maxLev);
+      // 1) the main opened / added / reduced / closed
+      if (mv > s.mv) {
+        const why = !D.ok ? "контракт зараз не торгується" : await futBlock(env, C, st, sym, lev);
+        const tk = why ? null : await futTicker(sym);
+        const add = tk ? fvol(C.futUsd / ((long ? tk.ask : tk.bid) * D.cs), D) : 0;
+        if (why || !(add >= D.minVol)) await notify(env, `⚠️ ${fname(k)}: новий вхід основного не копіюю — ${why || `мінімальний контракт більший за ${C.futUsd} $`}`);
+        else { s.tgt = floorTo(s.tgt + add, D.vs); s.n += 1; }
+      } else if (mv < s.mv) {
+        const f = mv / s.mv;
+        s.tgt = mv ? fvol(s.tgt * f, D) : 0;
+        s.n = mv ? Math.max(1, Math.round(s.n * f)) : 0;
+      }
+      if (mv !== s.mv) { s.mv = mv; dirty = true; }
+      // 2) stop: price went STOP_PCT against our average entry → close, no re-entry until the main closes
+      if (cur > 0 && !s.stopped) {
+        const px = (await futTicker(sym)).last;
+        if (px > 0 && dir * (px / my.avg - 1) * 100 <= C.stopPct) {
+          s.stopped = true; dirty = true;
+          await notify(env, `🛑 <b>Стоп ${C.stopPct} %</b> ${fname(k)}: ціна ${fmt(px)}, наш вхід ${fmt(my.avg)} → закриваю`);
+        }
+      }
+      if (s.stopped) s.tgt = 0;
+      // 3) what changed on our side since the last check
+      if (cur !== (s.vol || 0)) {
+        if (cur > (s.vol || 0)) {
+          if (!s.vol) s.at = Date.now();
+          await notify(env, `${long ? "🟢" : "🔴"} <b>${fname(k)}</b>: ${s.vol ? "додано" : "відкрито"} — тепер ${fmt(cur)} конт. ≈ ${(cur * D.cs * my.avg).toFixed(0)} $ по ${fmt(my.avg)} (плече ${my.lev || lev}, вхід №${s.n})`);
+        } else if (cur > 0) await notify(env, `🟠 <b>${fname(k)}</b>: закрито частину — лишилось ${fmt(cur)} конт.`);
+        else await futClosed(env, k, s);
+        s.vol = cur; s.avg = my?.avg || s.avg; dirty = true;
+      }
+      // 4) bring our position to the target with an IOC limit at the best price
+      if (cur !== s.tgt && isLive(env)) {
+        const tk = await futTicker(sym);
+        if (cur < s.tgt) {
+          const px = long ? tk.ask : tk.bid;
+          if (px > 0 && dir * (px / (m?.avg || px) - 1) <= FUT_CHASE)
+            await futOrder(env, sym, long ? 1 : 3, fvol(s.tgt - cur, D), px * (1 + dir * FUT_SLIP), D, lev);
+        } else {
+          const px = long ? tk.bid : tk.ask;
+          if (px > 0) await futOrder(env, sym, long ? 4 : 2, fvol(cur - s.tgt, D) || cur, px * (1 - dir * FUT_CLOSE_SLIP), D, my?.lev || lev);
+        }
+      }
+      if (!mv && !cur && !s.tgt) { delete st.pos[k]; dirty = true; }
+    } catch (e) {
+      await errOnce(env, s || (looseErr[k] ||= {}), `❌ Ф'ючерси ${esc(fname(k))}: ${esc(e.message)}`);
+    }
+  }
+  if (first) {
+    st.init = Date.now();
+    const skipped = Object.keys(st.pos).filter((k) => st.pos[k].skip).map(fname);
+    await notify(env, `✅ <b>Копіювання ф'ючерсів запущено</b> (LONG і SHORT, ${C.futUsd} $ на вхід, плече ${C.futLev}, ізольована маржа). Купівля на споті вимкнена.` +
+      (skipped.length ? `\nВже відкриті позиції основного не копіюю: ${esc(skipped.join(", "))}` : ""));
+  }
+  if (dirty) await env.PHOTOS.put(KV_FUT, JSON.stringify(st));
+}
+
 // ---------- one cron run ----------
 async function run(env) {
   if (!env.MAIN_KEY || !env.COPY_KEY) return;
@@ -609,6 +785,7 @@ async function run(env) {
   const start = Date.now();
   while (true) {
     await syncOnce(env, st).catch((e) => errOnce(env, looseErr._run ||= {}, `❌ Копіювальник: ${esc(e.message)}`));
+    await futSync(env).catch((e) => errOnce(env, looseErr._fut ||= {}, `❌ Ф'ючерси: ${esc(e.message)}`));
     if (Date.now() - start + POLL_MS > RUN_MS) break;
     await sleep(POLL_MS);
   }
@@ -689,6 +866,13 @@ async function statusText(env) {
     } catch (e) { lines.push(`2-й акаунт: ${e.message}`); }
   }
   lines.push(`Активних ордерів: ${activeLots(st).length}/${C.max}`);
+  if (C.futOn) {
+    const fs = (await env.PHOTOS.get(KV_FUT, "json")) || { pos: {} };
+    let free = "?";
+    try { free = (await futAvail(env)).toFixed(2); } catch {}
+    lines.push(`Ф'ючерси: ▶️ увімкнено · ${C.futUsd} $ на вхід, плече ${C.futLev} · вільно ${free} USDT · заробіток ${money(Number(await env.PHOTOS.get(KV_FPNL)) || 0)}`);
+    for (const [k, s] of Object.entries(fs.pos)) lines.push(`  ${fname(k)}: ${s.skip ? "не копіюю (був відкритий до старту)" : `входів ${s.n}, у нас ${s.vol || 0} конт. (ціль ${s.tgt})${s.stopped ? " · спрацював стоп" : ""}`}`);
+  } else lines.push("Ф'ючерси: вимкнено");
   lines.push(`Всього заробіток: ${money(Number(await env.PHOTOS.get(KV_PNL)) || 0)} (без комісій)`);
   const g = await loadGuard(env);
   const bans = Object.entries(g.ban).filter(([, t]) => t > Date.now()).map(([b, t]) => `${b} до ${kyivDay(t)}`);
