@@ -1,43 +1,45 @@
-run: 72  status: success  commit: 7ff06d97950e3ad5ecc77b34e5638f51b85b53cf
-[storybox] sleep: done -> sleep/035-the-singing-ice/out/long.mp4 (124.9 min, story 34.4 min)
+run: 73  status: success  commit: 01cb30b2e27e76b43c2c31a1de4d596077090b1b
+[storybox] sleep: scene 28/32
+[storybox] sleep: scene 29/32
+[storybox] sleep: scene 30/32
+[storybox] sleep: scene 31/32
+[storybox] sleep: scene 32/32
+[storybox] sleep: mixing audio
+[storybox] sleep: done -> sleep/036-the-umbrella-mender/out/long.mp4 (124.6 min, story 34.1 min)
 channel: moonlit
   long.mp4: 1%
   long.mp4: 3%
-  long.mp4: 4%
+  long.mp4: 5%
   long.mp4: 6%
-  long.mp4: 7%
-  long.mp4: 9%
-  long.mp4: 11%
+  long.mp4: 8%
+  long.mp4: 10%
   long.mp4: 12%
-  long.mp4: 14%
+  long.mp4: 13%
   long.mp4: 15%
   long.mp4: 17%
-  long.mp4: 18%
+  long.mp4: 19%
   long.mp4: 20%
   long.mp4: 22%
-  long.mp4: 23%
-  long.mp4: 25%
+  long.mp4: 24%
   long.mp4: 26%
-  long.mp4: 28%
+  long.mp4: 27%
   long.mp4: 29%
   long.mp4: 31%
   long.mp4: 33%
   long.mp4: 34%
   long.mp4: 36%
-  long.mp4: 37%
-  long.mp4: 39%
+  long.mp4: 38%
   long.mp4: 40%
-  long.mp4: 42%
-  long.mp4: 44%
+  long.mp4: 41%
+  long.mp4: 43%
   long.mp4: 45%
   long.mp4: 47%
   long.mp4: 48%
   long.mp4: 50%
-  long.mp4: 51%
-  long.mp4: 53%
+  long.mp4: 52%
+  long.mp4: 54%
   long.mp4: 55%
-  long.mp4: 56%
-  long.mp4: 58%
+  long.mp4: 57%
   long.mp4: 59%
   long.mp4: 61%
   long.mp4: 62%
@@ -45,37 +47,35 @@ channel: moonlit
   long.mp4: 66%
   long.mp4: 67%
   long.mp4: 69%
-  long.mp4: 70%
-  long.mp4: 72%
+  long.mp4: 71%
   long.mp4: 73%
-  long.mp4: 75%
-  long.mp4: 77%
+  long.mp4: 74%
+  long.mp4: 76%
   long.mp4: 78%
   long.mp4: 80%
   long.mp4: 81%
   long.mp4: 83%
   long.mp4: 85%
-  long.mp4: 86%
+  long.mp4: 87%
   long.mp4: 88%
-  long.mp4: 89%
-  long.mp4: 91%
+  long.mp4: 90%
   long.mp4: 92%
   long.mp4: 94%
-  long.mp4: 96%
+  long.mp4: 95%
   long.mp4: 97%
   long.mp4: 99%
-  uploaded long.mp4 -> https://youtu.be/Dr9rw-J1WI8 (scheduled for 2026-12-19T23:00:00Z UTC)
-  short_1.mp4: 89%
-  uploaded short_1.mp4 -> https://youtu.be/MSIIgd0N-ew (scheduled for 2026-12-20T00:00:00Z UTC)
-  short_2.mp4: 88%
-  uploaded short_2.mp4 -> https://youtu.be/VGzTC24IdKw (scheduled for 2026-12-20T02:00:00Z UTC)
-  short_3.mp4: 88%
-  uploaded short_3.mp4 -> https://youtu.be/EpbVm_BZXwU (scheduled for 2026-12-20T04:00:00Z UTC)
-{"long": "Dr9rw-J1WI8", "short_1": "MSIIgd0N-ew", "short_2": "VGzTC24IdKw", "short_3": "EpbVm_BZXwU"}
+  uploaded long.mp4 -> https://youtu.be/OuU1qp1KQwc (scheduled for 2026-12-20T23:00:00Z UTC)
+  short_1.mp4: 83%
+  uploaded short_1.mp4 -> https://youtu.be/KV8NFoyUa-E (scheduled for 2026-12-21T00:00:00Z UTC)
+  short_2.mp4: 80%
+  uploaded short_2.mp4 -> https://youtu.be/5EjQP8xyB60 (scheduled for 2026-12-21T02:00:00Z UTC)
+  short_3.mp4: 74%
+  uploaded short_3.mp4 -> https://youtu.be/nPdr_aEAW9A (scheduled for 2026-12-21T04:00:00Z UTC)
+{"long": "OuU1qp1KQwc", "short_1": "KV8NFoyUa-E", "short_2": "5EjQP8xyB60", "short_3": "nPdr_aEAW9A"}
 playlists: nothing new
-  + long          The Singing Ice | Cozy Winter Sleep Story with Soft Wind on a Frozen L
-  + wind          The Singing Ice | Cozy Winter Sleep Story with Soft Wind on a Frozen L
-  + shorts        Can't sleep? A tiny warm hut on a frozen lake ❄️ #shorts #sleepstory
-  + shorts        Have you ever heard a frozen lake sing? 🎶 One minute of calm #shorts #
-  + shorts        Two old brothers, one tiny hut, sixty winters ⛄ #shorts #sleepstory
+  + long          The Umbrella Mender | Cozy Christmas Sleep Story with Soft Rain Sounds
+  + rain          The Umbrella Mender | Cozy Christmas Sleep Story with Soft Rain Sounds
+  + shorts        Can't sleep? Rain on a skylight above a tiny old shop 🌧️ #shorts #slee
+  + shorts        A frog umbrella that only wanted to catch the rain 🐸 One minute of cal
+  + shorts        She kept breaking her umbrella, on purpose ☂️ #shorts #sleepstory
 moonlit playlists: added 5, 0 left
