@@ -410,6 +410,7 @@ def sync():
                 else:
                     s["tgt"] = round(s["tgt"] + add, D["vs"])
                     s["n"] += 1
+                    s["waitNote"] = 0
             elif mv < s["mv"]:
                 f = mv / s["mv"]
                 s["tgt"] = fvol(s["tgt"] * f, D) if mv else 0.0
@@ -441,8 +442,17 @@ def sync():
                 tk = ticker(sym)
                 if cur < s["tgt"]:
                     px = tk["ask"] if long else tk["bid"]
-                    if px > 0 and d * (px / ((m or {}).get("avg") or px) - 1) <= CHASE:
+                    ref = (m or {}).get("avg") or px
+                    gap = d * (px / ref - 1) if px > 0 else 0
+                    if px > 0 and gap <= CHASE:
+                        s["gap"] = None
                         order(sym, 1 if long else 3, fvol(s["tgt"] - cur, D), px * (1 + d * SLIP), D, lev)
+                    elif px > 0:  # the price already ran away from the main's entry → wait for it to come back within 1 %
+                        s["gap"] = round(gap * 100, 2)
+                        if not s.get("waitNote"):
+                            s["waitNote"] = time.time()
+                            notify(f"⏳ <b>{esc(fname(k))}</b>: ціна вже на {s['gap']} % гірша за вхід основного ({fmt(ref)} → {fmt(px)}). "
+                                   f"Входжу лише в межах {CHASE * 100:g} % — чекаю, доки ціна повернеться. Якщо основний закриє раніше, угоди не буде.")
                 else:
                     px = tk["bid"] if long else tk["ask"]
                     if px > 0:
@@ -522,7 +532,9 @@ def status_text():
         lines.append("Закриті угоди: " + stat_line(stats(STATE["log"])).replace("<b>", "").replace("</b>", ""))
     for k, s in STATE["fut"]["pos"].items():
         lines.append(f"  {fname(k)}: " + ("не копіюю (був відкритий до старту)" if s.get("skip") else
-                                         f"входів {s['n']}, у нас {s.get('vol', 0):g} конт. (ціль {s['tgt']:g})" + (" · спрацював стоп" if s.get("stopped") else "")))
+                                         f"входів {s['n']}, у нас {s.get('vol', 0):g} конт. (ціль {s['tgt']:g})" + (" · спрацював стоп" if s.get("stopped") else "")
+                                         + (f" · ⏳ чекаю ціну: зараз на {s['gap']} % гірша за вхід основного (входжу в межах {CHASE * 100:g} %)"
+                                            if s.get("gap") is not None and s.get("vol", 0) < s["tgt"] else "")))
     return "\n".join(lines)
 
 

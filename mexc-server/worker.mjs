@@ -778,7 +778,7 @@ async function futSync(env) {
         const tk = why ? null : await futTicker(sym);
         const add = tk ? fvol(C.futUsd / ((long ? tk.ask : tk.bid) * D.cs), D) : 0;
         if (why || !(add >= D.minVol)) await notify(env, `⚠️ ${fname(k)}: новий вхід основного не копіюю — ${why || `мінімальний контракт більший за ${C.futUsd} $`}`);
-        else { s.tgt = floorTo(s.tgt + add, D.vs); s.n += 1; }
+        else { s.tgt = floorTo(s.tgt + add, D.vs); s.n += 1; s.waitNote = 0; }
       } else if (mv < s.mv) {
         const f = mv / s.mv;
         s.tgt = mv ? fvol(s.tgt * f, D) : 0;
@@ -807,9 +807,18 @@ async function futSync(env) {
       if (cur !== s.tgt && isLive(env)) {
         const tk = await futTicker(sym);
         if (cur < s.tgt) {
-          const px = long ? tk.ask : tk.bid;
-          if (px > 0 && dir * (px / (m?.avg || px) - 1) <= FUT_CHASE)
+          const px = long ? tk.ask : tk.bid, ref = m?.avg || px, gap = dir * (px / ref - 1);
+          if (px > 0 && gap <= FUT_CHASE) {
+            s.gap = null;
             await futOrder(env, sym, long ? 1 : 3, fvol(s.tgt - cur, D), px * (1 + dir * FUT_SLIP), D, lev);
+          } else if (px > 0) {
+            // the price already ran away from the main's entry → wait for it to come back within 1 %
+            s.gap = Math.round(gap * 10000) / 100; dirty = true;
+            if (!s.waitNote) {
+              s.waitNote = Date.now();
+              await notify(env, `⏳ <b>${fname(k)}</b>: ціна вже на ${s.gap} % гірша за вхід основного (${fmt(ref)} → ${fmt(px)}). Входжу лише в межах ${FUT_CHASE * 100} % — чекаю, доки ціна повернеться. Якщо основний закриє раніше, угоди не буде.`);
+            }
+          }
         } else {
           const px = long ? tk.bid : tk.ask;
           if (px > 0) await futOrder(env, sym, long ? 4 : 2, fvol(cur - s.tgt, D) || cur, px * (1 - dir * FUT_CLOSE_SLIP), D, my?.lev || lev);
@@ -926,7 +935,7 @@ async function statusText(env) {
     lines.push(`Ф'ючерси: ▶️ увімкнено · ${C.futUsd} $ на вхід, плече ${C.futLev} · вільно ${free} USDT · заробіток ${money(Number(await env.PHOTOS.get(KV_FPNL)) || 0)}`);
     const flog = (await env.PHOTOS.get(KV_FLOG, "json")) || [];
     if (flog.length) lines.push("  Закриті угоди: " + statLine(futStats(flog)).replace(/<[^>]+>/g, ""));
-    for (const [k, s] of Object.entries(fs.pos)) lines.push(`  ${fname(k)}: ${s.skip ? "не копіюю (був відкритий до старту)" : `входів ${s.n}, у нас ${s.vol || 0} конт. (ціль ${s.tgt})${s.stopped ? " · спрацював стоп" : ""}`}`);
+    for (const [k, s] of Object.entries(fs.pos)) lines.push(`  ${fname(k)}: ${s.skip ? "не копіюю (був відкритий до старту)" : `входів ${s.n}, у нас ${s.vol || 0} конт. (ціль ${s.tgt})${s.stopped ? " · спрацював стоп" : ""}${s.gap != null && (s.vol || 0) < s.tgt ? ` · ⏳ чекаю ціну: зараз на ${s.gap} % гірша за вхід основного (входжу в межах ${FUT_CHASE * 100} %)` : ""}`}`);
   } else lines.push("Ф'ючерси: вимкнено");
   lines.push(`Всього заробіток: ${money(Number(await env.PHOTOS.get(KV_PNL)) || 0)} (без комісій)`);
   const g = await loadGuard(env);
