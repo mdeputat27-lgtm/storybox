@@ -444,7 +444,8 @@ def run(episode, out, preview=(), work=None):
     if preview:
         for s in preview: render(float(s)).write_to_png(os.path.join(work, f"pv_{float(s):06.1f}.png"))
         return
-        tt = np.arange(N) / SR
+    N = int(SR * (TOTAL + 1)); au = np.zeros(N); bed_ = np.zeros(N)
+    tt = np.arange(N) / SR
     bed_ += (np.sin(2 * np.pi * 55 * tt) + 0.7 * np.sin(2 * np.pi * 55.7 * tt) + 0.35 * np.sin(2 * np.pi * 82.4 * tt + np.sin(tt * 0.3) * 2)) * 0.06
     bed_ += lowpass(rng.standard_normal(N), 0.01) * (0.6 + 0.4 * np.sin(tt * 0.21)) * 0.5
     A = types.SimpleNamespace(add=lambda sig, t, g=1.0: add(au, sig, t, g), scratch=scratch, buzz=buzz, pop=pop, click=click, stinger=stinger,
