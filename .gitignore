@@ -6,3 +6,5 @@ sleep/*/out/*
 !sleep/*/out/uploaded.json
 assets/models/
 demo/*/out/
+cartoons/*/build/
+cartoons/*/video.mp4

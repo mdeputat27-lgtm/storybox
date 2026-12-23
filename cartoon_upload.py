@@ -1,18 +1,26 @@
 #!/usr/bin/env python3
-"""Upload a finished cartoon (cartoons/NNN-slug/video.mp4 + meta.json) to YouTube.
+"""Render (if needed) and upload a cartoon episode: cartoons/NNN-slug/{episode.py, meta.json}.
 
-Usage: python3 cartoon_upload.py cartoons/001-dont-turn-off-the-lamp
-Writes <folder>/out/uploaded.json with the video id; skips folders already uploaded.
+meta.json: channel, title, description, tags, and "privacy": public | private | unlisted | scheduled.
+"scheduled" publishes at the next meta["hour"] o'clock Kyiv time (default 23).
+Writes <folder>/out/uploaded.json; folders already uploaded are skipped.
 """
-import json, sys
+import json, subprocess, sys
 from pathlib import Path
-from upload import youtube, upload
+from upload import youtube, upload, upcoming_slots
 
 for arg in sys.argv[1:]:
     d = Path(arg); out = d / "out" / "uploaded.json"
     if out.exists():
         print("already uploaded:", d); continue
     meta = json.loads((d / "meta.json").read_text())
+    video = d / "video.mp4"
+    if not video.exists():
+        subprocess.run([sys.executable, str(d / "episode.py"), str(video)], check=True)
+    privacy = meta.get("privacy", "public"); when = None
+    if privacy == "scheduled":
+        when = upcoming_slots([meta.get("hour", 23)], 1)[0]
     yt = youtube(meta.get("channel", "storybox"))
-    vid = upload(yt, d / "video.mp4", meta, meta.get("privacy", "public"), d / "thumb.jpg")
-    out.parent.mkdir(exist_ok=True); out.write_text(json.dumps({"video": vid}, indent=2) + "\n")
+    vid = upload(yt, video, meta, "private" if when else privacy, d / "thumb.jpg", publish_at=when)
+    out.parent.mkdir(exist_ok=True)
+    out.write_text(json.dumps({"video": vid, "publish_at": when}, indent=2) + "\n")
