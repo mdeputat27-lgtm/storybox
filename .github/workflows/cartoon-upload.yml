@@ -8,7 +8,10 @@ on:
     inputs:
       folder:
         description: "Cartoon folder, e.g. cartoons/001-dont-turn-off-the-lamp"
-        required: true
+        required: false
+      cancel_id:
+        description: "Video id to keep private (cancels a scheduled publication)"
+        required: false
 
 permissions:
   contents: write
@@ -41,6 +44,7 @@ jobs:
           YT2_CLIENT_SECRET: ${{ secrets.YT2_CLIENT_SECRET }}
           YT2_REFRESH_TOKEN: ${{ secrets.YT2_REFRESH_TOKEN }}
         run: |
+          if [ -n "${{ github.event.inputs.cancel_id }}" ]; then python3 cartoon_upload.py --cancel "${{ github.event.inputs.cancel_id }}"; exit 0; fi
           if [ -n "${{ github.event.inputs.folder }}" ]; then f="${{ github.event.inputs.folder }}"
           else f=$(git diff --name-only HEAD~1 HEAD -- 'cartoons/*/meta.json' 'cartoons/*/episode.py' | xargs -r -n1 dirname | sort -u | tr '\n' ' '); fi
           echo "folders: $f"

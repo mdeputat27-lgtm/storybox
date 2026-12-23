@@ -9,6 +9,12 @@ import json, subprocess, sys
 from pathlib import Path
 from upload import youtube, upload, upcoming_slots
 
+if sys.argv[1:2] == ["--cancel"]:
+    # keep a scheduled cartoon private: python3 cartoon_upload.py --cancel VIDEO_ID [channel]
+    vid = sys.argv[2]; yt = youtube(sys.argv[3] if len(sys.argv) > 3 else "storybox")
+    yt.videos().update(part="status", body={"id": vid, "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False}}).execute()
+    print("cancelled publication of", vid); sys.exit()
+
 for arg in sys.argv[1:]:
     d = Path(arg); out = d / "out" / "uploaded.json"
     if out.exists():
