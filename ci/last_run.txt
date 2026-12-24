@@ -1,81 +1,81 @@
-run: 76  status: success  commit: aaded9326ab4742ef3f1dd604b42c70767b9365f
-[storybox] sleep: scene 28/33
-[storybox] sleep: scene 29/33
-[storybox] sleep: scene 30/33
-[storybox] sleep: scene 31/33
-[storybox] sleep: scene 32/33
-[storybox] sleep: scene 33/33
+run: 77  status: success  commit: 06f5b73675328f5ada77c33bbdbaf5a7af13999f
+[storybox] sleep: scene 30/34
+[storybox] sleep: scene 31/34
+[storybox] sleep: scene 32/34
+[storybox] sleep: scene 33/34
+[storybox] sleep: scene 34/34
 [storybox] sleep: mixing audio
-[storybox] sleep: done -> sleep/039-christmas-eve-on-the-reindeer-farm/out/long.mp4 (124.7 min, story 34.2 min)
+[storybox] sleep: done -> sleep/040-the-treehouse/out/long.mp4 (124.2 min, story 33.7 min)
 channel: moonlit
   long.mp4: 1%
   long.mp4: 3%
   long.mp4: 5%
-  long.mp4: 7%
+  long.mp4: 6%
   long.mp4: 8%
   long.mp4: 10%
   long.mp4: 12%
-  long.mp4: 14%
+  long.mp4: 13%
   long.mp4: 15%
   long.mp4: 17%
   long.mp4: 19%
-  long.mp4: 21%
+  long.mp4: 20%
   long.mp4: 22%
   long.mp4: 24%
   long.mp4: 26%
-  long.mp4: 28%
-  long.mp4: 30%
+  long.mp4: 27%
+  long.mp4: 29%
   long.mp4: 31%
   long.mp4: 33%
-  long.mp4: 35%
-  long.mp4: 37%
+  long.mp4: 34%
+  long.mp4: 36%
   long.mp4: 38%
   long.mp4: 40%
-  long.mp4: 42%
-  long.mp4: 44%
+  long.mp4: 41%
+  long.mp4: 43%
   long.mp4: 45%
-  long.mp4: 47%
-  long.mp4: 49%
-  long.mp4: 51%
+  long.mp4: 46%
+  long.mp4: 48%
+  long.mp4: 50%
+  long.mp4: 52%
   long.mp4: 53%
-  long.mp4: 54%
-  long.mp4: 56%
-  long.mp4: 58%
+  long.mp4: 55%
+  long.mp4: 57%
+  long.mp4: 59%
   long.mp4: 60%
-  long.mp4: 61%
-  long.mp4: 63%
-  long.mp4: 65%
+  long.mp4: 62%
+  long.mp4: 64%
+  long.mp4: 66%
   long.mp4: 67%
-  long.mp4: 68%
-  long.mp4: 70%
-  long.mp4: 72%
+  long.mp4: 69%
+  long.mp4: 71%
+  long.mp4: 73%
   long.mp4: 74%
-  long.mp4: 75%
-  long.mp4: 77%
-  long.mp4: 79%
+  long.mp4: 76%
+  long.mp4: 78%
+  long.mp4: 80%
   long.mp4: 81%
   long.mp4: 83%
-  long.mp4: 84%
+  long.mp4: 85%
   long.mp4: 86%
   long.mp4: 88%
   long.mp4: 90%
-  long.mp4: 91%
+  long.mp4: 92%
   long.mp4: 93%
   long.mp4: 95%
   long.mp4: 97%
-  long.mp4: 98%
-  uploaded long.mp4 -> https://youtu.be/6T6ks6RfTWU (scheduled for 2026-12-23T23:00:00Z UTC)
-  short_1.mp4: 87%
-  uploaded short_1.mp4 -> https://youtu.be/jsagZ8AWQXE (scheduled for 2026-12-24T00:00:00Z UTC)
-  short_2.mp4: 77%
-  uploaded short_2.mp4 -> https://youtu.be/O9BK6LR_o_w (scheduled for 2026-12-24T02:00:00Z UTC)
-  short_3.mp4: 85%
-  uploaded short_3.mp4 -> https://youtu.be/2Xhy-sU90Us (scheduled for 2026-12-24T04:00:00Z UTC)
-{"long": "6T6ks6RfTWU", "short_1": "jsagZ8AWQXE", "short_2": "O9BK6LR_o_w", "short_3": "2Xhy-sU90Us"}
+  long.mp4: 99%
+  uploaded long.mp4 -> https://youtu.be/1m8008HImfU (scheduled for 2026-12-24T23:00:00Z UTC)
+  short_1.mp4: 83%
+  uploaded short_1.mp4 -> https://youtu.be/VjtHdtFdG24 (scheduled for 2026-12-25T00:00:00Z UTC)
+  short_2.mp4: 75%
+  uploaded short_2.mp4 -> https://youtu.be/IEGrL_ab3xA (scheduled for 2026-12-25T02:00:00Z UTC)
+  short_3.mp4: 80%
+  uploaded short_3.mp4 -> https://youtu.be/cKjOapFeJCc (scheduled for 2026-12-25T04:00:00Z UTC)
+{"long": "1m8008HImfU", "short_1": "VjtHdtFdG24", "short_2": "IEGrL_ab3xA", "short_3": "cKjOapFeJCc"}
 playlists: nothing new
-  + long          Christmas Eve on the Reindeer Farm | Cozy Sleep Story with Soft Wind S
-  + wind          Christmas Eve on the Reindeer Farm | Cozy Sleep Story with Soft Wind S
-  + shorts        Can't sleep? Christmas Eve on a snowy reindeer farm 🦌 #shorts #sleepst
-  + shorts        A bowl of porridge for the tiny barn guardian 🎄 One minute of calm #sh
-  + shorts        They say animals can talk at midnight on Christmas Eve 🌟 #shorts #slee
+  + long          The Treehouse | Cozy Summer Night Sleep Story with Crickets and Night 
+  + forest_night  The Treehouse | Cozy Summer Night Sleep Story with Crickets and Night 
+  + shorts        Can't sleep? A night in your childhood treehouse 🌳 #shorts #sleepstory
+  + shorts        He fixed her treehouse every spring, just in case 💛 One minute of calm
+  + shorts        A window cut exactly where the stars are ✨ #shorts #sleepstory
 moonlit playlists: added 5, 0 left
