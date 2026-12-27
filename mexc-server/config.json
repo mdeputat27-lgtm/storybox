@@ -1,6 +1,6 @@
 {
   "ENTRY_PCT": 0,
-  "MAX_ORDERS": 8,
+  "MAX_ORDERS": 10,
   "USD_MIN": 100,
   "USD_MAX": 100,
   "RESERVE_USD": 100,
@@ -9,7 +9,7 @@
   "SKIP_COINS": "GUA,BTW",
   "BAN_AFTER": 2,
   "BAN_DAYS": 7,
-  "DAY_LOSS_USD": 30,
+  "DAY_LOSS_USD": 40,
   "BREAKEVEN": 1,
   "FUT_ON": 1,
   "FUT_USD": 200,
