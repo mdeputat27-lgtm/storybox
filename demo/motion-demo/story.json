@@ -1,0 +1,81 @@
+{
+ "title": "Motion demo (not uploaded)",
+ "description": "Three winter nights. A trucker on a frozen lake hears a dead man reading out the ice thickness on his radio. A girl's advent calendar is counting down to something that wants to come in. And a chairlift at a closed ski resort keeps running after midnight, with one small passenger.\n\nWhich of the three would you survive? Tell me in the comments, and if you've ever had a winter night you couldn't explain, share it below.\n\nAbout 30 minutes of winter horror stories to listen to in the dark. These stories are fiction.",
+ "tags": [
+  "horror stories",
+  "scary stories",
+  "winter horror stories",
+  "horror stories to fall asleep to",
+  "creepy stories",
+  "ice road",
+  "advent calendar",
+  "ski resort horror",
+  "chairlift",
+  "StoryBox",
+  "horror compilation"
+ ],
+ "thumbnail_text": "DON'T RIDE UP",
+ "thumbnail_image": "horror movie poster, on the RIGHT side an old wooden chairlift chair at night with a small child in a pointed-hood 1970s snowsuit sitting perfectly still, face in deep shadow with two faint pale eyes, one mitten pointing up into the dark, pitch black snowy mountain background on the left, dramatic red rim light, falling snow, highly detailed, no text",
+ "style": "dark cinematic horror film still, northern winter at night, frozen lakes, snowy small towns and mountains, cold moonlight and warm single lamps, moody low-key lighting, 35mm film photography, highly detailed, no text",
+ "voice": "en-US-ChristopherNeural",
+ "scenes": [
+  {
+   "text": "Sixty, said the voice. Ray stopped the truck. He sat there with the engine running and the heater roaring, and he did the thing every driver knows never to do. He looked down through the side window at the ice beside the road. The plow had cleared the snow away, and the ice there was clear and black, like a window into the lake. And in his headlights, maybe a metre down, something pale was pressed against the underside of the ice. A hand. Spread flat. And then another, beside it. Moving slowly along under the surface, keeping pace with nothing.",
+   "image": "looking down through clear black lake ice at night, two pale human hands pressed flat against the underside of the ice in the glow of headlights, eerie and quiet",
+   "mood": "eerie",
+   "shot": "close-up",
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": "something pale was pressed",
+     "vol": 0.4,
+     "len": 4.0
+    }
+   ],
+   "fx": [
+    "snow",
+    "sweep",
+    "breathe"
+   ]
+  },
+  {
+   "text": "Behind door sixteen was a carving of the staircase in their house. On the third step from the top, the one that creaked, stood a tiny figure, carved from darker wood than the others, grey and thin, with long arms. It was facing up the stairs. Toward the bedrooms. Nora looked at doors seventeen and eighteen, and she understood, and she felt sick. The calendar wasn't warning them. It had never been warning them. It was counting. Twenty-four little doors. Twenty-four days. And something was walking through their house one carved step at a time.",
+   "image": "a narrow old wooden staircase in a dark farmhouse at night, a thin grey shadow with very long arms standing on the third step from the top, faint moonlight from a window",
+   "mood": "suspense",
+   "shot": "medium",
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": "It was counting",
+     "vol": 0.4,
+     "len": 4.0
+    }
+   ],
+   "fx": [
+    "dust",
+    "flicker",
+    "shadow",
+    "breathe"
+   ]
+  },
+  {
+   "text": "As it came closer, he saw a small figure, very still, sitting upright in the middle of the chair, hands on the bar. A kid, Cole thought, in an old-fashioned snowsuit with a pointed hood. Its face was turned toward the hut. It didn't move as the chair swung down past the tower. It didn't move as it came into the light from the window. Cole said that was the worst part. Not that it was there. That it was so patient. Like it had all the time in the world. Like it had been riding that lift for years.",
+   "image": "a small child in an old-fashioned 1970s snowsuit with a pointed hood sitting perfectly still on a chairlift chair at night, face hidden in shadow, hands on the safety bar, snow falling",
+   "mood": "eerie",
+   "shot": "medium",
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": "It didn't move",
+     "vol": 0.4,
+     "len": 4.0
+    }
+   ],
+   "fx": [
+    "snow",
+    "fog",
+    "breathe"
+   ]
+  }
+ ]
+}

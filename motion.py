@@ -4,7 +4,8 @@
   so a build never fails because of this module.
 - camera: depth-aware dolly / pan / crane, foreground moves more than the background.
 - atmosphere (chosen from the scene text, or forced with scene["fx"]): fog, rain, snow, dust,
-  flicker (candles, lamps), shake + flash at impact/thunder moments.
+  flicker (candles, lamps), shake + flash at impact/thunder moments,
+  breathe (near figures breathe and sway), sweep (a beam of light slides across), shadow (something passes the light).
 Frames are piped to ffmpeg as raw video.
 """
 import os
@@ -95,6 +96,9 @@ class Atmosphere:
         for k, cnt in n.items():
             if k in fx:
                 self.parts[k] = np.c_[rnd.random(cnt) * w, rnd.random(cnt) * h, rnd.random(cnt)]
+        if "shadow" in fx:      # something large passes in front of the light, once, slowly
+            self.shadow_t = rnd.uniform(0.35, 0.6)
+            self.shadow = _noise(w, h, rnd, 160)
         if "flicker" in fx:
             base = np.cumsum(rnd.normal(0, 1, frames + 1))
             base = (base - base.min()) / (np.ptp(base) + 1e-6)
@@ -122,6 +126,19 @@ class Atmosphere:
             out = out + (200 - out) * fog * (0.10 + 0.22 * far)
         if "flicker" in self.fx:
             out *= self.flick[i]
+        if "sweep" in self.fx:     # a soft beam of light (headlights, a lantern) slides across the frame
+            cyc = (i / max(self.frames, 1) * 1.6) % 1.0
+            xx = np.linspace(0, 1, w, dtype=np.float32)[None, :]
+            yy = np.linspace(0, 1, h, dtype=np.float32)[:, None]
+            band = np.exp(-(((xx + yy * 0.35) - (cyc * 1.8 - 0.4)) ** 2) / 0.012)
+            out = out + (255 - out) * (band * 0.16)[..., None] * (0.4 + 0.6 * depth[..., None])
+        if "shadow" in self.fx:
+            k = i / max(self.frames, 1) - self.shadow_t
+            if -0.12 < k < 0.12:
+                a = np.cos(k / 0.12 * np.pi / 2) ** 2
+                xs = int((k / 0.12 + 1) / 2 * w * 1.5 - w * 0.5)
+                m = np.roll(self.shadow, xs, axis=1) * (1 - depth) * 0.55 * a
+                out = out * (1 - m[..., None])
         for f0, kind in self.hits:
             k = i - f0
             if kind == "thunder" and 0 <= k < 8:
@@ -174,6 +191,8 @@ def render(img_path, audio, dur, cfg, idx, out, sc=None, hits_s=(), fps=30, extr
     mode = idx % 4
     near = 0.35 + 0.9 * D                       # how strongly each pixel follows the camera
     amp = 0.045 * min(w, h)                     # max parallax shift in px
+    breathe = "breathe" in fx
+    fig = np.clip((D - 0.55) / 0.3, 0, 1).astype(np.float32)   # only the nearest things (figures) breathe
 
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{w}x{h}",
            "-r", str(fps), "-i", "-", "-i", str(audio),
@@ -198,8 +217,14 @@ def render(img_path, audio, dur, cfg, idx, out, sc=None, hits_s=(), fps=30, extr
                 z, dx, dy = 1.10 - 0.08 * s, -amp * (s - 0.5) * 1.4, 0.0
             jx, jy = atm.camera_jitter(i)
             zz = 1 + (z - 1) * near             # per-pixel zoom (parallax in depth)
-            mx = (U - cu) / zz + W / 2 - dx * near + jx
-            my = (V - cv_) / zz + H / 2 - dy * near + jy
+            sx = sy = 0.0
+            if breathe:                          # near figures breathe and sway a little: the picture feels alive
+                t = i / fps
+                zz = zz * (1 + 0.010 * np.sin(2 * np.pi * t / 4.2) * fig)
+                sx = 0.004 * w * np.sin(2 * np.pi * t / 6.7 + 0.8) * fig
+                sy = 0.003 * h * np.sin(2 * np.pi * t / 4.2) * fig
+            mx = (U - cu) / zz + W / 2 - dx * near + jx - sx
+            my = (V - cv_) / zz + H / 2 - dy * near + jy - sy
             frame = cv2.remap(src, mx.astype(np.float32), my.astype(np.float32),
                               cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
             p.stdin.write(atm.apply(frame, i, D).tobytes())

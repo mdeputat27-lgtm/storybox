@@ -319,6 +319,8 @@ def caption_y(img_path, cfg, fmt):
 
 # ---------------------------------------------------------------- video
 MOTION = json.loads((Path(__file__).parent / "config.json").read_text()).get("motion", True)
+if os.environ.get("STORYBOX_MOTION") == "all":   # demo / opt-in: code motion on long videos too
+    MOTION = True
 HIT_SFX = {"impact": "impact", "scream": "impact", "glass": "impact", "thunder": "thunder"}
 
 
