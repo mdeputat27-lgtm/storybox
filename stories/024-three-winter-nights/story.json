@@ -1,0 +1,393 @@
+{
+ "title": "3 Scary Winter Night Horror Stories | Don't Listen Alone",
+ "description": "Three winter nights. A trucker on a frozen lake hears a dead man reading out the ice thickness on his radio. A girl's advent calendar is counting down to something that wants to come in. And a chairlift at a closed ski resort keeps running after midnight, with one small passenger.\n\nWhich of the three would you survive? Tell me in the comments, and if you've ever had a winter night you couldn't explain, share it below.\n\nAbout 30 minutes of winter horror stories to listen to in the dark. These stories are fiction.",
+ "tags": [
+  "horror stories",
+  "scary stories",
+  "winter horror stories",
+  "horror stories to fall asleep to",
+  "creepy stories",
+  "ice road",
+  "advent calendar",
+  "ski resort horror",
+  "chairlift",
+  "StoryBox",
+  "horror compilation"
+ ],
+ "thumbnail_text": "DON'T RIDE UP",
+ "thumbnail_image": "horror movie poster, on the RIGHT side an old wooden chairlift chair at night with a small child in a pointed-hood 1970s snowsuit sitting perfectly still, face in deep shadow with two faint pale eyes, one mitten pointing up into the dark, pitch black snowy mountain background on the left, dramatic red rim light, falling snow, highly detailed, no text",
+ "style": "dark cinematic horror film still, northern winter at night, frozen lakes, snowy small towns and mountains, cold moonlight and warm single lamps, moody low-key lighting, 35mm film photography, highly detailed, no text",
+ "voice": "en-US-ChristopherNeural",
+ "scenes": [
+  {
+   "text": "Three winter nights tonight. A trucker on a frozen lake hears a voice on his radio reading out how thick the ice is under his wheels, a little thinner every mile. A girl opens the twenty-fourth door of her grandmother's wooden advent calendar and finds her own house carved inside, with one more person in it than lives there. And a night operator at a closed ski resort watches an empty chair go up the mountain, and come back down with someone sitting in it. Turn the lights low. Get under the blanket. And don't look at the window until it's over.",
+   "image": "an old wooden double chairlift at night climbing a snowy mountain into darkness, one chair coming down with a small hooded figure sitting very still on it, cold moonlight, falling snow",
+   "mood": "eerie",
+   "chapter": "Intro",
+   "hook_motion": "the empty chairlift chairs sway slowly as they climb into the dark, snow falls, the single occupied chair glides down toward the camera",
+   "shot": "wide",
+   "ambience": "wind"
+  },
+  {
+   "text": "I'm going to tell you these stories slowly, the way stories should be told on the longest nights of the year. None of them happened to me. But the people in them swore every word was true, and I've never been able to prove they weren't. The first one starts on a frozen lake in northern Manitoba, at one in the morning, with a radio that should have been silent.",
+   "image": "a lonely road plowed straight across a vast frozen lake at night, snowbanks on both sides, black ice glittering under a full moon, distant dark pine forest",
+   "mood": "mystery",
+   "shot": "wide",
+   "ambience": "wind"
+  },
+  {
+   "text": "Ray Tollefson drove the winter road for nineteen seasons. Every January, when the lakes up north freeze thick enough, crews plow roads straight across the ice, connecting towns that have no other way in. For eight weeks a year, trucks carry fuel and food across lakes so wide you can't see the far shore. The rules are simple. Drive slow, never faster than twenty-five kilometres an hour, because a heavy truck pushes a wave under the ice ahead of it, and if you go too fast, the wave breaks the ice from below. Keep your distance. And keep your radio on.",
+   "image": "a heavy fuel tanker truck with bright headlights driving slowly across a frozen lake road at night, flat white emptiness around it, stars overhead",
+   "mood": "mystery",
+   "chapter": "Story 1: The Ice Road",
+   "shot": "wide",
+   "ambience": "wind"
+  },
+  {
+   "text": "That last rule saved lives. Drivers called out their positions on channel nineteen so everyone knew where everyone was. If a truck went quiet, someone went looking. On the night it happened, Ray was hauling diesel to a settlement at the end of the road, two hundred kilometres of ice and forest. He was the last truck out. The dispatcher had closed the road behind him because a warm front was coming. Nobody else would be out there until morning. So when the radio crackled at a quarter past one, Ray thought it was static. Then a man's voice, calm and slow, said, Ninety centimetres.",
+   "image": "the glowing dashboard of an old truck cab at night, a CB radio handset hanging from its hook, a frosted windshield showing a white ice road in the headlights",
+   "mood": "suspense",
+   "stock": "frozen lake night ice",
+   "shot": "close-up"
+  },
+  {
+   "text": "Ray picked up the handset and asked who was out there. No answer. Just the hiss of the open channel, the hum of his engine, and the long white road in his headlights, with the black ice on either side, smooth as glass. Ten minutes later, the voice came back. Eighty-five centimetres. Ray knew what the numbers meant. Every driver did. It was the thickness of the ice. Crews drilled test holes along the road and called out the measurements, so drivers knew where the road was strong. Ninety was good. Eighty-five was good. But nobody drills test holes at one in the morning.",
+   "image": "a lone truck's headlights on an ice road at night, smooth black glassy ice on both sides reflecting the moon, dark forest on the horizon",
+   "mood": "suspense",
+   "shot": "medium"
+  },
+  {
+   "text": "He slowed down anyway. Twenty kilometres an hour. Fifteen. He told himself it was some joker at a fishing camp along the shore, a man with a radio and a bottle and nothing better to do. Then the voice said, Seventy, and Ray felt it, the way you feel a step that isn't there. A long, low sound rolled under the truck, like a whale groaning somewhere deep below. Ice talks, everybody knows that. It booms and cracks when the cold tightens it. But this sound was moving. It went past under him and on ahead, along the road, as if it was leading him.",
+   "image": "a long thin crack spreading through dark clear ice beside a snowy road at night, lit by truck headlights, deep black water below",
+   "mood": "suspense",
+   "shot": "close-up",
+   "sfx": [
+    {
+     "name": "drone",
+     "at": "A long, low sound rolled under the truck",
+     "vol": 0.5,
+     "len": 4.0
+    }
+   ]
+  },
+  {
+   "text": "Sixty, said the voice. Ray stopped the truck. He sat there with the engine running and the heater roaring, and he did the thing every driver knows never to do. He looked down through the side window at the ice beside the road. The plow had cleared the snow away, and the ice there was clear and black, like a window into the lake. And in his headlights, maybe a metre down, something pale was pressed against the underside of the ice. A hand. Spread flat. And then another, beside it. Moving slowly along under the surface, keeping pace with nothing.",
+   "image": "looking down through clear black lake ice at night, two pale human hands pressed flat against the underside of the ice in the glow of headlights, eerie and quiet",
+   "mood": "eerie",
+   "shot": "close-up",
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": "something pale was pressed",
+     "vol": 0.4,
+     "len": 4.0
+    }
+   ]
+  },
+  {
+   "text": "Ray didn't scream. He said he was too cold inside to scream. He just watched the hands slide away into the dark ahead of the truck, down the road, the way he had to go. And the voice on the radio said, very gently, Fifty. Turn around, Ray. Nobody on the ice road used names on the radio. Drivers used their unit numbers. Ray had been Unit Twelve for nineteen years. Only one person had ever called him Ray on channel nineteen, and that was his older brother, Tom, who had driven this same road before him.",
+   "image": "an old CB radio glowing amber in a dark truck cab, frost creeping across the windows, the empty ice road beyond the windshield",
+   "mood": "somber",
+   "shot": "close-up"
+  },
+  {
+   "text": "Tom went through the ice in the spring of 1996. Late March, last run of the season, a warm night, and he was hauling a load he shouldn't have taken. They found the hole in the morning, a perfect black square in the road where his truck had been. They never found the truck. The lake is deep there, deeper than anyone has measured. Ray took Tom's route the next winter, and every winter after that, and he never once heard his brother's voice again. Until that night. Forty, said the radio. Ray, please. Turn around.",
+   "image": "a perfect square of open black water in the middle of a snowy ice road at dawn, orange warning flags around it, grey sky, empty lake",
+   "mood": "somber",
+   "shot": "wide",
+   "ambience": "wind"
+  },
+  {
+   "text": "So he did. It's harder than it sounds, turning a loaded fuel truck on a road nine metres wide with soft ice on both sides. Ray backed and turned, backed and turned, so slowly he could hear the ice ticking under the tyres. When the truck finally faced south again, the radio went quiet. He drove back at ten kilometres an hour, all the way, three hours. Somewhere behind him, out in the dark where the road went on toward the north, he heard a sound like a door slamming, far away. Then nothing.",
+   "image": "red truck tail lights disappearing into the dark on a frozen lake road at night, snow blowing across the ice, vast empty darkness behind",
+   "mood": "suspense",
+   "shot": "wide",
+   "sfx": [
+    {
+     "name": "impact",
+     "at": "a sound like a door slamming",
+     "vol": 0.45,
+     "len": 2.0
+    }
+   ]
+  },
+  {
+   "text": "In the morning, the crews went out to check the road. Eleven kilometres past the place where Ray had turned around, the ice was gone. Not cracked. Gone. A warm current had come up under the lake in the night and eaten the ice from below, leaving only a thin skin of snow over open black water, right across the road. A loaded truck would never have seen it. It would have driven straight in. The crews marked it with flags and closed the road for the season.",
+   "image": "a wide stretch of open dark water steaming in the cold across a snowy ice road at grey dawn, warning flags, broken ice edges",
+   "mood": "mystery",
+   "stock": "ice lake water dark",
+   "shot": "wide",
+   "ambience": "wind"
+  },
+  {
+   "text": "Ray drove the ice road for six more years. He never heard the voice again. But every winter, on the first night the road opened, he'd stop at the place where Tom went through, turn the radio to channel nineteen, press the button and say, Thanks, Tom. Ninety centimetres. Good ice. The last year he drove, when he said it, the radio clicked twice. The way drivers click their handsets when they mean, I hear you. Copy that. If you're still here with the lights off, subscribe. There are new stories here every week.",
+   "image": "a parked truck on a frozen lake at night under green northern lights, its cab light glowing warm, a man's silhouette holding a radio handset",
+   "mood": "calm",
+   "shot": "wide"
+  },
+  {
+   "text": "Some of the dead, I think, just keep doing the job they did when they were alive. Watching the road. Calling out the numbers. The next story is not like that. The next story is about something that very much wanted to come in. It starts in a small town in Vermont, in an attic, with a wooden box that a grandmother kept wrapped in a blanket and never let anyone open, until the winter after she died.",
+   "image": "a dusty attic under a sloped roof at night, a single bare bulb, an old wooden box wrapped in a grey wool blanket and tied with string on the floorboards",
+   "mood": "mystery",
+   "shot": "medium"
+  },
+  {
+   "text": "When Nora Whitlock was eleven, her grandmother died in November, and the family went to clear out the old house on Mill Hill Road before Christmas. Nora's job was the attic. Under the eaves, behind a trunk of moth-eaten coats, she found the box. Inside was an advent calendar, the old kind, not cardboard but carved wood, shaped like a tall narrow house with twenty-four tiny doors, each painted with a number in faded gold. It smelled of pine and candle smoke. Nora loved it immediately.",
+   "image": "an antique hand-carved wooden advent calendar shaped like a tall narrow house with twenty-four tiny numbered doors painted in faded gold, in a dim attic, warm candlelight",
+   "mood": "mystery",
+   "chapter": "Story 2: The Advent Calendar",
+   "shot": "close-up"
+  },
+  {
+   "text": "Her mother didn't. When Nora carried it downstairs, her mother went pale and said, Put that back where you found it. Grandma never took it out, not once in fifty years, and when Nora's mother was a girl and tried to open it, Grandma had slapped her hand away so hard it bruised. But her mother was tired, there were a hundred boxes to pack, and Nora begged. So the calendar came home with them, and that night it stood on the mantel above the fireplace. On December first, Nora opened the first door.",
+   "image": "the carved wooden advent calendar standing on a mantelpiece above a crackling fireplace in a cozy old living room at night, pine garland, long shadows",
+   "mood": "eerie",
+   "shot": "medium",
+   "ambience": "fire"
+  },
+  {
+   "text": "Behind the door was a tiny carved figure, no bigger than a fingernail, painted with incredible care. A little blue car with a crushed front. Nora thought it was strange, put it back, and forgot about it. The next morning her father backed out of the driveway on the ice and slid into the mailbox post. Nobody was hurt. The front of the blue car was crushed in, exactly like the carving. Nora noticed. She didn't say anything. She told herself it was a coincidence, because she was eleven, and that's what she thought grown-ups wanted her to say.",
+   "image": "a tiny carved wooden blue car with a crushed front sitting behind a small open door of an advent calendar, extreme close-up, candlelight",
+   "mood": "mystery",
+   "shot": "close-up"
+  },
+  {
+   "text": "On December second, behind door two, there was a tiny carved bird lying on its back. That afternoon a cardinal flew into the kitchen window and fell into the snow. On the third, a tiny broken cup, and her mother dropped her favourite mug that evening. Small things. Little warnings of little things. Nora started opening the doors at night, so she could see what tomorrow would bring. On the ninth, she found a tiny carved fire, and she made her father check the furnace. He found a cracked flue. That was when she decided the calendar was helping them.",
+   "image": "a frosted kitchen window in winter, a red cardinal lying in the fresh snow on the sill outside, grey afternoon light",
+   "mood": "somber",
+   "shot": "close-up"
+  },
+  {
+   "text": "She told her little brother, Sam, who was seven, and they made a game of it. Every night they opened a door together, and every next day they watched for the thing to happen, and stopped it if they could. They kept a list in a notebook under Nora's bed. Door twelve, a lost glove. Door thirteen, a dead lightbulb. Door fourteen, a little carved dog, and that day their dog, Pepper, got out, and they found her in the woods, safe. The calendar was right every time. Every single time.",
+   "image": "a child's notebook open on a bedroom floor at night with a handwritten list of numbers, a flashlight beam, the edge of a bed, cozy and secretive",
+   "mood": "mystery",
+   "shot": "close-up"
+  },
+  {
+   "text": "On the night of the fifteenth, Sam opened the door and frowned and said, This one's wrong. It's just our house. Behind door fifteen was a carving of their own front door, the green one with the brass knocker, perfect in every detail. It was standing open. Nothing else. They watched all the next day. Nothing happened. That night, at three in the morning, Nora woke to cold air, went downstairs, and found the front door standing wide open to the snow.",
+   "image": "a green front door with a brass knocker standing wide open at night, snow blowing into a dark hallway, porch light flickering",
+   "mood": "suspense",
+   "shot": "medium",
+   "ambience": "wind",
+   "sfx": [
+    {
+     "name": "door_creak",
+     "at": "found the front door standing wide open",
+     "vol": 0.5,
+     "len": 2.5
+    }
+   ]
+  },
+  {
+   "text": "There were footprints in the snow on the porch. Small ones, like a child's, but long and thin, with too much space between the toes. They came up the steps to the door. They didn't go back down. Nora's father searched the whole house with a flashlight and a baseball bat, found nothing, decided the wind had blown the door open and the prints were a raccoon's. He locked it, put a chair under the handle, and went back to bed. Nora went back to the calendar. And for the first time, she opened tomorrow's door early.",
+   "image": "strange long thin footprints in fresh snow on a wooden porch at night leading up to a front door, porch light, deep shadows",
+   "mood": "eerie",
+   "shot": "close-up",
+   "sfx": [
+    {
+     "name": "footsteps",
+     "at": "They came up the steps",
+     "vol": 0.35,
+     "len": 2.5
+    }
+   ]
+  },
+  {
+   "text": "Behind door sixteen was a carving of the staircase in their house. On the third step from the top, the one that creaked, stood a tiny figure, carved from darker wood than the others, grey and thin, with long arms. It was facing up the stairs. Toward the bedrooms. Nora looked at doors seventeen and eighteen, and she understood, and she felt sick. The calendar wasn't warning them. It had never been warning them. It was counting. Twenty-four little doors. Twenty-four days. And something was walking through their house one carved step at a time.",
+   "image": "a narrow old wooden staircase in a dark farmhouse at night, a thin grey shadow with very long arms standing on the third step from the top, faint moonlight from a window",
+   "mood": "suspense",
+   "shot": "medium",
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": "It was counting",
+     "vol": 0.4,
+     "len": 4.0
+    }
+   ]
+  },
+  {
+   "text": "She didn't sleep. She opened door after door. Seventeen, the grey figure on the landing. Eighteen, the grey figure at the end of the hallway, outside the room she shared with Sam. Nineteen, twenty, twenty-one, the figure at their bedroom door, then inside, then beside the bed by the window. Sam's bed. Twenty-two and twenty-three were empty. And behind door twenty-four she found their whole house carved inside, perfect, and in the front yard stood her family. Mom. Dad. Nora. Pepper. But not Sam. Sam was in the upstairs window. And beside him, much taller, stood the grey one.",
+   "image": "a tiny carved wooden model of a snowy house behind an open advent calendar door, little carved family figures in the yard, and in the lit upstairs window a small child figure beside a tall thin grey figure, candlelight",
+   "mood": "eerie",
+   "shot": "close-up"
+  },
+  {
+   "text": "Nora called her mother's sister, Aunt Ruth, at five in the morning and told her everything. Aunt Ruth was quiet for a long time. Then she said, Your grandmother didn't keep it closed because it was evil. She kept it closed because once you open the first door, it starts. The only way to stop it is to close every door you've opened, in order, back to the first one, with every figure inside. And you turn each figure to face the wall.",
+   "image": "an old rotary phone on a hallway table in a dark house before dawn, blue light through frosted windows, the phone cord curling",
+   "mood": "mystery",
+   "shot": "close-up",
+   "sfx": [
+    {
+     "name": "phone",
+     "at": "Nora called her mother's sister",
+     "vol": 0.4,
+     "len": 2.5
+    }
+   ]
+  },
+  {
+   "text": "So they did it together, Nora and her mother, kneeling at the fireplace with the calendar on the hearth, closing the doors one by one, turning every tiny figure to face the wall. Twenty-four. Twenty-three. Twenty-one. They were down to fifteen when Nora realised the carving of the open front door was missing. Sam had taken it. He kept it in his pajama pocket because it was his favourite. And upstairs, they heard the third step from the top creak. Slowly. The way it creaks when someone very light and very careful puts their weight on it.",
+   "image": "a mother and daughter kneeling by a dying fireplace at night closing tiny doors of a wooden advent calendar, embers glowing, dark staircase behind them",
+   "mood": "suspense",
+   "shot": "medium",
+   "ambience": "fire",
+   "sfx": [
+    {
+     "name": "door_creak",
+     "at": "the third step from the top creak",
+     "vol": 0.45,
+     "len": 2.5
+    }
+   ]
+  },
+  {
+   "text": "Nora ran. Past the thing on the stairs, which she didn't look at, past a coldness the shape of someone tall, into the bedroom where Sam was asleep. She dug the little wooden door out of his pocket, ran back down and pressed it into the calendar, and her mother closed door fifteen, and fourteen, and all the rest, so fast she broke a nail, until she closed door one, and the house went silent. Upstairs, Sam woke up crying. He said a tall lady had been standing by his bed, and she'd been sad, and she'd said, Not this year.",
+   "image": "a dark children's bedroom at night, a small boy asleep in bed by a frosted window, a faint tall thin grey silhouette fading into the shadows beside the bed",
+   "mood": "eerie",
+   "shot": "medium",
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": "Not this year",
+     "vol": 0.35,
+     "len": 2.0
+    }
+   ]
+  },
+  {
+   "text": "The calendar went back into the blanket that morning, and Aunt Ruth drove four hours through the snow to take it away. Nobody knows where she put it. She won't say. Nora is grown now, with kids of her own, and she still checks the third step from the top on the first of December, every year. And there's one more thing. When they turned the last figure to face the wall, Nora noticed a name painted under the tiny carved house. Not Whitlock. Another family's name. Older. Someone who had opened it before.",
+   "image": "a car's headlights driving away down a snowy country road at dawn, a small New England town behind it, bare trees, quiet and grey",
+   "mood": "somber",
+   "stock": "snowy road winter dark",
+   "shot": "wide"
+  },
+  {
+   "text": "Two stories down. One left. If you're still awake, I'm glad you're here. And if you've fallen asleep, I hope the stories keep you company in the dark. The last one happened at a small ski resort in Colorado, after closing time, on the longest night of the year. A night operator named Cole saw something he was told never to look at. And it starts the way these things always start. With someone ignoring a rule that seemed silly.",
+   "image": "a small ski resort base lodge glowing warm at night in a snowy mountain valley, empty slopes, dark pine forest, falling snow",
+   "mood": "mystery",
+   "shot": "wide",
+   "ambience": "wind"
+  },
+  {
+   "text": "Cole Ambrose took a winter job at a ski resort in the mountains above a town called Silver Fork. Night operations. When the lifts closed at four, the day crew went home, and Cole stayed alone in the base lodge until six in the morning, watching the snow groomers crawl across the slopes like lit-up beetles, checking the generators, keeping the coffee hot. A good job, he said. Quiet. Beautiful. The only rule his manager gave him was strange. Never run the Summit Lift after dark. Not even to test it.",
+   "image": "snow groomer machines with bright lights crawling across a dark mountain slope at night seen from a lodge window, steaming coffee mug on the sill",
+   "mood": "mystery",
+   "chapter": "Story 3: The Last Chair",
+   "shot": "wide"
+  },
+  {
+   "text": "The Summit Lift was the oldest on the mountain, a long double chair built in the sixties, running more than a mile up through the trees to the top of the ridge. It had a little wooden operator's hut at the bottom, with a big red stop button and a phone that connected only to the hut at the top. On the night of December twenty-first, a little after two in the morning, Cole was doing his rounds when he heard it. A low mechanical hum, and the slow clack of chairs passing over a wheel. The Summit Lift was running.",
+   "image": "an old wooden chairlift operator hut at the bottom of a snowy slope at night, a big red stop button inside a frosted window, the lift cable disappearing up into dark trees",
+   "mood": "suspense",
+   "shot": "medium",
+   "sfx": [
+    {
+     "name": "drone",
+     "at": "A low mechanical hum",
+     "vol": 0.4,
+     "len": 4.0
+    }
+   ]
+  },
+  {
+   "text": "Nobody else was on the mountain. Cole walked down to the hut with his flashlight. The door was locked, the way he'd left it, and through the frosted window he could see the controls, with no one at them. The big wheel was turning. The empty chairs came around one after another, swung out, and went up the mountain into the dark, swaying gently, their safety bars raised. Cole unlocked the hut. The switch was off. He pressed the red stop button. Nothing happened. The chairs kept coming.",
+   "image": "empty old chairlift chairs swinging around a big bullwheel at night and climbing into the darkness, snow falling in a flashlight beam, no people",
+   "mood": "suspense",
+   "stock": "snowfall night dark",
+   "shot": "medium"
+  },
+  {
+   "text": "He called his manager, Deb, at home. It took eight rings for her to answer. He told her the Summit Lift was running by itself and wouldn't stop. Deb didn't laugh, and she didn't ask questions, which scared him more than anything else that night. She said, How long has it been running? He said fifteen minutes, maybe. She said, Listen to me. Don't watch the chairs coming down. Go back to the lodge, lock the door, and don't come out until it's light. Whatever you hear. Cole asked why. And Deb said, Because sometimes one comes back down with someone on it.",
+   "image": "a cramped wooden operator hut at night lit by a single desk lamp, an old wall phone, a window looking out on swaying chairlift chairs in the snow",
+   "mood": "suspense",
+   "shot": "close-up",
+   "sfx": [
+    {
+     "name": "phone",
+     "at": "He called his manager",
+     "vol": 0.4,
+     "len": 2.5
+    }
+   ]
+  },
+  {
+   "text": "Cole was twenty-three and stubborn. He hung up, and he stayed. He sat in the hut with his flashlight off so he could see out, and he watched. The chairs went up empty. The chairs came down empty, over the wheel and past the hut, a few feet from the window, swaying, snow collecting on the seats. Twenty minutes. Thirty. The mountain was so quiet he could hear snow landing on the roof. And then, far up the slope in the moonlight, coming down out of the trees, he saw a chair with the safety bar lowered. Someone had pulled it down. Someone was riding.",
+   "image": "far up a moonlit snowy slope, a single chairlift chair with its safety bar lowered gliding down out of dark pine trees, all other chairs empty",
+   "mood": "eerie",
+   "shot": "wide",
+   "ambience": "wind"
+  },
+  {
+   "text": "As it came closer, he saw a small figure, very still, sitting upright in the middle of the chair, hands on the bar. A kid, Cole thought, in an old-fashioned snowsuit with a pointed hood. Its face was turned toward the hut. It didn't move as the chair swung down past the tower. It didn't move as it came into the light from the window. Cole said that was the worst part. Not that it was there. That it was so patient. Like it had all the time in the world. Like it had been riding that lift for years.",
+   "image": "a small child in an old-fashioned 1970s snowsuit with a pointed hood sitting perfectly still on a chairlift chair at night, face hidden in shadow, hands on the safety bar, snow falling",
+   "mood": "eerie",
+   "shot": "medium",
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": "It didn't move",
+     "vol": 0.4,
+     "len": 4.0
+    }
+   ]
+  },
+  {
+   "text": "The chair came around the wheel, right past the window. Cole saw the face under the hood. He couldn't describe it, except that it was the face of a child who had been very cold for a very long time, and it was looking right at him. It lifted one mitten from the bar and pointed up the mountain. Then the chair swung out and went back up into the dark. And on the wall, the phone that connected only to the hut at the top of the ridge lit up, and began to ring.",
+   "image": "an old wall phone glowing and ringing inside a dark wooden hut at night, through the window a chairlift chair carrying a small hooded figure rises into the dark",
+   "mood": "suspense",
+   "shot": "close-up",
+   "sfx": [
+    {
+     "name": "phone",
+     "at": "began to ring",
+     "vol": 0.5,
+     "len": 3.0
+    }
+   ]
+  },
+  {
+   "text": "There was nobody at the top. There couldn't be. The top hut had been locked since four, and the only way up was the lift. Cole let it ring. Eleven times. Twelve. Then he picked it up, because he couldn't stand it anymore, and he didn't say anything. Neither did whoever was on the other end. He just heard wind. Mountain wind, high and thin. Then, very small and far away, a child's voice said, It's cold up here. Will you come get me? There's a chair for you.",
+   "image": "a small dark wooden hut at the very top of a windswept mountain ridge at night, its window faintly glowing, snow blowing sideways, a chairlift cable vanishing below",
+   "mood": "eerie",
+   "shot": "wide",
+   "ambience": "wind",
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": "It's cold up here",
+     "vol": 0.35,
+     "len": 2.5
+    }
+   ]
+  },
+  {
+   "text": "And the next chair that came around the wheel stopped. Right in front of the loading line. It just hung there, swaying, empty, its bar raised, the whole lift silent for the first time in an hour, waiting. Cole said he felt something like a hand on his back. Not pushing. Just resting there, gently. He took one step toward the chair before he made himself stop. And then he ran. Out of the hut, across the snow, up to the lodge. He locked the door and sat under the desk until dawn.",
+   "image": "a single empty chairlift chair hanging motionless at the loading line at night, its safety bar raised, snow drifting, an inviting dark silence",
+   "mood": "suspense",
+   "shot": "medium"
+  },
+  {
+   "text": "At first light, the lift was off. The chairs hung still on the cable. When Deb arrived, she took one look at his face, made him coffee, and told him. In February of 1971, a seven-year-old boy got separated from his family at the end of the day and rode the Summit Lift alone. The operator didn't see him. He shut the lift down with the boy still on it, halfway up the mountain, and went home. That night the temperature fell to thirty below. In the morning they found the boy still sitting in the chair, hands on the bar, as if he was waiting for it to start again.",
+   "image": "a chairlift stopped on a snowy mountain at grey dawn, chairs hanging still above pine trees, an old faded 1970s photograph feeling, quiet and sad",
+   "mood": "somber",
+   "shot": "wide"
+  },
+  {
+   "text": "Ever since, Deb said, on the coldest nights, the lift runs by itself. And sometimes he comes down to look for someone to ride with him, so he won't be alone up there. The night operators who just sit and watch him go by are fine. They get a story to tell. But in 1989, one of them rode up. They found his chair at the top the next morning with the bar lowered. Empty. They never found him. Cole quit at the end of that week. He still can't stand to hear a phone ring after midnight.",
+   "image": "a snowy mountain ridge under the stars at night, a long line of empty chairlift chairs disappearing into the dark, lonely and silent",
+   "mood": "eerie",
+   "stock": "snowy mountain night",
+   "shot": "wide",
+   "ambience": "wind"
+  },
+  {
+   "text": "So that's three. The voice on the ice road that wanted Ray to turn back. The calendar that was counting down to Christmas Eve. And the boy on the Summit Lift, still up there on the coldest nights, waiting for someone to ride with him. Which of the three would you survive? Tell me in the comments, and if you've ever had a winter night you couldn't explain, I'd love to hear it. Next time, a house-sitter finds a room that isn't on the floor plan. Sleep well. And if the phone rings after midnight, let it ring.",
+   "image": "a cozy dark bedroom at night with a frosted window, snow falling outside under moonlight, an old phone on the nightstand, quiet and still",
+   "mood": "calm",
+   "chapter": "Ending",
+   "shot": "medium",
+   "ambience": "wind"
+  }
+ ]
+}
