@@ -1,18 +1,81 @@
-run: 84  status: cancelled  commit: 7b551ee42b1661d7899927e2ac9efc2ddf0d0f67
-[storybox] long: scene 1/39
-[storybox] long: scene 2/39
-/home/runner/work/storybox/storybox/build.py:153: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] long: scene 3/39
-/home/runner/work/storybox/storybox/build.py:153: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] long: scene 4/39
-[storybox] long: scene 5/39
-/home/runner/work/storybox/storybox/build.py:153: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] long: scene 6/39
-/home/runner/work/storybox/storybox/build.py:153: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
-[storybox] long: scene 7/39
-/home/runner/work/storybox/storybox/build.py:153: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-  px = list(im.getdata())
+run: 85  status: success  commit: cfb69ddbbf0f603660065590e9771cecc9c169e7
+  long.mp4: 19%
+  long.mp4: 20%
+  long.mp4: 21%
+  long.mp4: 22%
+  long.mp4: 23%
+  long.mp4: 24%
+  long.mp4: 25%
+  long.mp4: 26%
+  long.mp4: 27%
+  long.mp4: 28%
+  long.mp4: 30%
+  long.mp4: 31%
+  long.mp4: 32%
+  long.mp4: 33%
+  long.mp4: 34%
+  long.mp4: 35%
+  long.mp4: 36%
+  long.mp4: 37%
+  long.mp4: 38%
+  long.mp4: 39%
+  long.mp4: 40%
+  long.mp4: 41%
+  long.mp4: 42%
+  long.mp4: 43%
+  long.mp4: 45%
+  long.mp4: 46%
+  long.mp4: 47%
+  long.mp4: 48%
+  long.mp4: 49%
+  long.mp4: 50%
+  long.mp4: 51%
+  long.mp4: 52%
+  long.mp4: 53%
+  long.mp4: 54%
+  long.mp4: 55%
+  long.mp4: 56%
+  long.mp4: 57%
+  long.mp4: 58%
+  long.mp4: 60%
+  long.mp4: 61%
+  long.mp4: 62%
+  long.mp4: 63%
+  long.mp4: 64%
+  long.mp4: 65%
+  long.mp4: 66%
+  long.mp4: 67%
+  long.mp4: 68%
+  long.mp4: 69%
+  long.mp4: 70%
+  long.mp4: 71%
+  long.mp4: 72%
+  long.mp4: 74%
+  long.mp4: 75%
+  long.mp4: 76%
+  long.mp4: 77%
+  long.mp4: 78%
+  long.mp4: 79%
+  long.mp4: 80%
+  long.mp4: 81%
+  long.mp4: 82%
+  long.mp4: 83%
+  long.mp4: 84%
+  long.mp4: 85%
+  long.mp4: 86%
+  long.mp4: 87%
+  long.mp4: 89%
+  long.mp4: 90%
+  long.mp4: 91%
+  long.mp4: 92%
+  long.mp4: 93%
+  long.mp4: 94%
+  long.mp4: 95%
+  long.mp4: 96%
+  long.mp4: 97%
+  long.mp4: 98%
+  long.mp4: 99%
+  uploaded long.mp4 -> https://youtu.be/MO_aBkm5SmQ (public)
+{"long": "MO_aBkm5SmQ"}
+  + long       3 Scary Winter Night Horror Stories | Don't Listen Alone
+playlists: added 1, 0 left
