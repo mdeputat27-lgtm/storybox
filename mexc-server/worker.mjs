@@ -321,7 +321,26 @@ async function loadState(env) {
 async function saveState(env, st) { await env.PHOTOS.put(KV_STATE, JSON.stringify(st)); }
 
 const looseErr = {};
+// Short network blips (MEXC did not answer once) are not worth a message: the bot retries every 10 s.
+// Tell only when MEXC has been unreachable for 5+ minutes (then at most every 30 min), and when it is back.
+const NET = { since: 0, told: 0, why: "" };
+const NET_RE = /fetch failed|ECONNRESET|ETIMEDOUT|ECONNREFUSED|ENOTFOUND|EAI_AGAIN|UND_ERR|socket hang up|timeout|aborted|network/i;
+const isNetErr = (e) => NET_RE.test(`${e?.message || e} ${e?.cause?.code || ""} ${e?.name || ""}`);
+async function netFail(env, e) {
+  const now = Date.now();
+  NET.since ||= now;
+  NET.why = e?.cause?.code || e?.cause?.message || e?.message || String(e);
+  if (now - NET.since >= 5 * 60_000 && now - NET.told >= 30 * 60_000) {
+    NET.told = now;
+    await notify(env, `📡 Сервер не може достукатися до MEXC уже ${Math.round((now - NET.since) / 60_000)} хв (${esc(String(NET.why).slice(0, 120))}). Бот пробує кожні 10 с; відкриті угоди залишаються на біржі.`);
+  }
+}
+async function netOk(env) {
+  if (NET.told) await notify(env, `✅ Зв'язок з MEXC відновився (перерва ${Math.round((Date.now() - NET.since) / 60_000)} хв).`);
+  NET.since = 0; NET.told = 0;
+}
 async function errOnce(env, s, text) {
+  if (NET_RE.test(text)) return netFail(env, { message: text });
   if (Date.now() - (s.lastErr || 0) < ERR_COOLDOWN_MS) return;
   s.lastErr = Date.now();
   await notify(env, text);
@@ -654,7 +673,7 @@ const fpx = (p, D, up) => Number(((up ? Math.ceil : Math.floor)(p / D.pu - (up ?
 async function futOrder(env, sym, side, vol, price, D, lev) {
   const j = await futRaw(env.COPY_KEY, env.COPY_SECRET, "POST", "/api/v1/private/order/submit",
     { symbol: sym, price: fpx(price, D, side === 1 || side === 2), vol, leverage: lev, side, type: 3, openType: 1 });
-  if (!j.success) throw new Error(`ордер не прийнято: ${j.code} ${j.message || ""}`);
+  if (!j.success) throw Object.assign(new Error(`ордер не прийнято: ${j.code} ${j.message || ""}`), { code: String(j.code) });
 }
 async function futAvail(env) {
   const j = await futRaw(env.COPY_KEY, env.COPY_SECRET, "GET", "/api/v1/private/account/assets");
@@ -744,6 +763,16 @@ async function futDaily(env, paused) {
   await notify(env, await futDailyText(env, paused));
 }
 
+// MEXC limits on the 2nd account. 8819 = position size limit lowered → halve the entry until it is accepted and
+// remember that size for 24 h. 6002 = opening positions forbidden → one message, retry every 30 min.
+const KV_FLIM = "mexc:futlimits";
+async function futLimits(env) {
+  const l = (await env.PHOTOS.get(KV_FLIM, "json")) || {};
+  if (l.capAt && Date.now() - l.capAt > 24 * 3600e3) { delete l.cap; delete l.capAt; }
+  return l;
+}
+const saveLimits = (env, l) => env.PHOTOS.put(KV_FLIM, JSON.stringify(l));
+
 async function futSync(env) {
   const C = cfg(env);
   if (!C.futOn) return;
@@ -776,8 +805,9 @@ async function futSync(env) {
       if (mv > s.mv) {
         const why = !D.ok ? "контракт зараз не торгується" : await futBlock(env, C, st, sym, lev);
         const tk = why ? null : await futTicker(sym);
-        const add = tk ? fvol(C.futUsd / ((long ? tk.ask : tk.bid) * D.cs), D) : 0;
-        if (why || !(add >= D.minVol)) await notify(env, `⚠️ ${fname(k)}: новий вхід основного не копіюю — ${why || `мінімальний контракт більший за ${C.futUsd} $`}`);
+        const usd = Math.min(C.futUsd, (await futLimits(env)).cap || Infinity);
+        const add = tk ? fvol(usd / ((long ? tk.ask : tk.bid) * D.cs), D) : 0;
+        if (why || !(add >= D.minVol)) await notify(env, `⚠️ ${fname(k)}: новий вхід основного не копіюю — ${why || `мінімальний контракт більший за ${Math.round(usd)} $`}`);
         else { s.tgt = floorTo(s.tgt + add, D.vs); s.n += 1; s.waitNote = 0; }
       } else if (mv < s.mv) {
         const f = mv / s.mv;
@@ -808,9 +838,33 @@ async function futSync(env) {
         const tk = await futTicker(sym);
         if (cur < s.tgt) {
           const px = long ? tk.ask : tk.bid, ref = m?.avg || px, gap = dir * (px / ref - 1);
-          if (px > 0 && gap <= FUT_CHASE) {
+          const lim = await futLimits(env);
+          if (lim.ban && Date.now() - lim.ban < 30 * 60_000) {
+            // opening is forbidden by MEXC (6002): wait, retry every 30 min
+          } else if (px > 0 && gap <= FUT_CHASE) {
             s.gap = null;
-            await futOrder(env, sym, long ? 1 : 3, fvol(s.tgt - cur, D), px * (1 + dir * FUT_SLIP), D, lev);
+            const vol = fvol(s.tgt - cur, D);
+            try {
+              await futOrder(env, sym, long ? 1 : 3, vol, px * (1 + dir * FUT_SLIP), D, lev);
+              if (lim.ban) { delete lim.ban; await saveLimits(env, lim); await notify(env, "✅ MEXC знову дозволяє відкривати позиції — копіювання продовжується."); }
+            } catch (e) {
+              if (e.code === "6002") {
+                const first = !lim.ban;
+                lim.ban = Date.now(); await saveLimits(env, lim);
+                if (first) await notify(env, "🚫 MEXC заборонив 2-му акаунту відкривати нові позиції (код 6002). Нові входи поки не відкриваю, пробую раз на 30 хв; відкриті позиції закриваю як завжди. Причину MEXC пише в листі або в повідомленнях застосунку.");
+              } else if (e.code === "8819") {
+                // the exchange lowered the position size limit → halve this entry and remember the size
+                const usdTry = vol * D.cs * px, half = fvol(vol / 2, D);
+                if (half >= D.minVol && usdTry / 2 >= 10) {
+                  s.tgt = floorTo(cur + half, D.vs);
+                  lim.cap = Math.min(lim.cap || C.futUsd, Math.floor(usdTry / 2)); lim.capAt = Date.now(); await saveLimits(env, lim);
+                  if (!lim.told || Date.now() - lim.told > 24 * 3600e3) { lim.told = Date.now(); await saveLimits(env, lim); await notify(env, `📏 MEXC зменшив ліміт розміру позицій (код 8819). Пробую менший вхід: ≈${lim.cap} $ замість ${C.futUsd} $ — запам'ятаю робочий розмір на добу.`); }
+                } else {
+                  s.tgt = cur;
+                  await notify(env, `⚠️ ${fname(k)}: MEXC не приймає навіть мінімальний вхід (ліміт розміру, код 8819) — пропускаю.`);
+                }
+              } else throw e;
+            }
           } else if (px > 0) {
             // the price already ran away from the main's entry → wait for it to come back within 1 %
             s.gap = Math.round(gap * 10000) / 100; dirty = true;
@@ -846,8 +900,10 @@ async function run(env) {
   if (st.paused) return;
   const start = Date.now();
   while (true) {
-    await syncOnce(env, st).catch((e) => errOnce(env, looseErr._run ||= {}, `❌ Копіювальник: ${esc(e.message)}`));
-    await futSync(env).catch((e) => errOnce(env, looseErr._fut ||= {}, `❌ Ф'ючерси: ${esc(e.message)}`));
+    let ok = true;
+    await syncOnce(env, st).catch(async (e) => { ok = false; await (isNetErr(e) ? netFail(env, e) : errOnce(env, looseErr._run ||= {}, `❌ Копіювальник: ${esc(e.message)}`)); });
+    await futSync(env).catch(async (e) => { ok = false; await (isNetErr(e) ? netFail(env, e) : errOnce(env, looseErr._fut ||= {}, `❌ Ф'ючерси: ${esc(e.message)}`)); });
+    if (ok) await netOk(env);
     if (Date.now() - start + POLL_MS > RUN_MS) break;
     await sleep(POLL_MS);
   }

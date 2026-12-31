@@ -193,9 +193,30 @@ def notify(text):
 
 
 LAST_ERR = {}
+# Short network blips are not worth a message (the bot retries every 10 s): tell only after 5+ minutes without MEXC.
+NET = {"since": 0.0, "told": 0.0}
+NET_WORDS = ("urlopen error", "timed out", "Connection reset", "Connection refused", "Name or service not known",
+             "Temporary failure in name resolution", "Network is unreachable", "Remote end closed", "EOF occurred")
+
+
+def net_fail(why):
+    now = time.time()
+    NET["since"] = NET["since"] or now
+    if now - NET["since"] >= 300 and now - NET["told"] >= 1800:
+        NET["told"] = now
+        notify(f"📡 Сервер не може достукатися до MEXC уже {round((now - NET['since']) / 60)} хв ({esc(str(why)[:120])}). "
+               "Бот пробує кожні 10 с; відкриті угоди залишаються на біржі.")
+
+
+def net_ok():
+    if NET["told"]:
+        notify(f"✅ Зв'язок з MEXC відновився (перерва {round((time.time() - NET['since']) / 60)} хв).")
+    NET["since"] = NET["told"] = 0.0
 
 
 def err_once(key, text):
+    if any(w in text for w in NET_WORDS):
+        return net_fail(text)
     if time.time() - LAST_ERR.get(key, 0) < ERR_COOLDOWN:
         return
     LAST_ERR[key] = time.time()
@@ -289,7 +310,9 @@ def order(sym, side, vol, price, D, lev):
     body = f'{{"symbol":"{sym}","price":{px},"vol":{num(vol, D["vs"])},"leverage":{int(lev)},"side":{side},"type":3,"openType":1}}'
     j = copy_api("POST", "/api/v1/private/order/submit", body)
     if not j.get("success"):
-        raise RuntimeError(f"ордер не прийнято: {j.get('code')} {j.get('message', '')}")
+        e = RuntimeError(f"ордер не прийнято: {j.get('code')} {j.get('message', '')}")
+        e.code = str(j.get("code"))
+        raise e
 
 
 def free_usdt():
@@ -368,6 +391,49 @@ def report_closed(k, s):
     track_result(coin(sym), pnl)
 
 
+# ---------- MEXC limits on the 2nd account ----------
+# 8819 = position size limit lowered → halve the entry until accepted, remember that size for 24 h.
+# 6002 = opening positions forbidden → one message, retry every 30 min.
+def limits():
+    lim = STATE.setdefault("limits", {})
+    if lim.get("capAt") and time.time() - lim["capAt"] > 86400:
+        lim.pop("cap", None)
+        lim.pop("capAt", None)
+    return lim
+
+
+def open_with_limits(k, s, sym, long, cur, D, lev, px):
+    lim, d = limits(), 1 if long else -1
+    if lim.get("ban") and time.time() - lim["ban"] < 1800:
+        return
+    vol = fvol(s["tgt"] - cur, D)
+    try:
+        order(sym, 1 if long else 3, vol, px * (1 + d * SLIP), D, lev)
+        if lim.pop("ban", None):
+            notify("✅ MEXC знову дозволяє відкривати позиції — копіювання продовжується.")
+    except RuntimeError as e:
+        code = getattr(e, "code", "")
+        if code == "6002":
+            first = not lim.get("ban")
+            lim["ban"] = time.time()
+            if first:
+                notify("🚫 MEXC заборонив 2-му акаунту відкривати нові позиції (код 6002). Нові входи поки не відкриваю, пробую раз на 30 хв; "
+                       "відкриті позиції закриваю як завжди. Причину MEXC пише в листі або в повідомленнях застосунку.")
+        elif code == "8819":
+            usd_try, half = vol * D["cs"] * px, fvol(vol / 2, D)
+            if half >= D["minVol"] and usd_try / 2 >= 10:
+                s["tgt"] = round(cur + half, D["vs"])
+                lim["cap"], lim["capAt"] = min(lim.get("cap") or CFG["FUT_USD"], math.floor(usd_try / 2)), time.time()
+                if time.time() - lim.get("told", 0) > 86400:
+                    lim["told"] = time.time()
+                    notify(f"📏 MEXC зменшив ліміт розміру позицій (код 8819). Пробую менший вхід: ≈{lim['cap']} $ замість {CFG['FUT_USD']:g} $ — запам'ятаю робочий розмір на добу.")
+            else:
+                s["tgt"] = cur
+                notify(f"⚠️ {esc(fname(k))}: MEXC не приймає навіть мінімальний вхід (ліміт розміру, код 8819) — пропускаю.")
+        else:
+            raise
+
+
 # ---------- the copier ----------
 def sync():
     if CFG["FUT_ON"] != 1:
@@ -404,7 +470,8 @@ def sync():
                 if not why:
                     tk = ticker(sym)
                     px = tk["ask"] if long else tk["bid"]
-                    add = fvol(CFG["FUT_USD"] / (px * D["cs"]), D) if px > 0 else 0.0
+                    usd = min(CFG["FUT_USD"], limits().get("cap") or CFG["FUT_USD"])
+                    add = fvol(usd / (px * D["cs"]), D) if px > 0 else 0.0
                 if why or add < D["minVol"]:
                     notify(f"⚠️ {esc(fname(k))}: новий вхід основного не копіюю — {why or 'мінімальний контракт більший за %g $' % CFG['FUT_USD']}")
                 else:
@@ -446,7 +513,7 @@ def sync():
                     gap = d * (px / ref - 1) if px > 0 else 0
                     if px > 0 and gap <= CHASE:
                         s["gap"] = None
-                        order(sym, 1 if long else 3, fvol(s["tgt"] - cur, D), px * (1 + d * SLIP), D, lev)
+                        open_with_limits(k, s, sym, long, cur, D, lev, px)
                     elif px > 0:  # the price already ran away from the main's entry → wait for it to come back within 1 %
                         s["gap"] = round(gap * 100, 2)
                         if not s.get("waitNote"):
@@ -627,6 +694,7 @@ def main():
             if not STATE["paused"]:
                 try:
                     sync()
+                    net_ok()
                 except Exception as e:
                     err_once("_run", f"❌ Ф'ючерси: {esc(e)}")
                 save_state()
