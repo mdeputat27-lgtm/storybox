@@ -787,11 +787,14 @@ async function futDaily(env, paused) {
 }
 
 // MEXC limits on the 2nd account. 8819 = position size limit lowered → halve the entry until it is accepted and
-// remember that size for 24 h. 6002 = opening positions forbidden → one message, retry every 30 min.
+// remember that size for this coin for 24 h (other coins keep the full size). 6002 = opening positions forbidden →
+// one message, retry every 30 min.
 const KV_FLIM = "mexc:futlimits";
 async function futLimits(env) {
   const l = (await env.PHOTOS.get(KV_FLIM, "json")) || {};
-  if (l.capAt && Date.now() - l.capAt > 24 * 3600e3) { delete l.cap; delete l.capAt; }
+  delete l.cap; delete l.capAt; // old account-wide cap, replaced by per-coin caps
+  l.caps ||= {};
+  for (const [sym, c] of Object.entries(l.caps)) if (Date.now() - c.at > 24 * 3600e3) delete l.caps[sym];
   return l;
 }
 const saveLimits = (env, l) => env.PHOTOS.put(KV_FLIM, JSON.stringify(l));
@@ -828,7 +831,7 @@ async function futSync(env) {
       if (mv > s.mv) {
         const why = !D.ok ? "контракт зараз не торгується" : await futBlock(env, C, st, sym, lev);
         const tk = why ? null : await futTicker(sym);
-        const usd = Math.min(C.futUsd, (await futLimits(env)).cap || Infinity);
+        const usd = Math.min(C.futUsd, (await futLimits(env)).caps[sym]?.usd || Infinity);
         const add = tk ? fvol(usd / ((long ? tk.ask : tk.bid) * D.cs), D) : 0;
         if (why || !(add >= D.minVol)) await notify(env, `⚠️ ${fname(k)}: новий вхід основного не копіюю — ${why || `мінімальний контракт більший за ${Math.round(usd)} $`}`);
         else { s.tgt = floorTo(s.tgt + add, D.vs); s.n += 1; s.waitNote = 0; }
@@ -871,6 +874,7 @@ async function futSync(env) {
               await futOrder(env, sym, long ? 1 : 3, vol, px * (1 + dir * FUT_SLIP), D, lev);
               if (lim.ban) { delete lim.ban; await saveLimits(env, lim); await notify(env, "✅ MEXC знову дозволяє відкривати позиції — копіювання продовжується."); }
             } catch (e) {
+              dirty = true;
               if (e.code === "6002") {
                 const first = !lim.ban;
                 lim.ban = Date.now(); await saveLimits(env, lim);
@@ -880,8 +884,8 @@ async function futSync(env) {
                 const usdTry = vol * D.cs * px, half = fvol(vol / 2, D);
                 if (half >= D.minVol && usdTry / 2 >= 10) {
                   s.tgt = floorTo(cur + half, D.vs);
-                  lim.cap = Math.min(lim.cap || C.futUsd, Math.floor(usdTry / 2)); lim.capAt = Date.now(); await saveLimits(env, lim);
-                  if (!lim.told || Date.now() - lim.told > 24 * 3600e3) { lim.told = Date.now(); await saveLimits(env, lim); await notify(env, `📏 MEXC зменшив ліміт розміру позицій (код 8819). Пробую менший вхід: ≈${lim.cap} $ замість ${C.futUsd} $ — запам'ятаю робочий розмір на добу.`); }
+                  lim.caps[sym] = { usd: Math.min(lim.caps[sym]?.usd || C.futUsd, Math.floor(usdTry / 2)), at: Date.now() }; await saveLimits(env, lim);
+                  if (!lim.told || Date.now() - lim.told > 24 * 3600e3) { lim.told = Date.now(); await saveLimits(env, lim); await notify(env, `📏 ${esc(coin(sym))}: MEXC обмежив розмір позиції (код 8819). Пробую менший вхід на цій монеті: ≈${lim.caps[sym].usd} $ замість ${C.futUsd} $. Інші монети — як завжди.`); }
                 } else {
                   s.tgt = cur;
                   await notify(env, `⚠️ ${fname(k)}: MEXC не приймає навіть мінімальний вхід (ліміт розміру, код 8819) — пропускаю.`);

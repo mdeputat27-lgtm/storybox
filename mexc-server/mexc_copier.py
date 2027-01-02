@@ -419,13 +419,13 @@ def report_closed(k, s):
 
 
 # ---------- MEXC limits on the 2nd account ----------
-# 8819 = position size limit lowered → halve the entry until accepted, remember that size for 24 h.
+# 8819 = position size limit lowered → halve the entry until accepted, remember that size for this coin for 24 h.
 # 6002 = opening positions forbidden → one message, retry every 30 min.
 def limits():
     lim = STATE.setdefault("limits", {})
-    if lim.get("capAt") and time.time() - lim["capAt"] > 86400:
-        lim.pop("cap", None)
-        lim.pop("capAt", None)
+    caps = lim.setdefault("caps", {})
+    for sym in [s for s, c in caps.items() if time.time() - c["at"] > 86400]:
+        del caps[sym]
     return lim
 
 
@@ -450,10 +450,11 @@ def open_with_limits(k, s, sym, long, cur, D, lev, px):
             usd_try, half = vol * D["cs"] * px, fvol(vol / 2, D)
             if half >= D["minVol"] and usd_try / 2 >= 10:
                 s["tgt"] = round(cur + half, D["vs"])
-                lim["cap"], lim["capAt"] = min(lim.get("cap") or CFG["FUT_USD"], math.floor(usd_try / 2)), time.time()
+                cap = min((lim["caps"].get(sym) or {}).get("usd") or CFG["FUT_USD"], math.floor(usd_try / 2))
+                lim["caps"][sym] = {"usd": cap, "at": time.time()}
                 if time.time() - lim.get("told", 0) > 86400:
                     lim["told"] = time.time()
-                    notify(f"📏 MEXC зменшив ліміт розміру позицій (код 8819). Пробую менший вхід: ≈{lim['cap']} $ замість {CFG['FUT_USD']:g} $ — запам'ятаю робочий розмір на добу.")
+                    notify(f"📏 {esc(coin(sym))}: MEXC обмежив розмір позиції (код 8819). Пробую менший вхід на цій монеті: ≈{cap} $ замість {CFG['FUT_USD']:g} $. Інші монети — як завжди.")
             else:
                 s["tgt"] = cur
                 notify(f"⚠️ {esc(fname(k))}: MEXC не приймає навіть мінімальний вхід (ліміт розміру, код 8819) — пропускаю.")
@@ -497,7 +498,7 @@ def sync():
                 if not why:
                     tk = ticker(sym)
                     px = tk["ask"] if long else tk["bid"]
-                    usd = min(CFG["FUT_USD"], limits().get("cap") or CFG["FUT_USD"])
+                    usd = min(CFG["FUT_USD"], (limits()["caps"].get(sym) or {}).get("usd") or CFG["FUT_USD"])
                     add = fvol(usd / (px * D["cs"]), D) if px > 0 else 0.0
                 if why or add < D["minVol"]:
                     notify(f"⚠️ {esc(fname(k))}: новий вхід основного не копіюю — {why or 'мінімальний контракт більший за %g $' % CFG['FUT_USD']}")
