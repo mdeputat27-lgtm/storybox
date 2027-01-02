@@ -1,6 +1,6 @@
 {
   "ENTRY_PCT": 0,
-  "MAX_ORDERS": 10,
+  "MAX_ORDERS": 24,
   "USD_MIN": 100,
   "USD_MAX": 100,
   "RESERVE_USD": 100,
@@ -12,8 +12,10 @@
   "DAY_LOSS_USD": 40,
   "BREAKEVEN": 1,
   "FUT_ON": 1,
-  "FUT_USD": 200,
+  "FUT_USD": 280,
   "FUT_LEV": 3,
   "BAN_MIN_LOSS": 2,
-  "UNBAN": "GALA 2027-01-02"
+  "UNBAN": "GALA 2027-01-02",
+  "FUT_MIN_USD": 100,
+  "MAX_COINS": 8
 }

@@ -68,9 +68,10 @@ def load_env(path):
 
 ENV = load_env(os.environ.get("ENV_FILE", "/etc/mexc-copier.env"))
 LIMITS = {"FUT_USD": (5, 5000), "FUT_LEV": (1, 20), "MAX_ORDERS": (1, 30), "MAX_PER_COIN": (0, 30), "STOP_PCT": (-50, -1),
-          "RESERVE_USD": (0, 100000), "BAN_AFTER": (0, 20), "BAN_MIN_LOSS": (0, 1000), "BAN_DAYS": (0, 60), "DAY_LOSS_USD": (0, 100000), "FUT_ON": (0, 1)}
+          "RESERVE_USD": (0, 100000), "BAN_AFTER": (0, 20), "BAN_MIN_LOSS": (0, 1000), "BAN_DAYS": (0, 60), "DAY_LOSS_USD": (0, 100000), "FUT_ON": (0, 1),
+          "FUT_MIN_USD": (5, 5000), "MAX_COINS": (0, 50)}
 CFG = {"FUT_USD": 200, "FUT_LEV": 3, "MAX_ORDERS": 8, "MAX_PER_COIN": 3, "STOP_PCT": -10, "RESERVE_USD": 100,
-       "BAN_AFTER": 2, "BAN_MIN_LOSS": 2, "BAN_DAYS": 7, "DAY_LOSS_USD": 30, "FUT_ON": 1, "SKIP_COINS": "GUA,BTW"}
+       "BAN_AFTER": 2, "BAN_MIN_LOSS": 2, "BAN_DAYS": 7, "DAY_LOSS_USD": 30, "FUT_ON": 1, "FUT_MIN_USD": 100, "MAX_COINS": 0, "SKIP_COINS": "GUA,BTW"}
 
 
 def apply_settings(src, notify_changes=False):
@@ -384,6 +385,10 @@ def block_reason(sym, lev):
     if CFG["DAY_LOSS_USD"] > 0 and g["dayPnl"] <= -CFG["DAY_LOSS_USD"]:
         return f"денний ліміт мінуса ({money(g['dayPnl'])})"
     total = sum(s.get("n", 0) for s in pos.values())
+    if CFG["MAX_COINS"] > 0:
+        coins = {k.split(":")[0] for k, s in pos.items() if not s.get("skip") and (s.get("n", 0) > 0 or s.get("vol", 0) > 0)}
+        if sym not in coins and len(coins) >= CFG["MAX_COINS"]:
+            return f"уже {len(coins)} монет одночасно (ліміт {CFG['MAX_COINS']:g})"
     if total >= CFG["MAX_ORDERS"]:
         return f"уже {total} входів (ліміт {CFG['MAX_ORDERS']:g})"
     mine = sum(s.get("n", 0) for k, s in pos.items() if k.startswith(sym + ":"))
@@ -479,17 +484,19 @@ def open_with_limits(k, s, sym, long, cur, D, lev, px):
             s["tgt"] = cur
             s["n"] = s["n"] if cur else 0
         elif code == "8819":
-            usd_try, half = vol * D["cs"] * px, fvol(vol / 2, D)
-            if half >= D["minVol"] and usd_try / 2 >= 10:
+            usd_try = vol * D["cs"] * px  # halve the entry, never below FUT_MIN_USD
+            half = fvol(max(usd_try / 2, CFG["FUT_MIN_USD"]) / (px * D["cs"]), D)
+            if usd_try > CFG["FUT_MIN_USD"] * 1.05 and half >= D["minVol"] and half < vol:
                 s["tgt"] = round(cur + half, D["vs"])
-                cap = min((lim["caps"].get(sym) or {}).get("usd") or CFG["FUT_USD"], math.floor(usd_try / 2))
+                cap = math.floor(half * D["cs"] * px)
                 lim["caps"][sym] = {"usd": cap, "at": time.time()}
                 if time.time() - lim.get("told", 0) > 86400:
                     lim["told"] = time.time()
                     notify(f"📏 {esc(coin(sym))}: MEXC обмежив розмір позиції (код 8819). Пробую менший вхід на цій монеті: ≈{cap} $ замість {CFG['FUT_USD']:g} $. Інші монети — як завжди.")
             else:
                 s["tgt"] = cur
-                notify(f"⚠️ {esc(fname(k))}: MEXC не приймає навіть мінімальний вхід (ліміт розміру, код 8819) — пропускаю.")
+                s["n"] = s["n"] if cur else 0
+                notify(f"⚠️ {esc(fname(k))}: MEXC не дає відкрити навіть {CFG['FUT_MIN_USD']:g} $ (ліміт розміру, код 8819) — пропускаю.")
         else:
             raise
 
@@ -532,7 +539,7 @@ def sync():
                 if not why:
                     tk = ticker(sym)
                     px = tk["ask"] if long else tk["bid"]
-                    usd = min(CFG["FUT_USD"], (limits()["caps"].get(sym) or {}).get("usd") or CFG["FUT_USD"])
+                    usd = max(CFG["FUT_MIN_USD"], min(CFG["FUT_USD"], (limits()["caps"].get(sym) or {}).get("usd") or CFG["FUT_USD"]))
                     add = fvol(usd / (px * D["cs"]), D) if px > 0 else 0.0
                 if why or add < D["minVol"]:
                     notify(f"⚠️ {esc(fname(k))}: новий вхід основного не копіюю — {why or 'мінімальний контракт більший за %g $' % CFG['FUT_USD']}")
@@ -633,7 +640,7 @@ def daily_text():
     bans = [esc(b) for b, t in guard()["ban"].items() if t > time.time()]
     if bans:
         lines.append(f"На паузі після мінусів: {', '.join(bans)}")
-    lines.append(f"⚙️ {CFG['FUT_USD']:g} $ на вхід, плече {CFG['FUT_LEV']:g}, до {CFG['MAX_ORDERS']:g} входів, стоп {CFG['STOP_PCT']:g} %, денний ліміт −{CFG['DAY_LOSS_USD']:g} $")
+    lines.append(f"⚙️ {CFG['FUT_USD']:g} $ на вхід (мінімум {CFG['FUT_MIN_USD']:g} $), плече {CFG['FUT_LEV']:g}, до {CFG['MAX_COINS'] or '∞'} монет і {CFG['MAX_ORDERS']:g} входів, стоп {CFG['STOP_PCT']:g} %, денний ліміт −{CFG['DAY_LOSS_USD']:g} $")
     return "\n".join(lines)
 
 
@@ -647,7 +654,7 @@ def daily_if_due():
 
 def status_text():
     lines = [f"Копіювальник MEXC (ф'ючерси, Python): {'⏸ пауза' if STATE['paused'] else '▶️ працює'}{'' if LIVE else ' (🧪 тест)'}",
-             f"Правила: {CFG['FUT_USD']:g} $ на вхід, плече {CFG['FUT_LEV']:g}, до {CFG['MAX_ORDERS']:g} входів (на монету до {CFG['MAX_PER_COIN']:g}), "
+             f"Правила: {CFG['FUT_USD']:g} $ на вхід (мінімум {CFG['FUT_MIN_USD']:g} $), плече {CFG['FUT_LEV']:g}, до {CFG['MAX_COINS'] or '∞'} монет, {CFG['MAX_ORDERS']:g} входів (на монету до {CFG['MAX_PER_COIN']:g}), "
              f"стоп {CFG['STOP_PCT']:g} %, вільно ≥ {CFG['RESERVE_USD']:g} $, не копіюю: {', '.join(skip_coins()) or '—'}, "
              f"мінус по монеті разом більше {CFG['BAN_MIN_LOSS']:g} $ → пауза {CFG['BAN_DAYS']:g} дн., денний ліміт −{CFG['DAY_LOSS_USD']:g} $"]
     try:
