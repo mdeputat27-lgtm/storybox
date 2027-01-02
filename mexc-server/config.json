@@ -13,5 +13,6 @@
   "BREAKEVEN": 1,
   "FUT_ON": 1,
   "FUT_USD": 200,
-  "FUT_LEV": 3
+  "FUT_LEV": 3,
+  "BAN_MIN_LOSS": 2
 }

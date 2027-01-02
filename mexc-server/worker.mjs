@@ -43,6 +43,7 @@ const cfg = (env) => ({
   stopPct: Number(env.STOP_PCT) || STOP_PCT,
   skip: String(env.SKIP_COINS || "").toUpperCase().split(/[\s,]+/).filter(Boolean), // coins never copied
   banAfter: num(env.BAN_AFTER, 2), // N closes in a row at a loss → coin paused for BAN_DAYS (0 = off)
+  banMin: num(env.BAN_MIN_LOSS, 2), // a loss smaller than this ($) does not count: the coin is still copied
   banDays: num(env.BAN_DAYS, 7),
   dayLoss: num(env.DAY_LOSS_USD, 30), // realised loss today (Kyiv time) ≥ this → no new entries until tomorrow (0 = off)
   breakeven: num(env.BREAKEVEN, 1) === 1, // after the first take-profit the rest of the lot is sold if price comes back to the entry
@@ -277,14 +278,14 @@ async function loadGuard(env) {
 async function trackResult(env, base, pnl) {
   const C = cfg(env), g = await loadGuard(env), msgs = [];
   g.dayPnl = (g.dayPnl || 0) + pnl;
-  if (pnl < 0) {
+  if (pnl < -C.banMin) {
     g.streak[base] = (g.streak[base] || 0) + 1;
     if (C.banAfter > 0 && C.banDays > 0 && g.streak[base] >= C.banAfter) {
       g.ban[base] = Date.now() + C.banDays * 86400_000;
       g.streak[base] = 0;
-      msgs.push(`⛔️ <b>${esc(base)}</b>: ${C.banAfter} закриття поспіль у мінус → не копіюю ${C.banDays} дн. (до ${kyivDay(g.ban[base])})`);
+      msgs.push(`⛔️ <b>${esc(base)}</b>: ${C.banAfter} закриття поспіль з мінусом більше ${C.banMin} $ → не копіюю ${C.banDays} дн. (до ${kyivDay(g.ban[base])})`);
     }
-  } else g.streak[base] = 0;
+  } else if (pnl >= 0) g.streak[base] = 0; // a small loss (up to BAN_MIN_LOSS) neither counts nor resets
   if (C.dayLoss > 0 && g.dayPnl <= -C.dayLoss && !g.dayWarned) {
     g.dayWarned = true;
     msgs.push(`🧯 <b>Денний ліміт мінуса</b>: за сьогодні ${money(g.dayPnl)} (ліміт −${C.dayLoss} $) → нових входів до завтра не роблю. Відкриті угоди працюють як і раніше.`);
@@ -620,7 +621,7 @@ const rulesLine = (env) => {
   return `Правила: кожен вхід LONG основного → лімітка на купівлю на споті ${C.entryPct} % від ціни, ${C.usdMin}–${C.usdMax} $ (кругла кількість монет), до ${C.max} ордерів${C.perCoin ? ` (на одну монету до ${C.perCoin})` : ""}, вільних USDT після купівлі ≥ ${C.reserve} $; SHORT — нічого${C.skip.length ? `; не копіюю: ${C.skip.join(", ")}` : ""}\n` +
     `Продаж: +${TP.map((t) => t.pct).join(" / +")} % по 25 % · основний закрив частину → закриваю один вхід, закрив усе → усі · форс-стоп ${C.stopPct} % від середнього входу → усі входи монети` +
     `${C.breakeven ? ` · після +${TP[0].pct} % стоп на ціну входу` : ""}` +
-    `${C.banAfter > 0 && C.banDays > 0 ? ` · ${C.banAfter} мінуси поспіль → монета на паузі ${C.banDays} дн.` : ""}` +
+    `${C.banAfter > 0 && C.banDays > 0 ? ` · ${C.banAfter} мінуси поспіль більше ${C.banMin} $ → монета на паузі ${C.banDays} дн. (дрібний мінус не рахується)` : ""}` +
     `${C.dayLoss > 0 ? ` · за день −${C.dayLoss} $ → нових входів до завтра немає` : ""}`;
 };
 

@@ -7,7 +7,8 @@ The 2nd account copies the main account's futures positions, LONG and SHORT:
   * orders are IOC limits at the best price (a limit at the market price, nothing rests in the order book):
     open no more than 1 % worse than the main's average entry, close within 1 % of the best bid/ask;
   * guards: MAX_ORDERS entries in total, MAX_PER_COIN per coin, stop STOP_PCT % of price, SKIP_COINS,
-    a coin is paused BAN_DAYS days after BAN_AFTER losing closes in a row, no new entries after a loss of
+    a coin is paused BAN_DAYS days after BAN_AFTER closes in a row each losing more than BAN_MIN_LOSS $
+    (a smaller loss does not count: the coin is still copied), no new entries after a loss of
     DAY_LOSS_USD in a day (Kyiv time), at least RESERVE_USD of free margin always stays;
   * positions the main already had when the copier started are not copied;
   * Telegram: every open / close with the result, a daily report at 09:00 Kyiv;
@@ -21,7 +22,7 @@ Settings come from environment variables or from the file ENV_FILE (default /etc
   LIVE=1                  real orders (without it: test mode, nothing is sent to the exchange)
   PORT=8080, STATE_FILE=/var/lib/mexc-copier/py-state.json, CONFIG_URL (optional config.json to pull every 3 min)
   FUT_USD=200 FUT_LEV=3 MAX_ORDERS=8 MAX_PER_COIN=3 STOP_PCT=-10 RESERVE_USD=100
-  SKIP_COINS=GUA,BTW BAN_AFTER=2 BAN_DAYS=7 DAY_LOSS_USD=30
+  SKIP_COINS=GUA,BTW BAN_AFTER=2 BAN_MIN_LOSS=2 BAN_DAYS=7 DAY_LOSS_USD=30
 
 Run:  python3 mexc_copier.py
 Run only ONE copier at a time (stop the old one first: systemctl stop mexc-copier), otherwise every trade is doubled.
@@ -67,9 +68,9 @@ def load_env(path):
 
 ENV = load_env(os.environ.get("ENV_FILE", "/etc/mexc-copier.env"))
 LIMITS = {"FUT_USD": (5, 5000), "FUT_LEV": (1, 20), "MAX_ORDERS": (1, 30), "MAX_PER_COIN": (0, 30), "STOP_PCT": (-50, -1),
-          "RESERVE_USD": (0, 100000), "BAN_AFTER": (0, 20), "BAN_DAYS": (0, 60), "DAY_LOSS_USD": (0, 100000), "FUT_ON": (0, 1)}
+          "RESERVE_USD": (0, 100000), "BAN_AFTER": (0, 20), "BAN_MIN_LOSS": (0, 1000), "BAN_DAYS": (0, 60), "DAY_LOSS_USD": (0, 100000), "FUT_ON": (0, 1)}
 CFG = {"FUT_USD": 200, "FUT_LEV": 3, "MAX_ORDERS": 8, "MAX_PER_COIN": 3, "STOP_PCT": -10, "RESERVE_USD": 100,
-       "BAN_AFTER": 2, "BAN_DAYS": 7, "DAY_LOSS_USD": 30, "FUT_ON": 1, "SKIP_COINS": "GUA,BTW"}
+       "BAN_AFTER": 2, "BAN_MIN_LOSS": 2, "BAN_DAYS": 7, "DAY_LOSS_USD": 30, "FUT_ON": 1, "SKIP_COINS": "GUA,BTW"}
 
 
 def apply_settings(src, notify_changes=False):
@@ -332,13 +333,13 @@ def guard():
 def track_result(base, pnl):
     g, msgs = guard(), []
     g["dayPnl"] += pnl
-    if pnl < 0:
+    if pnl < -CFG["BAN_MIN_LOSS"]:
         g["streak"][base] = g["streak"].get(base, 0) + 1
         if CFG["BAN_AFTER"] > 0 and CFG["BAN_DAYS"] > 0 and g["streak"][base] >= CFG["BAN_AFTER"]:
             g["ban"][base] = time.time() + CFG["BAN_DAYS"] * 86400
             g["streak"][base] = 0
-            msgs.append(f"⛔️ <b>{esc(base)}</b>: {CFG['BAN_AFTER']:g} закриття поспіль у мінус → не копіюю {CFG['BAN_DAYS']:g} дн. (до {kyiv_day(g['ban'][base])})")
-    else:
+            msgs.append(f"⛔️ <b>{esc(base)}</b>: {CFG['BAN_AFTER']:g} закриття поспіль з мінусом більше {CFG['BAN_MIN_LOSS']:g} $ → не копіюю {CFG['BAN_DAYS']:g} дн. (до {kyiv_day(g['ban'][base])})")
+    elif pnl >= 0:  # a small loss (up to BAN_MIN_LOSS) neither counts nor resets
         g["streak"][base] = 0
     if CFG["DAY_LOSS_USD"] > 0 and g["dayPnl"] <= -CFG["DAY_LOSS_USD"] and not g["dayWarned"]:
         g["dayWarned"] = True
@@ -587,7 +588,7 @@ def status_text():
     lines = [f"Копіювальник MEXC (ф'ючерси, Python): {'⏸ пауза' if STATE['paused'] else '▶️ працює'}{'' if LIVE else ' (🧪 тест)'}",
              f"Правила: {CFG['FUT_USD']:g} $ на вхід, плече {CFG['FUT_LEV']:g}, до {CFG['MAX_ORDERS']:g} входів (на монету до {CFG['MAX_PER_COIN']:g}), "
              f"стоп {CFG['STOP_PCT']:g} %, вільно ≥ {CFG['RESERVE_USD']:g} $, не копіюю: {', '.join(skip_coins()) or '—'}, "
-             f"{CFG['BAN_AFTER']:g} мінуси поспіль → пауза {CFG['BAN_DAYS']:g} дн., денний ліміт −{CFG['DAY_LOSS_USD']:g} $"]
+             f"{CFG['BAN_AFTER']:g} мінуси поспіль більше {CFG['BAN_MIN_LOSS']:g} $ → пауза {CFG['BAN_DAYS']:g} дн., денний ліміт −{CFG['DAY_LOSS_USD']:g} $"]
     try:
         free, eq = free_usdt()
         lines.append(f"Рахунок ф'ючерсів: {eq:.2f} USDT, вільно {free:.2f}")
