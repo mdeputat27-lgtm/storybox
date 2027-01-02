@@ -12,7 +12,7 @@ The 2nd account copies the main account's futures positions, LONG and SHORT:
     DAY_LOSS_USD in a day (Kyiv time), at least RESERVE_USD of free margin always stays;
   * positions the main already had when the copier started are not copied;
   * Telegram: every open / close with the result, a daily report at 09:00 Kyiv;
-  * HTTP (add ?key=ACCESS_KEY): /status /pause /resume /daily /futtest
+  * HTTP (add ?key=ACCESS_KEY): /status /pause /resume /daily /futtest /unban?coin=GALA
 
 Settings come from environment variables or from the file ENV_FILE (default /etc/mexc-copier.env), lines KEY=VALUE:
   MAIN_KEY, MAIN_SECRET   API key of the main account (read only is enough)
@@ -85,6 +85,8 @@ def apply_settings(src, notify_changes=False):
         if lo <= v <= hi and v != CFG[k]:
             changed.append(f"{k}: {CFG[k]} → {v:g}")
             CFG[k] = v
+    if isinstance(src.get("UNBAN"), str):
+        CFG["UNBAN"] = src["UNBAN"]
     if isinstance(src.get("SKIP_COINS"), str) and src["SKIP_COINS"] != CFG["SKIP_COINS"]:
         changed.append(f"SKIP_COINS: {CFG['SKIP_COINS'] or '—'} → {src['SKIP_COINS'] or '—'}")
         CFG["SKIP_COINS"] = src["SKIP_COINS"]
@@ -347,6 +349,29 @@ def track_result(base, pnl):
         msgs.append(f"🧯 <b>Денний ліміт мінуса</b>: за сьогодні {money(g['dayPnl'])} (ліміт −{CFG['DAY_LOSS_USD']:g} $) → нових входів до завтра не роблю. Відкриті угоди працюють як і раніше.")
     if msgs:
         notify("\n".join(msgs))
+
+
+def coin_list(v):
+    return [c for c in str(v or "").upper().replace(",", " ").split() if c[:1].isalpha() and c.isalnum()]
+
+
+def unban(coins):
+    """Take coins off the pause. Also: UNBAN in config.json (each new value is done once)."""
+    g, done = guard(), []
+    for c in coins:
+        if g["ban"].pop(c, None):
+            done.append(c)
+        g.setdefault("run", {})[c] = 0
+    if done:
+        notify(f"✅ Знято з паузи: <b>{esc(', '.join(done))}</b> — знову копіюю.")
+    return done
+
+
+def apply_unban():
+    v = str(CFG.get("UNBAN") or "").strip()
+    if v and STATE.get("unbanDone") != v:
+        STATE["unbanDone"] = v
+        unban(coin_list(v))
 
 
 def block_reason(sym, lev):
@@ -643,6 +668,14 @@ class Handler(BaseHTTPRequestHandler):
                     save_state()
                     notify("⏸ Копіювання на паузі" if STATE["paused"] else "▶️ Копіювання знову працює")
                     return self.reply(200, "paused" if STATE["paused"] else "resumed")
+                if url.path == "/unban":
+                    coins = coin_list(urllib.parse.parse_qs(url.query).get("coin", [""])[0])
+                    if not coins:
+                        bans = [f"{b} до {kyiv_day(t)}" for b, t in guard()["ban"].items() if t > time.time()]
+                        return self.reply(200, f"На паузі: {', '.join(bans)}" if bans else "Монет на паузі немає.")
+                    done = unban(coins)
+                    save_state()
+                    return self.reply(200, f"Знято з паузи: {', '.join(done)}" if done else f"{', '.join(coins)}: не була на паузі")
                 if url.path == "/daily":
                     t = daily_text()
                     notify(t)
@@ -651,7 +684,7 @@ class Handler(BaseHTTPRequestHandler):
                     t = fut_test()
                     notify(esc(t))
                     return self.reply(200, t)
-            return self.reply(200, "/status /pause /resume /daily /futtest")
+            return self.reply(200, "/status /pause /resume /daily /futtest /unban")
         except Exception as e:
             return self.reply(500, str(e))
 
@@ -691,6 +724,7 @@ def main():
         with LOCK:
             try:
                 daily_if_due()
+                apply_unban()
             except Exception as e:
                 print("daily:", e)
             if not STATE["paused"]:

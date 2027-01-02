@@ -75,9 +75,11 @@ async function pullConfig() {
       changed.push(`${k}: ${env[k] ?? "—"} → ${v}`);
       env[k] = String(v);
     }
-    if (typeof c.SKIP_COINS === "string" && c.SKIP_COINS !== (env.SKIP_COINS || "")) {
-      changed.push(`SKIP_COINS: ${env.SKIP_COINS || "—"} → ${c.SKIP_COINS || "—"}`);
-      env.SKIP_COINS = c.SKIP_COINS;
+    for (const k of ["SKIP_COINS", "UNBAN"]) {
+      if (typeof c[k] === "string" && c[k] !== (env[k] || "")) {
+        if (k === "SKIP_COINS") changed.push(`${k}: ${env[k] || "—"} → ${c[k] || "—"}`);
+        env[k] = c[k];
+      }
     }
     if (Number(env.USD_MIN) > Number(env.USD_MAX)) env.USD_MAX = env.USD_MIN;
     if (changed.length && env.BOT_TOKEN && env.OWNER_CHAT) {

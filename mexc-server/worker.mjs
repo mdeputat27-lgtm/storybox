@@ -275,6 +275,27 @@ async function loadGuard(env) {
   if (g.day !== kyivDay()) Object.assign(g, { day: kyivDay(), dayPnl: 0, dayWarned: false });
   return g;
 }
+// Take coins off the pause: /unban?coin=GALA, or UNBAN in config.json (each new value is done once,
+// so the same coin can be freed again later by writing it with another date, e.g. "GALA 2027-01-02").
+async function unban(env, coins) {
+  const g = await loadGuard(env), done = [];
+  g.run ||= {};
+  for (const c of coins) {
+    if (g.ban[c]) { delete g.ban[c]; done.push(c); }
+    g.run[c] = 0; g.streak[c] = 0;
+  }
+  await env.PHOTOS.put(KV_GUARD, JSON.stringify(g));
+  if (done.length) await notify(env, `✅ Знято з паузи: <b>${esc(done.join(", "))}</b> — знову копіюю.`);
+  return done;
+}
+const coinList = (v) => String(v || "").toUpperCase().split(/[\s,]+/).filter((c) => /^[A-Z][A-Z0-9]*$/.test(c));
+async function applyUnban(env) {
+  const v = String(env.UNBAN || "").trim();
+  if (!v || (await env.PHOTOS.get("mexc:unbanDone")) === v) return;
+  await env.PHOTOS.put("mexc:unbanDone", v);
+  await unban(env, coinList(v));
+}
+
 async function trackResult(env, base, pnl) {
   const C = cfg(env), g = await loadGuard(env), msgs = [];
   g.dayPnl = (g.dayPnl || 0) + pnl;
@@ -899,6 +920,7 @@ async function run(env) {
   if (!env.MAIN_KEY || !env.COPY_KEY) return;
   const st = await loadState(env);
   await futDaily(env, st.paused).catch(() => {});
+  await applyUnban(env).catch(() => {});
   if (st.paused) return;
   const start = Date.now();
   while (true) {
@@ -1020,6 +1042,16 @@ export default {
     try {
       switch (url.pathname) {
         case "/status": return new Response(await statusText(env));
+        case "/unban": {
+          const coins = coinList(url.searchParams.get("coin"));
+          const g = await loadGuard(env);
+          if (!coins.length) {
+            const bans = Object.entries(g.ban).filter(([, t]) => t > Date.now()).map(([b, t]) => `${b} до ${kyivDay(t)}`);
+            return new Response(bans.length ? `На паузі: ${bans.join(", ")}\nЗняти: /unban?key=…&coin=НАЗВА` : "Монет на паузі немає.", { headers: { "content-type": "text/plain; charset=utf-8" } });
+          }
+          const done = await unban(env, coins);
+          return new Response(done.length ? `Знято з паузи: ${done.join(", ")}` : `${coins.join(", ")}: не була на паузі (лічильник мінусів обнулено)`, { headers: { "content-type": "text/plain; charset=utf-8" } });
+        }
         case "/daily": { const t = await futDailyText(env, (await loadState(env)).paused); await notify(env, t); return new Response(t.replace(/<[^>]+>/g, ""), { headers: { "content-type": "text/plain; charset=utf-8" } }); }
         case "/futtest": return new Response(await futTest(env), { headers: { "content-type": "text/plain; charset=utf-8" } });
         case "/pause": st.paused = true; await saveState(env, st); await notify(env, "⏸ Копіювання MEXC на паузі"); return new Response("paused");
@@ -1043,7 +1075,7 @@ export default {
         }
         case "/reset": await env.PHOTOS.delete(KV_STATE); return new Response("state cleared");
         case "/report": return new Response(await spotReport(env, Math.min(90, Number(url.searchParams.get("days")) || 30), (url.searchParams.get("coins") || "").split(",").filter(Boolean)), { headers: { "content-type": "text/plain; charset=utf-8" } });
-        default: return new Response("/status /pause /resume /reset /history /report /futtest /daily");
+        default: return new Response("/status /pause /resume /reset /history /report /futtest /daily /unban");
       }
     } catch (e) {
       return new Response("error: " + e.message, { status: 500 });
