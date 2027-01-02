@@ -831,12 +831,17 @@ async function futSync(env) {
       return;
     }
   }
-  const main = await futPositions(env.MAIN_KEY, env.MAIN_SECRET);
+  // If the main account cannot be read (bad/expired key, MEXC error), nothing is opened or closed by the main's
+  // moves, but our own stops still work — the positions of the 2nd account are never left without protection.
+  let main = null, mainErr = null;
+  try { main = await futPositions(env.MAIN_KEY, env.MAIN_SECRET); } catch (e) { mainErr = e; }
+  if (mainErr && first) throw mainErr;
   const mine = await futPositions(env.COPY_KEY, env.COPY_SECRET);
   let dirty = first;
-  for (const k of new Set([...Object.keys(main), ...Object.keys(st.pos)])) {
-    const m = main[k], my = mine[k], mv = m?.vol || 0, cur = my?.vol || 0;
+  for (const k of new Set([...Object.keys(main || {}), ...Object.keys(st.pos)])) {
     let s = st.pos[k];
+    if (!main && !s) continue;
+    const m = main?.[k], my = mine[k], mv = main ? m?.vol || 0 : s.mv, cur = my?.vol || 0;
     try {
       if (!s) {
         if (!mv) continue;
@@ -890,6 +895,8 @@ async function futSync(env) {
           const lim = await futLimits(env);
           if (blocked) {
             s.tgt = cur; if (!cur) s.n = 0; dirty = true; // MEXC kept refusing this coin → stop trying for a day
+          } else if (!main) {
+            // the main account is not visible right now → open nothing
           } else if (lim.ban && Date.now() - lim.ban < 30 * 60_000) {
             // opening is forbidden by MEXC (6002): wait, retry every 30 min
           } else if (px > 0 && gap <= FUT_CHASE) {
@@ -945,6 +952,7 @@ async function futSync(env) {
       (skipped.length ? `\nВже відкриті позиції основного не копіюю: ${esc(skipped.join(", "))}` : ""));
   }
   if (dirty) await env.PHOTOS.put(KV_FUT, JSON.stringify(st));
+  if (mainErr) throw Object.assign(new Error(`не можу прочитати позиції ОСНОВНОГО акаунта (${mainErr.message}). Нові угоди не копіюю; стопи на 2-му акаунті працюють.`), { cause: mainErr.cause });
 }
 
 // ---------- one cron run ----------
@@ -957,7 +965,8 @@ async function run(env) {
   const start = Date.now();
   while (true) {
     let ok = true;
-    await syncOnce(env, st).catch(async (e) => { ok = false; await (isNetErr(e) ? netFail(env, e) : errOnce(env, looseErr._run ||= {}, `❌ Копіювальник: ${esc(e.message)}`)); });
+    // while the futures copier runs, the spot part only closes old lots: its errors repeat the futures ones, so they are only logged
+    await syncOnce(env, st).catch(async (e) => { ok = false; if (cfg(env).futOn) return console.error("spot:", e.message); await (isNetErr(e) ? netFail(env, e) : errOnce(env, looseErr._run ||= {}, `❌ Копіювальник: ${esc(e.message)}`)); });
     await futSync(env).catch(async (e) => { ok = false; await (isNetErr(e) ? netFail(env, e) : errOnce(env, looseErr._fut ||= {}, `❌ Ф'ючерси: ${esc(e.message)}`)); });
     if (ok) await netOk(env);
     if (Date.now() - start + POLL_MS > RUN_MS) break;

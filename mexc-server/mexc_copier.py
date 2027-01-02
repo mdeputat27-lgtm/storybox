@@ -512,11 +512,23 @@ def sync():
         if m.get("success") and int(m.get("data") or 1) == 2:
             err_once("_mode", "❌ Ф'ючерси 2-го акаунта в режимі «одностороння позиція». Увімкніть у MEXC режим хеджування (Hedge mode) — тоді копіювання запрацює.")
             return
-    main, mine = positions(main_api), positions(copy_api)
-    for k in set(main) | set(fs["pos"]):
-        m, my = main.get(k), mine.get(k)
-        mv, cur = (m or {}).get("vol", 0.0), (my or {}).get("vol", 0.0)
+    # If the main account cannot be read (bad/expired key, MEXC error), nothing is opened or closed by the main's
+    # moves, but our own stops still work — the positions of the 2nd account are never left without protection.
+    main, main_err = None, None
+    try:
+        main = positions(main_api)
+    except Exception as e:
+        if first:
+            raise
+        main_err = e
+    mine = positions(copy_api)
+    for k in set(main or {}) | set(fs["pos"]):
         s = fs["pos"].get(k)
+        if main is None and s is None:
+            continue
+        m, my = (main or {}).get(k), mine.get(k)
+        mv = (m or {}).get("vol", 0.0) if main is not None else s["mv"]
+        cur = (my or {}).get("vol", 0.0)
         try:
             if s is None:
                 if not mv:
@@ -580,7 +592,9 @@ def sync():
                     px = tk["ask"] if long else tk["bid"]
                     ref = (m or {}).get("avg") or px
                     gap = d * (px / ref - 1) if px > 0 else 0
-                    if px > 0 and gap <= CHASE:
+                    if main is None:
+                        pass  # the main account is not visible right now → open nothing
+                    elif px > 0 and gap <= CHASE:
                         s["gap"] = None
                         open_with_limits(k, s, sym, long, cur, D, lev, px)
                     elif px > 0:  # the price already ran away from the main's entry → wait for it to come back within 1 %
@@ -602,6 +616,8 @@ def sync():
         skipped = [fname(k) for k, s in fs["pos"].items() if s.get("skip")]
         notify(f"✅ <b>Копіювання ф'ючерсів запущено</b>{'' if LIVE else ' (🧪 тест, ордери не ставлю)'} (LONG і SHORT, {CFG['FUT_USD']:g} $ на вхід, "
                f"плече {CFG['FUT_LEV']:g}, ізольована маржа)" + (f"\nВже відкриті позиції основного не копіюю: {esc(', '.join(skipped))}" if skipped else ""))
+    if main_err:
+        raise RuntimeError(f"не можу прочитати позиції ОСНОВНОГО акаунта ({main_err}). Нові угоди не копіюю; стопи на 2-му акаунті працюють.")
 
 
 # ---------- statistics ----------
