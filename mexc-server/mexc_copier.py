@@ -423,19 +423,48 @@ def report_closed(k, s):
 # 6002 = opening positions forbidden → one message, retry every 30 min.
 def limits():
     lim = STATE.setdefault("limits", {})
-    caps = lim.setdefault("caps", {})
+    caps, rej, block = lim.setdefault("caps", {}), lim.setdefault("rej", {}), lim.setdefault("block", {})
     for sym in [s for s, c in caps.items() if time.time() - c["at"] > 86400]:
         del caps[sym]
+    for sym in [s for s, r in rej.items() if time.time() - r["at"] > 86400]:
+        del rej[sym]
+    for sym in [s for s, t in block.items() if t < time.time()]:
+        del block[sym]
     return lim
+
+
+REJ_MAX = 4  # MEXC refused to open a coin more than 4 times → do not try that coin for 1 day, quietly
+
+
+def rejected(lim, sym):
+    r = lim["rej"].setdefault(sym, {"n": 0})
+    r["n"] += 1
+    r["at"] = time.time()
+    if r["n"] <= REJ_MAX:
+        return False
+    lim["block"][sym] = time.time() + 86400
+    del lim["rej"][sym]
+    until = datetime.fromtimestamp(lim["block"][sym], KYIV).strftime("%d.%m %H:%M")
+    notify(f"⛔️ <b>{esc(coin(sym))}</b>: MEXC {r['n']} разів не дав відкрити позицію → цю монету не пробую 1 добу (до {until}).")
+    return True
+
+
+def blocked(sym):
+    return limits()["block"].get(sym, 0) > time.time()
 
 
 def open_with_limits(k, s, sym, long, cur, D, lev, px):
     lim, d = limits(), 1 if long else -1
+    if blocked(sym):
+        s["tgt"] = cur
+        s["n"] = s["n"] if cur else 0
+        return
     if lim.get("ban") and time.time() - lim["ban"] < 1800:
         return
     vol = fvol(s["tgt"] - cur, D)
     try:
         order(sym, 1 if long else 3, vol, px * (1 + d * SLIP), D, lev)
+        lim["rej"].pop(sym, None)
         if lim.pop("ban", None):
             notify("✅ MEXC знову дозволяє відкривати позиції — копіювання продовжується.")
     except RuntimeError as e:
@@ -446,6 +475,9 @@ def open_with_limits(k, s, sym, long, cur, D, lev, px):
             if first:
                 notify("🚫 MEXC заборонив 2-му акаунту відкривати нові позиції (код 6002). Нові входи поки не відкриваю, пробую раз на 30 хв; "
                        "відкриті позиції закриваю як завжди. Причину MEXC пише в листі або в повідомленнях застосунку.")
+        elif rejected(lim, sym):
+            s["tgt"] = cur
+            s["n"] = s["n"] if cur else 0
         elif code == "8819":
             usd_try, half = vol * D["cs"] * px, fvol(vol / 2, D)
             if half >= D["minVol"] and usd_try / 2 >= 10:
@@ -492,7 +524,9 @@ def sync():
             D = detail(sym)
             lev = min(CFG["FUT_LEV"], D["maxLev"])
             # 1) the main opened / added / reduced / closed
-            if mv > s["mv"]:
+            if mv > s["mv"] and blocked(sym):
+                pass  # MEXC kept refusing this coin → the entry is skipped quietly for a day
+            elif mv > s["mv"]:
                 why = "контракт зараз не торгується" if not D["ok"] else block_reason(sym, lev)
                 add = 0.0
                 if not why:

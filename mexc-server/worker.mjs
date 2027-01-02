@@ -793,9 +793,23 @@ const KV_FLIM = "mexc:futlimits";
 async function futLimits(env) {
   const l = (await env.PHOTOS.get(KV_FLIM, "json")) || {};
   delete l.cap; delete l.capAt; // old account-wide cap, replaced by per-coin caps
-  l.caps ||= {};
+  l.caps ||= {}; l.rej ||= {}; l.block ||= {};
   for (const [sym, c] of Object.entries(l.caps)) if (Date.now() - c.at > 24 * 3600e3) delete l.caps[sym];
+  for (const [sym, r] of Object.entries(l.rej)) if (Date.now() - r.at > 24 * 3600e3) delete l.rej[sym];
+  for (const [sym, t] of Object.entries(l.block)) if (t < Date.now()) delete l.block[sym];
   return l;
+}
+// MEXC refused to open a coin more than 4 times → do not try that coin for 1 day (and say nothing about it).
+const FUT_REJ_MAX = 4;
+async function futRejected(env, lim, sym) {
+  const r = (lim.rej[sym] ||= { n: 0 });
+  r.n += 1; r.at = Date.now();
+  if (r.n <= FUT_REJ_MAX) { await saveLimits(env, lim); return false; }
+  lim.block[sym] = Date.now() + 24 * 3600e3;
+  delete lim.rej[sym];
+  await saveLimits(env, lim);
+  await notify(env, `⛔️ <b>${esc(coin(sym))}</b>: MEXC ${r.n} разів не дав відкрити позицію → цю монету не пробую 1 добу (до ${new Date(lim.block[sym]).toLocaleString("uk-UA", { timeZone: "Europe/Kyiv", day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" })}).`);
+  return true;
 }
 const saveLimits = (env, l) => env.PHOTOS.put(KV_FLIM, JSON.stringify(l));
 
@@ -828,7 +842,10 @@ async function futSync(env) {
       const D = await futDetail(sym);
       const lev = Math.min(C.futLev, D.maxLev);
       // 1) the main opened / added / reduced / closed
-      if (mv > s.mv) {
+      const blocked = ((await futLimits(env)).block[sym] || 0) > Date.now(); // MEXC kept refusing this coin → skip it quietly
+      if (mv > s.mv && blocked) {
+        // the entry is not copied; no message while the coin is blocked
+      } else if (mv > s.mv) {
         const why = !D.ok ? "контракт зараз не торгується" : await futBlock(env, C, st, sym, lev);
         const tk = why ? null : await futTicker(sym);
         const usd = Math.min(C.futUsd, (await futLimits(env)).caps[sym]?.usd || Infinity);
@@ -865,13 +882,16 @@ async function futSync(env) {
         if (cur < s.tgt) {
           const px = long ? tk.ask : tk.bid, ref = m?.avg || px, gap = dir * (px / ref - 1);
           const lim = await futLimits(env);
-          if (lim.ban && Date.now() - lim.ban < 30 * 60_000) {
+          if (blocked) {
+            s.tgt = cur; if (!cur) s.n = 0; dirty = true; // MEXC kept refusing this coin → stop trying for a day
+          } else if (lim.ban && Date.now() - lim.ban < 30 * 60_000) {
             // opening is forbidden by MEXC (6002): wait, retry every 30 min
           } else if (px > 0 && gap <= FUT_CHASE) {
             s.gap = null;
             const vol = fvol(s.tgt - cur, D);
             try {
               await futOrder(env, sym, long ? 1 : 3, vol, px * (1 + dir * FUT_SLIP), D, lev);
+              if (lim.rej[sym]) { delete lim.rej[sym]; await saveLimits(env, lim); }
               if (lim.ban) { delete lim.ban; await saveLimits(env, lim); await notify(env, "✅ MEXC знову дозволяє відкривати позиції — копіювання продовжується."); }
             } catch (e) {
               dirty = true;
@@ -879,6 +899,8 @@ async function futSync(env) {
                 const first = !lim.ban;
                 lim.ban = Date.now(); await saveLimits(env, lim);
                 if (first) await notify(env, "🚫 MEXC заборонив 2-му акаунту відкривати нові позиції (код 6002). Нові входи поки не відкриваю, пробую раз на 30 хв; відкриті позиції закриваю як завжди. Причину MEXC пише в листі або в повідомленнях застосунку.");
+              } else if (await futRejected(env, lim, sym)) {
+                s.tgt = cur; if (!cur) s.n = 0; // more than 4 refusals on this coin → blocked for a day
               } else if (e.code === "8819") {
                 // the exchange lowered the position size limit → halve this entry and remember the size
                 const usdTry = vol * D.cs * px, half = fvol(vol / 2, D);
